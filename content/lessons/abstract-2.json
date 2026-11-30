@@ -138,7 +138,8 @@
         "audio": "/audio/abstract-2-answer-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/abstract-2-answer.mp3"
+      "audio": "/audio/abstract-2-answer.mp3",
+      "image": "/words/abstract-2-answer.webp"
     },
     {
       "id": "abstract-2-story",

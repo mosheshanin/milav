@@ -195,7 +195,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-work.mp3"
+      "audio": "/audio/paal-4-work.mp3",
+      "image": "/words/paal-4-work.webp"
     },
     {
       "id": "paal-4-think",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-think.mp3"
+      "audio": "/audio/paal-4-think.mp3",
+      "image": "/words/paal-4-think.webp"
     },
     {
       "id": "paal-4-return",
@@ -587,7 +589,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-return.mp3"
+      "audio": "/audio/paal-4-return.mp3",
+      "image": "/words/paal-4-return.webp"
     },
     {
       "id": "paal-4-help",
@@ -776,7 +779,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-help.mp3"
+      "audio": "/audio/paal-4-help.mp3",
+      "image": "/words/paal-4-help.webp"
     },
     {
       "id": "paal-4-leave",
@@ -965,7 +969,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-leave.mp3"
+      "audio": "/audio/paal-4-leave.mp3",
+      "image": "/words/paal-4-leave.webp"
     },
     {
       "id": "paal-4-stand",
@@ -1154,7 +1159,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-stand.mp3"
+      "audio": "/audio/paal-4-stand.mp3",
+      "image": "/words/paal-4-stand.webp"
     },
     {
       "id": "paal-4-hear",
@@ -1350,7 +1356,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-hear.mp3"
+      "audio": "/audio/paal-4-hear.mp3",
+      "image": "/words/paal-4-hear.webp"
     },
     {
       "id": "paal-4-send",
@@ -1539,7 +1546,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-send.mp3"
+      "audio": "/audio/paal-4-send.mp3",
+      "image": "/words/paal-4-send.webp"
     },
     {
       "id": "paal-4-open",
@@ -1735,7 +1743,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-4-open.mp3"
+      "audio": "/audio/paal-4-open.mp3",
+      "image": "/words/paal-4-open.webp"
     },
     {
       "id": "paal-4-forget",

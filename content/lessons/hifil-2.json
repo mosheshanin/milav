@@ -195,7 +195,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-2-remind.mp3"
+      "audio": "/audio/hifil-2-remind.mp3",
+      "image": "/words/hifil-2-remind.webp"
     },
     {
       "id": "hifil-2-insert",
@@ -769,7 +770,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-2-enlarge.mp3"
+      "audio": "/audio/hifil-2-enlarge.mp3",
+      "image": "/words/hifil-2-enlarge.webp"
     },
     {
       "id": "hifil-2-complete",
@@ -958,7 +960,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-2-complete.mp3"
+      "audio": "/audio/hifil-2-complete.mp3",
+      "image": "/words/hifil-2-complete.webp"
     },
     {
       "id": "hifil-2-hide",
@@ -1147,7 +1150,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-2-hide.mp3"
+      "audio": "/audio/hifil-2-hide.mp3",
+      "image": "/words/hifil-2-hide.webp"
     },
     {
       "id": "hifil-2-lose",
@@ -1539,7 +1543,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-2-recommend.mp3"
+      "audio": "/audio/hifil-2-recommend.mp3",
+      "image": "/words/hifil-2-recommend.webp"
     },
     {
       "id": "hifil-2-manage",
@@ -1735,7 +1740,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-2-manage.mp3"
+      "audio": "/audio/hifil-2-manage.mp3",
+      "image": "/words/hifil-2-manage.webp"
     },
     {
       "id": "hifil-2-early",

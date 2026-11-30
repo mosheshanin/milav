@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-1-dress.mp3"
+      "audio": "/audio/hitpael-1-dress.mp3",
+      "image": "/words/hitpael-1-dress.webp"
     },
     {
       "id": "hitpael-1-call",
@@ -398,7 +399,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-1-call.mp3"
+      "audio": "/audio/hitpael-1-call.mp3",
+      "image": "/words/hitpael-1-call.webp"
     },
     {
       "id": "hitpael-1-look",
@@ -594,7 +596,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-1-look.mp3"
+      "audio": "/audio/hitpael-1-look.mp3",
+      "image": "/words/hitpael-1-look.webp"
     },
     {
       "id": "hitpael-1-use",
@@ -1378,7 +1381,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-1-regret.mp3"
+      "audio": "/audio/hitpael-1-regret.mp3",
+      "image": "/words/hitpael-1-regret.webp"
     },
     {
       "id": "hitpael-1-marry",
@@ -1567,7 +1571,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-1-marry.mp3"
+      "audio": "/audio/hitpael-1-marry.mp3",
+      "image": "/words/hitpael-1-marry.webp"
     },
     {
       "id": "hitpael-1-behave",

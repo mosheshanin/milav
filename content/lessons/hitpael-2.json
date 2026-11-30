@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-excite.mp3"
+      "audio": "/audio/hitpael-2-excite.mp3",
+      "image": "/words/hitpael-2-excite.webp"
     },
     {
       "id": "hitpael-2-enthuse",
@@ -398,7 +399,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-enthuse.mp3"
+      "audio": "/audio/hitpael-2-enthuse.mp3",
+      "image": "/words/hitpael-2-enthuse.webp"
     },
     {
       "id": "hitpael-2-fallinlove",
@@ -587,7 +589,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-fallinlove.mp3"
+      "audio": "/audio/hitpael-2-fallinlove.mp3",
+      "image": "/words/hitpael-2-fallinlove.webp"
     },
     {
       "id": "hitpael-2-doubt",
@@ -783,7 +786,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-doubt.mp3"
+      "audio": "/audio/hitpael-2-doubt.mp3",
+      "image": "/words/hitpael-2-doubt.webp"
     },
     {
       "id": "hitpael-2-apologize",
@@ -979,7 +983,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-apologize.mp3"
+      "audio": "/audio/hitpael-2-apologize.mp3",
+      "image": "/words/hitpael-2-apologize.webp"
     },
     {
       "id": "hitpael-2-impressed",
@@ -1175,7 +1180,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-impressed.mp3"
+      "audio": "/audio/hitpael-2-impressed.mp3",
+      "image": "/words/hitpael-2-impressed.webp"
     },
     {
       "id": "hitpael-2-admire",
@@ -1371,7 +1377,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-admire.mp3"
+      "audio": "/audio/hitpael-2-admire.mp3",
+      "image": "/words/hitpael-2-admire.webp"
     },
     {
       "id": "hitpael-2-restrain",
@@ -1749,7 +1756,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-ignore.mp3"
+      "audio": "/audio/hitpael-2-ignore.mp3",
+      "image": "/words/hitpael-2-ignore.webp"
     },
     {
       "id": "hitpael-2-outsmart",
@@ -1938,7 +1946,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-2-outsmart.mp3"
+      "audio": "/audio/hitpael-2-outsmart.mp3",
+      "image": "/words/hitpael-2-outsmart.webp"
     }
   ]
 }

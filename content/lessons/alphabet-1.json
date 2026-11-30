@@ -102,7 +102,8 @@
         "niqqud": "הַר",
         "translit": "хар",
         "ru": "гора",
-        "audio": "/audio/alphabet-1-he-example.mp3"
+        "audio": "/audio/alphabet-1-he-example.mp3",
+        "image": "/words/alphabet-1-he-example.webp"
       },
       "reviewed": false,
       "audio": "/audio/alphabet-1-he.mp3"

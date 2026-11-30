@@ -56,7 +56,8 @@
         "audio": "/audio/family-1-son-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/family-1-son.mp3"
+      "audio": "/audio/family-1-son.mp3",
+      "image": "/words/family-1-son.webp"
     },
     {
       "id": "family-1-daughter",
@@ -72,7 +73,8 @@
         "audio": "/audio/family-1-daughter-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/family-1-daughter.mp3"
+      "audio": "/audio/family-1-daughter.mp3",
+      "image": "/words/family-1-daughter.webp"
     },
     {
       "id": "family-1-brother",
@@ -88,7 +90,8 @@
         "audio": "/audio/family-1-brother-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/family-1-brother.mp3"
+      "audio": "/audio/family-1-brother.mp3",
+      "image": "/words/family-1-brother.webp"
     },
     {
       "id": "family-1-sister",
@@ -104,7 +107,8 @@
         "audio": "/audio/family-1-sister-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/family-1-sister.mp3"
+      "audio": "/audio/family-1-sister.mp3",
+      "image": "/words/family-1-sister.webp"
     },
     {
       "id": "family-1-husband",

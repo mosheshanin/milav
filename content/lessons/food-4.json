@@ -71,7 +71,8 @@
         "audio": "/audio/food-4-flour-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/food-4-flour.mp3"
+      "audio": "/audio/food-4-flour.mp3",
+      "image": "/words/food-4-flour.webp"
     },
     {
       "id": "food-4-honey",

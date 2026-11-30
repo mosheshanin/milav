@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-3-correspond.mp3"
+      "audio": "/audio/hitpael-3-correspond.mp3",
+      "image": "/words/hitpael-3-correspond.webp"
     },
     {
       "id": "hitpael-3-kiss",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-3-kiss.mp3"
+      "audio": "/audio/hitpael-3-kiss.mp3",
+      "image": "/words/hitpael-3-kiss.webp"
     },
     {
       "id": "hitpael-3-hug",
@@ -587,7 +589,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-3-hug.mp3"
+      "audio": "/audio/hitpael-3-hug.mp3",
+      "image": "/words/hitpael-3-hug.webp"
     },
     {
       "id": "hitpael-3-gather",
@@ -776,7 +779,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-3-gather.mp3"
+      "audio": "/audio/hitpael-3-gather.mp3",
+      "image": "/words/hitpael-3-gather.webp"
     },
     {
       "id": "hitpael-3-deal",
@@ -1168,7 +1172,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-3-advance.mp3"
+      "audio": "/audio/hitpael-3-advance.mp3",
+      "image": "/words/hitpael-3-advance.webp"
     },
     {
       "id": "hitpael-3-participate",
@@ -1364,7 +1369,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-3-participate.mp3"
+      "audio": "/audio/hitpael-3-participate.mp3",
+      "image": "/words/hitpael-3-participate.webp"
     },
     {
       "id": "hitpael-3-join",
@@ -1945,7 +1951,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hitpael-3-hurry.mp3"
+      "audio": "/audio/hitpael-3-hurry.mp3",
+      "image": "/words/hitpael-3-hurry.webp"
     }
   ]
 }

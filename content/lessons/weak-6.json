@@ -179,7 +179,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-6-befound.mp3"
+      "audio": "/audio/weak-6-befound.mp3",
+      "image": "/words/weak-6-befound.webp"
     },
     {
       "id": "weak-6-becalled",
@@ -843,7 +844,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-6-beborn.mp3"
+      "audio": "/audio/weak-6-beborn.mp3",
+      "image": "/words/weak-6-beborn.webp"
     },
     {
       "id": "weak-6-bebuilt",
@@ -1009,7 +1011,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-6-bebuilt.mp3"
+      "audio": "/audio/weak-6-bebuilt.mp3",
+      "image": "/words/weak-6-bebuilt.webp"
     },
     {
       "id": "weak-6-arise",
@@ -1507,7 +1510,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-6-besaved.mp3"
+      "audio": "/audio/weak-6-besaved.mp3",
+      "image": "/words/weak-6-besaved.webp"
     },
     {
       "id": "weak-6-beknown",
@@ -1673,7 +1677,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-6-beknown.mp3"
+      "audio": "/audio/weak-6-beknown.mp3",
+      "image": "/words/weak-6-beknown.webp"
     }
   ]
 }

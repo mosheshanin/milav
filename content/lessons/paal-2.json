@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-meet.mp3"
+      "audio": "/audio/paal-2-meet.mp3",
+      "image": "/words/paal-2-meet.webp"
     },
     {
       "id": "paal-2-catch",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-catch.mp3"
+      "audio": "/audio/paal-2-catch.mp3",
+      "image": "/words/paal-2-catch.webp"
     },
     {
       "id": "paal-2-jump",
@@ -580,7 +582,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-jump.mp3"
+      "audio": "/audio/paal-2-jump.mp3",
+      "image": "/words/paal-2-jump.webp"
     },
     {
       "id": "paal-2-slice",
@@ -776,7 +779,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-slice.mp3"
+      "audio": "/audio/paal-2-slice.mp3",
+      "image": "/words/paal-2-slice.webp"
     },
     {
       "id": "paal-2-steal",
@@ -965,7 +969,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-steal.mp3"
+      "audio": "/audio/paal-2-steal.mp3",
+      "image": "/words/paal-2-steal.webp"
     },
     {
       "id": "paal-2-throw",
@@ -1161,7 +1166,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-throw.mp3"
+      "audio": "/audio/paal-2-throw.mp3",
+      "image": "/words/paal-2-throw.webp"
     },
     {
       "id": "paal-2-rinse",
@@ -1350,7 +1356,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-rinse.mp3"
+      "audio": "/audio/paal-2-rinse.mp3",
+      "image": "/words/paal-2-rinse.webp"
     },
     {
       "id": "paal-2-sew",
@@ -1539,7 +1546,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-sew.mp3"
+      "audio": "/audio/paal-2-sew.mp3",
+      "image": "/words/paal-2-sew.webp"
     },
     {
       "id": "paal-2-ride",
@@ -1728,7 +1736,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-ride.mp3"
+      "audio": "/audio/paal-2-ride.mp3",
+      "image": "/words/paal-2-ride.webp"
     },
     {
       "id": "paal-2-cut",
@@ -1924,7 +1933,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-2-cut.mp3"
+      "audio": "/audio/paal-2-cut.mp3",
+      "image": "/words/paal-2-cut.webp"
     }
   ]
 }

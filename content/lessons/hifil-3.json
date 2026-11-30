@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-3-print.mp3"
+      "audio": "/audio/hifil-3-print.mp3",
+      "image": "/words/hifil-3-print.webp"
     },
     {
       "id": "hifil-3-record",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-3-record.mp3"
+      "audio": "/audio/hifil-3-record.mp3",
+      "image": "/words/hifil-3-record.webp"
     },
     {
       "id": "hifil-3-lull",
@@ -580,7 +582,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-3-lull.mp3"
+      "audio": "/audio/hifil-3-lull.mp3",
+      "image": "/words/hifil-3-lull.webp"
     },
     {
       "id": "hifil-3-exaggerate",
@@ -1350,7 +1353,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-3-limit.mp3"
+      "audio": "/audio/hifil-3-limit.mp3",
+      "image": "/words/hifil-3-limit.webp"
     },
     {
       "id": "hifil-3-laydown",
@@ -1539,7 +1543,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-3-laydown.mp3"
+      "audio": "/audio/hifil-3-laydown.mp3",
+      "image": "/words/hifil-3-laydown.webp"
     },
     {
       "id": "hifil-3-assemble",
@@ -1728,7 +1733,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-3-assemble.mp3"
+      "audio": "/audio/hifil-3-assemble.mp3",
+      "image": "/words/hifil-3-assemble.webp"
     },
     {
       "id": "hifil-3-dictate",
@@ -1917,7 +1923,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-3-dictate.mp3"
+      "audio": "/audio/hifil-3-dictate.mp3",
+      "image": "/words/hifil-3-dictate.webp"
     }
   ]
 }

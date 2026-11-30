@@ -205,7 +205,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-1-go.mp3"
+      "audio": "/audio/weak-1-go.mp3",
+      "image": "/words/weak-1-go.webp"
     },
     {
       "id": "weak-1-eat",
@@ -404,7 +405,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-1-eat.mp3"
+      "audio": "/audio/weak-1-eat.mp3",
+      "image": "/words/weak-1-eat.webp"
     },
     {
       "id": "weak-1-know",
@@ -577,7 +579,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-1-know.mp3"
+      "audio": "/audio/weak-1-know.mp3",
+      "image": "/words/weak-1-know.webp"
     },
     {
       "id": "weak-1-want",
@@ -1349,7 +1352,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-1-give.mp3"
+      "audio": "/audio/weak-1-give.mp3",
+      "image": "/words/weak-1-give.webp"
     },
     {
       "id": "weak-1-take",
@@ -1548,7 +1552,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-1-take.mp3"
+      "audio": "/audio/weak-1-take.mp3",
+      "image": "/words/weak-1-take.webp"
     },
     {
       "id": "weak-1-sit",
@@ -1747,7 +1752,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-1-sit.mp3"
+      "audio": "/audio/weak-1-sit.mp3",
+      "image": "/words/weak-1-sit.webp"
     },
     {
       "id": "weak-1-getup",
@@ -1946,7 +1952,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-1-getup.mp3"
+      "audio": "/audio/weak-1-getup.mp3",
+      "image": "/words/weak-1-getup.webp"
     }
   ]
 }

@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-speak.mp3"
+      "audio": "/audio/piel-1-speak.mp3",
+      "image": "/words/piel-1-speak.webp"
     },
     {
       "id": "piel-1-tell",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-tell.mp3"
+      "audio": "/audio/piel-1-tell.mp3",
+      "image": "/words/piel-1-tell.webp"
     },
     {
       "id": "piel-1-receive",
@@ -587,7 +589,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-receive.mp3"
+      "audio": "/audio/piel-1-receive.mp3",
+      "image": "/words/piel-1-receive.webp"
     },
     {
       "id": "piel-1-visit",
@@ -776,7 +779,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-visit.mp3"
+      "audio": "/audio/piel-1-visit.mp3",
+      "image": "/words/piel-1-visit.webp"
     },
     {
       "id": "piel-1-ask",
@@ -972,7 +976,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-ask.mp3"
+      "audio": "/audio/piel-1-ask.mp3",
+      "image": "/words/piel-1-ask.webp"
     },
     {
       "id": "piel-1-pay",
@@ -1168,7 +1173,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-pay.mp3"
+      "audio": "/audio/piel-1-pay.mp3",
+      "image": "/words/piel-1-pay.webp"
     },
     {
       "id": "piel-1-teach",
@@ -1357,7 +1363,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-teach.mp3"
+      "audio": "/audio/piel-1-teach.mp3",
+      "image": "/words/piel-1-teach.webp"
     },
     {
       "id": "piel-1-cook",
@@ -1546,7 +1553,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-cook.mp3"
+      "audio": "/audio/piel-1-cook.mp3",
+      "image": "/words/piel-1-cook.webp"
     },
     {
       "id": "piel-1-arrange",
@@ -1735,7 +1743,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-arrange.mp3"
+      "audio": "/audio/piel-1-arrange.mp3",
+      "image": "/words/piel-1-arrange.webp"
     },
     {
       "id": "piel-1-launder",
@@ -1924,7 +1933,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-1-launder.mp3"
+      "audio": "/audio/piel-1-launder.mp3",
+      "image": "/words/piel-1-launder.webp"
     }
   ]
 }

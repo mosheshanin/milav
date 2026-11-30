@@ -206,7 +206,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-wait.mp3"
+      "audio": "/audio/weak-5-wait.mp3",
+      "image": "/words/weak-5-wait.webp"
     },
     {
       "id": "weak-5-cover",
@@ -606,7 +607,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-reveal.mp3"
+      "audio": "/audio/weak-5-reveal.mp3",
+      "image": "/words/weak-5-reveal.webp"
     },
     {
       "id": "weak-5-hope",
@@ -780,7 +782,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-hope.mp3"
+      "audio": "/audio/weak-5-hope.mp3",
+      "image": "/words/weak-5-hope.webp"
     },
     {
       "id": "weak-5-try",
@@ -980,7 +983,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-try.mp3"
+      "audio": "/audio/weak-5-try.mp3",
+      "image": "/words/weak-5-try.webp"
     },
     {
       "id": "weak-5-spend",
@@ -1380,7 +1384,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-change.mp3"
+      "audio": "/audio/weak-5-change.mp3",
+      "image": "/words/weak-5-change.webp"
     },
     {
       "id": "weak-5-clean",
@@ -1580,7 +1585,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-clean.mp3"
+      "audio": "/audio/weak-5-clean.mp3",
+      "image": "/words/weak-5-clean.webp"
     },
     {
       "id": "weak-5-finish",
@@ -1779,7 +1785,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-finish.mp3"
+      "audio": "/audio/weak-5-finish.mp3",
+      "image": "/words/weak-5-finish.webp"
     },
     {
       "id": "weak-5-fill",
@@ -1978,7 +1985,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-5-fill.mp3"
+      "audio": "/audio/weak-5-fill.mp3",
+      "image": "/words/weak-5-fill.webp"
     }
   ]
 }

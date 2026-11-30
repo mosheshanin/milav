@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-ask.mp3"
+      "audio": "/audio/paal-6-ask.mp3",
+      "image": "/words/paal-6-ask.webp"
     },
     {
       "id": "paal-6-worry",
@@ -398,7 +399,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-worry.mp3"
+      "audio": "/audio/paal-6-worry.mp3",
+      "image": "/words/paal-6-worry.webp"
     },
     {
       "id": "paal-6-sell",
@@ -587,7 +589,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-sell.mp3"
+      "audio": "/audio/paal-6-sell.mp3",
+      "image": "/words/paal-6-sell.webp"
     },
     {
       "id": "paal-6-angry",
@@ -776,7 +779,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-angry.mp3"
+      "audio": "/audio/paal-6-angry.mp3",
+      "image": "/words/paal-6-angry.webp"
     },
     {
       "id": "paal-6-taste",
@@ -972,7 +976,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-taste.mp3"
+      "audio": "/audio/paal-6-taste.mp3",
+      "image": "/words/paal-6-taste.webp"
     },
     {
       "id": "paal-6-dream",
@@ -1161,7 +1166,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-dream.mp3"
+      "audio": "/audio/paal-6-dream.mp3",
+      "image": "/words/paal-6-dream.webp"
     },
     {
       "id": "paal-6-cut",
@@ -1357,7 +1363,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-cut.mp3"
+      "audio": "/audio/paal-6-cut.mp3",
+      "image": "/words/paal-6-cut.webp"
     },
     {
       "id": "paal-6-set",
@@ -1553,7 +1560,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-set.mp3"
+      "audio": "/audio/paal-6-set.mp3",
+      "image": "/words/paal-6-set.webp"
     },
     {
       "id": "paal-6-hurt",
@@ -1742,7 +1750,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-hurt.mp3"
+      "audio": "/audio/paal-6-hurt.mp3",
+      "image": "/words/paal-6-hurt.webp"
     },
     {
       "id": "paal-6-forgive",
@@ -1931,7 +1940,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-6-forgive.mp3"
+      "audio": "/audio/paal-6-forgive.mp3",
+      "image": "/words/paal-6-forgive.webp"
     }
   ]
 }

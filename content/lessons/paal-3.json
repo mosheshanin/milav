@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-3-tie.mp3"
+      "audio": "/audio/paal-3-tie.mp3",
+      "image": "/words/paal-3-tie.webp"
     },
     {
       "id": "paal-3-pick",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-3-pick.mp3"
+      "audio": "/audio/paal-3-pick.mp3",
+      "image": "/words/paal-3-pick.webp"
     },
     {
       "id": "paal-3-chase",
@@ -1154,7 +1156,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-3-knock.mp3"
+      "audio": "/audio/paal-3-knock.mp3",
+      "image": "/words/paal-3-knock.webp"
     },
     {
       "id": "paal-3-plant",
@@ -1350,7 +1353,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-3-plant.mp3"
+      "audio": "/audio/paal-3-plant.mp3",
+      "image": "/words/paal-3-plant.webp"
     },
     {
       "id": "paal-3-record",
@@ -1539,7 +1543,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-3-record.mp3"
+      "audio": "/audio/paal-3-record.mp3",
+      "image": "/words/paal-3-record.webp"
     },
     {
       "id": "paal-3-demand",
@@ -1917,7 +1922,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-3-suffer.mp3"
+      "audio": "/audio/paal-3-suffer.mp3",
+      "image": "/words/paal-3-suffer.webp"
     }
   ]
 }

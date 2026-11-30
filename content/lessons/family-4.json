@@ -90,7 +90,8 @@
         "audio": "/audio/family-4-age-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/family-4-age.mp3"
+      "audio": "/audio/family-4-age.mp3",
+      "image": "/words/family-4-age.webp"
     },
     {
       "id": "family-4-name",

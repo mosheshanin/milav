@@ -73,7 +73,8 @@
         "audio": "/audio/family-3-lad-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/family-3-lad.mp3"
+      "audio": "/audio/family-3-lad.mp3",
+      "image": "/words/family-3-lad.webp"
     },
     {
       "id": "family-3-lass",
@@ -89,7 +90,8 @@
         "audio": "/audio/family-3-lass-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/family-3-lass.mp3"
+      "audio": "/audio/family-3-lass.mp3",
+      "image": "/words/family-3-lass.webp"
     },
     {
       "id": "family-3-guest",

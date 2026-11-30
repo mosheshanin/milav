@@ -22,7 +22,8 @@
         "audio": "/audio/body-3-health-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/body-3-health.mp3"
+      "audio": "/audio/body-3-health.mp3",
+      "image": "/words/body-3-health.webp"
     },
     {
       "id": "body-3-illness",

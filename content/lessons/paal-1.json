@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-write.mp3"
+      "audio": "/audio/paal-1-write.mp3",
+      "image": "/words/paal-1-write.webp"
     },
     {
       "id": "paal-1-close",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-close.mp3"
+      "audio": "/audio/paal-1-close.mp3",
+      "image": "/words/paal-1-close.webp"
     },
     {
       "id": "paal-1-break",
@@ -587,7 +589,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-break.mp3"
+      "audio": "/audio/paal-1-break.mp3",
+      "image": "/words/paal-1-break.webp"
     },
     {
       "id": "paal-1-keep",
@@ -776,7 +779,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-keep.mp3"
+      "audio": "/audio/paal-1-keep.mp3",
+      "image": "/words/paal-1-keep.webp"
     },
     {
       "id": "paal-1-remember",
@@ -972,7 +976,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-remember.mp3"
+      "audio": "/audio/paal-1-remember.mp3",
+      "image": "/words/paal-1-remember.webp"
     },
     {
       "id": "paal-1-finish",
@@ -1161,7 +1166,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-finish.mp3"
+      "audio": "/audio/paal-1-finish.mp3",
+      "image": "/words/paal-1-finish.webp"
     },
     {
       "id": "paal-1-dance",
@@ -1350,7 +1356,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-dance.mp3"
+      "audio": "/audio/paal-1-dance.mp3",
+      "image": "/words/paal-1-dance.webp"
     },
     {
       "id": "paal-1-count",
@@ -1546,7 +1553,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-count.mp3"
+      "audio": "/audio/paal-1-count.mp3",
+      "image": "/words/paal-1-count.webp"
     },
     {
       "id": "paal-1-check",
@@ -1735,7 +1743,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-check.mp3"
+      "audio": "/audio/paal-1-check.mp3",
+      "image": "/words/paal-1-check.webp"
     },
     {
       "id": "paal-1-pour",
@@ -1931,7 +1940,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-1-pour.mp3"
+      "audio": "/audio/paal-1-pour.mp3",
+      "image": "/words/paal-1-pour.webp"
     }
   ]
 }

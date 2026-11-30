@@ -54,7 +54,8 @@
         "audio": "/audio/home-4-stairs-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/home-4-stairs.mp3"
+      "audio": "/audio/home-4-stairs.mp3",
+      "image": "/words/home-4-stairs.webp"
     },
     {
       "id": "home-4-wall",
@@ -150,7 +151,8 @@
         "audio": "/audio/home-4-rent-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/home-4-rent.mp3"
+      "audio": "/audio/home-4-rent.mp3",
+      "image": "/words/home-4-rent.webp"
     },
     {
       "id": "home-4-contract",

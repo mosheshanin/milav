@@ -124,7 +124,8 @@
         "audio": "/audio/gov-1-request-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/gov-1-request.mp3"
+      "audio": "/audio/gov-1-request.mp3",
+      "image": "/words/gov-1-request.webp"
     },
     {
       "id": "gov-1-certificate",

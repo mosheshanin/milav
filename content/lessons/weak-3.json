@@ -205,7 +205,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-descend.mp3"
+      "audio": "/audio/weak-3-descend.mp3",
+      "image": "/words/weak-3-descend.webp"
     },
     {
       "id": "weak-3-ascend",
@@ -405,7 +406,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-ascend.mp3"
+      "audio": "/audio/weak-3-ascend.mp3",
+      "image": "/words/weak-3-ascend.webp"
     },
     {
       "id": "weak-3-reside",
@@ -604,7 +606,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-reside.mp3"
+      "audio": "/audio/weak-3-reside.mp3",
+      "image": "/words/weak-3-reside.webp"
     },
     {
       "id": "weak-3-live",
@@ -976,7 +979,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-run.mp3"
+      "audio": "/audio/weak-3-run.mp3",
+      "image": "/words/weak-3-run.webp"
     },
     {
       "id": "weak-3-travel",
@@ -1175,7 +1179,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-travel.mp3"
+      "audio": "/audio/weak-3-travel.mp3",
+      "image": "/words/weak-3-travel.webp"
     },
     {
       "id": "weak-3-fall",
@@ -1548,7 +1553,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-build.mp3"
+      "audio": "/audio/weak-3-build.mp3",
+      "image": "/words/weak-3-build.webp"
     },
     {
       "id": "weak-3-sing",
@@ -1747,7 +1753,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-sing.mp3"
+      "audio": "/audio/weak-3-sing.mp3",
+      "image": "/words/weak-3-sing.webp"
     },
     {
       "id": "weak-3-rest",
@@ -1946,7 +1953,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-3-rest.mp3"
+      "audio": "/audio/weak-3-rest.mp3",
+      "image": "/words/weak-3-rest.webp"
     }
   ]
 }

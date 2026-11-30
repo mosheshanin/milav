@@ -169,7 +169,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-send.mp3"
+      "audio": "/audio/nifal-3-send.mp3",
+      "image": "/words/nifal-3-send.webp"
     },
     {
       "id": "nifal-3-set",
@@ -332,7 +333,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-set.mp3"
+      "audio": "/audio/nifal-3-set.mp3",
+      "image": "/words/nifal-3-set.webp"
     },
     {
       "id": "nifal-3-sell",
@@ -495,7 +497,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-sell.mp3"
+      "audio": "/audio/nifal-3-sell.mp3",
+      "image": "/words/nifal-3-sell.webp"
     },
     {
       "id": "nifal-3-erase",
@@ -658,7 +661,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-erase.mp3"
+      "audio": "/audio/nifal-3-erase.mp3",
+      "image": "/words/nifal-3-erase.webp"
     },
     {
       "id": "nifal-3-guard",
@@ -847,7 +851,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-guard.mp3"
+      "audio": "/audio/nifal-3-guard.mp3",
+      "image": "/words/nifal-3-guard.webp"
     },
     {
       "id": "nifal-3-written",
@@ -1010,7 +1015,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-written.mp3"
+      "audio": "/audio/nifal-3-written.mp3",
+      "image": "/words/nifal-3-written.webp"
     },
     {
       "id": "nifal-3-stolen",
@@ -1173,7 +1179,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-stolen.mp3"
+      "audio": "/audio/nifal-3-stolen.mp3",
+      "image": "/words/nifal-3-stolen.webp"
     },
     {
       "id": "nifal-3-spill",
@@ -1336,7 +1343,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-spill.mp3"
+      "audio": "/audio/nifal-3-spill.mp3",
+      "image": "/words/nifal-3-spill.webp"
     },
     {
       "id": "nifal-3-last",
@@ -1499,7 +1507,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-last.mp3"
+      "audio": "/audio/nifal-3-last.mp3",
+      "image": "/words/nifal-3-last.webp"
     },
     {
       "id": "nifal-3-cease",
@@ -1662,7 +1671,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-3-cease.mp3"
+      "audio": "/audio/nifal-3-cease.mp3",
+      "image": "/words/nifal-3-cease.webp"
     }
   ]
 }

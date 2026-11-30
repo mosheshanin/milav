@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-enter.mp3"
+      "audio": "/audio/nifal-1-enter.mp3",
+      "image": "/words/nifal-1-enter.webp"
     },
     {
       "id": "nifal-1-stay",
@@ -568,7 +569,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-meet.mp3"
+      "audio": "/audio/nifal-1-meet.mp3",
+      "image": "/words/nifal-1-meet.webp"
     },
     {
       "id": "nifal-1-end",
@@ -731,7 +733,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-end.mp3"
+      "audio": "/audio/nifal-1-end.mp3",
+      "image": "/words/nifal-1-end.webp"
     },
     {
       "id": "nifal-1-open",
@@ -894,7 +897,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-open.mp3"
+      "audio": "/audio/nifal-1-open.mp3",
+      "image": "/words/nifal-1-open.webp"
     },
     {
       "id": "nifal-1-close",
@@ -1057,7 +1061,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-close.mp3"
+      "audio": "/audio/nifal-1-close.mp3",
+      "image": "/words/nifal-1-close.webp"
     },
     {
       "id": "nifal-1-break",
@@ -1220,7 +1225,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-break.mp3"
+      "audio": "/audio/nifal-1-break.mp3",
+      "image": "/words/nifal-1-break.webp"
     },
     {
       "id": "nifal-1-sound",
@@ -1383,7 +1389,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-sound.mp3"
+      "audio": "/audio/nifal-1-sound.mp3",
+      "image": "/words/nifal-1-sound.webp"
     },
     {
       "id": "nifal-1-recall",
@@ -1579,7 +1586,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-recall.mp3"
+      "audio": "/audio/nifal-1-recall.mp3",
+      "image": "/words/nifal-1-recall.webp"
     },
     {
       "id": "nifal-1-part",
@@ -1749,7 +1757,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-1-part.mp3"
+      "audio": "/audio/nifal-1-part.mp3",
+      "image": "/words/nifal-1-part.webp"
     }
   ]
 }

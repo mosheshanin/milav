@@ -384,7 +384,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-3-care.mp3"
+      "audio": "/audio/piel-3-care.mp3",
+      "image": "/words/piel-3-care.webp"
     },
     {
       "id": "piel-3-stroke",
@@ -958,7 +959,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-3-summarize.mp3"
+      "audio": "/audio/piel-3-summarize.mp3",
+      "image": "/words/piel-3-summarize.webp"
     },
     {
       "id": "piel-3-restore",
@@ -1532,7 +1534,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-3-renovate.mp3"
+      "audio": "/audio/piel-3-renovate.mp3",
+      "image": "/words/piel-3-renovate.webp"
     },
     {
       "id": "piel-3-split",
@@ -1721,7 +1724,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-3-split.mp3"
+      "audio": "/audio/piel-3-split.mp3",
+      "image": "/words/piel-3-split.webp"
     },
     {
       "id": "piel-3-crumple",

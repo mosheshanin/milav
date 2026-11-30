@@ -195,7 +195,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-photograph.mp3"
+      "audio": "/audio/piel-2-photograph.mp3",
+      "image": "/words/piel-2-photograph.webp"
     },
     {
       "id": "piel-2-fold",
@@ -580,7 +581,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-peel.mp3"
+      "audio": "/audio/piel-2-peel.mp3",
+      "image": "/words/piel-2-peel.webp"
     },
     {
       "id": "piel-2-cancel",
@@ -769,7 +771,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-cancel.mp3"
+      "audio": "/audio/piel-2-cancel.mp3",
+      "image": "/words/piel-2-cancel.webp"
     },
     {
       "id": "piel-2-skip",
@@ -965,7 +968,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-skip.mp3"
+      "audio": "/audio/piel-2-skip.mp3",
+      "image": "/words/piel-2-skip.webp"
     },
     {
       "id": "piel-2-grow",
@@ -1154,7 +1158,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-grow.mp3"
+      "audio": "/audio/piel-2-grow.mp3",
+      "image": "/words/piel-2-grow.webp"
     },
     {
       "id": "piel-2-decorate",
@@ -1343,7 +1348,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-decorate.mp3"
+      "audio": "/audio/piel-2-decorate.mp3",
+      "image": "/words/piel-2-decorate.webp"
     },
     {
       "id": "piel-2-fire",
@@ -1721,7 +1727,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-lie.mp3"
+      "audio": "/audio/piel-2-lie.mp3",
+      "image": "/words/piel-2-lie.webp"
     },
     {
       "id": "piel-2-respect",
@@ -1917,7 +1924,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/piel-2-respect.mp3"
+      "audio": "/audio/piel-2-respect.mp3",
+      "image": "/words/piel-2-respect.webp"
     }
   ]
 }

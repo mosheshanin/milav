@@ -72,7 +72,8 @@
         "audio": "/audio/abstract-1-place-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/abstract-1-place.mp3"
+      "audio": "/audio/abstract-1-place.mp3",
+      "image": "/words/abstract-1-place.webp"
     },
     {
       "id": "abstract-1-thing",

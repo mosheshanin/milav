@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-beware.mp3"
+      "audio": "/audio/nifal-2-beware.mp3",
+      "image": "/words/nifal-2-beware.webp"
     },
     {
       "id": "nifal-2-fight",
@@ -391,7 +392,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-fight.mp3"
+      "audio": "/audio/nifal-2-fight.mp3",
+      "image": "/words/nifal-2-fight.webp"
     },
     {
       "id": "nifal-2-fail",
@@ -554,7 +556,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-fail.mp3"
+      "audio": "/audio/nifal-2-fail.mp3",
+      "image": "/words/nifal-2-fail.webp"
     },
     {
       "id": "nifal-2-offend",
@@ -724,7 +727,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-offend.mp3"
+      "audio": "/audio/nifal-2-offend.mp3",
+      "image": "/words/nifal-2-offend.webp"
     },
     {
       "id": "nifal-2-fear",
@@ -894,7 +898,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-fear.mp3"
+      "audio": "/audio/nifal-2-fear.mp3",
+      "image": "/words/nifal-2-fear.webp"
     },
     {
       "id": "nifal-2-bump",
@@ -1064,7 +1069,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-bump.mp3"
+      "audio": "/audio/nifal-2-bump.mp3",
+      "image": "/words/nifal-2-bump.webp"
     },
     {
       "id": "nifal-2-avoid",
@@ -1260,7 +1266,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-avoid.mp3"
+      "audio": "/audio/nifal-2-avoid.mp3",
+      "image": "/words/nifal-2-avoid.webp"
     },
     {
       "id": "nifal-2-elect",
@@ -1423,7 +1430,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-elect.mp3"
+      "audio": "/audio/nifal-2-elect.mp3",
+      "image": "/words/nifal-2-elect.webp"
     },
     {
       "id": "nifal-2-examine",
@@ -1593,7 +1601,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-examine.mp3"
+      "audio": "/audio/nifal-2-examine.mp3",
+      "image": "/words/nifal-2-examine.webp"
     },
     {
       "id": "nifal-2-infect",
@@ -1756,7 +1765,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/nifal-2-infect.mp3"
+      "audio": "/audio/nifal-2-infect.mp3",
+      "image": "/words/nifal-2-infect.webp"
     }
   ]
 }

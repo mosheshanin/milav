@@ -41,7 +41,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/qualities-3-tall.mp3"
+      "audio": "/audio/qualities-3-tall.mp3",
+      "image": "/words/qualities-3-tall.webp"
     },
     {
       "id": "qualities-3-low",

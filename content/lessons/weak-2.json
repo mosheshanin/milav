@@ -206,7 +206,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-do.mp3"
+      "audio": "/audio/weak-2-do.mp3",
+      "image": "/words/weak-2-do.webp"
     },
     {
       "id": "weak-2-see",
@@ -406,7 +407,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-see.mp3"
+      "audio": "/audio/weak-2-see.mp3",
+      "image": "/words/weak-2-see.webp"
     },
     {
       "id": "weak-2-buy",
@@ -606,7 +608,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-buy.mp3"
+      "audio": "/audio/weak-2-buy.mp3",
+      "image": "/words/weak-2-buy.webp"
     },
     {
       "id": "weak-2-drink",
@@ -806,7 +809,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-drink.mp3"
+      "audio": "/audio/weak-2-drink.mp3",
+      "image": "/words/weak-2-drink.webp"
     },
     {
       "id": "weak-2-goout",
@@ -1006,7 +1010,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-goout.mp3"
+      "audio": "/audio/weak-2-goout.mp3",
+      "image": "/words/weak-2-goout.webp"
     },
     {
       "id": "weak-2-read",
@@ -1205,7 +1210,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-read.mp3"
+      "audio": "/audio/weak-2-read.mp3",
+      "image": "/words/weak-2-read.webp"
     },
     {
       "id": "weak-2-find",
@@ -1404,7 +1410,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-find.mp3"
+      "audio": "/audio/weak-2-find.mp3",
+      "image": "/words/weak-2-find.webp"
     },
     {
       "id": "weak-2-say",
@@ -1603,7 +1610,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-say.mp3"
+      "audio": "/audio/weak-2-say.mp3",
+      "image": "/words/weak-2-say.webp"
     },
     {
       "id": "weak-2-love",
@@ -1776,7 +1784,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-love.mp3"
+      "audio": "/audio/weak-2-love.mp3",
+      "image": "/words/weak-2-love.webp"
     },
     {
       "id": "weak-2-sleep",
@@ -1949,7 +1958,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-2-sleep.mp3"
+      "audio": "/audio/weak-2-sleep.mp3",
+      "image": "/words/weak-2-sleep.webp"
     }
   ]
 }

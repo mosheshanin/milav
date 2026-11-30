@@ -206,7 +206,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-bring.mp3"
+      "audio": "/audio/weak-4-bring.mp3",
+      "image": "/words/weak-4-bring.webp"
     },
     {
       "id": "weak-4-understand",
@@ -405,7 +406,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-understand.mp3"
+      "audio": "/audio/weak-4-understand.mp3",
+      "image": "/words/weak-4-understand.webp"
     },
     {
       "id": "weak-4-tell",
@@ -604,7 +606,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-tell.mp3"
+      "audio": "/audio/weak-4-tell.mp3",
+      "image": "/words/weak-4-tell.webp"
     },
     {
       "id": "weak-4-offer",
@@ -796,7 +799,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-offer.mp3"
+      "audio": "/audio/weak-4-offer.mp3",
+      "image": "/words/weak-4-offer.webp"
     },
     {
       "id": "weak-4-prepare",
@@ -995,7 +999,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-prepare.mp3"
+      "audio": "/audio/weak-4-prepare.mp3",
+      "image": "/words/weak-4-prepare.webp"
     },
     {
       "id": "weak-4-takeout",
@@ -1394,7 +1399,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-recognize.mp3"
+      "audio": "/audio/weak-4-recognize.mp3",
+      "image": "/words/weak-4-recognize.webp"
     },
     {
       "id": "weak-4-place",
@@ -1785,7 +1791,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-show.mp3"
+      "audio": "/audio/weak-4-show.mp3",
+      "image": "/words/weak-4-show.webp"
     },
     {
       "id": "weak-4-arrive",
@@ -1984,7 +1991,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/weak-4-arrive.mp3"
+      "audio": "/audio/weak-4-arrive.mp3",
+      "image": "/words/weak-4-arrive.webp"
     }
   ]
 }

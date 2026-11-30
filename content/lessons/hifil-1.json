@@ -195,7 +195,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-1-start.mp3"
+      "audio": "/audio/hifil-1-start.mp3",
+      "image": "/words/hifil-1-start.webp"
     },
     {
       "id": "hifil-1-explain",
@@ -587,7 +588,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-1-order.mp3"
+      "audio": "/audio/hifil-1-order.mp3",
+      "image": "/words/hifil-1-order.webp"
     },
     {
       "id": "hifil-1-continue",
@@ -1161,7 +1163,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-1-stop.mp3"
+      "audio": "/audio/hifil-1-stop.mp3",
+      "image": "/words/hifil-1-stop.webp"
     },
     {
       "id": "hifil-1-leave",
@@ -1553,7 +1556,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-1-agree.mp3"
+      "audio": "/audio/hifil-1-agree.mp3",
+      "image": "/words/hifil-1-agree.webp"
     },
     {
       "id": "hifil-1-light",
@@ -1742,7 +1746,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-1-light.mp3"
+      "audio": "/audio/hifil-1-light.mp3",
+      "image": "/words/hifil-1-light.webp"
     },
     {
       "id": "hifil-1-listen",
@@ -1931,7 +1936,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/hifil-1-listen.mp3"
+      "audio": "/audio/hifil-1-listen.mp3",
+      "image": "/words/hifil-1-listen.webp"
     }
   ]
 }

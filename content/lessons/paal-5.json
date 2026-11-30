@@ -202,7 +202,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-learn.mp3"
+      "audio": "/audio/paal-5-learn.mp3",
+      "image": "/words/paal-5-learn.webp"
     },
     {
       "id": "paal-5-choose",
@@ -398,7 +399,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-choose.mp3"
+      "audio": "/audio/paal-5-choose.mp3",
+      "image": "/words/paal-5-choose.webp"
     },
     {
       "id": "paal-5-wear",
@@ -587,7 +589,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-wear.mp3"
+      "audio": "/audio/paal-5-wear.mp3",
+      "image": "/words/paal-5-wear.webp"
     },
     {
       "id": "paal-5-laugh",
@@ -783,7 +786,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-laugh.mp3"
+      "audio": "/audio/paal-5-laugh.mp3",
+      "image": "/words/paal-5-laugh.webp"
     },
     {
       "id": "paal-5-fear",
@@ -972,7 +976,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-fear.mp3"
+      "audio": "/audio/paal-5-fear.mp3",
+      "image": "/words/paal-5-fear.webp"
     },
     {
       "id": "paal-5-lie",
@@ -1161,7 +1166,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-lie.mp3"
+      "audio": "/audio/paal-5-lie.mp3",
+      "image": "/words/paal-5-lie.webp"
     },
     {
       "id": "paal-5-erase",
@@ -1357,7 +1363,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-erase.mp3"
+      "audio": "/audio/paal-5-erase.mp3",
+      "image": "/words/paal-5-erase.webp"
     },
     {
       "id": "paal-5-wash",
@@ -1553,7 +1560,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-wash.mp3"
+      "audio": "/audio/paal-5-wash.mp3",
+      "image": "/words/paal-5-wash.webp"
     },
     {
       "id": "paal-5-shout",
@@ -1742,7 +1750,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-shout.mp3"
+      "audio": "/audio/paal-5-shout.mp3",
+      "image": "/words/paal-5-shout.webp"
     },
     {
       "id": "paal-5-kick",
@@ -1931,7 +1940,8 @@
         }
       },
       "reviewed": false,
-      "audio": "/audio/paal-5-kick.mp3"
+      "audio": "/audio/paal-5-kick.mp3",
+      "image": "/words/paal-5-kick.webp"
     }
   ]
 }
