@@ -3,7 +3,7 @@ import type { Template } from "./types";
 /** Шаблон в файле: плоский список координат нужен, чтобы JSON был компактным. */
 export interface RawTemplate {
   letter: string;
-  /** Откуда шаблон: `font:<семейство>` для шрифтов, `own` для записанных владельцем. */
+  /** Откуда шаблон: `font:<семейство>` для шрифтов, `own` для записанных владельцем, `hhd:<картинка>` из датасета HHD. */
   source: string;
   aspect: number;
   heightRatio: number;
@@ -42,12 +42,13 @@ export function loadBaseTemplates(): Promise<Template[]> {
 }
 
 /**
- * Все шаблоны, по которым проверяются буквы: шрифты и записанные владельцем (ownTemplates.json).
+ * Все шаблоны, по которым проверяются буквы: шрифты, записанные владельцем (ownTemplates.json) и типичные начертания
+ * из датасета HHD (hhdTemplates.json, `npm run templates -- hhd build`).
  * Приложение и сервер используют один и тот же набор в одном и том же порядке.
  */
 export function loadTemplates(): Promise<Template[]> {
-  allCache ??= Promise.all([import("./baseTemplates.json"), import("./ownTemplates.json")]).then(([base, own]) =>
-    buildTemplates(base.default as RawTemplate[], own.default as RawTemplate[]),
+  allCache ??= Promise.all([import("./baseTemplates.json"), import("./ownTemplates.json"), import("./hhdTemplates.json")]).then(
+    ([base, own, hhd]) => buildTemplates(base.default as RawTemplate[], own.default as RawTemplate[], hhd.default as RawTemplate[]),
   );
   allCache.catch(() => {
     allCache = null;

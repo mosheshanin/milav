@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { HEBREW_LETTERS, TEMPLATE_VARIANTS_PER_LETTER } from "../constants";
 import baseRaw from "./baseTemplates.json";
+import { HHD_TEMPLATES_PER_LETTER } from "./hhd";
+import hhdRaw from "./hhdTemplates.json";
 import ownRaw from "./ownTemplates.json";
 import { CLOUD_SIZE } from "./recognizer";
 import { STATIC_TEMPLATES } from "./staticTemplates";
@@ -35,11 +37,12 @@ describe("набор шаблонов приложения и сервера", (
     expect(STATIC_TEMPLATES).toEqual(lazy);
   });
 
-  it("набор состоит из шрифтов и записанных, шрифтовая часть не меняется", async () => {
+  it("набор состоит из шрифтов, записанных и HHD, шрифтовая часть не меняется", async () => {
     const base = await loadBaseTemplates();
     expect(base.length).toBe(baseRaw.length);
-    expect(STATIC_TEMPLATES.length).toBe(base.length + ownRaw.length);
+    expect(STATIC_TEMPLATES.length).toBe(base.length + ownRaw.length + hhdRaw.length);
     expect(STATIC_TEMPLATES.slice(0, base.length)).toEqual(base);
+    expect(STATIC_TEMPLATES.slice(base.length + ownRaw.length).every((t) => t.source.startsWith("hhd:"))).toBe(true);
   });
 
   it("у каждой из 27 форм есть шаблоны", () => {
@@ -78,5 +81,36 @@ describe("файл записанных шаблонов (ownTemplates.json)", (
     for (const [letter, n] of counts) {
       expect(n, `слишком много вариантов у ${letter}`).toBeLessThanOrEqual(TEMPLATE_VARIANTS_PER_LETTER);
     }
+  });
+});
+
+// hhdTemplates.json собирает `npm run templates -- hhd build` из датасета HHD (docs/DEPLOY.md, «Датасет HHD»).
+describe("файл шаблонов из датасета HHD (hhdTemplates.json)", () => {
+  const hhd = hhdRaw as RawTemplate[];
+
+  it("каждый шаблон корректен", () => {
+    hhd.forEach((t, i) => {
+      const where = `шаблон ${i} (${t.letter})`;
+      expect(HEBREW_LETTERS as readonly string[], `${where}: неизвестная буква`).toContain(t.letter);
+      expect(t.source, `${where}: источник`).toMatch(/^hhd:(train)\//);
+      expect(t.points.length, `${where}: число координат`).toBe(CLOUD_SIZE * 2);
+      for (const v of t.points) {
+        expect(Number.isFinite(v), `${where}: координата`).toBe(true);
+        expect(Math.abs(v), `${where}: координата вне квадрата`).toBeLessThanOrEqual(0.5005);
+      }
+      expect(t.aspect, `${where}: aspect`).toBeGreaterThan(0.04);
+      expect(t.aspect, `${where}: aspect`).toBeLessThan(20.01);
+      expect(t.heightRatio, `${where}: heightRatio`).toBeGreaterThan(0.01);
+      expect(t.heightRatio, `${where}: heightRatio`).toBeLessThan(5.01);
+    });
+  });
+
+  it("у каждой формы не больше положенного числа шаблонов, источники не повторяются", () => {
+    const counts = new Map<string, number>();
+    for (const t of hhd) counts.set(t.letter, (counts.get(t.letter) ?? 0) + 1);
+    for (const [letter, n] of counts) {
+      expect(n, `слишком много шаблонов у ${letter}`).toBeLessThanOrEqual(HHD_TEMPLATES_PER_LETTER);
+    }
+    expect(new Set(hhd.map((t) => t.source)).size).toBe(hhd.length);
   });
 });
