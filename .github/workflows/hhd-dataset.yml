@@ -1,7 +1,8 @@
 # Датасет рукописных букв иврита HHD (Rabaev et al., ICFHR 2020, лицензия CC BY 3.0) с Hugging Face:
 # https://huggingface.co/datasets/sivan22/hebrew-handwritten-dataset
-# Скачивает parquet-файлы и кладёт их в отдельную служебную ветку `data-hhd` (в main датасет не попадает).
-# Из ветки их берёт `npm run templates -- hhd` (docs/DEPLOY.md, «Шаблоны букв», «Датасет HHD»).
+# Скачивает parquet-файлы, переводит картинки в чёрно-белые (tools/hhd/convert.py -> hhd-bitmaps.json) и кладёт всё
+# в отдельную служебную ветку `data-hhd` (в main датасет не попадает). Файл hhd-bitmaps.json из ветки берёт
+# `npm run templates -- hhd build|report|sweep` (docs/DEPLOY.md, «Шаблоны букв», «Датасет HHD»).
 # Запуск вручную: Actions → Датасет HHD → Run workflow.
 name: Датасет HHD
 
@@ -19,13 +20,16 @@ jobs:
   download:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+        with:
+          path: repo
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
       - name: Скачать с Hugging Face
         run: |
-          pip install --quiet huggingface_hub
+          pip install --quiet huggingface_hub pyarrow pillow numpy
           python - <<'PY'
           import shutil
           from pathlib import Path
@@ -37,10 +41,12 @@ jobs:
                             local_dir=out / "parquet", allow_patterns=["*.parquet"])
           card = hf_hub_download(repo, "README.md", repo_type="dataset")
           shutil.copy(card, out / "README.md")
-          for f in sorted(out.rglob("*")):
-              if f.is_file():
-                  print(f, f.stat().st_size)
           PY
+
+      - name: Картинки в чёрно-белые
+        run: |
+          python3 repo/tools/hhd/convert.py hhd hhd/hhd-bitmaps.json
+          ls -la hhd hhd/parquet/default/*
 
       - name: Сохранить в ветку data-hhd
         run: |
@@ -50,7 +56,8 @@ jobs:
 
           Источник: https://huggingface.co/datasets/sivan22/hebrew-handwritten-dataset
           Статья: I. Rabaev, B. Kurar Barakat, A. Churkin, J. El-Sana. The HHD Dataset. ICFHR 2020.
-          Лицензия: CC BY 3.0. Файлы не менялись; ветку создаёт workflow «Датасет HHD».
+          Лицензия: CC BY 3.0. Файлы parquet не менялись; hhd-bitmaps.json сделан из них tools/hhd/convert.py
+          (чёрно-белые картинки букв). Ветку создаёт workflow «Датасет HHD».
           MD
           git init -q -b data-hhd
           git config user.name "github-actions[bot]"
