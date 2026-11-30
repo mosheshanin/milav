@@ -1,10 +1,18 @@
 // Эмодзи тем и уроков на главной. Это оформление, а не контент урока, поэтому оно живёт здесь, а не в JSON уроков.
 // Новому уроку или теме нужно добавить эмодзи сюда: это проверяет тест `homeEmoji.test.ts`.
 // Если эмодзи нет, урок получает эмодзи своей темы, тема получает книгу.
+// Показываются они картинками Fluent Emoji 3D (`lib/emojiIcon.ts`): после нового эмодзи здесь запустить
+// `npm run emoji:icons`, иначе тест `emojiIcon.test.ts` покажет, какой картинки нет.
 
 import type { AnyLesson, Section } from "@milav/shared";
 
 export const DEFAULT_EMOJI = "📘";
+
+/** Карточка новичка «С чего начнём?» (вопрос 149). */
+export const WELCOME_EMOJI = "👋";
+
+/** Общая викторина по всем буквам в «Алфавите». */
+export const ALPHABET_ALL_EMOJI = "🎯";
 
 /** Главные разделы слов на главной (21.10). Алфавит берёт эмодзи своей темы. */
 export const SECTION_EMOJI: Record<Section, string> = {
@@ -159,4 +167,18 @@ export function topicEmoji(topicId: string): string {
 
 export function lessonEmoji(lesson: Pick<AnyLesson, "id" | "topicId">): string {
   return LESSON_EMOJI[lesson.id] ?? topicEmoji(lesson.topicId);
+}
+
+/** Все эмодзи главной без повторов: по ним `npm run emoji:icons` кладёт картинки, тест проверяет файлы. */
+export function homeEmojiList(): string[] {
+  return [
+    ...new Set([
+      DEFAULT_EMOJI,
+      WELCOME_EMOJI,
+      ALPHABET_ALL_EMOJI,
+      ...Object.values(SECTION_EMOJI),
+      ...Object.values(TOPIC_EMOJI),
+      ...Object.values(LESSON_EMOJI),
+    ]),
+  ];
 }

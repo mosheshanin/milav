@@ -16,11 +16,12 @@ import {
 } from "@milav/shared";
 import { api, type LessonProgressResponse } from "../api";
 import { useApp } from "../AppContext";
+import { EmojiIcon } from "../components/EmojiIcon";
 import { Header } from "../components/Header";
 import { prefetchLesson } from "../components/LessonGate";
 import { CelebrationSheet, GoalRing, StatusPathBar, WeekDots } from "../components/play";
 import { Button, Card, Chip, chipClass } from "../components/ui";
-import { lessonEmoji, sectionEmoji, topicEmoji } from "../lib/homeEmoji";
+import { ALPHABET_ALL_EMOJI, WELCOME_EMOJI, lessonEmoji, sectionEmoji, topicEmoji } from "../lib/homeEmoji";
 import { loadOpen, revealed, saveOpen, sectionKey, toggled, topicKey } from "../lib/homeFold";
 import { alphabetAllLessonIds, alphabetMetas, lessonMetas, wordMetas } from "../lib/lessons";
 import { dismissRecap, plural, recapDismissed } from "../lib/play";
@@ -139,7 +140,10 @@ export function Home({
         {steps && (
           <Card className="flex flex-col gap-3" data-testid="first-steps">
             <div>
-              <h2 className="text-lg font-bold">👋 С чего начнём?</h2>
+              <h2 className="flex items-center gap-2 text-lg font-bold">
+                <EmojiIcon emoji={WELCOME_EMOJI} className="size-7" />
+                С чего начнём?
+              </h2>
               <p className="text-sm text-ink-soft">Если иврит совсем новый, начните с букв. Если буквы уже знаете, сразу к словам.</p>
             </div>
             {(["alphabet", "words"] as const).map((kind) => {
@@ -230,7 +234,7 @@ export function Home({
                     : "Начните с первого урока"}
               </div>
               <div className="font-semibold">
-                {lessonEmoji(resumeLesson)}{" "}
+                <EmojiIcon emoji={lessonEmoji(resumeLesson)} className="inline -mt-0.5 mr-1.5 size-6 align-middle" />
                 {resumeLetters ? `Алфавит. Урок ${resumeLesson.number}.` : `Урок ${resumeLesson.number}.`} {resumeLesson.title}
               </div>
               {resume.kind === "word" && (
@@ -416,12 +420,9 @@ function topicsOf(items: readonly LessonMeta[]): { topicId: string; topic: strin
   return [...map.values()].map((t) => ({ ...t, items: [...t.items].sort((a, b) => a.number - b.number) }));
 }
 
-function Emoji({ children }: { children: ReactNode }) {
-  return (
-    <span className="text-xl leading-none" aria-hidden>
-      {children}
-    </span>
-  );
+/** Эмодзи раздела или темы в заголовке: картинка Fluent Emoji 3D. */
+function Emoji({ children }: { children: string }) {
+  return <EmojiIcon emoji={children} className="size-7" />;
 }
 
 /**
@@ -541,10 +542,10 @@ function GeneralQuizRow({
       className={`flex w-full items-center gap-2.5 rounded-control p-2.5 text-left active:opacity-80 disabled:active:opacity-100 ${look.className}`}
     >
       <span
-        className="flex size-10 shrink-0 items-center justify-center rounded-control bg-surface text-xl leading-none"
+        className="flex size-10 shrink-0 items-center justify-center rounded-control bg-surface"
         aria-hidden
       >
-        🎯
+        <EmojiIcon emoji={ALPHABET_ALL_EMOJI} className="size-8" />
       </span>
       <div className="min-w-0 flex-1">
         <div className="font-semibold">Общая викторина. {ALPHABET_ALL_TITLE}</div>
@@ -601,10 +602,10 @@ function LessonRow({
       className={`relative flex w-full items-center gap-2.5 rounded-control p-2.5 has-[[data-main]:active]:opacity-80 ${look.className}`}
     >
       <span
-        className="flex size-10 shrink-0 items-center justify-center rounded-control bg-surface text-xl leading-none"
+        className="flex size-10 shrink-0 items-center justify-center rounded-control bg-surface"
         aria-hidden
       >
-        {lessonEmoji(lesson)}
+        <EmojiIcon emoji={lessonEmoji(lesson)} className="size-8" />
       </span>
       <div className="min-w-0 flex-1">
         <button

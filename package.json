@@ -24,7 +24,8 @@
     "speech:collisions": "vite-node tools/speech-collisions.ts",
     "templates": "vite-node tools/own-templates.ts",
     "deploy": "npm run build && wrangler deploy",
-    "images:inbox": "vite-node tools/images-inbox.ts"
+    "images:inbox": "vite-node tools/images-inbox.ts",
+    "emoji:icons": "vite-node tools/emoji-icons.ts"
   },
   "devDependencies": {
     "ajv": "^8.20.0",
