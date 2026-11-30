@@ -1,0 +1,61 @@
+# Датасет рукописных букв иврита HHD (Rabaev et al., ICFHR 2020, лицензия CC BY 3.0) с Hugging Face:
+# https://huggingface.co/datasets/sivan22/hebrew-handwritten-dataset
+# Скачивает parquet-файлы и кладёт их в отдельную служебную ветку `data-hhd` (в main датасет не попадает).
+# Из ветки их берёт `npm run templates -- hhd` (docs/DEPLOY.md, «Шаблоны букв», «Датасет HHD»).
+# Запуск вручную: Actions → Датасет HHD → Run workflow.
+name: Датасет HHD
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hhd-dataset
+  cancel-in-progress: false
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Скачать с Hugging Face
+        run: |
+          pip install --quiet huggingface_hub
+          python - <<'PY'
+          import shutil
+          from pathlib import Path
+          from huggingface_hub import hf_hub_download, snapshot_download
+
+          repo = "sivan22/hebrew-handwritten-dataset"
+          out = Path("hhd")
+          snapshot_download(repo, repo_type="dataset", revision="refs/convert/parquet",
+                            local_dir=out / "parquet", allow_patterns=["*.parquet"])
+          card = hf_hub_download(repo, "README.md", repo_type="dataset")
+          shutil.copy(card, out / "README.md")
+          for f in sorted(out.rglob("*")):
+              if f.is_file():
+                  print(f, f.stat().st_size)
+          PY
+
+      - name: Сохранить в ветку data-hhd
+        run: |
+          cd hhd
+          cat > SOURCE.md <<'MD'
+          # Датасет HHD (служебная ветка Milav)
+
+          Источник: https://huggingface.co/datasets/sivan22/hebrew-handwritten-dataset
+          Статья: I. Rabaev, B. Kurar Barakat, A. Churkin, J. El-Sana. The HHD Dataset. ICFHR 2020.
+          Лицензия: CC BY 3.0. Файлы не менялись; ветку создаёт workflow «Датасет HHD».
+          MD
+          git init -q -b data-hhd
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Датасет HHD с Hugging Face"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          git push -f origin data-hhd
