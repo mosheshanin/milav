@@ -22,7 +22,7 @@
         "niqqud": "צִיפּוֹר",
         "translit": "ципо́р",
         "ru": "птица",
-        "image": "/words/animals-1-bird.svg",
+        "image": "/words/animals-1-bird.webp",
         "audio": "/audio/animals-1-bird.mp3"
       },
       "reviewed": false,
@@ -42,7 +42,7 @@
         "niqqud": "עֵץ",
         "translit": "ец",
         "ru": "дерево",
-        "image": "/words/alphabet-5-tsadi-final-example.svg",
+        "image": "/words/alphabet-5-tsadi-final-example.webp",
         "audio": "/audio/alphabet-5-tsadi-final-example.mp3"
       },
       "reviewed": false,
@@ -62,7 +62,7 @@
         "niqqud": "קוֹקוֹס",
         "translit": "ко́кос",
         "ru": "кокос",
-        "image": "/words/alphabet-5-qof-example.svg",
+        "image": "/words/alphabet-5-qof-example.webp",
         "audio": "/audio/alphabet-5-qof-example.mp3"
       },
       "reviewed": false,
@@ -101,7 +101,7 @@
         "niqqud": "שָׁעוֹן",
         "translit": "шао́н",
         "ru": "часы",
-        "image": "/words/home-3-clock.svg",
+        "image": "/words/home-3-clock.webp",
         "audio": "/audio/home-3-clock.mp3"
       },
       "reviewed": false,
@@ -121,7 +121,7 @@
         "niqqud": "תַּפּוּחַ",
         "translit": "тапу́ах",
         "ru": "яблоко",
-        "image": "/words/food-2-apple.svg",
+        "image": "/words/food-2-apple.webp",
         "audio": "/audio/food-2-apple.mp3"
       },
       "reviewed": false,

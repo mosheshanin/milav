@@ -22,7 +22,7 @@
         "audio": "/audio/clothes-1-shirt-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-shirt.svg",
+      "image": "/words/clothes-1-shirt.webp",
       "audio": "/audio/clothes-1-shirt.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/clothes-1-dress-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-dress.svg",
+      "image": "/words/clothes-1-dress.webp",
       "audio": "/audio/clothes-1-dress.mp3"
     },
     {
@@ -72,7 +72,7 @@
         "audio": "/audio/clothes-1-coat-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-coat.svg",
+      "image": "/words/clothes-1-coat.webp",
       "audio": "/audio/clothes-1-coat.mp3"
     },
     {
@@ -89,7 +89,7 @@
         "audio": "/audio/clothes-1-sweater-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-sweater.svg",
+      "image": "/words/clothes-1-sweater.webp",
       "audio": "/audio/clothes-1-sweater.mp3"
     },
     {
@@ -106,7 +106,7 @@
         "audio": "/audio/clothes-1-suit-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-suit.svg",
+      "image": "/words/clothes-1-suit.webp",
       "audio": "/audio/clothes-1-suit.mp3"
     },
     {
@@ -123,7 +123,7 @@
         "audio": "/audio/clothes-1-tank-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-tank.svg",
+      "image": "/words/clothes-1-tank.webp",
       "audio": "/audio/clothes-1-tank.mp3"
     },
     {
@@ -140,7 +140,7 @@
         "audio": "/audio/clothes-1-garment-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-garment.svg",
+      "image": "/words/clothes-1-garment.webp",
       "audio": "/audio/clothes-1-garment.mp3"
     },
     {
@@ -157,7 +157,7 @@
         "audio": "/audio/clothes-1-pants-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-pants.svg",
+      "image": "/words/clothes-1-pants.webp",
       "audio": "/audio/clothes-1-pants.mp3"
     },
     {
@@ -174,7 +174,7 @@
         "audio": "/audio/clothes-1-button-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-1-button.svg",
+      "image": "/words/clothes-1-button.webp",
       "audio": "/audio/clothes-1-button.mp3"
     }
   ]

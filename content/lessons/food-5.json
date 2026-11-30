@@ -22,7 +22,7 @@
         "audio": "/audio/food-5-strawberry-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-strawberry.svg",
+      "image": "/words/food-5-strawberry.webp",
       "audio": "/audio/food-5-strawberry.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/food-5-pear-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-pear.svg",
+      "image": "/words/food-5-pear.webp",
       "audio": "/audio/food-5-pear.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/food-5-peach-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-peach.svg",
+      "image": "/words/food-5-peach.webp",
       "audio": "/audio/food-5-peach.mp3"
     },
     {
@@ -89,7 +89,7 @@
         "audio": "/audio/food-5-avocado-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-avocado.svg",
+      "image": "/words/food-5-avocado.webp",
       "audio": "/audio/food-5-avocado.mp3"
     },
     {
@@ -106,7 +106,7 @@
         "audio": "/audio/food-5-olive-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-olive.svg",
+      "image": "/words/food-5-olive.webp",
       "audio": "/audio/food-5-olive.mp3"
     },
     {
@@ -123,7 +123,7 @@
         "audio": "/audio/food-5-potato-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-potato.svg",
+      "image": "/words/food-5-potato.webp",
       "audio": "/audio/food-5-potato.mp3"
     },
     {
@@ -140,7 +140,7 @@
         "audio": "/audio/food-5-eggplant-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-eggplant.svg",
+      "image": "/words/food-5-eggplant.webp",
       "audio": "/audio/food-5-eggplant.mp3"
     },
     {
@@ -157,7 +157,7 @@
         "audio": "/audio/food-5-garlic-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-garlic.svg",
+      "image": "/words/food-5-garlic.webp",
       "audio": "/audio/food-5-garlic.mp3"
     },
     {
@@ -174,7 +174,7 @@
         "audio": "/audio/food-5-spice-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-5-spice.svg",
+      "image": "/words/food-5-spice.webp",
       "audio": "/audio/food-5-spice.mp3"
     }
   ]

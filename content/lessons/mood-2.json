@@ -41,7 +41,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-nice.svg",
+      "image": "/words/mood-2-nice.webp",
       "audio": "/audio/mood-2-nice.mp3"
     },
     {
@@ -77,7 +77,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-smart.svg",
+      "image": "/words/mood-2-smart.webp",
       "audio": "/audio/mood-2-smart.mp3"
     },
     {
@@ -113,7 +113,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-stupid.svg",
+      "image": "/words/mood-2-stupid.webp",
       "audio": "/audio/mood-2-stupid.mp3"
     },
     {
@@ -156,7 +156,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-busy.svg",
+      "image": "/words/mood-2-busy.webp",
       "audio": "/audio/mood-2-busy.mp3"
     },
     {
@@ -192,7 +192,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-satisfied.svg",
+      "image": "/words/mood-2-satisfied.webp",
       "audio": "/audio/mood-2-satisfied.mp3"
     },
     {
@@ -228,7 +228,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-calm.svg",
+      "image": "/words/mood-2-calm.webp",
       "audio": "/audio/mood-2-calm.mp3"
     },
     {
@@ -264,7 +264,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-brave.svg",
+      "image": "/words/mood-2-brave.webp",
       "audio": "/audio/mood-2-brave.mp3"
     },
     {
@@ -300,7 +300,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-shy.svg",
+      "image": "/words/mood-2-shy.webp",
       "audio": "/audio/mood-2-shy.mp3"
     },
     {
@@ -336,7 +336,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-funny.svg",
+      "image": "/words/mood-2-funny.webp",
       "audio": "/audio/mood-2-funny.mp3"
     },
     {
@@ -379,7 +379,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-2-happy.svg",
+      "image": "/words/mood-2-happy.webp",
       "audio": "/audio/mood-2-happy.mp3"
     }
   ]

@@ -41,7 +41,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-wide.svg",
+      "image": "/words/qualities-4-wide.webp",
       "audio": "/audio/qualities-4-wide.mp3"
     },
     {
@@ -77,7 +77,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-narrow.svg",
+      "image": "/words/qualities-4-narrow.webp",
       "audio": "/audio/qualities-4-narrow.mp3"
     },
     {
@@ -113,7 +113,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-wet.svg",
+      "image": "/words/qualities-4-wet.webp",
       "audio": "/audio/qualities-4-wet.mp3"
     },
     {
@@ -149,7 +149,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-dry.svg",
+      "image": "/words/qualities-4-dry.webp",
       "audio": "/audio/qualities-4-dry.mp3"
     },
     {
@@ -185,7 +185,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-noisy.svg",
+      "image": "/words/qualities-4-noisy.webp",
       "audio": "/audio/qualities-4-noisy.mp3"
     },
     {
@@ -221,7 +221,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-correct.svg",
+      "image": "/words/qualities-4-correct.webp",
       "audio": "/audio/qualities-4-correct.mp3"
     },
     {
@@ -257,7 +257,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-other.svg",
+      "image": "/words/qualities-4-other.webp",
       "audio": "/audio/qualities-4-other.mp3"
     },
     {
@@ -293,7 +293,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-round.svg",
+      "image": "/words/qualities-4-round.webp",
       "audio": "/audio/qualities-4-round.mp3"
     },
     {
@@ -329,7 +329,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-sharp.svg",
+      "image": "/words/qualities-4-sharp.webp",
       "audio": "/audio/qualities-4-sharp.mp3"
     },
     {
@@ -365,7 +365,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-4-soft.svg",
+      "image": "/words/qualities-4-soft.webp",
       "audio": "/audio/qualities-4-soft.mp3"
     }
   ]

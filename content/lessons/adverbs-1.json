@@ -21,7 +21,7 @@
         "audio": "/audio/adverbs-1-today-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-today.svg",
+      "image": "/words/adverbs-1-today.webp",
       "audio": "/audio/adverbs-1-today.mp3"
     },
     {
@@ -44,7 +44,7 @@
         "audio": "/audio/adverbs-1-tomorrow-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-tomorrow.svg",
+      "image": "/words/adverbs-1-tomorrow.webp",
       "audio": "/audio/adverbs-1-tomorrow.mp3"
     },
     {
@@ -67,7 +67,7 @@
         "audio": "/audio/adverbs-1-yesterday-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-yesterday.svg",
+      "image": "/words/adverbs-1-yesterday.webp",
       "audio": "/audio/adverbs-1-yesterday.mp3"
     },
     {
@@ -83,7 +83,7 @@
         "audio": "/audio/adverbs-1-now-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-now.svg",
+      "image": "/words/adverbs-1-now.webp",
       "audio": "/audio/adverbs-1-now.mp3"
     },
     {
@@ -99,7 +99,7 @@
         "audio": "/audio/adverbs-1-soon-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-soon.svg",
+      "image": "/words/adverbs-1-soon.webp",
       "audio": "/audio/adverbs-1-soon.mp3"
     },
     {
@@ -115,7 +115,7 @@
         "audio": "/audio/adverbs-1-already-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-already.svg",
+      "image": "/words/adverbs-1-already.webp",
       "audio": "/audio/adverbs-1-already.mp3"
     },
     {
@@ -131,7 +131,7 @@
         "audio": "/audio/adverbs-1-more-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-more.svg",
+      "image": "/words/adverbs-1-more.webp",
       "audio": "/audio/adverbs-1-more.mp3"
     },
     {
@@ -147,7 +147,7 @@
         "audio": "/audio/adverbs-1-always-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-always.svg",
+      "image": "/words/adverbs-1-always.webp",
       "audio": "/audio/adverbs-1-always.mp3"
     },
     {
@@ -185,7 +185,7 @@
         "audio": "/audio/adverbs-1-immediately-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-1-immediately.svg",
+      "image": "/words/adverbs-1-immediately.webp",
       "audio": "/audio/adverbs-1-immediately.mp3"
     }
   ]

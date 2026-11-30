@@ -117,7 +117,7 @@
         "audio": "/audio/time-4-next-month-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-4-next-month.svg",
+      "image": "/words/time-4-next-month.webp",
       "audio": "/audio/time-4-next-month.mp3"
     },
     {
@@ -140,7 +140,7 @@
         "audio": "/audio/time-4-last-month-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-4-last-month.svg",
+      "image": "/words/time-4-last-month.webp",
       "audio": "/audio/time-4-last-month.mp3"
     },
     {
@@ -163,7 +163,7 @@
         "audio": "/audio/time-4-this-year-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-4-this-year.svg",
+      "image": "/words/time-4-this-year.webp",
       "audio": "/audio/time-4-this-year.mp3"
     },
     {
@@ -179,7 +179,7 @@
         "audio": "/audio/time-4-holiday-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-4-holiday.svg",
+      "image": "/words/time-4-holiday.webp",
       "audio": "/audio/time-4-holiday.mp3"
     }
   ]

@@ -22,7 +22,7 @@
         "audio": "/audio/phrases-3-dont-understand-m-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-dont-understand-m.svg",
+      "image": "/words/phrases-3-dont-understand-m.webp",
       "audio": "/audio/phrases-3-dont-understand-m.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/phrases-3-dont-understand-f-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-dont-understand-f.svg",
+      "image": "/words/phrases-3-dont-understand-f.webp",
       "audio": "/audio/phrases-3-dont-understand-f.mp3"
     },
     {
@@ -55,7 +55,7 @@
         "audio": "/audio/phrases-3-slower-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-slower.svg",
+      "image": "/words/phrases-3-slower.webp",
       "audio": "/audio/phrases-3-slower.mp3"
     },
     {
@@ -71,7 +71,7 @@
         "audio": "/audio/phrases-3-whats-your-name-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-whats-your-name.svg",
+      "image": "/words/phrases-3-whats-your-name.webp",
       "audio": "/audio/phrases-3-whats-your-name.mp3"
     },
     {
@@ -94,7 +94,7 @@
         "audio": "/audio/phrases-3-my-name-is-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-my-name-is.svg",
+      "image": "/words/phrases-3-my-name-is.webp",
       "audio": "/audio/phrases-3-my-name-is.mp3"
     },
     {
@@ -110,7 +110,7 @@
         "audio": "/audio/phrases-3-where-from-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-where-from.svg",
+      "image": "/words/phrases-3-where-from.webp",
       "audio": "/audio/phrases-3-where-from.mp3"
     },
     {
@@ -134,7 +134,7 @@
         "audio": "/audio/phrases-3-new-immigrant-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-new-immigrant.svg",
+      "image": "/words/phrases-3-new-immigrant.webp",
       "audio": "/audio/phrases-3-new-immigrant.mp3"
     },
     {
@@ -150,7 +150,7 @@
         "audio": "/audio/phrases-3-speak-russian-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-speak-russian.svg",
+      "image": "/words/phrases-3-speak-russian.webp",
       "audio": "/audio/phrases-3-speak-russian.mp3"
     },
     {
@@ -166,7 +166,7 @@
         "audio": "/audio/phrases-3-what-is-it-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-what-is-it.svg",
+      "image": "/words/phrases-3-what-is-it.webp",
       "audio": "/audio/phrases-3-what-is-it.mp3"
     },
     {
@@ -182,7 +182,7 @@
         "audio": "/audio/phrases-3-how-much-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-3-how-much.svg",
+      "image": "/words/phrases-3-how-much.webp",
       "audio": "/audio/phrases-3-how-much.mp3"
     }
   ]

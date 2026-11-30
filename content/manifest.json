@@ -21,7 +21,7 @@
         "ד",
         "ה"
       ],
-      "v": "98a6054ff3"
+      "v": "ef39ca3986"
     },
     {
       "id": "alphabet-2",
@@ -44,7 +44,7 @@
         "ט",
         "י"
       ],
-      "v": "32cbdbb7ed"
+      "v": "8b2576234b"
     },
     {
       "id": "alphabet-3",
@@ -67,7 +67,7 @@
         "מ",
         "ם"
       ],
-      "v": "536eca19db"
+      "v": "622ad461ec"
     },
     {
       "id": "alphabet-4",
@@ -91,7 +91,7 @@
         "פ",
         "ף"
       ],
-      "v": "6578019f6a"
+      "v": "490d2c7f7b"
     },
     {
       "id": "alphabet-5",
@@ -115,7 +115,7 @@
         "ש",
         "ת"
       ],
-      "v": "633581cefd"
+      "v": "d6726c5d47"
     },
     {
       "id": "alphabet-6",
@@ -152,7 +152,7 @@
         "write",
         "type"
       ],
-      "v": "e2f157365e"
+      "v": "fc8613e38e"
     },
     {
       "id": "abstract-2",
@@ -169,7 +169,7 @@
         "write",
         "type"
       ],
-      "v": "c3cdea92aa"
+      "v": "e9a2e39e37"
     },
     {
       "id": "abstract-3",
@@ -186,7 +186,7 @@
         "write",
         "type"
       ],
-      "v": "e2ba010055"
+      "v": "03b694bbbb"
     },
     {
       "id": "abstract-4",
@@ -203,7 +203,7 @@
         "write",
         "type"
       ],
-      "v": "c4fe562fa3"
+      "v": "0373e4423a"
     },
     {
       "id": "adverbs-1",
@@ -220,7 +220,7 @@
         "write",
         "type"
       ],
-      "v": "a6026d7db2"
+      "v": "cc373d6135"
     },
     {
       "id": "adverbs-2",
@@ -237,7 +237,7 @@
         "write",
         "type"
       ],
-      "v": "fe4f8d343a"
+      "v": "036f1530d2"
     },
     {
       "id": "adverbs-3",
@@ -254,7 +254,7 @@
         "write",
         "type"
       ],
-      "v": "d7d01f34ed"
+      "v": "479d6ed7aa"
     },
     {
       "id": "adverbs-4",
@@ -271,7 +271,7 @@
         "write",
         "type"
       ],
-      "v": "91570e79ed"
+      "v": "5dcda1ed29"
     },
     {
       "id": "animals-1",
@@ -288,7 +288,7 @@
         "write",
         "type"
       ],
-      "v": "f53def6d29"
+      "v": "09d04f1664"
     },
     {
       "id": "body-1",
@@ -305,7 +305,7 @@
         "write",
         "type"
       ],
-      "v": "f34304d17b"
+      "v": "86e923facd"
     },
     {
       "id": "body-2",
@@ -322,7 +322,7 @@
         "write",
         "type"
       ],
-      "v": "2a65157bb5"
+      "v": "049fd42d14"
     },
     {
       "id": "body-3",
@@ -339,7 +339,7 @@
         "write",
         "type"
       ],
-      "v": "e821773e4e"
+      "v": "0bd027f3ef"
     },
     {
       "id": "body-4",
@@ -356,7 +356,7 @@
         "write",
         "type"
       ],
-      "v": "762728acda"
+      "v": "c08c37fc4c"
     },
     {
       "id": "body-5",
@@ -373,7 +373,7 @@
         "write",
         "type"
       ],
-      "v": "2237c1b217"
+      "v": "88cfa29533"
     },
     {
       "id": "city-1",
@@ -390,7 +390,7 @@
         "write",
         "type"
       ],
-      "v": "e425cadd93"
+      "v": "f26c3b76c8"
     },
     {
       "id": "city-2",
@@ -407,7 +407,7 @@
         "write",
         "type"
       ],
-      "v": "172c26497f"
+      "v": "3c19b46bb9"
     },
     {
       "id": "city-3",
@@ -424,7 +424,7 @@
         "write",
         "type"
       ],
-      "v": "03f941b85c"
+      "v": "ecee19ef31"
     },
     {
       "id": "city-4",
@@ -441,7 +441,7 @@
         "write",
         "type"
       ],
-      "v": "4f906bbc1a"
+      "v": "29e6f79061"
     },
     {
       "id": "clothes-1",
@@ -458,7 +458,7 @@
         "write",
         "type"
       ],
-      "v": "3c116ad732"
+      "v": "774361b8c0"
     },
     {
       "id": "clothes-2",
@@ -475,7 +475,7 @@
         "write",
         "type"
       ],
-      "v": "3b9bc3b6e1"
+      "v": "a5b0b7ccc4"
     },
     {
       "id": "clothes-3",
@@ -492,7 +492,7 @@
         "write",
         "type"
       ],
-      "v": "2dec4f5f18"
+      "v": "553e167a91"
     },
     {
       "id": "colors-1",
@@ -509,7 +509,7 @@
         "write",
         "type"
       ],
-      "v": "26bec89ef2"
+      "v": "0fef3752c0"
     },
     {
       "id": "connectors-1",
@@ -577,7 +577,7 @@
         "write",
         "type"
       ],
-      "v": "3adbb2814d"
+      "v": "d9a5514a67"
     },
     {
       "id": "family-2",
@@ -594,7 +594,7 @@
         "write",
         "type"
       ],
-      "v": "40c7291e06"
+      "v": "492507fc76"
     },
     {
       "id": "family-3",
@@ -611,7 +611,7 @@
         "write",
         "type"
       ],
-      "v": "ba93e7d35a"
+      "v": "55ae3934ce"
     },
     {
       "id": "family-4",
@@ -628,7 +628,7 @@
         "write",
         "type"
       ],
-      "v": "995fea2a7c"
+      "v": "1d4c46d68a"
     },
     {
       "id": "family-5",
@@ -645,7 +645,7 @@
         "write",
         "type"
       ],
-      "v": "7dd49d0e9b"
+      "v": "e3d7cf4c23"
     },
     {
       "id": "food-1",
@@ -662,7 +662,7 @@
         "write",
         "type"
       ],
-      "v": "cc799eb0f7"
+      "v": "bbbfecfa54"
     },
     {
       "id": "food-2",
@@ -679,7 +679,7 @@
         "write",
         "type"
       ],
-      "v": "7d92fac19a"
+      "v": "3c969ef6c1"
     },
     {
       "id": "food-3",
@@ -696,7 +696,7 @@
         "write",
         "type"
       ],
-      "v": "9f09491ece"
+      "v": "e6b8c90a9c"
     },
     {
       "id": "food-4",
@@ -713,7 +713,7 @@
         "write",
         "type"
       ],
-      "v": "24be2f2400"
+      "v": "50ea9ea407"
     },
     {
       "id": "food-5",
@@ -730,7 +730,7 @@
         "write",
         "type"
       ],
-      "v": "7fa1fe2bb3"
+      "v": "ab5edcb446"
     },
     {
       "id": "gov-1",
@@ -747,7 +747,7 @@
         "write",
         "type"
       ],
-      "v": "04583fc02e"
+      "v": "f14a5c960e"
     },
     {
       "id": "gov-2",
@@ -764,7 +764,7 @@
         "write",
         "type"
       ],
-      "v": "774f03dab2"
+      "v": "d913d966e5"
     },
     {
       "id": "hifil-1",
@@ -883,7 +883,7 @@
         "write",
         "type"
       ],
-      "v": "64d7112a56"
+      "v": "73c7a3ca21"
     },
     {
       "id": "home-2",
@@ -900,7 +900,7 @@
         "write",
         "type"
       ],
-      "v": "16b3380b10"
+      "v": "f6d04f6004"
     },
     {
       "id": "home-3",
@@ -917,7 +917,7 @@
         "write",
         "type"
       ],
-      "v": "ff4d63ea8d"
+      "v": "ccb79eee32"
     },
     {
       "id": "home-4",
@@ -934,7 +934,7 @@
         "write",
         "type"
       ],
-      "v": "b9269ef3c2"
+      "v": "c954d01a9b"
     },
     {
       "id": "mood-1",
@@ -951,7 +951,7 @@
         "write",
         "type"
       ],
-      "v": "dbc1f6212b"
+      "v": "be071a5ff6"
     },
     {
       "id": "mood-2",
@@ -968,7 +968,7 @@
         "write",
         "type"
       ],
-      "v": "8318de30b0"
+      "v": "e9d3ae7a65"
     },
     {
       "id": "nature-1",
@@ -985,7 +985,7 @@
         "write",
         "type"
       ],
-      "v": "2aa614415c"
+      "v": "7fc2e87cb7"
     },
     {
       "id": "nifal-1",
@@ -1104,7 +1104,7 @@
         "write",
         "type"
       ],
-      "v": "5e9e76cb24"
+      "v": "ea28ed9f64"
     },
     {
       "id": "numbers-5",
@@ -1138,7 +1138,7 @@
         "write",
         "type"
       ],
-      "v": "2a0c91ac84"
+      "v": "36ec512de0"
     },
     {
       "id": "paal-1",
@@ -1257,7 +1257,7 @@
         "write",
         "type"
       ],
-      "v": "dba0797c7c"
+      "v": "dae254fb4b"
     },
     {
       "id": "phrases-2",
@@ -1274,7 +1274,7 @@
         "write",
         "type"
       ],
-      "v": "9a2583a8f7"
+      "v": "1e46319c2a"
     },
     {
       "id": "phrases-3",
@@ -1291,7 +1291,7 @@
         "write",
         "type"
       ],
-      "v": "f7558a9d2e"
+      "v": "f6714f7f51"
     },
     {
       "id": "piel-1",
@@ -1359,7 +1359,7 @@
         "write",
         "type"
       ],
-      "v": "a12f59e132"
+      "v": "a3e54a1002"
     },
     {
       "id": "pronouns-2",
@@ -1393,7 +1393,7 @@
         "write",
         "type"
       ],
-      "v": "093a3546dc"
+      "v": "993019265c"
     },
     {
       "id": "qualities-2",
@@ -1410,7 +1410,7 @@
         "write",
         "type"
       ],
-      "v": "ac05d826e1"
+      "v": "ba7fdc3132"
     },
     {
       "id": "qualities-3",
@@ -1427,7 +1427,7 @@
         "write",
         "type"
       ],
-      "v": "a9bd3fc5f9"
+      "v": "aa9bc55741"
     },
     {
       "id": "qualities-4",
@@ -1444,7 +1444,7 @@
         "write",
         "type"
       ],
-      "v": "0b692cb22e"
+      "v": "6205114bdd"
     },
     {
       "id": "shops-1",
@@ -1461,7 +1461,7 @@
         "write",
         "type"
       ],
-      "v": "097908c8ef"
+      "v": "b6488aa707"
     },
     {
       "id": "shops-2",
@@ -1478,7 +1478,7 @@
         "write",
         "type"
       ],
-      "v": "8302911e0a"
+      "v": "7a126fb649"
     },
     {
       "id": "time-1",
@@ -1495,7 +1495,7 @@
         "write",
         "type"
       ],
-      "v": "4a1b168c17"
+      "v": "068f25e728"
     },
     {
       "id": "time-2",
@@ -1512,7 +1512,7 @@
         "write",
         "type"
       ],
-      "v": "a96f8c4d0f"
+      "v": "7634beaddf"
     },
     {
       "id": "time-3",
@@ -1529,7 +1529,7 @@
         "write",
         "type"
       ],
-      "v": "0658b17714"
+      "v": "4b6a9b38e5"
     },
     {
       "id": "time-4",
@@ -1546,7 +1546,7 @@
         "write",
         "type"
       ],
-      "v": "3eaa620728"
+      "v": "20348a2217"
     },
     {
       "id": "time-5",
@@ -1563,7 +1563,7 @@
         "write",
         "type"
       ],
-      "v": "45a67d244b"
+      "v": "ffbb91b444"
     },
     {
       "id": "weak-1",
@@ -1682,7 +1682,7 @@
         "write",
         "type"
       ],
-      "v": "2ac2c0d49e"
+      "v": "6e1ef32560"
     },
     {
       "id": "yesno-2",
@@ -1699,7 +1699,7 @@
         "write",
         "type"
       ],
-      "v": "b8df7483a3"
+      "v": "f0b09184a2"
     }
   ],
   "info": {

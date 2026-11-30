@@ -22,7 +22,7 @@
         "audio": "/audio/gov-2-id-card-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-id-card.svg",
+      "image": "/words/gov-2-id-card.webp",
       "audio": "/audio/gov-2-id-card.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/gov-2-health-fund-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-health-fund.svg",
+      "image": "/words/gov-2-health-fund.webp",
       "audio": "/audio/gov-2-health-fund.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/gov-2-national-insurance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-national-insurance.svg",
+      "image": "/words/gov-2-national-insurance.webp",
       "audio": "/audio/gov-2-national-insurance.mp3"
     },
     {
@@ -73,7 +73,7 @@
         "audio": "/audio/gov-2-income-tax-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-income-tax.svg",
+      "image": "/words/gov-2-income-tax.webp",
       "audio": "/audio/gov-2-income-tax.mp3"
     },
     {
@@ -90,7 +90,7 @@
         "audio": "/audio/gov-2-hospital-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-hospital.svg",
+      "image": "/words/gov-2-hospital.webp",
       "audio": "/audio/gov-2-hospital.mp3"
     },
     {
@@ -107,7 +107,7 @@
         "audio": "/audio/gov-2-school-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-school.svg",
+      "image": "/words/gov-2-school.webp",
       "audio": "/audio/gov-2-school.mp3"
     },
     {
@@ -124,7 +124,7 @@
         "audio": "/audio/gov-2-court-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-court.svg",
+      "image": "/words/gov-2-court.webp",
       "audio": "/audio/gov-2-court.mp3"
     },
     {
@@ -141,7 +141,7 @@
         "audio": "/audio/gov-2-kindergarten-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-kindergarten.svg",
+      "image": "/words/gov-2-kindergarten.webp",
       "audio": "/audio/gov-2-kindergarten.mp3"
     },
     {
@@ -158,7 +158,7 @@
         "audio": "/audio/gov-2-municipality-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-municipality.svg",
+      "image": "/words/gov-2-municipality.webp",
       "audio": "/audio/gov-2-municipality.mp3"
     },
     {
@@ -175,7 +175,7 @@
         "audio": "/audio/gov-2-office-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-2-office.svg",
+      "image": "/words/gov-2-office.webp",
       "audio": "/audio/gov-2-office.mp3"
     }
   ]

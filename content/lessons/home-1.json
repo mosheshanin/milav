@@ -21,7 +21,7 @@
         "ru": "Это большой дом",
         "audio": "/audio/home-1-house-phrase.mp3"
       },
-      "image": "/words/home-1-house.svg",
+      "image": "/words/home-1-house.webp",
       "reviewed": false,
       "audio": "/audio/home-1-house.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это новая квартира",
         "audio": "/audio/home-1-apartment-phrase.mp3"
       },
-      "image": "/words/home-1-apartment.svg",
+      "image": "/words/home-1-apartment.webp",
       "reviewed": false,
       "audio": "/audio/home-1-apartment.mp3"
     },
@@ -71,7 +71,7 @@
         "ru": "Это новая кухня",
         "audio": "/audio/home-1-kitchen-phrase.mp3"
       },
-      "image": "/words/home-1-kitchen.svg",
+      "image": "/words/home-1-kitchen.webp",
       "reviewed": false,
       "audio": "/audio/home-1-kitchen.mp3"
     },
@@ -88,7 +88,7 @@
         "ru": "Это новая ванная",
         "audio": "/audio/home-1-bathroom-phrase.mp3"
       },
-      "image": "/words/home-1-bathroom.svg",
+      "image": "/words/home-1-bathroom.webp",
       "reviewed": false,
       "audio": "/audio/home-1-bathroom.mp3"
     },
@@ -105,7 +105,7 @@
         "ru": "Это чистый туалет",
         "audio": "/audio/home-1-toilet-phrase.mp3"
       },
-      "image": "/words/home-1-toilet.svg",
+      "image": "/words/home-1-toilet.webp",
       "reviewed": false,
       "audio": "/audio/home-1-toilet.mp3"
     },
@@ -122,7 +122,7 @@
         "ru": "Это старая дверь",
         "audio": "/audio/home-1-door-phrase.mp3"
       },
-      "image": "/words/home-1-door.svg",
+      "image": "/words/home-1-door.webp",
       "reviewed": false,
       "audio": "/audio/home-1-door.mp3"
     },
@@ -139,7 +139,7 @@
         "ru": "Это большое окно",
         "audio": "/audio/home-1-window-phrase.mp3"
       },
-      "image": "/words/home-1-window.svg",
+      "image": "/words/home-1-window.webp",
       "reviewed": false,
       "audio": "/audio/home-1-window.mp3"
     },
@@ -156,7 +156,7 @@
         "ru": "Это второй этаж",
         "audio": "/audio/home-1-storey-phrase.mp3"
       },
-      "image": "/words/home-1-storey.svg",
+      "image": "/words/home-1-storey.webp",
       "reviewed": false,
       "audio": "/audio/home-1-storey.mp3"
     },

@@ -21,7 +21,7 @@
         "audio": "/audio/phrases-1-hello-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-hello.svg",
+      "image": "/words/phrases-1-hello.webp",
       "audio": "/audio/phrases-1-hello.mp3"
     },
     {
@@ -37,7 +37,7 @@
         "audio": "/audio/phrases-1-good-morning-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-good-morning.svg",
+      "image": "/words/phrases-1-good-morning.webp",
       "audio": "/audio/phrases-1-good-morning.mp3"
     },
     {
@@ -53,7 +53,7 @@
         "audio": "/audio/phrases-1-good-evening-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-good-evening.svg",
+      "image": "/words/phrases-1-good-evening.webp",
       "audio": "/audio/phrases-1-good-evening.mp3"
     },
     {
@@ -69,7 +69,7 @@
         "audio": "/audio/phrases-1-good-night-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-good-night.svg",
+      "image": "/words/phrases-1-good-night.webp",
       "audio": "/audio/phrases-1-good-night.mp3"
     },
     {
@@ -85,7 +85,7 @@
         "audio": "/audio/phrases-1-good-day-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-good-day.svg",
+      "image": "/words/phrases-1-good-day.webp",
       "audio": "/audio/phrases-1-good-day.mp3"
     },
     {
@@ -101,7 +101,7 @@
         "audio": "/audio/phrases-1-shabbat-shalom-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-shabbat-shalom.svg",
+      "image": "/words/phrases-1-shabbat-shalom.webp",
       "audio": "/audio/phrases-1-shabbat-shalom.mp3"
     },
     {
@@ -117,7 +117,7 @@
         "audio": "/audio/phrases-1-how-are-you-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-how-are-you.svg",
+      "image": "/words/phrases-1-how-are-you.webp",
       "audio": "/audio/phrases-1-how-are-you.mp3"
     },
     {
@@ -133,7 +133,7 @@
         "audio": "/audio/phrases-1-whats-up-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-whats-up.svg",
+      "image": "/words/phrases-1-whats-up.webp",
       "audio": "/audio/phrases-1-whats-up.mp3"
     },
     {
@@ -149,7 +149,7 @@
         "audio": "/audio/phrases-1-see-you-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-see-you.svg",
+      "image": "/words/phrases-1-see-you.webp",
       "audio": "/audio/phrases-1-see-you.mp3"
     },
     {
@@ -165,7 +165,7 @@
         "audio": "/audio/phrases-1-all-good-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-1-all-good.svg",
+      "image": "/words/phrases-1-all-good.webp",
       "audio": "/audio/phrases-1-all-good.mp3"
     }
   ]

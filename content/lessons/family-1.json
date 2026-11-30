@@ -21,7 +21,7 @@
         "ru": "Это хорошая мама",
         "audio": "/audio/family-1-mom-phrase.mp3"
       },
-      "image": "/words/family-1-mom.svg",
+      "image": "/words/family-1-mom.webp",
       "reviewed": false,
       "audio": "/audio/family-1-mom.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это сильный папа",
         "audio": "/audio/family-1-dad-phrase.mp3"
       },
-      "image": "/words/family-1-dad.svg",
+      "image": "/words/family-1-dad.webp",
       "reviewed": false,
       "audio": "/audio/family-1-dad.mp3"
     },
@@ -119,7 +119,7 @@
         "ru": "Это хороший муж",
         "audio": "/audio/family-1-husband-phrase.mp3"
       },
-      "image": "/words/family-1-husband.svg",
+      "image": "/words/family-1-husband.webp",
       "reviewed": false,
       "audio": "/audio/family-1-husband.mp3"
     },
@@ -136,7 +136,7 @@
         "ru": "Это хорошие родители",
         "audio": "/audio/family-1-parents-phrase.mp3"
       },
-      "image": "/words/family-1-parents.svg",
+      "image": "/words/family-1-parents.webp",
       "reviewed": false,
       "audio": "/audio/family-1-parents.mp3"
     },
@@ -153,7 +153,7 @@
         "ru": "Это милый мальчик",
         "audio": "/audio/family-1-boy-phrase.mp3"
       },
-      "image": "/words/family-1-boy.svg",
+      "image": "/words/family-1-boy.webp",
       "reviewed": false,
       "audio": "/audio/family-1-boy.mp3"
     },
@@ -170,7 +170,7 @@
         "ru": "Это большая семья",
         "audio": "/audio/family-1-family-phrase.mp3"
       },
-      "image": "/words/family-1-family.svg",
+      "image": "/words/family-1-family.webp",
       "reviewed": false,
       "audio": "/audio/family-1-family.mp3"
     }

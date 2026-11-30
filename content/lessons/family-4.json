@@ -21,7 +21,7 @@
         "ru": "Это молодая пара",
         "audio": "/audio/family-4-couple-phrase.mp3"
       },
-      "image": "/words/family-4-couple.svg",
+      "image": "/words/family-4-couple.webp",
       "reviewed": false,
       "audio": "/audio/family-4-couple.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это большая свадьба",
         "audio": "/audio/family-4-wedding-phrase.mp3"
       },
-      "image": "/words/family-4-wedding.svg",
+      "image": "/words/family-4-wedding.webp",
       "reviewed": false,
       "audio": "/audio/family-4-wedding.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это большая любовь",
         "audio": "/audio/family-4-love-phrase.mp3"
       },
-      "image": "/words/family-4-love.svg",
+      "image": "/words/family-4-love.webp",
       "reviewed": false,
       "audio": "/audio/family-4-love.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это тяжёлый развод",
         "audio": "/audio/family-4-divorce-phrase.mp3"
       },
-      "image": "/words/family-4-divorce.svg",
+      "image": "/words/family-4-divorce.webp",
       "reviewed": false,
       "audio": "/audio/family-4-divorce.mp3"
     },
@@ -105,7 +105,7 @@
         "ru": "Это красивое имя",
         "audio": "/audio/family-4-name-phrase.mp3"
       },
-      "image": "/words/family-4-name.svg",
+      "image": "/words/family-4-name.webp",
       "reviewed": false,
       "audio": "/audio/family-4-name.mp3"
     },

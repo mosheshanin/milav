@@ -40,7 +40,7 @@
           "audio": "/audio/qualities-2-expensive-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-2-expensive.svg",
+      "image": "/words/qualities-2-expensive.webp",
       "reviewed": false,
       "audio": "/audio/qualities-2-expensive.mp3"
     },
@@ -76,7 +76,7 @@
           "audio": "/audio/qualities-2-cheap-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-2-cheap.svg",
+      "image": "/words/qualities-2-cheap.webp",
       "reviewed": false,
       "audio": "/audio/qualities-2-cheap.mp3"
     },
@@ -112,7 +112,7 @@
           "audio": "/audio/qualities-2-easy-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-2-easy.svg",
+      "image": "/words/qualities-2-easy.webp",
       "reviewed": false,
       "audio": "/audio/qualities-2-easy.mp3"
     },
@@ -148,7 +148,7 @@
           "audio": "/audio/qualities-2-hard-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-2-hard.svg",
+      "image": "/words/qualities-2-hard.webp",
       "reviewed": false,
       "audio": "/audio/qualities-2-hard.mp3"
     },
@@ -184,7 +184,7 @@
           "audio": "/audio/qualities-2-beautiful-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-2-beautiful.svg",
+      "image": "/words/qualities-2-beautiful.webp",
       "reviewed": false,
       "audio": "/audio/qualities-2-beautiful.mp3"
     },
@@ -360,7 +360,7 @@
           "audio": "/audio/qualities-2-important-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-2-important.svg",
+      "image": "/words/qualities-2-important.webp",
       "reviewed": false,
       "audio": "/audio/qualities-2-important.mp3"
     }

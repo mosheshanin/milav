@@ -21,7 +21,7 @@
         "audio": "/audio/time-1-hour-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-hour.svg",
+      "image": "/words/time-1-hour.webp",
       "audio": "/audio/time-1-hour.mp3"
     },
     {
@@ -37,7 +37,7 @@
         "audio": "/audio/time-1-minute-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-minute.svg",
+      "image": "/words/time-1-minute.webp",
       "audio": "/audio/time-1-minute.mp3"
     },
     {
@@ -85,7 +85,7 @@
         "audio": "/audio/time-1-what-time-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-what-time.svg",
+      "image": "/words/time-1-what-time.webp",
       "audio": "/audio/time-1-what-time.mp3"
     },
     {
@@ -101,7 +101,7 @@
         "audio": "/audio/time-1-morning-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-morning.svg",
+      "image": "/words/time-1-morning.webp",
       "audio": "/audio/time-1-morning.mp3"
     },
     {
@@ -124,7 +124,7 @@
         "audio": "/audio/time-1-noon-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-noon.svg",
+      "image": "/words/time-1-noon.webp",
       "audio": "/audio/time-1-noon.mp3"
     },
     {
@@ -140,7 +140,7 @@
         "audio": "/audio/time-1-afternoon-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-afternoon.svg",
+      "image": "/words/time-1-afternoon.webp",
       "audio": "/audio/time-1-afternoon.mp3"
     },
     {
@@ -156,7 +156,7 @@
         "audio": "/audio/time-1-evening-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-evening.svg",
+      "image": "/words/time-1-evening.webp",
       "audio": "/audio/time-1-evening.mp3"
     },
     {
@@ -172,7 +172,7 @@
         "audio": "/audio/time-1-night-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-1-night.svg",
+      "image": "/words/time-1-night.webp",
       "audio": "/audio/time-1-night.mp3"
     }
   ]

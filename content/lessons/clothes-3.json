@@ -22,7 +22,7 @@
         "audio": "/audio/clothes-3-size-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-3-size.svg",
+      "image": "/words/clothes-3-size.webp",
       "audio": "/audio/clothes-3-size.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/clothes-3-fabric-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-3-fabric.svg",
+      "image": "/words/clothes-3-fabric.webp",
       "audio": "/audio/clothes-3-fabric.mp3"
     },
     {
@@ -72,7 +72,7 @@
         "audio": "/audio/clothes-3-wool-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-3-wool.svg",
+      "image": "/words/clothes-3-wool.webp",
       "audio": "/audio/clothes-3-wool.mp3"
     },
     {
@@ -89,7 +89,7 @@
         "audio": "/audio/clothes-3-leather-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-3-leather.svg",
+      "image": "/words/clothes-3-leather.webp",
       "audio": "/audio/clothes-3-leather.mp3"
     },
     {

@@ -21,7 +21,7 @@
         "ru": "Это сильное тело",
         "audio": "/audio/body-2-body-phrase.mp3"
       },
-      "image": "/words/body-2-body.svg",
+      "image": "/words/body-2-body.webp",
       "reviewed": false,
       "audio": "/audio/body-2-body.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это маленькая рука",
         "audio": "/audio/body-2-hand-phrase.mp3"
       },
-      "image": "/words/body-2-hand.svg",
+      "image": "/words/body-2-hand.webp",
       "reviewed": false,
       "audio": "/audio/body-2-hand.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это длинная нога",
         "audio": "/audio/body-2-leg-phrase.mp3"
       },
-      "image": "/words/body-2-leg.svg",
+      "image": "/words/body-2-leg.webp",
       "reviewed": false,
       "audio": "/audio/body-2-leg.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это длинный палец",
         "audio": "/audio/body-2-finger-phrase.mp3"
       },
-      "image": "/words/body-2-finger.svg",
+      "image": "/words/body-2-finger.webp",
       "reviewed": false,
       "audio": "/audio/body-2-finger.mp3"
     },
@@ -121,7 +121,7 @@
         "ru": "Это доброе сердце",
         "audio": "/audio/body-2-heart-phrase.mp3"
       },
-      "image": "/words/body-2-heart.svg",
+      "image": "/words/body-2-heart.webp",
       "reviewed": false,
       "audio": "/audio/body-2-heart.mp3"
     },
@@ -170,7 +170,7 @@
         "ru": "Это красная кровь",
         "audio": "/audio/body-2-blood-phrase.mp3"
       },
-      "image": "/words/body-2-blood.svg",
+      "image": "/words/body-2-blood.webp",
       "reviewed": false,
       "audio": "/audio/body-2-blood.mp3"
     }

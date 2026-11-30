@@ -21,7 +21,7 @@
         "ru": "Это большой перекрёсток",
         "audio": "/audio/city-3-junction-phrase.mp3"
       },
-      "image": "/words/city-3-junction.svg",
+      "image": "/words/city-3-junction.webp",
       "reviewed": false,
       "audio": "/audio/city-3-junction.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это новый светофор",
         "audio": "/audio/city-3-light-phrase.mp3"
       },
-      "image": "/words/city-3-light.svg",
+      "image": "/words/city-3-light.webp",
       "reviewed": false,
       "audio": "/audio/city-3-light.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это чистый тротуар",
         "audio": "/audio/city-3-sidewalk-phrase.mp3"
       },
-      "image": "/words/city-3-sidewalk.svg",
+      "image": "/words/city-3-sidewalk.webp",
       "reviewed": false,
       "audio": "/audio/city-3-sidewalk.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это маленький угол",
         "audio": "/audio/city-3-corner-phrase.mp3"
       },
-      "image": "/words/city-3-corner.svg",
+      "image": "/words/city-3-corner.webp",
       "reviewed": false,
       "audio": "/audio/city-3-corner.mp3"
     },
@@ -89,7 +89,7 @@
         "ru": "Это хорошее направление",
         "audio": "/audio/city-3-direction-phrase.mp3"
       },
-      "image": "/words/city-3-direction.svg",
+      "image": "/words/city-3-direction.webp",
       "reviewed": false,
       "audio": "/audio/city-3-direction.mp3"
     },
@@ -106,7 +106,7 @@
         "ru": "Это старая карта",
         "audio": "/audio/city-3-map-phrase.mp3"
       },
-      "image": "/words/city-3-map.svg",
+      "image": "/words/city-3-map.webp",
       "reviewed": false,
       "audio": "/audio/city-3-map.mp3"
     },
@@ -123,7 +123,7 @@
         "ru": "Это важный адрес",
         "audio": "/audio/city-3-address-phrase.mp3"
       },
-      "image": "/words/city-3-address.svg",
+      "image": "/words/city-3-address.webp",
       "reviewed": false,
       "audio": "/audio/city-3-address.mp3"
     },
@@ -140,7 +140,7 @@
         "ru": "Это длинная дорога",
         "audio": "/audio/city-3-way-phrase.mp3"
       },
-      "image": "/words/city-3-way.svg",
+      "image": "/words/city-3-way.webp",
       "reviewed": false,
       "audio": "/audio/city-3-way.mp3"
     },
@@ -157,7 +157,7 @@
         "ru": "Это правая сторона",
         "audio": "/audio/city-3-right-phrase.mp3"
       },
-      "image": "/words/city-3-right.svg",
+      "image": "/words/city-3-right.webp",
       "reviewed": false,
       "audio": "/audio/city-3-right.mp3"
     },
@@ -174,7 +174,7 @@
         "ru": "Это левая сторона",
         "audio": "/audio/city-3-left-phrase.mp3"
       },
-      "image": "/words/city-3-left.svg",
+      "image": "/words/city-3-left.webp",
       "reviewed": false,
       "audio": "/audio/city-3-left.mp3"
     }

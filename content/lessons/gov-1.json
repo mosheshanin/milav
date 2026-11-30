@@ -22,7 +22,7 @@
         "audio": "/audio/gov-1-passport-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-passport.svg",
+      "image": "/words/gov-1-passport.webp",
       "audio": "/audio/gov-1-passport.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/gov-1-visa-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-visa.svg",
+      "image": "/words/gov-1-visa.webp",
       "audio": "/audio/gov-1-visa.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/gov-1-license-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-license.svg",
+      "image": "/words/gov-1-license.webp",
       "audio": "/audio/gov-1-license.mp3"
     },
     {
@@ -73,7 +73,7 @@
         "audio": "/audio/gov-1-form-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-form.svg",
+      "image": "/words/gov-1-form.webp",
       "audio": "/audio/gov-1-form.mp3"
     },
     {
@@ -90,7 +90,7 @@
         "audio": "/audio/gov-1-signature-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-signature.svg",
+      "image": "/words/gov-1-signature.webp",
       "audio": "/audio/gov-1-signature.mp3"
     },
     {
@@ -107,7 +107,7 @@
         "audio": "/audio/gov-1-approval-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-approval.svg",
+      "image": "/words/gov-1-approval.webp",
       "audio": "/audio/gov-1-approval.mp3"
     },
     {
@@ -140,7 +140,7 @@
         "audio": "/audio/gov-1-certificate-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-certificate.svg",
+      "image": "/words/gov-1-certificate.webp",
       "audio": "/audio/gov-1-certificate.mp3"
     },
     {
@@ -157,7 +157,7 @@
         "audio": "/audio/gov-1-date-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-date.svg",
+      "image": "/words/gov-1-date.webp",
       "audio": "/audio/gov-1-date.mp3"
     },
     {
@@ -174,7 +174,7 @@
         "audio": "/audio/gov-1-document-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-1-document.svg",
+      "image": "/words/gov-1-document.webp",
       "audio": "/audio/gov-1-document.mp3"
     }
   ]

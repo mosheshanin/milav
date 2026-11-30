@@ -37,7 +37,7 @@
         "ru": "Это голубой глаз",
         "audio": "/audio/body-1-eye-phrase.mp3"
       },
-      "image": "/words/body-1-eye.svg",
+      "image": "/words/body-1-eye.webp",
       "reviewed": false,
       "audio": "/audio/body-1-eye.mp3"
     },
@@ -54,7 +54,7 @@
         "ru": "Это маленькое ухо",
         "audio": "/audio/body-1-ear-phrase.mp3"
       },
-      "image": "/words/body-1-ear.svg",
+      "image": "/words/body-1-ear.webp",
       "reviewed": false,
       "audio": "/audio/body-1-ear.mp3"
     },
@@ -71,7 +71,7 @@
         "ru": "Это длинный нос",
         "audio": "/audio/body-1-nose-phrase.mp3"
       },
-      "image": "/words/body-1-nose.svg",
+      "image": "/words/body-1-nose.webp",
       "reviewed": false,
       "audio": "/audio/body-1-nose.mp3"
     },
@@ -88,7 +88,7 @@
         "ru": "Это маленький рот",
         "audio": "/audio/body-1-mouth-phrase.mp3"
       },
-      "image": "/words/body-1-mouth.svg",
+      "image": "/words/body-1-mouth.webp",
       "reviewed": false,
       "audio": "/audio/body-1-mouth.mp3"
     },
@@ -105,7 +105,7 @@
         "ru": "Это белый зуб",
         "audio": "/audio/body-1-tooth-phrase.mp3"
       },
-      "image": "/words/body-1-tooth.svg",
+      "image": "/words/body-1-tooth.webp",
       "reviewed": false,
       "audio": "/audio/body-1-tooth.mp3"
     },
@@ -122,7 +122,7 @@
         "ru": "Это красный язык",
         "audio": "/audio/body-1-tongue-phrase.mp3"
       },
-      "image": "/words/body-1-tongue.svg",
+      "image": "/words/body-1-tongue.webp",
       "reviewed": false,
       "audio": "/audio/body-1-tongue.mp3"
     },
@@ -139,7 +139,7 @@
         "ru": "Это длинные волосы",
         "audio": "/audio/body-1-hair-phrase.mp3"
       },
-      "image": "/words/body-1-hair.svg",
+      "image": "/words/body-1-hair.webp",
       "reviewed": false,
       "audio": "/audio/body-1-hair.mp3"
     },

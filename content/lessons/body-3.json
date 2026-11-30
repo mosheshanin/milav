@@ -37,7 +37,7 @@
         "ru": "Это тяжёлая болезнь",
         "audio": "/audio/body-3-illness-phrase.mp3"
       },
-      "image": "/words/body-3-illness.svg",
+      "image": "/words/body-3-illness.webp",
       "reviewed": false,
       "audio": "/audio/body-3-illness.mp3"
     },
@@ -54,7 +54,7 @@
         "ru": "Это сильная боль",
         "audio": "/audio/body-3-pain-phrase.mp3"
       },
-      "image": "/words/body-3-pain.svg",
+      "image": "/words/body-3-pain.webp",
       "reviewed": false,
       "audio": "/audio/body-3-pain.mp3"
     },
@@ -71,7 +71,7 @@
         "ru": "Это сильный кашель",
         "audio": "/audio/body-3-cough-phrase.mp3"
       },
-      "image": "/words/body-3-cough.svg",
+      "image": "/words/body-3-cough.webp",
       "reviewed": false,
       "audio": "/audio/body-3-cough.mp3"
     },
@@ -88,7 +88,7 @@
         "ru": "Это лёгкий насморк",
         "audio": "/audio/body-3-runnynose-phrase.mp3"
       },
-      "image": "/words/body-3-runnynose.svg",
+      "image": "/words/body-3-runnynose.webp",
       "reviewed": false,
       "audio": "/audio/body-3-runnynose.mp3"
     },
@@ -121,7 +121,7 @@
         "ru": "Это маленькая рана",
         "audio": "/audio/body-3-wound-phrase.mp3"
       },
-      "image": "/words/body-3-wound.svg",
+      "image": "/words/body-3-wound.webp",
       "reviewed": false,
       "audio": "/audio/body-3-wound.mp3"
     },
@@ -138,7 +138,7 @@
         "ru": "Это важный анализ",
         "audio": "/audio/body-3-checkup-phrase.mp3"
       },
-      "image": "/words/body-3-checkup.svg",
+      "image": "/words/body-3-checkup.webp",
       "reviewed": false,
       "audio": "/audio/body-3-checkup.mp3"
     },
@@ -155,7 +155,7 @@
         "ru": "Это сильное лекарство",
         "audio": "/audio/body-3-medicine-phrase.mp3"
       },
-      "image": "/words/body-3-medicine.svg",
+      "image": "/words/body-3-medicine.webp",
       "reviewed": false,
       "audio": "/audio/body-3-medicine.mp3"
     },
@@ -172,7 +172,7 @@
         "ru": "Это хороший врач",
         "audio": "/audio/body-3-doctor-phrase.mp3"
       },
-      "image": "/words/body-3-doctor.svg",
+      "image": "/words/body-3-doctor.webp",
       "reviewed": false,
       "audio": "/audio/body-3-doctor.mp3"
     }

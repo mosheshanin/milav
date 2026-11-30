@@ -21,7 +21,7 @@
         "ru": "Это большой город",
         "audio": "/audio/city-1-city-phrase.mp3"
       },
-      "image": "/words/city-1-city.svg",
+      "image": "/words/city-1-city.webp",
       "reviewed": false,
       "audio": "/audio/city-1-city.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это длинная улица",
         "audio": "/audio/city-1-street-phrase.mp3"
       },
-      "image": "/words/city-1-street.svg",
+      "image": "/words/city-1-street.webp",
       "reviewed": false,
       "audio": "/audio/city-1-street.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это новая дорога",
         "audio": "/audio/city-1-road-phrase.mp3"
       },
-      "image": "/words/city-1-road.svg",
+      "image": "/words/city-1-road.webp",
       "reviewed": false,
       "audio": "/audio/city-1-road.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это хороший магазин",
         "audio": "/audio/city-1-shop-phrase.mp3"
       },
-      "image": "/words/city-1-shop.svg",
+      "image": "/words/city-1-shop.webp",
       "reviewed": false,
       "audio": "/audio/city-1-shop.mp3"
     },
@@ -89,7 +89,7 @@
         "ru": "Это дорогой ресторан",
         "audio": "/audio/city-1-restaurant-phrase.mp3"
       },
-      "image": "/words/city-1-restaurant.svg",
+      "image": "/words/city-1-restaurant.webp",
       "reviewed": false,
       "audio": "/audio/city-1-restaurant.mp3"
     },
@@ -106,7 +106,7 @@
         "ru": "Это маленькая остановка",
         "audio": "/audio/city-1-stop-phrase.mp3"
       },
-      "image": "/words/city-1-stop.svg",
+      "image": "/words/city-1-stop.webp",
       "reviewed": false,
       "audio": "/audio/city-1-stop.mp3"
     },
@@ -123,7 +123,7 @@
         "ru": "Это тихий район",
         "audio": "/audio/city-1-neighborhood-phrase.mp3"
       },
-      "image": "/words/city-1-neighborhood.svg",
+      "image": "/words/city-1-neighborhood.webp",
       "reviewed": false,
       "audio": "/audio/city-1-neighborhood.mp3"
     },
@@ -140,7 +140,7 @@
         "ru": "Это чистая площадь",
         "audio": "/audio/city-1-square-phrase.mp3"
       },
-      "image": "/words/city-1-square.svg",
+      "image": "/words/city-1-square.webp",
       "reviewed": false,
       "audio": "/audio/city-1-square.mp3"
     },
@@ -157,7 +157,7 @@
         "ru": "Это красивый парк",
         "audio": "/audio/city-1-park-phrase.mp3"
       },
-      "image": "/words/city-1-park.svg",
+      "image": "/words/city-1-park.webp",
       "reviewed": false,
       "audio": "/audio/city-1-park.mp3"
     },
@@ -174,7 +174,7 @@
         "ru": "Это старый мост",
         "audio": "/audio/city-1-bridge-phrase.mp3"
       },
-      "image": "/words/city-1-bridge.svg",
+      "image": "/words/city-1-bridge.webp",
       "reviewed": false,
       "audio": "/audio/city-1-bridge.mp3"
     }

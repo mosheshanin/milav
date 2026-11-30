@@ -37,7 +37,7 @@
         "ru": "Это свежее сливочное масло",
         "audio": "/audio/food-4-butter-phrase.mp3"
       },
-      "image": "/words/food-4-butter.svg",
+      "image": "/words/food-4-butter.webp",
       "reviewed": false,
       "audio": "/audio/food-4-butter.mp3"
     },
@@ -86,7 +86,7 @@
         "ru": "Это сладкий мёд",
         "audio": "/audio/food-4-honey-phrase.mp3"
       },
-      "image": "/words/food-4-honey.svg",
+      "image": "/words/food-4-honey.webp",
       "reviewed": false,
       "audio": "/audio/food-4-honey.mp3"
     },
@@ -103,7 +103,7 @@
         "ru": "Это горячая паста",
         "audio": "/audio/food-4-pasta-phrase.mp3"
       },
-      "image": "/words/food-4-pasta.svg",
+      "image": "/words/food-4-pasta.webp",
       "reviewed": false,
       "audio": "/audio/food-4-pasta.mp3"
     },
@@ -120,7 +120,7 @@
         "ru": "Это сладкий шоколад",
         "audio": "/audio/food-4-chocolate-phrase.mp3"
       },
-      "image": "/words/food-4-chocolate.svg",
+      "image": "/words/food-4-chocolate.webp",
       "reviewed": false,
       "audio": "/audio/food-4-chocolate.mp3"
     },
@@ -137,7 +137,7 @@
         "ru": "Это вкусное печенье",
         "audio": "/audio/food-4-cookie-phrase.mp3"
       },
-      "image": "/words/food-4-cookie.svg",
+      "image": "/words/food-4-cookie.webp",
       "reviewed": false,
       "audio": "/audio/food-4-cookie.mp3"
     },
@@ -154,7 +154,7 @@
         "ru": "Это холодное мороженое",
         "audio": "/audio/food-4-icecream-phrase.mp3"
       },
-      "image": "/words/food-4-icecream.svg",
+      "image": "/words/food-4-icecream.webp",
       "reviewed": false,
       "audio": "/audio/food-4-icecream.mp3"
     },
@@ -171,7 +171,7 @@
         "ru": "Это зелёный виноград",
         "audio": "/audio/food-4-grapes-phrase.mp3"
       },
-      "image": "/words/food-4-grapes.svg",
+      "image": "/words/food-4-grapes.webp",
       "reviewed": false,
       "audio": "/audio/food-4-grapes.mp3"
     }

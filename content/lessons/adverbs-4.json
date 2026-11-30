@@ -21,7 +21,7 @@
         "audio": "/audio/adverbs-4-later-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-later.svg",
+      "image": "/words/adverbs-4-later.webp",
       "audio": "/audio/adverbs-4-later.mp3"
     },
     {
@@ -37,7 +37,7 @@
         "audio": "/audio/adverbs-4-never-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-never.svg",
+      "image": "/words/adverbs-4-never.webp",
       "audio": "/audio/adverbs-4-never.mp3"
     },
     {
@@ -60,7 +60,7 @@
         "audio": "/audio/adverbs-4-in-a-moment-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-in-a-moment.svg",
+      "image": "/words/adverbs-4-in-a-moment.webp",
       "audio": "/audio/adverbs-4-in-a-moment.mp3"
     },
     {
@@ -76,7 +76,7 @@
         "audio": "/audio/adverbs-4-until-now-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-until-now.svg",
+      "image": "/words/adverbs-4-until-now.webp",
       "audio": "/audio/adverbs-4-until-now.mp3"
     },
     {
@@ -99,7 +99,7 @@
         "audio": "/audio/adverbs-4-every-day-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-every-day.svg",
+      "image": "/words/adverbs-4-every-day.webp",
       "audio": "/audio/adverbs-4-every-day.mp3"
     },
     {
@@ -115,7 +115,7 @@
         "audio": "/audio/adverbs-4-in-the-end-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-in-the-end.svg",
+      "image": "/words/adverbs-4-in-the-end.webp",
       "audio": "/audio/adverbs-4-in-the-end.mp3"
     },
     {
@@ -131,7 +131,7 @@
         "audio": "/audio/adverbs-4-suddenly-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-suddenly.svg",
+      "image": "/words/adverbs-4-suddenly.webp",
       "audio": "/audio/adverbs-4-suddenly.mp3"
     },
     {
@@ -147,7 +147,7 @@
         "audio": "/audio/adverbs-4-again-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-again.svg",
+      "image": "/words/adverbs-4-again.webp",
       "audio": "/audio/adverbs-4-again.mp3"
     },
     {
@@ -170,7 +170,7 @@
         "audio": "/audio/adverbs-4-early-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-early.svg",
+      "image": "/words/adverbs-4-early.webp",
       "audio": "/audio/adverbs-4-early.mp3"
     },
     {
@@ -186,7 +186,7 @@
         "audio": "/audio/adverbs-4-late-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-4-late.svg",
+      "image": "/words/adverbs-4-late.webp",
       "audio": "/audio/adverbs-4-late.mp3"
     }
   ]

@@ -22,7 +22,7 @@
         "audio": "/audio/shops-2-price-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-price.svg",
+      "image": "/words/shops-2-price.webp",
       "audio": "/audio/shops-2-price.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/shops-2-discount-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-discount.svg",
+      "image": "/words/shops-2-discount.webp",
       "audio": "/audio/shops-2-discount.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/shops-2-sale-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-sale.svg",
+      "image": "/words/shops-2-sale.webp",
       "audio": "/audio/shops-2-sale.mp3"
     },
     {
@@ -73,7 +73,7 @@
         "audio": "/audio/shops-2-receipt-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-receipt.svg",
+      "image": "/words/shops-2-receipt.webp",
       "audio": "/audio/shops-2-receipt.mp3"
     },
     {
@@ -90,7 +90,7 @@
         "audio": "/audio/shops-2-bag-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-bag.svg",
+      "image": "/words/shops-2-bag.webp",
       "audio": "/audio/shops-2-bag.mp3"
     },
     {
@@ -107,7 +107,7 @@
         "audio": "/audio/shops-2-purchase-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-purchase.svg",
+      "image": "/words/shops-2-purchase.webp",
       "audio": "/audio/shops-2-purchase.mp3"
     },
     {
@@ -124,7 +124,7 @@
         "audio": "/audio/shops-2-gift-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-gift.svg",
+      "image": "/words/shops-2-gift.webp",
       "audio": "/audio/shops-2-gift.mp3"
     },
     {
@@ -141,7 +141,7 @@
         "audio": "/audio/shops-2-list-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-list.svg",
+      "image": "/words/shops-2-list.webp",
       "audio": "/audio/shops-2-list.mp3"
     },
     {
@@ -174,7 +174,7 @@
         "audio": "/audio/shops-2-queue-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-2-queue.svg",
+      "image": "/words/shops-2-queue.webp",
       "audio": "/audio/shops-2-queue.mp3"
     }
   ]

@@ -22,7 +22,7 @@
         "niqqud": "וָרוֹד",
         "translit": "варо́д",
         "ru": "розовый",
-        "image": "/words/colors-1-pink.svg",
+        "image": "/words/colors-1-pink.webp",
         "audio": "/audio/colors-1-pink.mp3"
       },
       "reviewed": false,
@@ -42,7 +42,7 @@
         "niqqud": "זְאֵב",
         "translit": "зеэ́в",
         "ru": "волк",
-        "image": "/words/alphabet-2-zayin-example.svg",
+        "image": "/words/alphabet-2-zayin-example.webp",
         "audio": "/audio/alphabet-2-zayin-example.mp3"
       },
       "reviewed": false,
@@ -62,7 +62,7 @@
         "niqqud": "חָתוּל",
         "translit": "хату́ль",
         "ru": "кот",
-        "image": "/words/animals-1-cat.svg",
+        "image": "/words/animals-1-cat.webp",
         "audio": "/audio/animals-1-cat.mp3"
       },
       "reviewed": false,
@@ -82,7 +82,7 @@
         "niqqud": "טִיגְרִיס",
         "translit": "ти́грис",
         "ru": "тигр",
-        "image": "/words/alphabet-2-tet-example.svg",
+        "image": "/words/alphabet-2-tet-example.webp",
         "audio": "/audio/alphabet-2-tet-example.mp3"
       },
       "reviewed": false,
@@ -102,7 +102,7 @@
         "niqqud": "יַנְשׁוּף",
         "translit": "яншу́ф",
         "ru": "сова",
-        "image": "/words/alphabet-2-yod-example.svg",
+        "image": "/words/alphabet-2-yod-example.webp",
         "audio": "/audio/alphabet-2-yod-example.mp3"
       },
       "reviewed": false,

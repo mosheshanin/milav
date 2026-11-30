@@ -22,7 +22,7 @@
         "niqqud": "כֶּלֶב",
         "translit": "ке́лев",
         "ru": "собака",
-        "image": "/words/animals-1-dog.svg",
+        "image": "/words/animals-1-dog.webp",
         "audio": "/audio/animals-1-dog.mp3"
       },
       "reviewed": false,
@@ -42,7 +42,7 @@
         "niqqud": "כָּרִיךְ",
         "translit": "кари́х",
         "ru": "сэндвич",
-        "image": "/words/food-3-sandwich.svg",
+        "image": "/words/food-3-sandwich.webp",
         "audio": "/audio/food-3-sandwich.mp3"
       },
       "reviewed": false,
@@ -62,7 +62,7 @@
         "niqqud": "לִימוֹן",
         "translit": "лимо́н",
         "ru": "лимон",
-        "image": "/words/food-2-lemon.svg",
+        "image": "/words/food-2-lemon.webp",
         "audio": "/audio/food-2-lemon.mp3"
       },
       "reviewed": false,
@@ -82,7 +82,7 @@
         "niqqud": "מָרָק",
         "translit": "мара́к",
         "ru": "суп",
-        "image": "/words/food-3-soup.svg",
+        "image": "/words/food-3-soup.webp",
         "audio": "/audio/food-3-soup.mp3"
       },
       "reviewed": false,
@@ -102,7 +102,7 @@
         "niqqud": "לֶחֶם",
         "translit": "ле́хем",
         "ru": "хлеб",
-        "image": "/words/food-1-bread.svg",
+        "image": "/words/food-1-bread.webp",
         "audio": "/audio/food-1-bread.mp3"
       },
       "reviewed": false,

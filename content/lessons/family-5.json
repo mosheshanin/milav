@@ -22,7 +22,7 @@
         "audio": "/audio/family-5-birth-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-birth.svg",
+      "image": "/words/family-5-birth.webp",
       "audio": "/audio/family-5-birth.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/family-5-childhood-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-childhood.svg",
+      "image": "/words/family-5-childhood.webp",
       "audio": "/audio/family-5-childhood.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/family-5-youth-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-youth.svg",
+      "image": "/words/family-5-youth.webp",
       "audio": "/audio/family-5-youth.mp3"
     },
     {
@@ -73,7 +73,7 @@
         "audio": "/audio/family-5-old-age-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-old-age.svg",
+      "image": "/words/family-5-old-age.webp",
       "audio": "/audio/family-5-old-age.mp3"
     },
     {
@@ -90,7 +90,7 @@
         "audio": "/audio/family-5-cousin-m-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-cousin-m.svg",
+      "image": "/words/family-5-cousin-m.webp",
       "audio": "/audio/family-5-cousin-m.mp3"
     },
     {
@@ -107,7 +107,7 @@
         "audio": "/audio/family-5-cousin-f-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-cousin-f.svg",
+      "image": "/words/family-5-cousin-f.webp",
       "audio": "/audio/family-5-cousin-f.mp3"
     },
     {
@@ -124,7 +124,7 @@
         "audio": "/audio/family-5-nephew-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-nephew.svg",
+      "image": "/words/family-5-nephew.webp",
       "audio": "/audio/family-5-nephew.mp3"
     },
     {
@@ -141,7 +141,7 @@
         "audio": "/audio/family-5-niece-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-niece.svg",
+      "image": "/words/family-5-niece.webp",
       "audio": "/audio/family-5-niece.mp3"
     },
     {
@@ -158,7 +158,7 @@
         "audio": "/audio/family-5-bachelor-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-bachelor.svg",
+      "image": "/words/family-5-bachelor.webp",
       "audio": "/audio/family-5-bachelor.mp3"
     },
     {
@@ -175,7 +175,7 @@
         "audio": "/audio/family-5-widow-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-5-widow.svg",
+      "image": "/words/family-5-widow.webp",
       "audio": "/audio/family-5-widow.mp3"
     }
   ]

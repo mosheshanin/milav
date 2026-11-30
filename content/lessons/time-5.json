@@ -21,7 +21,7 @@
         "audio": "/audio/time-5-money-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-5-money.svg",
+      "image": "/words/time-5-money.webp",
       "audio": "/audio/time-5-money.mp3"
     },
     {
@@ -53,7 +53,7 @@
         "audio": "/audio/time-5-agora-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-5-agora.svg",
+      "image": "/words/time-5-agora.webp",
       "audio": "/audio/time-5-agora.mp3"
     },
     {
@@ -69,7 +69,7 @@
         "audio": "/audio/time-5-change-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-5-change.svg",
+      "image": "/words/time-5-change.webp",
       "audio": "/audio/time-5-change.mp3"
     },
     {
@@ -92,7 +92,7 @@
         "audio": "/audio/time-5-cash-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-5-cash.svg",
+      "image": "/words/time-5-cash.webp",
       "audio": "/audio/time-5-cash.mp3"
     },
     {
@@ -108,7 +108,7 @@
         "audio": "/audio/time-5-credit-card-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-5-credit-card.svg",
+      "image": "/words/time-5-credit-card.webp",
       "audio": "/audio/time-5-credit-card.mp3"
     },
     {
@@ -156,7 +156,7 @@
         "audio": "/audio/time-5-dozen-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-5-dozen.svg",
+      "image": "/words/time-5-dozen.webp",
       "audio": "/audio/time-5-dozen.mp3"
     },
     {
@@ -172,7 +172,7 @@
         "audio": "/audio/time-5-free-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-5-free.svg",
+      "image": "/words/time-5-free.webp",
       "audio": "/audio/time-5-free.mp3"
     }
   ]

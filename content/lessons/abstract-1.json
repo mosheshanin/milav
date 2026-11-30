@@ -22,7 +22,7 @@
         "audio": "/audio/abstract-1-day-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-day.svg",
+      "image": "/words/abstract-1-day.webp",
       "audio": "/audio/abstract-1-day.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/abstract-1-year-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-year.svg",
+      "image": "/words/abstract-1-year.webp",
       "audio": "/audio/abstract-1-year.mp3"
     },
     {
@@ -88,7 +88,7 @@
         "audio": "/audio/abstract-1-thing-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-thing.svg",
+      "image": "/words/abstract-1-thing.webp",
       "audio": "/audio/abstract-1-thing.mp3"
     },
     {
@@ -105,7 +105,7 @@
         "audio": "/audio/abstract-1-word-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-word.svg",
+      "image": "/words/abstract-1-word.webp",
       "audio": "/audio/abstract-1-word.mp3"
     },
     {
@@ -122,7 +122,7 @@
         "audio": "/audio/abstract-1-question-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-question.svg",
+      "image": "/words/abstract-1-question.webp",
       "audio": "/audio/abstract-1-question.mp3"
     },
     {
@@ -139,7 +139,7 @@
         "audio": "/audio/abstract-1-life-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-life.svg",
+      "image": "/words/abstract-1-life.webp",
       "audio": "/audio/abstract-1-life.mp3"
     },
     {
@@ -156,7 +156,7 @@
         "audio": "/audio/abstract-1-problem-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-problem.svg",
+      "image": "/words/abstract-1-problem.webp",
       "audio": "/audio/abstract-1-problem.mp3"
     },
     {
@@ -173,7 +173,7 @@
         "audio": "/audio/abstract-1-world-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-1-world.svg",
+      "image": "/words/abstract-1-world.webp",
       "audio": "/audio/abstract-1-world.mp3"
     }
   ]

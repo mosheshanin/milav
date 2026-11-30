@@ -21,7 +21,7 @@
         "audio": "/audio/adverbs-2-here-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-here.svg",
+      "image": "/words/adverbs-2-here.webp",
       "audio": "/audio/adverbs-2-here.mp3"
     },
     {
@@ -37,7 +37,7 @@
         "audio": "/audio/adverbs-2-there-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-there.svg",
+      "image": "/words/adverbs-2-there.webp",
       "audio": "/audio/adverbs-2-there.mp3"
     },
     {
@@ -53,7 +53,7 @@
         "audio": "/audio/adverbs-2-up-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-up.svg",
+      "image": "/words/adverbs-2-up.webp",
       "audio": "/audio/adverbs-2-up.mp3"
     },
     {
@@ -69,7 +69,7 @@
         "audio": "/audio/adverbs-2-down-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-down.svg",
+      "image": "/words/adverbs-2-down.webp",
       "audio": "/audio/adverbs-2-down.mp3"
     },
     {
@@ -92,7 +92,7 @@
         "audio": "/audio/adverbs-2-fast-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-fast.svg",
+      "image": "/words/adverbs-2-fast.webp",
       "audio": "/audio/adverbs-2-fast.mp3"
     },
     {
@@ -115,7 +115,7 @@
         "audio": "/audio/adverbs-2-slow-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-slow.svg",
+      "image": "/words/adverbs-2-slow.webp",
       "audio": "/audio/adverbs-2-slow.mp3"
     },
     {
@@ -138,7 +138,7 @@
         "audio": "/audio/adverbs-2-good-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-good.svg",
+      "image": "/words/adverbs-2-good.webp",
       "audio": "/audio/adverbs-2-good.mp3"
     },
     {
@@ -161,7 +161,7 @@
         "audio": "/audio/adverbs-2-bad-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-bad.svg",
+      "image": "/words/adverbs-2-bad.webp",
       "audio": "/audio/adverbs-2-bad.mp3"
     },
     {
@@ -192,7 +192,7 @@
         "audio": "/audio/adverbs-2-together-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/adverbs-2-together.svg",
+      "image": "/words/adverbs-2-together.webp",
       "audio": "/audio/adverbs-2-together.mp3"
     }
   ]

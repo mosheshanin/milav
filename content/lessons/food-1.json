@@ -21,7 +21,7 @@
         "ru": "Это вкусный хлеб",
         "audio": "/audio/food-1-bread-phrase.mp3"
       },
-      "image": "/words/food-1-bread.svg",
+      "image": "/words/food-1-bread.webp",
       "reviewed": false,
       "audio": "/audio/food-1-bread.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это холодное молоко",
         "audio": "/audio/food-1-milk-phrase.mp3"
       },
-      "image": "/words/food-1-milk.svg",
+      "image": "/words/food-1-milk.webp",
       "reviewed": false,
       "audio": "/audio/food-1-milk.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это большое яйцо",
         "audio": "/audio/food-1-egg-phrase.mp3"
       },
-      "image": "/words/food-1-egg.svg",
+      "image": "/words/food-1-egg.webp",
       "reviewed": false,
       "audio": "/audio/food-1-egg.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это вкусный сыр",
         "audio": "/audio/food-1-cheese-phrase.mp3"
       },
-      "image": "/words/food-1-cheese.svg",
+      "image": "/words/food-1-cheese.webp",
       "reviewed": false,
       "audio": "/audio/food-1-cheese.mp3"
     },
@@ -89,7 +89,7 @@
         "ru": "Это свежее мясо",
         "audio": "/audio/food-1-meat-phrase.mp3"
       },
-      "image": "/words/food-1-meat.svg",
+      "image": "/words/food-1-meat.webp",
       "reviewed": false,
       "audio": "/audio/food-1-meat.mp3"
     },
@@ -106,7 +106,7 @@
         "ru": "Это вкусная курица",
         "audio": "/audio/food-1-chicken-phrase.mp3"
       },
-      "image": "/words/food-1-chicken.svg",
+      "image": "/words/food-1-chicken.webp",
       "reviewed": false,
       "audio": "/audio/food-1-chicken.mp3"
     },
@@ -123,7 +123,7 @@
         "ru": "Это белый рис",
         "audio": "/audio/food-1-rice-phrase.mp3"
       },
-      "image": "/words/food-1-rice.svg",
+      "image": "/words/food-1-rice.webp",
       "reviewed": false,
       "audio": "/audio/food-1-rice.mp3"
     },
@@ -156,7 +156,7 @@
         "ru": "Это морская соль",
         "audio": "/audio/food-1-salt-phrase.mp3"
       },
-      "image": "/words/food-1-salt.svg",
+      "image": "/words/food-1-salt.webp",
       "reviewed": false,
       "audio": "/audio/food-1-salt.mp3"
     },
@@ -173,7 +173,7 @@
         "ru": "Это оливковое масло",
         "audio": "/audio/food-1-oil-phrase.mp3"
       },
-      "image": "/words/food-1-oil.svg",
+      "image": "/words/food-1-oil.webp",
       "reviewed": false,
       "audio": "/audio/food-1-oil.mp3"
     }

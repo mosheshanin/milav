@@ -21,7 +21,7 @@
         "ru": "Это хороший мужчина",
         "audio": "/audio/family-3-man-phrase.mp3"
       },
-      "image": "/words/family-3-man.svg",
+      "image": "/words/family-3-man.webp",
       "reviewed": false,
       "audio": "/audio/family-3-man.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это хорошая женщина",
         "audio": "/audio/family-3-woman-phrase.mp3"
       },
-      "image": "/words/family-3-woman.svg",
+      "image": "/words/family-3-woman.webp",
       "reviewed": false,
       "audio": "/audio/family-3-woman.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это умный человек",
         "audio": "/audio/family-3-person-phrase.mp3"
       },
-      "image": "/words/family-3-person.svg",
+      "image": "/words/family-3-person.webp",
       "reviewed": false,
       "audio": "/audio/family-3-person.mp3"
     },
@@ -120,7 +120,7 @@
         "ru": "Это хороший друг",
         "audio": "/audio/family-3-friend-phrase.mp3"
       },
-      "image": "/words/family-3-friend.svg",
+      "image": "/words/family-3-friend.webp",
       "reviewed": false,
       "audio": "/audio/family-3-friend.mp3"
     },
@@ -137,7 +137,7 @@
         "ru": "Это хорошая подруга",
         "audio": "/audio/family-3-girlfriend-phrase.mp3"
       },
-      "image": "/words/family-3-girlfriend.svg",
+      "image": "/words/family-3-girlfriend.webp",
       "reviewed": false,
       "audio": "/audio/family-3-girlfriend.mp3"
     },
@@ -154,7 +154,7 @@
         "ru": "Это милый сосед",
         "audio": "/audio/family-3-neighbor-phrase.mp3"
       },
-      "image": "/words/family-3-neighbor.svg",
+      "image": "/words/family-3-neighbor.webp",
       "reviewed": false,
       "audio": "/audio/family-3-neighbor.mp3"
     },
@@ -171,7 +171,7 @@
         "ru": "Это милая соседка",
         "audio": "/audio/family-3-neighborf-phrase.mp3"
       },
-      "image": "/words/family-3-neighborf.svg",
+      "image": "/words/family-3-neighborf.webp",
       "reviewed": false,
       "audio": "/audio/family-3-neighborf.mp3"
     }

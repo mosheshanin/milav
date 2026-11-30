@@ -21,7 +21,7 @@
         "ru": "Это умный дедушка",
         "audio": "/audio/family-2-grandpa-phrase.mp3"
       },
-      "image": "/words/family-2-grandpa.svg",
+      "image": "/words/family-2-grandpa.webp",
       "reviewed": false,
       "audio": "/audio/family-2-grandpa.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это хорошая бабушка",
         "audio": "/audio/family-2-grandma-phrase.mp3"
       },
-      "image": "/words/family-2-grandma.svg",
+      "image": "/words/family-2-grandma.webp",
       "reviewed": false,
       "audio": "/audio/family-2-grandma.mp3"
     },
@@ -119,7 +119,7 @@
         "ru": "Это милая девочка",
         "audio": "/audio/family-2-girl-phrase.mp3"
       },
-      "image": "/words/family-2-girl.svg",
+      "image": "/words/family-2-girl.webp",
       "reviewed": false,
       "audio": "/audio/family-2-girl.mp3"
     },
@@ -136,7 +136,7 @@
         "ru": "Это милый малыш",
         "audio": "/audio/family-2-baby-phrase.mp3"
       },
-      "image": "/words/family-2-baby.svg",
+      "image": "/words/family-2-baby.webp",
       "reviewed": false,
       "audio": "/audio/family-2-baby.mp3"
     },
@@ -153,7 +153,7 @@
         "ru": "Это молодой жених",
         "audio": "/audio/family-2-groom-phrase.mp3"
       },
-      "image": "/words/family-2-groom.svg",
+      "image": "/words/family-2-groom.webp",
       "reviewed": false,
       "audio": "/audio/family-2-groom.mp3"
     },
@@ -170,7 +170,7 @@
         "ru": "Это красивая невеста",
         "audio": "/audio/family-2-bride-phrase.mp3"
       },
-      "image": "/words/family-2-bride.svg",
+      "image": "/words/family-2-bride.webp",
       "reviewed": false,
       "audio": "/audio/family-2-bride.mp3"
     }

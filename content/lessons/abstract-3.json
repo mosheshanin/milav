@@ -22,7 +22,7 @@
         "audio": "/audio/abstract-3-end-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-end.svg",
+      "image": "/words/abstract-3-end.webp",
       "audio": "/audio/abstract-3-end.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/abstract-3-start-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-start.svg",
+      "image": "/words/abstract-3-start.webp",
       "audio": "/audio/abstract-3-start.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/abstract-3-part-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-part.svg",
+      "image": "/words/abstract-3-part.webp",
       "audio": "/audio/abstract-3-part.mp3"
     },
     {
@@ -73,7 +73,7 @@
         "audio": "/audio/abstract-3-case-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-case.svg",
+      "image": "/words/abstract-3-case.webp",
       "audio": "/audio/abstract-3-case.mp3"
     },
     {
@@ -90,7 +90,7 @@
         "audio": "/audio/abstract-3-moment-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-moment.svg",
+      "image": "/words/abstract-3-moment.webp",
       "audio": "/audio/abstract-3-moment.mp3"
     },
     {
@@ -107,7 +107,7 @@
         "audio": "/audio/abstract-3-change-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-change.svg",
+      "image": "/words/abstract-3-change.webp",
       "audio": "/audio/abstract-3-change.mp3"
     },
     {
@@ -124,7 +124,7 @@
         "audio": "/audio/abstract-3-result-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-result.svg",
+      "image": "/words/abstract-3-result.webp",
       "audio": "/audio/abstract-3-result.mp3"
     },
     {
@@ -141,7 +141,7 @@
         "audio": "/audio/abstract-3-option-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-option.svg",
+      "image": "/words/abstract-3-option.webp",
       "audio": "/audio/abstract-3-option.mp3"
     },
     {
@@ -158,7 +158,7 @@
         "audio": "/audio/abstract-3-opinion-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-opinion.svg",
+      "image": "/words/abstract-3-opinion.webp",
       "audio": "/audio/abstract-3-opinion.mp3"
     },
     {
@@ -175,7 +175,7 @@
         "audio": "/audio/abstract-3-chance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-3-chance.svg",
+      "image": "/words/abstract-3-chance.webp",
       "audio": "/audio/abstract-3-chance.mp3"
     }
   ]

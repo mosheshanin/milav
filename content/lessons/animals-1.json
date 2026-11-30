@@ -21,7 +21,7 @@
         "ru": "Это чёрный кот",
         "audio": "/audio/animals-1-cat-phrase.mp3"
       },
-      "image": "/words/animals-1-cat.svg",
+      "image": "/words/animals-1-cat.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-cat.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это большой пёс",
         "audio": "/audio/animals-1-dog-phrase.mp3"
       },
-      "image": "/words/animals-1-dog.svg",
+      "image": "/words/animals-1-dog.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-dog.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это быстрый конь",
         "audio": "/audio/animals-1-horse-phrase.mp3"
       },
-      "image": "/words/animals-1-horse.svg",
+      "image": "/words/animals-1-horse.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-horse.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это маленькая птица",
         "audio": "/audio/animals-1-bird-phrase.mp3"
       },
-      "image": "/words/animals-1-bird.svg",
+      "image": "/words/animals-1-bird.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-bird.mp3"
     },
@@ -89,7 +89,7 @@
         "ru": "Это маленькая рыба",
         "audio": "/audio/animals-1-fish-phrase.mp3"
       },
-      "image": "/words/animals-1-fish.svg",
+      "image": "/words/animals-1-fish.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-fish.mp3"
     },
@@ -106,7 +106,7 @@
         "ru": "Это белая корова",
         "audio": "/audio/animals-1-cow-phrase.mp3"
       },
-      "image": "/words/animals-1-cow.svg",
+      "image": "/words/animals-1-cow.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-cow.mp3"
     },
@@ -123,7 +123,7 @@
         "ru": "Это маленькое животное",
         "audio": "/audio/animals-1-animal-phrase.mp3"
       },
-      "image": "/words/animals-1-animal.svg",
+      "image": "/words/animals-1-animal.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-animal.mp3"
     },
@@ -140,7 +140,7 @@
         "ru": "Это серая мышь",
         "audio": "/audio/animals-1-mouse-phrase.mp3"
       },
-      "image": "/words/animals-1-mouse.svg",
+      "image": "/words/animals-1-mouse.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-mouse.mp3"
     },
@@ -157,7 +157,7 @@
         "ru": "Это большой слон",
         "audio": "/audio/animals-1-elephant-phrase.mp3"
       },
-      "image": "/words/animals-1-elephant.svg",
+      "image": "/words/animals-1-elephant.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-elephant.mp3"
     },
@@ -174,7 +174,7 @@
         "ru": "Это сильный лев",
         "audio": "/audio/animals-1-lion-phrase.mp3"
       },
-      "image": "/words/animals-1-lion.svg",
+      "image": "/words/animals-1-lion.webp",
       "reviewed": false,
       "audio": "/audio/animals-1-lion.mp3"
     }

@@ -41,7 +41,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-happy.svg",
+      "image": "/words/mood-1-happy.webp",
       "audio": "/audio/mood-1-happy.mp3"
     },
     {
@@ -77,7 +77,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-sad.svg",
+      "image": "/words/mood-1-sad.webp",
       "audio": "/audio/mood-1-sad.mp3"
     },
     {
@@ -120,7 +120,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-tired.svg",
+      "image": "/words/mood-1-tired.webp",
       "audio": "/audio/mood-1-tired.mp3"
     },
     {
@@ -156,7 +156,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-hungry.svg",
+      "image": "/words/mood-1-hungry.webp",
       "audio": "/audio/mood-1-hungry.mp3"
     },
     {
@@ -192,7 +192,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-thirsty.svg",
+      "image": "/words/mood-1-thirsty.webp",
       "audio": "/audio/mood-1-thirsty.mp3"
     },
     {
@@ -228,7 +228,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-angry.svg",
+      "image": "/words/mood-1-angry.webp",
       "audio": "/audio/mood-1-angry.mp3"
     },
     {
@@ -264,7 +264,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-nervous.svg",
+      "image": "/words/mood-1-nervous.webp",
       "audio": "/audio/mood-1-nervous.mp3"
     },
     {
@@ -300,7 +300,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-surprised.svg",
+      "image": "/words/mood-1-surprised.webp",
       "audio": "/audio/mood-1-surprised.mp3"
     },
     {
@@ -336,7 +336,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-scared.svg",
+      "image": "/words/mood-1-scared.webp",
       "audio": "/audio/mood-1-scared.mp3"
     },
     {
@@ -372,7 +372,7 @@
         }
       },
       "reviewed": false,
-      "image": "/words/mood-1-bored.svg",
+      "image": "/words/mood-1-bored.webp",
       "audio": "/audio/mood-1-bored.mp3"
     }
   ]

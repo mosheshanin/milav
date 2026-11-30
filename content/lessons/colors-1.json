@@ -40,7 +40,7 @@
           "audio": "/audio/colors-1-red-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-red.svg",
+      "image": "/words/colors-1-red.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-red.mp3"
     },
@@ -76,7 +76,7 @@
           "audio": "/audio/colors-1-blue-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-blue.svg",
+      "image": "/words/colors-1-blue.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-blue.mp3"
     },
@@ -112,7 +112,7 @@
           "audio": "/audio/colors-1-green-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-green.svg",
+      "image": "/words/colors-1-green.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-green.mp3"
     },
@@ -148,7 +148,7 @@
           "audio": "/audio/colors-1-yellow-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-yellow.svg",
+      "image": "/words/colors-1-yellow.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-yellow.mp3"
     },
@@ -184,7 +184,7 @@
           "audio": "/audio/colors-1-white-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-white.svg",
+      "image": "/words/colors-1-white.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-white.mp3"
     },
@@ -220,7 +220,7 @@
           "audio": "/audio/colors-1-black-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-black.svg",
+      "image": "/words/colors-1-black.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-black.mp3"
     },
@@ -256,7 +256,7 @@
           "audio": "/audio/colors-1-orange-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-orange.svg",
+      "image": "/words/colors-1-orange.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-orange.mp3"
     },
@@ -292,7 +292,7 @@
           "audio": "/audio/colors-1-purple-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-purple.svg",
+      "image": "/words/colors-1-purple.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-purple.mp3"
     },
@@ -328,7 +328,7 @@
           "audio": "/audio/colors-1-pink-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-pink.svg",
+      "image": "/words/colors-1-pink.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-pink.mp3"
     },
@@ -364,7 +364,7 @@
           "audio": "/audio/colors-1-brown-form-fp.mp3"
         }
       },
-      "image": "/words/colors-1-brown.svg",
+      "image": "/words/colors-1-brown.webp",
       "reviewed": false,
       "audio": "/audio/colors-1-brown.mp3"
     }

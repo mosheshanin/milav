@@ -21,7 +21,7 @@
         "ru": "Это вкусное яблоко",
         "audio": "/audio/food-2-apple-phrase.mp3"
       },
-      "image": "/words/food-2-apple.svg",
+      "image": "/words/food-2-apple.webp",
       "reviewed": false,
       "audio": "/audio/food-2-apple.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это сладкий банан",
         "audio": "/audio/food-2-banana-phrase.mp3"
       },
-      "image": "/words/food-2-banana.svg",
+      "image": "/words/food-2-banana.webp",
       "reviewed": false,
       "audio": "/audio/food-2-banana.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это сладкий апельсин",
         "audio": "/audio/food-2-orange-phrase.mp3"
       },
-      "image": "/words/food-2-orange.svg",
+      "image": "/words/food-2-orange.webp",
       "reviewed": false,
       "audio": "/audio/food-2-orange.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это маленький лимон",
         "audio": "/audio/food-2-lemon-phrase.mp3"
       },
-      "image": "/words/food-2-lemon.svg",
+      "image": "/words/food-2-lemon.webp",
       "reviewed": false,
       "audio": "/audio/food-2-lemon.mp3"
     },
@@ -89,7 +89,7 @@
         "ru": "Это большой арбуз",
         "audio": "/audio/food-2-watermelon-phrase.mp3"
       },
-      "image": "/words/food-2-watermelon.svg",
+      "image": "/words/food-2-watermelon.webp",
       "reviewed": false,
       "audio": "/audio/food-2-watermelon.mp3"
     },
@@ -106,7 +106,7 @@
         "ru": "Это красный помидор",
         "audio": "/audio/food-2-tomato-phrase.mp3"
       },
-      "image": "/words/food-2-tomato.svg",
+      "image": "/words/food-2-tomato.webp",
       "reviewed": false,
       "audio": "/audio/food-2-tomato.mp3"
     },
@@ -123,7 +123,7 @@
         "ru": "Это маленький огурец",
         "audio": "/audio/food-2-cucumber-phrase.mp3"
       },
-      "image": "/words/food-2-cucumber.svg",
+      "image": "/words/food-2-cucumber.webp",
       "reviewed": false,
       "audio": "/audio/food-2-cucumber.mp3"
     },
@@ -140,7 +140,7 @@
         "ru": "Это большая морковь",
         "audio": "/audio/food-2-carrot-phrase.mp3"
       },
-      "image": "/words/food-2-carrot.svg",
+      "image": "/words/food-2-carrot.webp",
       "reviewed": false,
       "audio": "/audio/food-2-carrot.mp3"
     },
@@ -157,7 +157,7 @@
         "ru": "Это большой лук",
         "audio": "/audio/food-2-onion-phrase.mp3"
       },
-      "image": "/words/food-2-onion.svg",
+      "image": "/words/food-2-onion.webp",
       "reviewed": false,
       "audio": "/audio/food-2-onion.mp3"
     },
@@ -174,7 +174,7 @@
         "ru": "Это острый перец",
         "audio": "/audio/food-2-pepper-phrase.mp3"
       },
-      "image": "/words/food-2-pepper.svg",
+      "image": "/words/food-2-pepper.webp",
       "reviewed": false,
       "audio": "/audio/food-2-pepper.mp3"
     }

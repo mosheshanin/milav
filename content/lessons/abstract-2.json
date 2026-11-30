@@ -54,7 +54,7 @@
         "audio": "/audio/abstract-2-idea-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-2-idea.svg",
+      "image": "/words/abstract-2-idea.webp",
       "audio": "/audio/abstract-2-idea.mp3"
     },
     {
@@ -87,7 +87,7 @@
         "audio": "/audio/abstract-2-help-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-2-help.svg",
+      "image": "/words/abstract-2-help.webp",
       "audio": "/audio/abstract-2-help.mp3"
     },
     {
@@ -104,7 +104,7 @@
         "audio": "/audio/abstract-2-decision-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-2-decision.svg",
+      "image": "/words/abstract-2-decision.webp",
       "audio": "/audio/abstract-2-decision.mp3"
     },
     {
@@ -121,7 +121,7 @@
         "audio": "/audio/abstract-2-mistake-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-2-mistake.svg",
+      "image": "/words/abstract-2-mistake.webp",
       "audio": "/audio/abstract-2-mistake.mp3"
     },
     {
@@ -154,7 +154,7 @@
         "audio": "/audio/abstract-2-story-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-2-story.svg",
+      "image": "/words/abstract-2-story.webp",
       "audio": "/audio/abstract-2-story.mp3"
     },
     {
@@ -171,7 +171,7 @@
         "audio": "/audio/abstract-2-goal-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/abstract-2-goal.svg",
+      "image": "/words/abstract-2-goal.webp",
       "audio": "/audio/abstract-2-goal.mp3"
     }
   ]

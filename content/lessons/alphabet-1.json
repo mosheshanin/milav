@@ -22,7 +22,7 @@
         "niqqud": "אַרְנָב",
         "translit": "арна́в",
         "ru": "кролик",
-        "image": "/words/alphabet-1-alef-example.svg",
+        "image": "/words/alphabet-1-alef-example.webp",
         "audio": "/audio/alphabet-1-alef-example.mp3"
       },
       "reviewed": false,
@@ -42,7 +42,7 @@
         "niqqud": "בָּנָנָה",
         "translit": "бана́на",
         "ru": "банан",
-        "image": "/words/food-2-banana.svg",
+        "image": "/words/food-2-banana.webp",
         "audio": "/audio/food-2-banana.mp3"
       },
       "reviewed": false,
@@ -62,7 +62,7 @@
         "niqqud": "גָּמָל",
         "translit": "гама́ль",
         "ru": "верблюд",
-        "image": "/words/alphabet-1-gimel-example.svg",
+        "image": "/words/alphabet-1-gimel-example.webp",
         "audio": "/audio/alphabet-1-gimel-example.mp3"
       },
       "reviewed": false,
@@ -82,7 +82,7 @@
         "niqqud": "דָּג",
         "translit": "даг",
         "ru": "рыба",
-        "image": "/words/animals-1-fish.svg",
+        "image": "/words/animals-1-fish.webp",
         "audio": "/audio/animals-1-fish.mp3"
       },
       "reviewed": false,

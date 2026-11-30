@@ -22,7 +22,7 @@
         "audio": "/audio/city-4-car-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-car.svg",
+      "image": "/words/city-4-car.webp",
       "audio": "/audio/city-4-car.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/city-4-jam-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-jam.svg",
+      "image": "/words/city-4-jam.webp",
       "audio": "/audio/city-4-jam.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/city-4-parking-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-parking.svg",
+      "image": "/words/city-4-parking.webp",
       "audio": "/audio/city-4-parking.mp3"
     },
     {
@@ -73,7 +73,7 @@
         "audio": "/audio/city-4-fuel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-fuel.svg",
+      "image": "/words/city-4-fuel.webp",
       "audio": "/audio/city-4-fuel.mp3"
     },
     {
@@ -90,7 +90,7 @@
         "audio": "/audio/city-4-engine-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-engine.svg",
+      "image": "/words/city-4-engine.webp",
       "audio": "/audio/city-4-engine.mp3"
     },
     {
@@ -107,7 +107,7 @@
         "audio": "/audio/city-4-wheel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-wheel.svg",
+      "image": "/words/city-4-wheel.webp",
       "audio": "/audio/city-4-wheel.mp3"
     },
     {
@@ -124,7 +124,7 @@
         "audio": "/audio/city-4-steering-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-steering.svg",
+      "image": "/words/city-4-steering.webp",
       "audio": "/audio/city-4-steering.mp3"
     },
     {
@@ -157,7 +157,7 @@
         "audio": "/audio/city-4-accident-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-accident.svg",
+      "image": "/words/city-4-accident.webp",
       "audio": "/audio/city-4-accident.mp3"
     },
     {
@@ -174,7 +174,7 @@
         "audio": "/audio/city-4-brake-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-4-brake.svg",
+      "image": "/words/city-4-brake.webp",
       "audio": "/audio/city-4-brake.mp3"
     }
   ]

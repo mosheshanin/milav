@@ -22,7 +22,7 @@
         "audio": "/audio/clothes-2-shoe-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-shoe.svg",
+      "image": "/words/clothes-2-shoe.webp",
       "audio": "/audio/clothes-2-shoe.mp3"
     },
     {
@@ -39,7 +39,7 @@
         "audio": "/audio/clothes-2-sandal-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-sandal.svg",
+      "image": "/words/clothes-2-sandal.webp",
       "audio": "/audio/clothes-2-sandal.mp3"
     },
     {
@@ -56,7 +56,7 @@
         "audio": "/audio/clothes-2-boot-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-boot.svg",
+      "image": "/words/clothes-2-boot.webp",
       "audio": "/audio/clothes-2-boot.mp3"
     },
     {
@@ -73,7 +73,7 @@
         "audio": "/audio/clothes-2-hat-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-hat.svg",
+      "image": "/words/clothes-2-hat.webp",
       "audio": "/audio/clothes-2-hat.mp3"
     },
     {
@@ -90,7 +90,7 @@
         "audio": "/audio/clothes-2-scarf-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-scarf.svg",
+      "image": "/words/clothes-2-scarf.webp",
       "audio": "/audio/clothes-2-scarf.mp3"
     },
     {
@@ -107,7 +107,7 @@
         "audio": "/audio/clothes-2-glove-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-glove.svg",
+      "image": "/words/clothes-2-glove.webp",
       "audio": "/audio/clothes-2-glove.mp3"
     },
     {
@@ -140,7 +140,7 @@
         "audio": "/audio/clothes-2-bag-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-bag.svg",
+      "image": "/words/clothes-2-bag.webp",
       "audio": "/audio/clothes-2-bag.mp3"
     },
     {
@@ -157,7 +157,7 @@
         "audio": "/audio/clothes-2-wallet-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-wallet.svg",
+      "image": "/words/clothes-2-wallet.webp",
       "audio": "/audio/clothes-2-wallet.mp3"
     },
     {
@@ -174,7 +174,7 @@
         "audio": "/audio/clothes-2-ring-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clothes-2-ring.svg",
+      "image": "/words/clothes-2-ring.webp",
       "audio": "/audio/clothes-2-ring.mp3"
     }
   ]

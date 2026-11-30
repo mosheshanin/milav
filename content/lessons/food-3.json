@@ -21,7 +21,7 @@
         "ru": "Это холодная вода",
         "audio": "/audio/food-3-water-phrase.mp3"
       },
-      "image": "/words/food-3-water.svg",
+      "image": "/words/food-3-water.webp",
       "reviewed": false,
       "audio": "/audio/food-3-water.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это горячий кофе",
         "audio": "/audio/food-3-coffee-phrase.mp3"
       },
-      "image": "/words/food-3-coffee.svg",
+      "image": "/words/food-3-coffee.webp",
       "reviewed": false,
       "audio": "/audio/food-3-coffee.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это горячий чай",
         "audio": "/audio/food-3-tea-phrase.mp3"
       },
-      "image": "/words/food-3-tea.svg",
+      "image": "/words/food-3-tea.webp",
       "reviewed": false,
       "audio": "/audio/food-3-tea.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это апельсиновый сок",
         "audio": "/audio/food-3-juice-phrase.mp3"
       },
-      "image": "/words/food-3-juice.svg",
+      "image": "/words/food-3-juice.webp",
       "reviewed": false,
       "audio": "/audio/food-3-juice.mp3"
     },
@@ -89,7 +89,7 @@
         "ru": "Это горячий суп",
         "audio": "/audio/food-3-soup-phrase.mp3"
       },
-      "image": "/words/food-3-soup.svg",
+      "image": "/words/food-3-soup.webp",
       "reviewed": false,
       "audio": "/audio/food-3-soup.mp3"
     },
@@ -106,7 +106,7 @@
         "ru": "Это овощной салат",
         "audio": "/audio/food-3-salad-phrase.mp3"
       },
-      "image": "/words/food-3-salad.svg",
+      "image": "/words/food-3-salad.webp",
       "reviewed": false,
       "audio": "/audio/food-3-salad.mp3"
     },
@@ -123,7 +123,7 @@
         "ru": "Это вкусный сэндвич",
         "audio": "/audio/food-3-sandwich-phrase.mp3"
       },
-      "image": "/words/food-3-sandwich.svg",
+      "image": "/words/food-3-sandwich.webp",
       "reviewed": false,
       "audio": "/audio/food-3-sandwich.mp3"
     },
@@ -140,7 +140,7 @@
         "ru": "Это горячая пицца",
         "audio": "/audio/food-3-pizza-phrase.mp3"
       },
-      "image": "/words/food-3-pizza.svg",
+      "image": "/words/food-3-pizza.webp",
       "reviewed": false,
       "audio": "/audio/food-3-pizza.mp3"
     },
@@ -157,7 +157,7 @@
         "ru": "Это сладкий торт",
         "audio": "/audio/food-3-cake-phrase.mp3"
       },
-      "image": "/words/food-3-cake.svg",
+      "image": "/words/food-3-cake.webp",
       "reviewed": false,
       "audio": "/audio/food-3-cake.mp3"
     },
@@ -174,7 +174,7 @@
         "ru": "Это вкусная еда",
         "audio": "/audio/food-3-food-phrase.mp3"
       },
-      "image": "/words/food-3-food.svg",
+      "image": "/words/food-3-food.webp",
       "reviewed": false,
       "audio": "/audio/food-3-food.mp3"
     }

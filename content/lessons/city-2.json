@@ -21,7 +21,7 @@
         "ru": "Это полный автобус",
         "audio": "/audio/city-2-bus-phrase.mp3"
       },
-      "image": "/words/city-2-bus.svg",
+      "image": "/words/city-2-bus.webp",
       "reviewed": false,
       "audio": "/audio/city-2-bus.mp3"
     },
@@ -38,7 +38,7 @@
         "ru": "Это дорогое такси",
         "audio": "/audio/city-2-taxi-phrase.mp3"
       },
-      "image": "/words/city-2-taxi.svg",
+      "image": "/words/city-2-taxi.webp",
       "reviewed": false,
       "audio": "/audio/city-2-taxi.mp3"
     },
@@ -55,7 +55,7 @@
         "ru": "Это медленный поезд",
         "audio": "/audio/city-2-train-phrase.mp3"
       },
-      "image": "/words/city-2-train.svg",
+      "image": "/words/city-2-train.webp",
       "reviewed": false,
       "audio": "/audio/city-2-train.mp3"
     },
@@ -72,7 +72,7 @@
         "ru": "Это быстрый самолёт",
         "audio": "/audio/city-2-plane-phrase.mp3"
       },
-      "image": "/words/city-2-plane.svg",
+      "image": "/words/city-2-plane.webp",
       "reviewed": false,
       "audio": "/audio/city-2-plane.mp3"
     },
@@ -89,7 +89,7 @@
         "ru": "Это старый велосипед",
         "audio": "/audio/city-2-bike-phrase.mp3"
       },
-      "image": "/words/city-2-bike.svg",
+      "image": "/words/city-2-bike.webp",
       "reviewed": false,
       "audio": "/audio/city-2-bike.mp3"
     },
@@ -106,7 +106,7 @@
         "ru": "Это чёрный мотоцикл",
         "audio": "/audio/city-2-motorcycle-phrase.mp3"
       },
-      "image": "/words/city-2-motorcycle.svg",
+      "image": "/words/city-2-motorcycle.webp",
       "reviewed": false,
       "audio": "/audio/city-2-motorcycle.mp3"
     },
@@ -123,7 +123,7 @@
         "ru": "Это тяжёлый грузовик",
         "audio": "/audio/city-2-truck-phrase.mp3"
       },
-      "image": "/words/city-2-truck.svg",
+      "image": "/words/city-2-truck.webp",
       "reviewed": false,
       "audio": "/audio/city-2-truck.mp3"
     },
@@ -140,7 +140,7 @@
         "ru": "Это большой корабль",
         "audio": "/audio/city-2-ship-phrase.mp3"
       },
-      "image": "/words/city-2-ship.svg",
+      "image": "/words/city-2-ship.webp",
       "reviewed": false,
       "audio": "/audio/city-2-ship.mp3"
     },
@@ -157,7 +157,7 @@
         "ru": "Это новый трамвай",
         "audio": "/audio/city-2-tram-phrase.mp3"
       },
-      "image": "/words/city-2-tram.svg",
+      "image": "/words/city-2-tram.webp",
       "reviewed": false,
       "audio": "/audio/city-2-tram.mp3"
     },
@@ -174,7 +174,7 @@
         "ru": "Это маленький самокат",
         "audio": "/audio/city-2-scooter-phrase.mp3"
       },
-      "image": "/words/city-2-scooter.svg",
+      "image": "/words/city-2-scooter.webp",
       "reviewed": false,
       "audio": "/audio/city-2-scooter.mp3"
     }

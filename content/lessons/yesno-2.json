@@ -28,7 +28,7 @@
         "audio": "/audio/yesno-2-need-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-need.svg",
+      "image": "/words/yesno-2-need.webp",
       "audio": "/audio/yesno-2-need.mp3"
     },
     {
@@ -44,7 +44,7 @@
         "audio": "/audio/yesno-2-possible-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-possible.svg",
+      "image": "/words/yesno-2-possible.webp",
       "audio": "/audio/yesno-2-possible.mp3"
     },
     {
@@ -60,7 +60,7 @@
         "audio": "/audio/yesno-2-impossible-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-impossible.svg",
+      "image": "/words/yesno-2-impossible.webp",
       "audio": "/audio/yesno-2-impossible.mp3"
     },
     {
@@ -76,7 +76,7 @@
         "audio": "/audio/yesno-2-forbidden-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-forbidden.svg",
+      "image": "/words/yesno-2-forbidden.webp",
       "audio": "/audio/yesno-2-forbidden.mp3"
     },
     {
@@ -92,7 +92,7 @@
         "audio": "/audio/yesno-2-allowed-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-allowed.svg",
+      "image": "/words/yesno-2-allowed.webp",
       "audio": "/audio/yesno-2-allowed.mp3"
     },
     {
@@ -115,7 +115,7 @@
         "audio": "/audio/yesno-2-must-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-must.svg",
+      "image": "/words/yesno-2-must.webp",
       "audio": "/audio/yesno-2-must.mp3"
     },
     {
@@ -131,7 +131,7 @@
         "audio": "/audio/yesno-2-worth-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-worth.svg",
+      "image": "/words/yesno-2-worth.webp",
       "audio": "/audio/yesno-2-worth.mp3"
     },
     {
@@ -147,7 +147,7 @@
         "audio": "/audio/yesno-2-ready-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-ready.svg",
+      "image": "/words/yesno-2-ready.webp",
       "audio": "/audio/yesno-2-ready.mp3"
     },
     {
@@ -171,7 +171,7 @@
         "audio": "/audio/yesno-2-want-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-want.svg",
+      "image": "/words/yesno-2-want.webp",
       "audio": "/audio/yesno-2-want.mp3"
     },
     {
@@ -194,7 +194,7 @@
         "audio": "/audio/yesno-2-sure-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-2-sure.svg",
+      "image": "/words/yesno-2-sure.webp",
       "audio": "/audio/yesno-2-sure.mp3"
     }
   ]

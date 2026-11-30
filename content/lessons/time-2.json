@@ -21,7 +21,7 @@
         "audio": "/audio/time-2-month-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-month.svg",
+      "image": "/words/time-2-month.webp",
       "audio": "/audio/time-2-month.mp3"
     },
     {
@@ -37,7 +37,7 @@
         "audio": "/audio/time-2-season-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-season.svg",
+      "image": "/words/time-2-season.webp",
       "audio": "/audio/time-2-season.mp3"
     },
     {
@@ -53,7 +53,7 @@
         "audio": "/audio/time-2-spring-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-spring.svg",
+      "image": "/words/time-2-spring.webp",
       "audio": "/audio/time-2-spring.mp3"
     },
     {
@@ -69,7 +69,7 @@
         "audio": "/audio/time-2-summer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-summer.svg",
+      "image": "/words/time-2-summer.webp",
       "audio": "/audio/time-2-summer.mp3"
     },
     {
@@ -85,7 +85,7 @@
         "audio": "/audio/time-2-autumn-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-autumn.svg",
+      "image": "/words/time-2-autumn.webp",
       "audio": "/audio/time-2-autumn.mp3"
     },
     {
@@ -101,7 +101,7 @@
         "audio": "/audio/time-2-winter-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-winter.svg",
+      "image": "/words/time-2-winter.webp",
       "audio": "/audio/time-2-winter.mp3"
     },
     {
@@ -117,7 +117,7 @@
         "audio": "/audio/time-2-calendar-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-calendar.svg",
+      "image": "/words/time-2-calendar.webp",
       "audio": "/audio/time-2-calendar.mp3"
     },
     {
@@ -133,7 +133,7 @@
         "audio": "/audio/time-2-next-week-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-next-week.svg",
+      "image": "/words/time-2-next-week.webp",
       "audio": "/audio/time-2-next-week.mp3"
     },
     {
@@ -156,7 +156,7 @@
         "audio": "/audio/time-2-last-year-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-last-year.svg",
+      "image": "/words/time-2-last-year.webp",
       "audio": "/audio/time-2-last-year.mp3"
     },
     {
@@ -179,7 +179,7 @@
         "audio": "/audio/time-2-once-a-week-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/time-2-once-a-week.svg",
+      "image": "/words/time-2-once-a-week.webp",
       "audio": "/audio/time-2-once-a-week.mp3"
     }
   ]

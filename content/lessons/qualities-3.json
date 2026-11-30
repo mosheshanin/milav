@@ -110,7 +110,7 @@
           "audio": "/audio/qualities-3-heavy-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-3-heavy.svg",
+      "image": "/words/qualities-3-heavy.webp",
       "reviewed": false,
       "audio": "/audio/qualities-3-heavy.mp3"
     },
@@ -146,7 +146,7 @@
           "audio": "/audio/qualities-3-strong-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-3-strong.svg",
+      "image": "/words/qualities-3-strong.webp",
       "reviewed": false,
       "audio": "/audio/qualities-3-strong.mp3"
     },
@@ -217,7 +217,7 @@
           "audio": "/audio/qualities-3-fast-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-3-fast.svg",
+      "image": "/words/qualities-3-fast.webp",
       "reviewed": false,
       "audio": "/audio/qualities-3-fast.mp3"
     },
@@ -253,7 +253,7 @@
           "audio": "/audio/qualities-3-slow-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-3-slow.svg",
+      "image": "/words/qualities-3-slow.webp",
       "reviewed": false,
       "audio": "/audio/qualities-3-slow.mp3"
     },
@@ -289,7 +289,7 @@
           "audio": "/audio/qualities-3-clean-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-3-clean.svg",
+      "image": "/words/qualities-3-clean.webp",
       "reviewed": false,
       "audio": "/audio/qualities-3-clean.mp3"
     },
@@ -360,7 +360,7 @@
           "audio": "/audio/qualities-3-quiet-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-3-quiet.svg",
+      "image": "/words/qualities-3-quiet.webp",
       "reviewed": false,
       "audio": "/audio/qualities-3-quiet.mp3"
     }

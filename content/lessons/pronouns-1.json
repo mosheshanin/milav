@@ -21,7 +21,7 @@
         "audio": "/audio/pronouns-1-i-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/pronouns-1-i.svg",
+      "image": "/words/pronouns-1-i.webp",
       "audio": "/audio/pronouns-1-i.mp3"
     },
     {
@@ -67,7 +67,7 @@
         "audio": "/audio/pronouns-1-he-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/pronouns-1-he.svg",
+      "image": "/words/pronouns-1-he.webp",
       "audio": "/audio/pronouns-1-he.mp3"
     },
     {
@@ -83,7 +83,7 @@
         "audio": "/audio/pronouns-1-she-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/pronouns-1-she.svg",
+      "image": "/words/pronouns-1-she.webp",
       "audio": "/audio/pronouns-1-she.mp3"
     },
     {
@@ -99,7 +99,7 @@
         "audio": "/audio/pronouns-1-we-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/pronouns-1-we.svg",
+      "image": "/words/pronouns-1-we.webp",
       "audio": "/audio/pronouns-1-we.mp3"
     },
     {

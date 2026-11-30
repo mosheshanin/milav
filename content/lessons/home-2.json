@@ -37,7 +37,7 @@
         "ru": "Это новый стул",
         "audio": "/audio/home-2-chair-phrase.mp3"
       },
-      "image": "/words/home-2-chair.svg",
+      "image": "/words/home-2-chair.webp",
       "reviewed": false,
       "audio": "/audio/home-2-chair.mp3"
     },
@@ -54,7 +54,7 @@
         "ru": "Это большая кровать",
         "audio": "/audio/home-2-bed-phrase.mp3"
       },
-      "image": "/words/home-2-bed.svg",
+      "image": "/words/home-2-bed.webp",
       "reviewed": false,
       "audio": "/audio/home-2-bed.mp3"
     },
@@ -71,7 +71,7 @@
         "ru": "Это новый диван",
         "audio": "/audio/home-2-sofa-phrase.mp3"
       },
-      "image": "/words/home-2-sofa.svg",
+      "image": "/words/home-2-sofa.webp",
       "reviewed": false,
       "audio": "/audio/home-2-sofa.mp3"
     },
@@ -120,7 +120,7 @@
         "ru": "Это красивая лампа",
         "audio": "/audio/home-2-lamp-phrase.mp3"
       },
-      "image": "/words/home-2-lamp.svg",
+      "image": "/words/home-2-lamp.webp",
       "reviewed": false,
       "audio": "/audio/home-2-lamp.mp3"
     },
@@ -169,7 +169,7 @@
         "ru": "Это большое зеркало",
         "audio": "/audio/home-2-mirror-phrase.mp3"
       },
-      "image": "/words/home-2-mirror.svg",
+      "image": "/words/home-2-mirror.webp",
       "reviewed": false,
       "audio": "/audio/home-2-mirror.mp3"
     }

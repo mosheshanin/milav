@@ -124,7 +124,7 @@
         "audio": "/audio/numbers-6-shabbat-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-6-shabbat.svg",
+      "image": "/words/numbers-6-shabbat.webp",
       "audio": "/audio/numbers-6-shabbat.mp3"
     },
     {
@@ -140,7 +140,7 @@
         "audio": "/audio/numbers-6-week-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-6-week.svg",
+      "image": "/words/numbers-6-week.webp",
       "audio": "/audio/numbers-6-week.mp3"
     },
     {
@@ -156,7 +156,7 @@
         "audio": "/audio/numbers-6-weekend-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-6-weekend.svg",
+      "image": "/words/numbers-6-weekend.webp",
       "audio": "/audio/numbers-6-weekend.mp3"
     },
     {
@@ -172,7 +172,7 @@
         "audio": "/audio/numbers-6-birthday-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-6-birthday.svg",
+      "image": "/words/numbers-6-birthday.webp",
       "audio": "/audio/numbers-6-birthday.mp3"
     }
   ]

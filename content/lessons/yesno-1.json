@@ -29,7 +29,7 @@
         "audio": "/audio/yesno-1-yes-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-1-yes.svg",
+      "image": "/words/yesno-1-yes.webp",
       "audio": "/audio/yesno-1-yes.mp3"
     },
     {
@@ -53,7 +53,7 @@
         "audio": "/audio/yesno-1-no-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-1-no.svg",
+      "image": "/words/yesno-1-no.webp",
       "audio": "/audio/yesno-1-no.mp3"
     },
     {
@@ -106,7 +106,7 @@
         "audio": "/audio/yesno-1-maybe-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-1-maybe.svg",
+      "image": "/words/yesno-1-maybe.webp",
       "audio": "/audio/yesno-1-maybe.mp3"
     },
     {
@@ -189,7 +189,7 @@
         "audio": "/audio/yesno-1-thanks-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/yesno-1-thanks.svg",
+      "image": "/words/yesno-1-thanks.webp",
       "audio": "/audio/yesno-1-thanks.mp3"
     }
   ]

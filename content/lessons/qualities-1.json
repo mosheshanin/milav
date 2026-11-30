@@ -40,7 +40,7 @@
           "audio": "/audio/qualities-1-big-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-big.svg",
+      "image": "/words/qualities-1-big.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-big.mp3"
     },
@@ -76,7 +76,7 @@
           "audio": "/audio/qualities-1-small-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-small.svg",
+      "image": "/words/qualities-1-small.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-small.mp3"
     },
@@ -112,7 +112,7 @@
           "audio": "/audio/qualities-1-good-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-good.svg",
+      "image": "/words/qualities-1-good.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-good.mp3"
     },
@@ -148,7 +148,7 @@
           "audio": "/audio/qualities-1-bad-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-bad.svg",
+      "image": "/words/qualities-1-bad.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-bad.mp3"
     },
@@ -184,7 +184,7 @@
           "audio": "/audio/qualities-1-new-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-new.svg",
+      "image": "/words/qualities-1-new.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-new.mp3"
     },
@@ -220,7 +220,7 @@
           "audio": "/audio/qualities-1-old-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-old.svg",
+      "image": "/words/qualities-1-old.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-old.mp3"
     },
@@ -256,7 +256,7 @@
           "audio": "/audio/qualities-1-long-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-long.svg",
+      "image": "/words/qualities-1-long.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-long.mp3"
     },
@@ -327,7 +327,7 @@
           "audio": "/audio/qualities-1-hot-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-hot.svg",
+      "image": "/words/qualities-1-hot.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-hot.mp3"
     },
@@ -363,7 +363,7 @@
           "audio": "/audio/qualities-1-cold-form-fp.mp3"
         }
       },
-      "image": "/words/qualities-1-cold.svg",
+      "image": "/words/qualities-1-cold.webp",
       "reviewed": false,
       "audio": "/audio/qualities-1-cold.mp3"
     }

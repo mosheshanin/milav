@@ -21,7 +21,7 @@
         "audio": "/audio/phrases-2-thank-you-very-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-thank-you-very.svg",
+      "image": "/words/phrases-2-thank-you-very.webp",
       "audio": "/audio/phrases-2-thank-you-very.mp3"
     },
     {
@@ -37,7 +37,7 @@
         "audio": "/audio/phrases-2-please-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-please.svg",
+      "image": "/words/phrases-2-please.webp",
       "audio": "/audio/phrases-2-please.mp3"
     },
     {
@@ -53,7 +53,7 @@
         "audio": "/audio/phrases-2-sorry-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-sorry.svg",
+      "image": "/words/phrases-2-sorry.webp",
       "audio": "/audio/phrases-2-sorry.mp3"
     },
     {
@@ -76,7 +76,7 @@
         "audio": "/audio/phrases-2-no-problem-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-no-problem.svg",
+      "image": "/words/phrases-2-no-problem.webp",
       "audio": "/audio/phrases-2-no-problem.mp3"
     },
     {
@@ -92,7 +92,7 @@
         "audio": "/audio/phrases-2-not-at-all-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-not-at-all.svg",
+      "image": "/words/phrases-2-not-at-all.webp",
       "audio": "/audio/phrases-2-not-at-all.mp3"
     },
     {
@@ -115,7 +115,7 @@
         "audio": "/audio/phrases-2-nice-to-meet-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-nice-to-meet.svg",
+      "image": "/words/phrases-2-nice-to-meet.webp",
       "audio": "/audio/phrases-2-nice-to-meet.mp3"
     },
     {
@@ -132,7 +132,7 @@
         "audio": "/audio/phrases-2-im-sorry-m-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-im-sorry-m.svg",
+      "image": "/words/phrases-2-im-sorry-m.webp",
       "audio": "/audio/phrases-2-im-sorry-m.mp3"
     },
     {
@@ -149,7 +149,7 @@
         "audio": "/audio/phrases-2-im-sorry-f-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-im-sorry-f.svg",
+      "image": "/words/phrases-2-im-sorry-f.webp",
       "audio": "/audio/phrases-2-im-sorry-f.mp3"
     },
     {
@@ -165,7 +165,7 @@
         "audio": "/audio/phrases-2-bon-appetit-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-bon-appetit.svg",
+      "image": "/words/phrases-2-bon-appetit.webp",
       "audio": "/audio/phrases-2-bon-appetit.mp3"
     },
     {
@@ -181,7 +181,7 @@
         "audio": "/audio/phrases-2-well-done-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/phrases-2-well-done.svg",
+      "image": "/words/phrases-2-well-done.webp",
       "audio": "/audio/phrases-2-well-done.mp3"
     }
   ]
