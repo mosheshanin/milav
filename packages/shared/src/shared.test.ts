@@ -104,6 +104,64 @@ describe("сравнение по звучанию", () => {
     expect(isSpeechMatch("בר", "פר")).toBe(false);
   });
 
+  // 01.12.2026, по журналу речи: русскоязычный ученик не различает ה и ח (в транскрипции обе «х»), Whisper тоже.
+  it("ה и ח считает одним звуком", () => {
+    expect(isSpeechMatch("חיום", "היום")).toBe(true);
+    expect(isSpeechMatch("חי יום", "היום")).toBe(true);
+    expect(isSpeechMatch("צחוב", "צהוב")).toBe(true);
+    expect(isSpeechMatch("מהר", "מחר")).toBe(true);
+  });
+
+  it("сосед, отличающийся только ה и ח, не мешает, а другие соседи мешают как раньше", () => {
+    const time = ["מחר", "מהר", "מאוחר", "היום"];
+    expect(speechMatchDetail("מהר", "מחר", time).match).toBe(true);
+    expect(speechMatchDetail("מחר", "מהר", time).match).toBe(true);
+    expect(speechMatchDetail("Mahar", "מחר", ["מהר"]).match).toBe(true); // латиница: мешал сосед מהר
+    expect(speechMatchDetail("מאוחר", "מחר", time)).toMatchObject({ match: false, rival: "מאוחר" });
+  });
+
+  it("лишняя ה в середине слова мягкая, на краях настоящая", () => {
+    expect(isSpeechMatch("להכן", "לכן")).toBe(true);
+    expect(isSpeechMatch("מהחר", "מחר")).toBe(true);
+    expect(isSpeechMatch("ילד", "ילדה")).toBe(false);
+    expect(isSpeechMatch("הם", "ם")).toBe(false);
+  });
+
+  it("слитая удвоенная буква в середине мягкая", () => {
+    expect(isSpeechMatch("כה", "ככה")).toBe(true);
+    expect(isSpeechMatch("עין", "ענן")).toBe(false); // удвоенная на конце: другое слово
+    expect(isSpeechMatch("יש", "שש")).toBe(false);
+    expect(isSpeechMatch("גג", "גג")).toBe(true);
+    expect(speechMatchDetail("גג", "גג").budget).toBeGreaterThan(0); // у גג опорные согласные есть
+  });
+
+  // Буквы, которые звучат по-разному в зависимости от огласовки (идея владельца 01.12.2026).
+  it("по огласовке: כ без точки звучит как ח, с точкой нет", () => {
+    expect(speechMatchDetail("לחן", "לכן", [], undefined, "לָכֵן").match).toBe(true);
+    expect(speechMatchDetail("לחן", "לכן").match).toBe(true); // без огласовки: כ не в начале слова звучит «х»
+    expect(speechMatchDetail("חלב", "כלב", [], undefined, "כֶּלֶב").match).toBe(false);
+    expect(speechMatchDetail("מחתב", "מכתב", [], undefined, "מִכְתָּב").match).toBe(true);
+    expect(speechMatchDetail("שחר", "שכר", [], undefined, "שָׂכָר").match).toBe(true);
+    expect(speechMatchDetail("שחור", "שכור", [], undefined, "שִׁכּוֹר").match).toBe(false); // כּ «к»
+  });
+
+  it("по огласовке: ב без точки звучит как ו-согласная", () => {
+    expect(speechMatchDetail("כוור", "כבר", [], undefined, "כְּבָר").match).toBe(true);
+    expect(speechMatchDetail("ווקר", "בקר", [], undefined, "בֹּקֶר").match).toBe(false); // בּ «б»
+    expect(speechMatchDetail("ורוד", "ורוד", [], undefined, "וָרֹד").match).toBe(true);
+    expect(speechMatchDetail("סבב", "סוב", [], undefined, "סָוָב").match).toBe(true); // ו-согласная «в» в середине слова
+    expect(speechMatchDetail("טבב", "טוב", [], undefined, "טוֹב").match).toBe(false); // וֹ это гласная «о»
+  });
+
+  it("по огласовке: שׂ звучит как ס, שׁ нет", () => {
+    expect(speechMatchDetail("סמח", "שמח", [], undefined, "שָׂמֵחַ").match).toBe(true);
+    expect(speechMatchDetail("סם", "שם", [], undefined, "שָׁם").match).toBe(false);
+  });
+
+  it("огласовка, не совпавшая со словом по буквам, не используется", () => {
+    expect(speechMatchDetail("חלב", "כלב", [], undefined, "חָלָב").match).toBe(false);
+  });
+
   it("не принимает другое слово из-за тихих букв", () => {
     expect(isSpeechMatch("אמא", "מה")).toBe(false);
     expect(isSpeechMatch("מה", "אמא")).toBe(false);

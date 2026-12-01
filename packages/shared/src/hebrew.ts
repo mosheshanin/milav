@@ -77,71 +77,125 @@ export const SPEECH_BUDGET_ANY = SOFT;
 export const SPEECH_BUDGET_LONG = FULL;
 
 /**
- * Пары букв с одним звуком (в обе стороны): ת и ט («т»), ק и כ («к»), א и ע (обе тихие). Не пары: ח и כ (в слове כלב «к»,
- * в חלב «х»: так легко принять собаку за молоко), ס и ש (ש даёт «ш»), ב и פ.
+ * Пары букв с одним звуком всегда (в обе стороны): ת и ט («т»), ק и כ («к»), א и ע (обе тихие), ה и ח (01.12.2026: в транскрипции
+ * обе «х», русскоязычный ученик их не различает, и Whisper по журналу пишет מהר вместо מחר и חיום вместо היום десятками раз).
+ * Не пары: ס и ש (ש даёт «ш», кроме שׂ, см. `substituteCost`), ב и פ. Пары, зависящие от огласовки (כ и ח, ב и ו), в `substituteCost`.
  */
-const SAME_SOUND = new Set(["תט", "טת", "כק", "קכ", "אע", "עא"]);
+const SAME_SOUND = new Set(["תט", "טת", "כק", "קכ", "אע", "עא", "הח", "חה"]);
+
+const DAGESH = "\u05BC";
+const SIN_DOT = "\u05C2";
+const HOLAM = "\u05B9";
 
 /**
- * Цена убрать или добавить букву. י и ו бесплатны (полное и неполное написание, как и раньше). Буква א в середине слова
- * мягкая: Whisper дописывает её как гласный (פארה вместо פרה). В начале и на конце слова א, а также ע и ה настоящие:
- * דם и אדם, שן и שעון, ילד и ילדה, כיסא и כיס это разные слова, поэтому там цена обычная.
+ * Буква и её место в своём слове: начало и конец слова важны для тихих букв (у фразы «אחר כך» слов несколько).
+ * У ожидаемого слова есть и огласовка (`niqqud` урока): по ней видно, как звучит буква в этом слове. `dagesh`: точка внутри
+ * (כּ «к», בּ «б»; без неё כ «х», ב «в»), `sin`: точка слева у ש («с»), `vowel`: ו это гласная (וֹ, וּ), а не «в».
+ * У услышанного огласовки нет: тогда поля не заданы, и звук угадывается по месту (в начале слова כ и ב почти всегда «к» и «б»).
  */
-/** Буква и её место в своём слове: начало и конец слова важны для тихих букв (у фразы «אחר כך» слов несколько). */
 interface LetterSpot {
   ch: string;
   first: boolean;
   last: boolean;
+  prev?: string;
+  next?: string;
+  dagesh?: boolean;
+  sin?: boolean;
+  vowel?: boolean;
 }
 
-/** Буквы нормализованного текста с местом в слове; слова разделены пробелами (`normalizeWords`). */
-function letterSpots(text: string): LetterSpot[] {
-  return text
+/** Огласовки по буквам: для каждой буквы огласованного текста её знаки. null, если буквы не совпали с текстом (тогда огласовку не берём). */
+function letterMarks(niqqud: string | undefined, letters: readonly string[]): string[] | null {
+  if (!niqqud) return null;
+  const found: string[] = [];
+  const marks: string[] = [];
+  for (const ch of niqqud.normalize("NFC")) {
+    if (/[א-ת]/.test(ch)) {
+      found.push(FINAL_TO_REGULAR[ch] ?? ch);
+      marks.push("");
+    } else if (/[\u0591-\u05C7]/.test(ch) && marks.length > 0) marks[marks.length - 1] += ch;
+  }
+  return found.join("") === letters.join("") ? marks : null;
+}
+
+/** Буквы нормализованного текста с местом в слове; слова разделены пробелами (`normalizeWords`). `niqqud`: огласованное написание того же текста. */
+function letterSpots(text: string, niqqud?: string): LetterSpot[] {
+  const spots = text
     .split(" ")
     .filter(Boolean)
     .flatMap((part) => {
       const letters = [...part];
-      return letters.map((ch, i) => ({ ch, first: i === 0, last: i === letters.length - 1 }));
+      return letters.map((ch, i): LetterSpot => ({ ch, first: i === 0, last: i === letters.length - 1, prev: letters[i - 1], next: letters[i + 1] }));
     });
+  const marks = letterMarks(niqqud, spots.map((spot) => spot.ch));
+  if (marks) {
+    spots.forEach((spot, i) => {
+      const m = marks[i] ?? "";
+      spot.dagesh = m.includes(DAGESH);
+      spot.sin = m.includes(SIN_DOT);
+      spot.vowel = spot.ch === "ו" && (m.includes(HOLAM) || m.includes(DAGESH));
+    });
+  }
+  return spots;
 }
 
-function skipCosts(letters: LetterSpot[]): number[] {
-  return letters.map(({ ch, first, last }) => {
+/**
+ * Цена убрать или добавить букву. י и ו бесплатны (полное и неполное написание, как и раньше). Буквы א и ה в середине слова
+ * мягкие: Whisper дописывает их как гласный (פארה вместо פרה, להכן вместо לכן, מהחר вместо מחר; ה с 01.12.2026). Удвоенная буква
+ * ожидаемого слова в его середине (такая же рядом) тоже мягкая: Whisper сливает ככה в כה (лишнюю букву в услышанном так не прощаем). В начале и на конце слова א и ה, а также ע везде настоящие:
+ * דם и אדם, שן и שעון, ילד и ילדה, כיסא и כיס это разные слова, поэтому там цена обычная.
+ */
+function skipCosts(letters: LetterSpot[], expected = false): number[] {
+  return letters.map(({ ch, first, last, prev, next }, i) => {
     if (ch === "ו" || ch === "י") return 0;
-    if (ch === "א" && !first && !last) return SOFT;
+    if ((ch === "א" || ch === "ה") && !first && !last) return SOFT;
+    // Удвоенная: та же буква перед ней или после, но не последняя в слове (ענן и עין остаются разными словами).
+    if (expected && !first && !last && (ch === prev || (ch === next && !letters[i + 1]?.last))) return SOFT;
     return FULL;
   });
 }
 
-/** Замена буквы на другую; `atEnd`: обе буквы последние в своих словах (פרה и פרא звучат одинаково). */
-function substituteCost(a: string, b: string, atEnd: boolean): number {
-  if (a === b) return 0;
-  if (SAME_SOUND.has(a + b)) return SOFT;
-  if (atEnd && (a + b === "הא" || a + b === "אה")) return SOFT;
+/** כ звучит «х»: без точки по огласовке, а без огласовки (услышанное, соседи) не в начале слова. */
+const soundsKh = (s: LetterSpot) => s.ch === "כ" && (s.dagesh === undefined ? !s.first : !s.dagesh);
+/** ב звучит «в»: так же, по огласовке или не в начале слова. */
+const soundsV = (s: LetterSpot) => s.ch === "ב" && (s.dagesh === undefined ? !s.first : !s.dagesh);
+
+/**
+ * Замена буквы услышанного (`a`) на букву ожидаемого слова (`b`). Мягко, если звук тот же: пары `SAME_SOUND`; ה и א на конце
+ * (פרה и פרא); по звуку в этом слове (01.12.2026): כ «х» и ח, ב «в» и ו-согласная, שׂ «с» и ס. В начале слова כ и ב звучат «к» и «б»,
+ * поэтому כלב и חלב по-прежнему разные слова.
+ */
+function substituteCost(a: LetterSpot, b: LetterSpot): number {
+  if (a.ch === b.ch) return 0;
+  const pair = a.ch + b.ch;
+  if (SAME_SOUND.has(pair)) return SOFT;
+  if (a.last && b.last && (pair === "הא" || pair === "אה")) return SOFT;
+  if ((pair === "חכ" && soundsKh(b)) || (pair === "כח" && soundsKh(a))) return SOFT;
+  if ((pair === "וב" && soundsV(b)) || (pair === "בו" && soundsV(a) && b.vowel === false)) return SOFT;
+  if (pair === "סש" && b.sin) return SOFT;
   return FULL;
 }
 
 /**
  * Расстояние между словами (оба уже нормализованы: `normalizeHebrew`, а у фразы `normalizeWords`, слова через пробел),
  * в единицах FULL и SOFT. Пробелы буквами не считаются: «אחרכך» и «אחר כך» совпадают, границы слов влияют только на цену
- * тихих букв в начале и конце слова.
+ * тихих букв в начале и конце слова. `niqqud`: огласованное ожидаемое слово, по нему видно, как звучат כ, ב и ש.
  */
-export function soundDistance(heard: string, expected: string): number {
+export function soundDistance(heard: string, expected: string, niqqud?: string): number {
   const a = letterSpots(heard);
-  const b = letterSpots(expected);
+  const b = letterSpots(expected, niqqud);
   const skipA = skipCosts(a);
-  const skipB = skipCosts(b);
+  const skipB = skipCosts(b, true);
   let prev: number[] = [0];
   for (let j = 1; j <= b.length; j++) prev[j] = (prev[j - 1] ?? 0) + (skipB[j - 1] ?? FULL);
   for (let i = 1; i <= a.length; i++) {
     const cur: number[] = [(prev[0] ?? 0) + (skipA[i - 1] ?? FULL)];
     const x = a[i - 1]!;
     for (let j = 1; j <= b.length; j++) {
-      const y = b[j - 1]!;
       cur[j] = Math.min(
         (prev[j] ?? 0) + (skipA[i - 1] ?? FULL),
         (cur[j - 1] ?? 0) + (skipB[j - 1] ?? FULL),
-        (prev[j - 1] ?? 0) + substituteCost(x.ch, y.ch, x.last && y.last),
+        (prev[j - 1] ?? 0) + substituteCost(x, b[j - 1]!),
       );
     }
     prev = cur;
@@ -155,7 +209,9 @@ export function soundDistance(heard: string, expected: string): number {
  */
 export function speechBudget(expected: string): number {
   // Слово без опорных согласных (או, אי): только точное совпадение, иначе подойдёт почти любая тихая буква.
-  if (!skipCosts(letterSpots(expected)).some((cost) => cost === FULL)) return 0;
+  // Опорная согласная: любая буква, кроме י, ו и א в середине слова (мягкая ה и удвоенная буква опорными остаются: גג, מהר).
+  const anchors = letterSpots(expected).filter(({ ch, first, last }) => ch !== "ו" && ch !== "י" && !(ch === "א" && !first && !last));
+  if (anchors.length === 0) return 0;
   // Допуск в одну ошибку, как и раньше, только от 4 букв без י и ו.
   return consonantSkeleton(expected).length >= 4 ? SPEECH_BUDGET_LONG : SPEECH_BUDGET_ANY;
 }
@@ -284,6 +340,8 @@ function heardVariants(heard: string): string[] {
 
 /** Ключ для точного сравнения: буквы без пробелов («אחר כך» и «אחרכך» одно и то же). */
 const glued = (normalized: string) => normalized.replaceAll(" ", "");
+/** Ключ «без разницы ה и ח»: ה не на конце слова считается ח (на конце ה это гласная «а»). */
+const hKey = (normalized: string) => normalized.replace(/ה(?=[^ ])/g, "ח").replaceAll(" ", "");
 
 /**
  * Разбор сравнения: совпало ли и насколько близко. Проверяем и всю фразу, и каждое слово по отдельности
@@ -297,12 +355,19 @@ const glued = (normalized: string) => normalized.replaceAll(" ", "");
  *
  * Ожидаемое слово может быть фразой из нескольких слов («אחר כך»): она сравнивается целиком, с одним допуском на всю фразу.
  * `value`: число, которое значит слово (у слов темы «Числа»). Whisper часто пишет числа цифрами («11»), и такой ответ засчитывается,
- * если цифры равны значению.
+ * если цифры равны значению. `niqqud`: огласованное слово урока; по нему видно, где כ и ב звучат «х» и «в», а ש звучит «с» (01.12.2026).
  */
-export function speechMatchDetail(heard: string, expected: string, rivals: readonly string[] = [], value?: number): SpeechMatchDetail {
+export function speechMatchDetail(
+  heard: string,
+  expected: string,
+  rivals: readonly string[] = [],
+  value?: number,
+  niqqud?: string,
+): SpeechMatchDetail {
   const e = normalizeWords(expected);
   const budget = e ? speechBudget(e) : 0;
-  const rivalKeys = [...new Set(rivals.map(normalizeWords))].filter((r) => r && glued(r) !== glued(e));
+  // Сосед, который отличается только ה и ח (מחר и מהר), не мешает: ученик эти буквы не различает, и Whisper тоже (01.12.2026).
+  const rivalKeys = [...new Set(rivals.map(normalizeWords))].filter((r) => r && glued(r) !== glued(e) && hKey(r) !== hKey(e));
   const raws = heardVariants(heard);
   // Соседи из нескольких слов, сказанные целиком: тогда засчитывать ожидаемое слово нельзя, даже если оно прозвучало внутри.
   const phraseRivals = new Set(rivalKeys.filter((r) => r.includes(" ")).map(glued));
@@ -323,7 +388,7 @@ export function speechMatchDetail(heard: string, expected: string, rivals: reado
       let blocker: string | undefined;
       let isLatin = false;
       if (candidate) {
-        c = soundDistance(candidate, e);
+        c = soundDistance(candidate, e, niqqud);
         if (c <= budget) blocker = saidRival ?? rivalKeys.find((r) => glued(r) === glued(candidate) || soundDistance(candidate, r) < c);
       } else {
         // Ивритских букв нет: возможно, иврит записан латиницей. Короткие слова (одна опорная согласная) так не проверяем:
