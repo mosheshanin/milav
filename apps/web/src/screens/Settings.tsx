@@ -12,14 +12,25 @@ import { saveErrorText } from "../lib/apiErrors";
 import { AUDIO_SPEEDS, AUDIO_SPEED_TITLES, loadAudioSpeed, setAudioSpeed, type AudioSpeed } from "../lib/audioSpeed";
 import { hapticsEnabled, setHapticsEnabled } from "../lib/haptic";
 import { plural } from "../lib/play";
-import { THEME_CHOICES, THEME_TITLES, loadThemeChoice, setThemeChoice, type ThemeChoice } from "../lib/theme";
+import {
+  PALETTES,
+  PALETTE_TITLES,
+  THEME_CHOICES,
+  THEME_TITLES,
+  loadPalette,
+  loadThemeChoice,
+  setPalette,
+  setThemeChoice,
+  type Palette,
+  type ThemeChoice,
+} from "../lib/theme";
 import { useBackButton } from "../lib/useBackButton";
 
 /**
- * Настройки пользователя. Разделы: оформление (тема; позже цветовые схемы), занятия (цель дня, род во фразах-примерах), звук и отклик
+ * Настройки пользователя. Разделы: оформление (тема и цветовая схема), занятия (цель дня, род во фразах-примерах), звук и отклик
  * (скорость озвучки, вибрация; позже выбор голоса озвучки), приватность (таблица лидеров, сравнение, политика конфиденциальности, удаление данных), внизу Telegram id и вход в панель
  * администратора (пункт панели виден только администраторам, docs/ADMIN.md).
- * Тема, скорость озвучки и вибрация хранятся на этом устройстве, остальное на сервере (PUT /api/settings).
+ * Тема, цветовая схема, скорость озвучки и вибрация хранятся на этом устройстве, остальное на сервере (PUT /api/settings).
  */
 export function Settings({
   onBack,
@@ -40,6 +51,7 @@ export function Settings({
   const [speed, setSpeed] = useState<AudioSpeed>(loadAudioSpeed);
   const [deleted, setDeleted] = useState(false);
   const [theme, setTheme] = useState<ThemeChoice>(loadThemeChoice);
+  const [palette, setPaletteState] = useState<Palette>(loadPalette);
   useBackButton(onBack);
 
   async function change(body: SettingsRequest) {
@@ -73,6 +85,17 @@ export function Settings({
             onChange={(c) => {
               setThemeChoice(c);
               setTheme(c);
+            }}
+          />
+          <Choice
+            label="Цветовая схема"
+            hint="«Хром» — белый и хромированные обводки, «Хром 3D» — объёмные кнопки, «Иней» — матовое стекло. У каждой схемы есть светлый и тёмный вид. Выбор хранится на этом устройстве."
+            options={PALETTES.map((p) => ({ value: p, title: PALETTE_TITLES[p] }))}
+            value={palette}
+            testId="palette"
+            onChange={(p) => {
+              setPalette(p);
+              setPaletteState(p);
             }}
           />
         </Section>

@@ -124,6 +124,195 @@
 }
 
 /*
+  Цветовые схемы (01.12.2026, решение владельца; выбор в «Настройках» → «Оформление», lib/theme.ts ставит data-palette
+  на <html>). «Обычная» (classic) — приложение как было, правил ниже для неё нет. «Хром»: белый, стально-синий акцент,
+  хромированные обводки. «Хром 3D»: те же цвета, кнопки объёмные, как клавиши с металлическим боком. «Иней»: ледяной
+  оттенок, матовое стекло. Превью: холст «Milav — новые темы оформления» (docs/CHANGELOG.md, 01.12.2026).
+
+  Схема переопределяет те же цветовые токены, что и тёмная тема, и у каждой схемы есть тёмные значения
+  (тест apps/api/src/theme-tokens.test.ts). Вид кнопок и карточек задают переменные --skin-*:
+    --skin-rim    градиент металлической обводки (кольцо по краю элемента);
+    --skin-drop   цвет мягкой тени под элементом;
+    --skin-gloss  блик сверху на кнопке;
+    --skin-side   с чем смешивается цвет кнопки для её «бока» в «Хром 3D»;
+    --skin-sheen  сколько своего цвета остаётся в самом светлом месте кнопки (меньше — ярче перелив);
+    --skin-page-image  фон страницы поверх --color-page (у «Инея» лёгкий ледяной градиент).
+*/
+:root:is([data-palette="chrome"], [data-palette="chrome3d"]) {
+  --color-accent: #2f6197;
+  --color-accent-soft: #e3ecf6;
+  --color-surface: #ffffff;
+  --color-page: #edf0f4;
+  --color-line: #dfe4ea;
+  --color-ink: #0f1a2a;
+  --color-ink-soft: #5a6576;
+
+  --skin-rim: linear-gradient(135deg, #ffffff 0%, #a9b3bf 16%, #f4f6f9 34%, #7c8695 52%, #e4e8ee 70%, #98a2af 86%, #ffffff 100%);
+  --skin-drop: rgb(31 45 66 / 0.14);
+  --skin-gloss: rgb(255 255 255 / 0.5);
+  --skin-side: #1d2a3a;
+  --skin-sheen: 80%;
+  --skin-page-image: none;
+}
+
+/* Тёмная пара «Хрома»: графит, обводка из тёмного металла. */
+:root:is([data-palette="chrome"], [data-palette="chrome3d"])[data-theme="dark"] {
+  --color-accent: #4b87c9;
+  --color-accent-soft: #1c2a3b;
+  --color-surface: #161c25;
+  --color-page: #0d1117;
+  --color-line: #283140;
+  --color-ink: #e9eef4;
+  --color-ink-soft: #9aa6b5;
+
+  --skin-rim: linear-gradient(135deg, #4b5563 0%, #d5dce4 20%, #3a4350 40%, #b3bdc9 62%, #454f5c 82%, #9aa5b2 100%);
+  --skin-drop: rgb(0 0 0 / 0.5);
+  --skin-gloss: rgb(255 255 255 / 0.14);
+  --skin-side: #000000;
+  --skin-sheen: 90%;
+  --skin-page-image: none;
+}
+
+:root[data-palette="chrome3d"] {
+  --color-page: #e9edf2;
+}
+
+:root[data-palette="chrome3d"][data-theme="dark"] {
+  --color-page: #0b0f14;
+}
+
+:root[data-palette="frost"] {
+  --color-accent: #1f6aa5;
+  --color-accent-soft: #dcebf8;
+  --color-surface: #fbfdff;
+  --color-page: #e8f1f9;
+  --color-line: #d5e3ef;
+  --color-ink: #0d2236;
+  --color-ink-soft: #506478;
+
+  --skin-rim: linear-gradient(135deg, #ffffff 0%, #c7d9ea 24%, #ffffff 46%, #a9c1da 68%, #ffffff 100%);
+  --skin-drop: rgb(40 80 120 / 0.16);
+  --skin-gloss: rgb(255 255 255 / 0.9);
+  --skin-side: #14324d;
+  --skin-sheen: 50%;
+  --skin-page-image: linear-gradient(165deg, #e1edf8 0%, #f6f9fc 48%, #d9e6f3 100%);
+}
+
+/* Тёмный «Иней»: ночной лёд. */
+:root[data-palette="frost"][data-theme="dark"] {
+  --color-accent: #3d86c6;
+  --color-accent-soft: #15304a;
+  --color-surface: #11202e;
+  --color-page: #0a1520;
+  --color-line: #213649;
+  --color-ink: #e6f0f8;
+  --color-ink-soft: #93a9bd;
+
+  --skin-rim: linear-gradient(135deg, rgb(255 255 255 / 0.4) 0%, rgb(140 180 220 / 0.2) 40%, rgb(255 255 255 / 0.32) 62%, rgb(120 160 200 / 0.18) 100%);
+  --skin-drop: rgb(0 0 0 / 0.45);
+  --skin-gloss: rgb(255 255 255 / 0.22);
+  --skin-side: #000000;
+  --skin-sheen: 84%;
+  --skin-page-image: linear-gradient(165deg, #0c1b2a 0%, #0a1520 50%, #0e2233 100%);
+}
+
+/*
+  Метки компонентов (ставятся в components/ui.tsx и других кнопках; в «Обычной» схеме ничего не меняют):
+    .key        нажимаемая кнопка; цвет кнопки в --kc задаёт .key-<тон> (по умолчанию цвет карточки);
+    .skin-card  карточка; .skin-chip  плашка-метка.
+  Правила ниже вне слоёв, поэтому сильнее классов Tailwind на тех же элементах: в схеме фон, обводку и тень задают они.
+*/
+.key-accent { --kc: var(--color-accent); }
+.key-accent-soft { --kc: var(--color-accent-soft); }
+.key-success { --kc: var(--color-success); }
+.key-success-soft { --kc: var(--color-success-soft); }
+.key-danger { --kc: var(--color-danger); }
+.key-line { --kc: var(--color-line); }
+.key-page { --kc: var(--color-page); }
+
+/* Металлическая обводка: кольцо по краю элемента. Собственный фон элемента (и заливка прогресса) остаётся под ним. */
+:root:is([data-palette="chrome"], [data-palette="chrome3d"], [data-palette="frost"]) :is(.key, .skin-card, .skin-chip) {
+  position: relative;
+  border-width: 0;
+}
+:root:is([data-palette="chrome"], [data-palette="chrome3d"], [data-palette="frost"]) :is(.key, .skin-card, .skin-chip)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  padding: var(--skin-rim-width, 1.5px);
+  border-radius: inherit;
+  background: var(--skin-rim);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Кнопка: грань с металлическим переливом цвета --kc. */
+:root:is([data-palette="chrome"], [data-palette="chrome3d"]) .key {
+  --skin-rim-width: 2px;
+  background: linear-gradient(
+    180deg,
+    color-mix(in oklab, var(--kc, var(--color-surface)) var(--skin-sheen), white) 0%,
+    var(--kc, var(--color-surface)) 55%,
+    color-mix(in oklab, var(--kc, var(--color-surface)) 90%, black) 100%
+  );
+  transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.15s ease;
+}
+:root[data-palette="chrome"] .key {
+  box-shadow: inset 0 1px 0 var(--skin-gloss), 0 4px 12px var(--skin-drop);
+}
+:root[data-palette="chrome"] .key:active:not(:disabled) {
+  opacity: 1;
+  transform: scale(0.97);
+  box-shadow: inset 0 2px 6px rgb(0 0 0 / 0.22);
+}
+
+/* «Хром 3D»: у кнопки снизу металлический бок; нажатая (и выбранная: этап, вариант в настройках) утоплена. */
+:root[data-palette="chrome3d"] .key {
+  --key-side: color-mix(in oklab, var(--kc, var(--color-surface)) 55%, var(--skin-side));
+  box-shadow: inset 0 2px 0 var(--skin-gloss), 0 5px 0 var(--key-side), 0 9px 16px var(--skin-drop);
+}
+:root[data-palette="chrome3d"] :is(.key:active:not(:disabled), .key[aria-selected="true"], .key[aria-checked="true"]) {
+  opacity: 1;
+  transform: translateY(4px);
+  box-shadow: inset 0 2px 4px rgb(0 0 0 / 0.18), 0 1px 0 var(--key-side), 0 2px 4px var(--skin-drop);
+}
+
+/* «Иней»: стеклянная кнопка с бликами по углам. */
+:root[data-palette="frost"] .key {
+  background: linear-gradient(
+    45deg,
+    color-mix(in oklab, var(--kc, var(--color-surface)) var(--skin-sheen), white) 0%,
+    var(--kc, var(--color-surface)) 20%,
+    var(--kc, var(--color-surface)) 80%,
+    color-mix(in oklab, var(--kc, var(--color-surface)) var(--skin-sheen), white) 100%
+  );
+  box-shadow: inset 2px -2px 1px -1px var(--skin-gloss), inset -2px 2px 1px -1px var(--skin-gloss),
+    inset 0 0 1px rgb(20 50 80 / 0.45), 0 6px 14px var(--skin-drop);
+  transition: transform 0.1s ease, box-shadow 0.1s ease, opacity 0.15s ease;
+}
+:root[data-palette="frost"] .key:active:not(:disabled) {
+  opacity: 1;
+  transform: scale(0.97);
+}
+
+/* Карточки. */
+:root[data-palette="chrome"] .skin-card {
+  box-shadow: 0 10px 28px var(--skin-drop);
+}
+:root[data-palette="chrome3d"] .skin-card {
+  box-shadow: 0 5px 0 color-mix(in oklab, var(--color-line) 70%, var(--skin-side)), 0 12px 24px var(--skin-drop);
+}
+:root[data-palette="frost"] .skin-card {
+  background-color: color-mix(in oklab, var(--color-surface) 62%, transparent);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: inset 0 1px 0 var(--skin-gloss), 0 12px 30px var(--skin-drop);
+}
+
+/*
   Безопасная зона: вырез экрана, скруглённые углы и полоска «домой» на iPhone.
   env(safe-area-inset-*) работает благодаря viewport-fit=cover (index.html). Telegram 8.0+ сам задаёт
   --tg-safe-area-inset-* (вырез устройства) и --tg-content-safe-area-inset-* (свои кнопки поверх приложения
@@ -196,6 +385,9 @@
     margin: 0;
     font-family: var(--font-sans);
     background-color: var(--color-page);
+    /* Фон схемы «Иней» (index.css, «Цветовые схемы»); у остальных нет. */
+    background-image: var(--skin-page-image, none);
+    background-attachment: fixed;
     color: var(--color-ink);
     -webkit-tap-highlight-color: transparent;
   }

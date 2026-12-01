@@ -1,8 +1,10 @@
-// Тема оформления: светлая, тёмная или «как в Telegram». Выбор хранится на этом устройстве (как вибрация).
+// Тема оформления: светлая, тёмная или «как в Telegram», и цветовая схема (01.12.2026): «Обычная», «Хром», «Хром 3D»,
+// «Иней». Оба выбора хранятся на этом устройстве (как вибрация).
 //
-// Как устроено: цвета интерфейса это токены в index.css; тёмная тема переопределяет их под `:root[data-theme="dark"]`.
-// Здесь только выбор темы и её применение: атрибут `data-theme` на <html>, `color-scheme`, цвет шапки и фона Telegram.
-// Позже сюда же добавится цветовая схема (атрибут `data-palette` и свои наборы токенов), выбор голоса живёт отдельно.
+// Как устроено: цвета интерфейса это токены в index.css; тёмная тема переопределяет их под `:root[data-theme="dark"]`,
+// схема под `:root[data-palette="…"]` (у каждой схемы светлые и тёмные значения). Вид кнопок и карточек схемы (хромовая
+// обводка, объём, стекло) тоже в index.css: компоненты только помечены классами `key`, `skin-card`, `skin-chip`.
+// Здесь выбор и применение: атрибуты `data-theme` и `data-palette` на <html>, `color-scheme`, цвет шапки и фона Telegram.
 import { getTelegram } from "../telegram";
 
 export type ThemeChoice = "system" | "light" | "dark";
@@ -18,6 +20,21 @@ export const THEME_TITLES: Record<ThemeChoice, string> = {
 
 /** Ключ в localStorage. */
 export const THEME_KEY = "milav:theme";
+
+/** Цветовая схема. «Обычная» выглядит как приложение до схем. */
+export type Palette = "classic" | "chrome" | "chrome3d" | "frost";
+
+export const PALETTES: readonly Palette[] = ["classic", "chrome", "chrome3d", "frost"];
+
+export const PALETTE_TITLES: Record<Palette, string> = {
+  classic: "Обычная",
+  chrome: "Хром",
+  chrome3d: "Хром 3D",
+  frost: "Иней",
+};
+
+/** Ключ схемы в localStorage. */
+export const PALETTE_KEY = "milav:palette";
 
 /** Минимум от Storage, чтобы код проверялся без браузера. */
 export interface ThemeStorage {
@@ -47,6 +64,23 @@ export function saveThemeChoice(choice: ThemeChoice, storage: ThemeStorage | nul
     storage?.setItem(THEME_KEY, choice);
   } catch {
     // Хранилище недоступно: выбор не запомнится, но применится до закрытия приложения.
+  }
+}
+
+export function loadPalette(storage: ThemeStorage | null = localStorageOrNull()): Palette {
+  try {
+    const value = storage?.getItem(PALETTE_KEY);
+    return PALETTES.includes(value as Palette) ? (value as Palette) : "classic";
+  } catch {
+    return "classic";
+  }
+}
+
+export function savePalette(palette: Palette, storage: ThemeStorage | null = localStorageOrNull()): void {
+  try {
+    storage?.setItem(PALETTE_KEY, palette);
+  } catch {
+    // Хранилище недоступно: схема не запомнится, но применится до закрытия приложения.
   }
 }
 
@@ -92,11 +126,12 @@ export function onThemeChange(listener: (theme: Theme) => void): () => void {
 }
 
 /** Применяет тему к странице и красит шапку и фон Telegram в цвета приложения. Старые версии Telegram пропускаются. */
-export function applyTheme(choice: ThemeChoice = loadThemeChoice()): Theme {
+export function applyTheme(choice: ThemeChoice = loadThemeChoice(), palette: Palette = loadPalette()): Theme {
   const tg = getTelegram();
   const theme = resolveTheme(choice, tg?.colorScheme, prefersDark());
   const root = document.documentElement;
   root.dataset.theme = theme;
+  root.dataset.palette = palette;
   root.style.colorScheme = theme;
   const page = cssToken("--color-page", theme === "dark" ? "#0f172a" : "#f8fafc");
   const surface = cssToken("--color-surface", theme === "dark" ? "#1e293b" : "#ffffff");
@@ -129,6 +164,12 @@ export function applyTheme(choice: ThemeChoice = loadThemeChoice()): Theme {
 export function setThemeChoice(choice: ThemeChoice): Theme {
   saveThemeChoice(choice);
   return applyTheme(choice);
+}
+
+/** Сохраняет цветовую схему и сразу применяет её (цвет шапки Telegram тоже меняется). */
+export function setPalette(palette: Palette): void {
+  savePalette(palette);
+  applyTheme(loadThemeChoice(), palette);
 }
 
 /**

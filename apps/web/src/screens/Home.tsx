@@ -35,7 +35,7 @@ const SECTIONS: Section[] = ["basics", "numbers", "nouns", "verbs", "adjectives"
 type Progress = Record<string, LessonProgressResponse>;
 
 /** Карточка раздела без внутреннего отступа: отступы задают заголовок и список внутри. */
-const FOLD_CARD = "rounded-card border border-line bg-surface";
+const FOLD_CARD = "skin-card rounded-card border border-line bg-surface";
 
 /** Уроки: сначала алфавит (с него начинает новичок), потом разделы и темы. Разделы и темы сворачиваются. */
 export function Home({

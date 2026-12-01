@@ -2,13 +2,17 @@ import type { ButtonHTMLAttributes, HTMLAttributes, ReactNode } from "react";
 
 type Variant = "primary" | "secondary" | "success" | "ghost" | "danger";
 
+/**
+ * `key` и `key-<тон>`: метка для цветовых схем (index.css, «Цветовые схемы»). В «Обычной» схеме кнопка выглядит по классам
+ * Tailwind здесь; в «Хроме», «Хром 3D» и «Инее» обводку, объём и нажатие задаёт index.css по цвету тона.
+ */
 const VARIANTS: Record<Variant, string> = {
-  primary: "bg-accent text-white active:opacity-80",
-  secondary: "bg-accent-soft text-accent active:opacity-80",
-  success: "bg-success text-white active:opacity-80",
-  ghost: "bg-surface text-ink border border-line active:bg-page",
+  primary: "key key-accent bg-accent text-white active:opacity-80",
+  secondary: "key key-accent-soft bg-accent-soft text-accent active:opacity-80",
+  success: "key key-success bg-success text-white active:opacity-80",
+  ghost: "key bg-surface text-ink border border-line active:bg-page",
   /** Необратимое действие (удаление данных). */
-  danger: "bg-danger text-white active:opacity-80",
+  danger: "key key-danger bg-danger text-white active:opacity-80",
 };
 
 interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
@@ -34,7 +38,7 @@ export function Card({
   ...rest
 }: { children: ReactNode; className?: string } & Omit<HTMLAttributes<HTMLElement>, "className" | "children">) {
   return (
-    <section {...rest} className={`rounded-card border border-line bg-surface p-block ${className}`}>
+    <section {...rest} className={`skin-card rounded-card border border-line bg-surface p-block ${className}`}>
       {children}
     </section>
   );
@@ -68,7 +72,7 @@ const CHIP_TONES: Record<ChipTone, [bg: string, text: string]> = {
 /** Классы плашки-метки без вертикального отступа: им пользуются и `Chip`, и кнопки в виде плашки (ссылка на викторину). */
 export function chipClass(tone: ChipTone, raised = false): string {
   const [bg, text] = CHIP_TONES[tone];
-  return `inline-flex items-center gap-1 rounded-full px-3 text-sm font-semibold ${raised ? "bg-surface" : bg} ${text}`;
+  return `skin-chip inline-flex items-center gap-1 rounded-full px-3 text-sm font-semibold ${raised ? "bg-surface" : bg} ${text}`;
 }
 
 /** Сообщение на весь экран: загрузка, ошибка, «откройте в Telegram». */

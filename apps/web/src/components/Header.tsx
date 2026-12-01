@@ -48,7 +48,7 @@ export function Header({
           title={me.status.name}
           aria-label={`Статус: ${me.status.name}. Открыть достижения`}
           data-testid="status-button"
-          className="relative flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl leading-none active:opacity-80"
+          className="relative flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl key key-accent-soft leading-none active:opacity-80"
         >
           {me.status.symbol}
           {me.play.unseenBadges > 0 && (
@@ -59,7 +59,7 @@ export function Header({
         <span
           title={me.status.name}
           aria-label={`Статус: ${me.status.name}`}
-          className="flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl leading-none"
+          className="flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl key key-accent-soft leading-none"
         >
           {me.status.symbol}
         </span>

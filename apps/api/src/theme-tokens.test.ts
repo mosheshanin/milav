@@ -40,3 +40,47 @@ describe("токены тёмной темы", () => {
     expect(css).toContain("--color-scrim");
   });
 });
+
+// Цветовые схемы (01.12.2026): блоки `:root[data-palette="…"]` и их тёмные пары с `[data-theme="dark"]`.
+// Правила для элементов (`:root[data-palette="…"] .key`) здесь не токены: у них в селекторе есть класс.
+const PALETTES = ["chrome", "chrome3d", "frost"] as const;
+
+function paletteBlocks(): { selector: string; body: string }[] {
+  const found: { selector: string; body: string }[] = [];
+  for (const m of css.matchAll(/(?:^|\n)(:root[^{}]*data-palette[^{}]*)\{([^{}]*)\}/g)) {
+    const selector = m[1]!.trim();
+    if (/\.[a-z]/.test(selector)) continue;
+    found.push({ selector, body: m[2]! });
+  }
+  return found;
+}
+
+const tokens = (text: string) => new Set([...text.matchAll(/(--(?:color|skin)-[\w-]+)\s*:/g)].map((m) => m[1]!));
+
+function paletteTokens(palette: string, dark: boolean): Set<string> {
+  const all = new Set<string>();
+  for (const { selector, body } of paletteBlocks()) {
+    if (!selector.includes(`data-palette="${palette}"`)) continue;
+    if (selector.includes('data-theme="dark"') !== dark) continue;
+    for (const t of tokens(body)) all.add(t);
+  }
+  return all;
+}
+
+describe("токены цветовых схем", () => {
+  const light = colors(block("@theme"));
+
+  it.each(PALETTES)("схема %s задана и для светлой, и для тёмной темы одними и теми же токенами", (palette) => {
+    const day = paletteTokens(palette, false);
+    const night = paletteTokens(palette, true);
+    expect(day.size).toBeGreaterThan(0);
+    expect([...day].filter((t) => !night.has(t))).toEqual([]);
+    expect([...night].filter((t) => !day.has(t))).toEqual([]);
+  });
+
+  it.each(PALETTES)("схема %s не вводит цветов, которых нет в @theme, и задаёт обводку", (palette) => {
+    const day = paletteTokens(palette, false);
+    expect([...day].filter((t) => t.startsWith("--color-") && !light.has(t))).toEqual([]);
+    expect(day.has("--skin-rim")).toBe(true);
+  });
+});

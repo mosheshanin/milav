@@ -1,5 +1,17 @@
 import { describe, expect, it } from "vitest";
-import { THEME_CHOICES, THEME_KEY, loadThemeChoice, resolveTheme, saveThemeChoice, type ThemeStorage } from "./theme";
+import {
+  PALETTES,
+  PALETTE_KEY,
+  PALETTE_TITLES,
+  THEME_CHOICES,
+  THEME_KEY,
+  loadPalette,
+  loadThemeChoice,
+  resolveTheme,
+  savePalette,
+  saveThemeChoice,
+  type ThemeStorage,
+} from "./theme";
 
 function memoryStorage(initial: Record<string, string> = {}): ThemeStorage & { data: Record<string, string> } {
   const data = { ...initial };
@@ -57,5 +69,40 @@ describe("какая тема получится", () => {
     expect(resolveTheme("system", undefined, true)).toBe("dark");
     expect(resolveTheme("system", undefined, false)).toBe("light");
     expect(resolveTheme("system", "unknown", true)).toBe("dark");
+  });
+});
+
+describe("цветовая схема", () => {
+  it("по умолчанию «Обычная»", () => {
+    expect(loadPalette(memoryStorage())).toBe("classic");
+    expect(loadPalette(null)).toBe("classic");
+  });
+
+  it("схемы владельца: Обычная, Хром, Хром 3D, Иней", () => {
+    expect(PALETTES.map((p) => PALETTE_TITLES[p])).toEqual(["Обычная", "Хром", "Хром 3D", "Иней"]);
+  });
+
+  it("сохраняется и читается каждая схема, хранится отдельно от темы", () => {
+    for (const palette of PALETTES) {
+      const storage = memoryStorage({ [THEME_KEY]: "dark" });
+      savePalette(palette, storage);
+      expect(storage.data[PALETTE_KEY]).toBe(palette);
+      expect(loadPalette(storage)).toBe(palette);
+      expect(loadThemeChoice(storage)).toBe("dark");
+    }
+  });
+
+  it("мусор и сломанное хранилище дают «Обычную»", () => {
+    expect(loadPalette(memoryStorage({ [PALETTE_KEY]: "gold" }))).toBe("classic");
+    const broken: ThemeStorage = {
+      getItem: () => {
+        throw new Error("нет доступа");
+      },
+      setItem: () => {
+        throw new Error("нет доступа");
+      },
+    };
+    expect(loadPalette(broken)).toBe("classic");
+    expect(() => savePalette("frost", broken)).not.toThrow();
   });
 });

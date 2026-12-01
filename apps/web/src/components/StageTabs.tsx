@@ -48,15 +48,15 @@ export function StageTabs({
             data-testid={`tab-${stage}`}
             data-state={done ? "done" : locked ? "locked" : "open"}
             onClick={() => onSelect(stage)}
-            className={`flex min-h-20 flex-col items-center justify-center gap-1.5 rounded-control border-2 px-1 text-sm font-semibold transition ${
+            className={`key flex min-h-20 flex-col items-center justify-center gap-1.5 rounded-control border-2 px-1 text-sm font-semibold transition ${
               active
                 ? done
-                  ? "border-success/60 bg-success-soft text-success"
-                  : "border-accent/50 bg-accent-soft text-accent"
+                  ? "key-success-soft border-success/60 bg-success-soft text-success"
+                  : "key-accent-soft border-accent/50 bg-accent-soft text-accent"
                 : done
-                  ? "border-success/25 bg-success-soft text-success"
+                  ? "key-success-soft border-success/25 bg-success-soft text-success"
                   : locked
-                    ? "border-line bg-page text-ink-soft opacity-50"
+                    ? "key-page border-line bg-page text-ink-soft opacity-50"
                     : "border-line bg-surface text-ink"
             }`}
           >

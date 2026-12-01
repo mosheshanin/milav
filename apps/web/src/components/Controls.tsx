@@ -45,7 +45,7 @@ export function Choice<T extends string | number>({
             disabled={disabled}
             onClick={() => onChange(o.value)}
             className={`min-h-10 rounded-full px-4 font-semibold ${
-              value === o.value ? "bg-accent text-white" : "bg-line text-ink-soft"
+              value === o.value ? "key key-accent bg-accent text-white" : "key key-line bg-line text-ink-soft"
             }`}
           >
             {o.title}

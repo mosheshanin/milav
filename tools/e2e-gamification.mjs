@@ -198,6 +198,31 @@ await page.waitForSelector('[data-testid="settings"]');
 check((await themeOf()) === "dark", "после перезагрузки остаёмся на «Настройках» в тёмной теме");
 await page.click('[data-testid="theme-system"]');
 check((await themeOf()) === "light", "«Как в Telegram» снова даёт светлую");
+// Цветовые схемы (01.12.2026): «Обычная» по умолчанию, у остальных у кнопок появляется тень (обводка, объём или стекло),
+// выбор хранится на устройстве и переживает перезагрузку; тёмная тема со схемой берёт её тёмные цвета.
+const paletteOf = () => page.evaluate(() => document.documentElement.dataset.palette);
+const keyShadow = () =>
+  page.evaluate(() => getComputedStyle(document.querySelector('[data-testid="palette-classic"]')).boxShadow);
+check((await paletteOf()) === "classic", "по умолчанию цветовая схема «Обычная»");
+check((await keyShadow()) === "none", "в «Обычной» у кнопок нет тени, как раньше");
+for (const palette of ["chrome", "chrome3d", "frost"]) {
+  await page.click(`[data-testid="palette-${palette}"]`);
+  check((await paletteOf()) === palette, `схема ${palette} включена`);
+  check((await keyShadow()) !== "none", `в схеме ${palette} у кнопок есть тень`);
+  check((await pageBg()) !== lightBg, `в схеме ${palette} свой фон страницы`);
+  await shot(page, `05d-settings-${palette}`);
+}
+await page.reload();
+await page.waitForSelector('[data-testid="settings"]');
+check((await paletteOf()) === "frost", "после перезагрузки схема «Иней» осталась");
+check((await radioChecked("palette-frost")) === "true", "в настройках выбран «Иней»");
+await page.click('[data-testid="theme-dark"]');
+const frostDark = await pageBg();
+await shot(page, "05e-settings-frost-dark");
+await page.click('[data-testid="palette-classic"]');
+check((await pageBg()) !== frostDark, "тёмный «Иней» отличается от обычной тёмной темы");
+await page.click('[data-testid="theme-system"]');
+check((await paletteOf()) === "classic" && (await pageBg()) === lightBg, "«Обычная» и светлая тема вернули прежний вид");
 // Скорость озвучки (задача 12): по умолчанию обычная, «Медленнее» запоминается на устройстве и переживает перезагрузку.
 check((await radioChecked("audio-speed-normal")) === "true", "скорость озвучки по умолчанию обычная");
 await page.click('[data-testid="audio-speed-slow"]');

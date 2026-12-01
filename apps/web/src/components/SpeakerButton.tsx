@@ -24,7 +24,7 @@ export function SpeakerButton({ item, label, testId }: { item: Playable; label: 
       data-testid={testId}
       data-state={state}
       className={`relative flex size-10 shrink-0 items-center justify-center rounded-full transition-colors active:opacity-80 ${
-        playing ? "bg-accent text-white" : "bg-accent-soft text-accent"
+        playing ? "key key-accent bg-accent text-white" : "key key-accent-soft bg-accent-soft text-accent"
       }`}
     >
       {playing && (

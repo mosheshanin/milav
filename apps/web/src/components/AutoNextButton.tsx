@@ -5,8 +5,8 @@ import { Button } from "./ui";
 type Tone = "primary" | "success";
 
 const SOFT: Record<Tone, string> = {
-  primary: "bg-accent-soft text-accent",
-  success: "bg-success-soft text-success",
+  primary: "key key-accent-soft bg-accent-soft text-accent",
+  success: "key key-success-soft bg-success-soft text-success",
 };
 const SOLID: Record<Tone, string> = {
   primary: "bg-accent text-white",
