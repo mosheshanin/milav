@@ -43,7 +43,7 @@ describe("токены тёмной темы", () => {
 
 // Цветовые схемы (01.12.2026): блоки `:root[data-palette="…"]` и их тёмные пары с `[data-theme="dark"]`.
 // Правила для элементов (`:root[data-palette="…"] .key`) здесь не токены: у них в селекторе есть класс.
-const PALETTES = ["chrome", "chrome3d", "frost"] as const;
+const PALETTES = ["chrome", "chrome3d", "frost", "stickers", "zefir"] as const;
 
 function paletteBlocks(): { selector: string; body: string }[] {
   const found: { selector: string; body: string }[] = [];

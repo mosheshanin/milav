@@ -1,5 +1,5 @@
 // Тема оформления: светлая, тёмная или «как в Telegram», и цветовая схема (01.12.2026): «Обычная», «Хром», «Хром 3D»,
-// «Иней». Оба выбора хранятся на этом устройстве (как вибрация).
+// «Иней», «Стикеры», «Зефир». Оба выбора хранятся на этом устройстве (как вибрация).
 //
 // Как устроено: цвета интерфейса это токены в index.css; тёмная тема переопределяет их под `:root[data-theme="dark"]`,
 // схема под `:root[data-palette="…"]` (у каждой схемы светлые и тёмные значения). Вид кнопок и карточек схемы (хромовая
@@ -22,15 +22,17 @@ export const THEME_TITLES: Record<ThemeChoice, string> = {
 export const THEME_KEY = "milav:theme";
 
 /** Цветовая схема. «Обычная» выглядит как приложение до схем. */
-export type Palette = "classic" | "chrome" | "chrome3d" | "frost";
+export type Palette = "classic" | "chrome" | "chrome3d" | "frost" | "stickers" | "zefir";
 
-export const PALETTES: readonly Palette[] = ["classic", "chrome", "chrome3d", "frost"];
+export const PALETTES: readonly Palette[] = ["classic", "chrome", "chrome3d", "frost", "stickers", "zefir"];
 
 export const PALETTE_TITLES: Record<Palette, string> = {
   classic: "Обычная",
   chrome: "Хром",
   chrome3d: "Хром 3D",
   frost: "Иней",
+  stickers: "Стикеры",
+  zefir: "Зефир",
 };
 
 /** Ключ схемы в localStorage. */

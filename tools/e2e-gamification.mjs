@@ -205,7 +205,7 @@ const keyShadow = () =>
   page.evaluate(() => getComputedStyle(document.querySelector('[data-testid="palette-classic"]')).boxShadow);
 check((await paletteOf()) === "classic", "по умолчанию цветовая схема «Обычная»");
 check((await keyShadow()) === "none", "в «Обычной» у кнопок нет тени, как раньше");
-for (const palette of ["chrome", "chrome3d", "frost"]) {
+for (const palette of ["chrome", "chrome3d", "stickers", "zefir", "frost"]) {
   await page.click(`[data-testid="palette-${palette}"]`);
   check((await paletteOf()) === palette, `схема ${palette} включена`);
   check((await keyShadow()) !== "none", `в схеме ${palette} у кнопок есть тень`);

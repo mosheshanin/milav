@@ -127,7 +127,9 @@
   Цветовые схемы (01.12.2026, решение владельца; выбор в «Настройках» → «Оформление», lib/theme.ts ставит data-palette
   на <html>). «Обычная» (classic) — приложение как было, правил ниже для неё нет. «Хром»: белый, стально-синий акцент,
   хромированные обводки. «Хром 3D»: те же цвета, кнопки объёмные, как клавиши с металлическим боком. «Иней»: ледяной
-  оттенок, матовое стекло. Превью: холст «Milav — новые темы оформления» (docs/CHANGELOG.md, 01.12.2026).
+  оттенок, матовое стекло. «Стикеры»: цвета логотипа, чёрная обводка и жёсткая тень, как у наклейки. «Зефир»: пастель,
+  мягкий объём без обводок, крупные скругления. Шрифты схемы не меняют (правило владельца). Превью: холст
+  «Milav — новые темы оформления» (docs/CHANGELOG.md, 01.12.2026).
 
   Схема переопределяет те же цветовые токены, что и тёмная тема, и у каждой схемы есть тёмные значения
   (тест apps/api/src/theme-tokens.test.ts). Вид кнопок и карточек задают переменные --skin-*:
@@ -136,7 +138,9 @@
     --skin-gloss  блик сверху на кнопке;
     --skin-side   с чем смешивается цвет кнопки для её «бока» в «Хром 3D»;
     --skin-sheen  сколько своего цвета остаётся в самом светлом месте кнопки (меньше — ярче перелив);
-    --skin-page-image  фон страницы поверх --color-page (у «Инея» лёгкий ледяной градиент).
+    --skin-page-image  фон страницы поверх --color-page (у «Инея» лёгкий ледяной градиент);
+    --skin-primary, --skin-on-primary  у «Стикеров» и «Зефира» основная кнопка своего цвета (оранжевая, персиковая)
+                  с тёмным текстом, а не цвета акцента: акцент остаётся для ссылок, плашек и прогресса.
 */
 :root:is([data-palette="chrome"], [data-palette="chrome3d"]) {
   --color-accent: #2f6197;
@@ -216,6 +220,97 @@
   --skin-page-image: linear-gradient(165deg, #0c1b2a 0%, #0a1520 50%, #0e2233 100%);
 }
 
+/* «Стикеры»: цвета граней логотипа (тёмно-синий, оранжевый, зелёный), чёрная «обводка наклейки». */
+:root[data-palette="stickers"] {
+  --color-accent: #005484;
+  --color-accent-soft: #d3e8f6;
+  --color-success: #00843d;
+  --color-success-soft: #cdeed9;
+  --color-surface: #ffffff;
+  --color-page: #fff3cf;
+  --color-line: #eadfbf;
+  --color-ink: #141414;
+  --color-ink-soft: #4a4438;
+
+  --skin-rim: linear-gradient(#141414, #141414);
+  --skin-drop: #141414;
+  --skin-gloss: transparent;
+  --skin-side: #141414;
+  --skin-sheen: 100%;
+  --skin-page-image: none;
+  --skin-primary: #ff7a00;
+  --skin-on-primary: #141414;
+}
+
+/* Тёмные «Стикеры»: графитовый фон, те же яркие наклейки с чёрной обводкой. */
+:root[data-palette="stickers"][data-theme="dark"] {
+  --color-accent: #6cc4f0;
+  --color-accent-soft: #1d3a50;
+  --color-success: #3ccf7a;
+  --color-success-soft: #143a24;
+  --color-surface: #30343d;
+  --color-page: #23262d;
+  --color-line: #464b56;
+  --color-ink: #f5f3ee;
+  --color-ink-soft: #bdb7ab;
+
+  --skin-rim: linear-gradient(#0b0b0b, #0b0b0b);
+  --skin-drop: #0b0b0b;
+  --skin-gloss: transparent;
+  --skin-side: #0b0b0b;
+  --skin-sheen: 100%;
+  --skin-page-image: none;
+  --skin-primary: #ff8a1f;
+  --skin-on-primary: #141414;
+}
+
+/* «Зефир»: лавандовый фон, мягкий «пластилиновый» объём, персиковая основная кнопка, крупные скругления. */
+:root[data-palette="zefir"] {
+  --radius-card: 1.75rem;
+  --radius-control: 1.25rem;
+
+  --color-accent: #6a4fd1;
+  --color-accent-soft: #e6deff;
+  --color-success: #1f8a52;
+  --color-success-soft: #d4f5e2;
+  --color-surface: #ffffff;
+  --color-page: #f6f1ff;
+  --color-line: #e6defa;
+  --color-ink: #2a2340;
+  --color-ink-soft: #625a7c;
+
+  --skin-rim: none;
+  --skin-drop: rgb(120 90 200 / 0.16);
+  --skin-gloss: rgb(255 255 255 / 0.85);
+  --skin-side: rgb(90 60 190 / 0.2);
+  --skin-sheen: 70%;
+  --skin-page-image: none;
+  --skin-primary: #ff9a76;
+  --skin-on-primary: #3a1608;
+}
+
+/* Тёмный «Зефир»: ночная лаванда. */
+:root[data-palette="zefir"][data-theme="dark"] {
+  --color-accent: #8a72f5;
+  --color-accent-soft: #2f2754;
+  --color-success: #3cc47f;
+  --color-success-soft: #173a2a;
+  --color-surface: #262040;
+  --color-page: #1b1630;
+  --color-line: #3a3260;
+  --color-ink: #efeaff;
+  --color-ink-soft: #aaa0cc;
+
+  --skin-rim: none;
+  --skin-drop: rgb(0 0 0 / 0.45);
+  --skin-gloss: rgb(255 255 255 / 0.1);
+  --skin-side: rgb(0 0 0 / 0.35);
+  --skin-sheen: 82%;
+  --skin-page-image: none;
+  --skin-primary: #ff9a76;
+  --skin-on-primary: #3a1608;
+}
+
 /*
   Метки компонентов (ставятся в components/ui.tsx и других кнопках; в «Обычной» схеме ничего не меняют):
     .key        нажимаемая кнопка; цвет кнопки в --kc задаёт .key-<тон> (по умолчанию цвет карточки);
@@ -231,11 +326,11 @@
 .key-page { --kc: var(--color-page); }
 
 /* Металлическая обводка: кольцо по краю элемента. Собственный фон элемента (и заливка прогресса) остаётся под ним. */
-:root:is([data-palette="chrome"], [data-palette="chrome3d"], [data-palette="frost"]) :is(.key, .skin-card, .skin-chip) {
+:root:is([data-palette="chrome"], [data-palette="chrome3d"], [data-palette="frost"], [data-palette="stickers"], [data-palette="zefir"]) :is(.key, .skin-card, .skin-chip) {
   position: relative;
   border-width: 0;
 }
-:root:is([data-palette="chrome"], [data-palette="chrome3d"], [data-palette="frost"]) :is(.key, .skin-card, .skin-chip)::before {
+:root:is([data-palette="chrome"], [data-palette="chrome3d"], [data-palette="frost"], [data-palette="stickers"], [data-palette="zefir"]) :is(.key, .skin-card, .skin-chip)::before {
   content: "";
   position: absolute;
   inset: 0;
@@ -310,6 +405,55 @@
   -webkit-backdrop-filter: blur(14px);
   backdrop-filter: blur(14px);
   box-shadow: inset 0 1px 0 var(--skin-gloss), 0 12px 30px var(--skin-drop);
+}
+
+/* «Стикеры»: плоская заливка, чёрная обводка, жёсткая тень без размытия; нажатая и выбранная кнопка опускается на тень. */
+:root[data-palette="stickers"] .key {
+  --skin-rim-width: 2.5px;
+  background: var(--kc, var(--color-surface));
+  box-shadow: 0 4px 0 var(--skin-drop);
+  transition: transform 0.08s ease, box-shadow 0.08s ease, opacity 0.15s ease;
+}
+:root[data-palette="stickers"] :is(.key:active:not(:disabled), .key[aria-selected="true"], .key[aria-checked="true"]) {
+  opacity: 1;
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--skin-drop);
+}
+:root[data-palette="stickers"] .skin-card {
+  --skin-rim-width: 3px;
+  box-shadow: 5px 5px 0 var(--skin-drop);
+}
+:root[data-palette="stickers"] .skin-chip {
+  --skin-rim-width: 2px;
+  box-shadow: 0 2px 0 var(--skin-drop);
+}
+
+/* «Зефир»: без обводок, объём из мягких теней внутри и снаружи; нажатая и выбранная кнопка мягко вдавлена. */
+:root[data-palette="zefir"] .key {
+  background: var(--kc, var(--color-surface));
+  box-shadow: inset 0 -5px 9px var(--skin-side), inset 0 5px 8px var(--skin-gloss), 0 8px 18px var(--skin-drop);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.15s ease;
+}
+:root[data-palette="zefir"] .key.key-accent {
+  background: linear-gradient(160deg, color-mix(in oklab, var(--kc) var(--skin-sheen), white), var(--kc));
+}
+:root[data-palette="zefir"] :is(.key:active:not(:disabled), .key[aria-selected="true"], .key[aria-checked="true"]) {
+  opacity: 1;
+  transform: scale(0.97);
+  box-shadow: inset 0 -2px 6px var(--skin-side), inset 0 4px 10px var(--skin-side), 0 4px 10px var(--skin-drop);
+}
+:root[data-palette="zefir"] .skin-card {
+  box-shadow: inset 0 -8px 16px color-mix(in oklab, var(--skin-side) 50%, transparent), inset 0 6px 10px var(--skin-gloss),
+    0 16px 34px var(--skin-drop);
+}
+:root[data-palette="zefir"] .skin-chip {
+  box-shadow: inset 0 -3px 6px var(--skin-side), 0 4px 10px var(--skin-drop);
+}
+
+/* Основная кнопка «Стикеров» и «Зефира»: свой цвет и тёмный текст (на оранжевом и персиковом белый не читается). */
+:root:is([data-palette="stickers"], [data-palette="zefir"]) .key.key-accent {
+  --kc: var(--skin-primary);
+  color: var(--skin-on-primary);
 }
 
 /*
