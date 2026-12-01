@@ -327,6 +327,21 @@ describe("проверка речи", () => {
     expect(((await res.json()) as any).match).toBe(true);
     expect(inputs.map((i) => i.vad_filter)).toEqual([true, undefined]);
     expect(inputs[0]).toMatchObject({ language: "he", task: "transcribe" });
+    expect(inputs.map((i) => typeof i.initial_prompt)).toEqual(["string", "undefined"]); // повтор и без подсказки
+  });
+
+  it("Whisper получает подсказку со всеми словами урока (вопрос 73, 01.12.2026)", async () => {
+    const inputs: Record<string, unknown>[] = [];
+    const recording = { ...ctx.env, AI: { run: async (_m: string, input: Record<string, unknown>) => (inputs.push(input), { text: word.he }) } };
+    await api(`/api/speech/check?wordId=${word.id}`, { method: "POST", as: 1, body: new Uint8Array(100) }, recording);
+    expect(inputs[0]?.initial_prompt).toBe(lesson.words.map((w) => w.he).join(", "));
+  });
+
+  it("Whisper повторил подсказку вместо речи: голоса не слышно, слово не засчитано", async () => {
+    ctx.heard = lesson.words.slice(0, 4).map((w) => w.he).join(", ");
+    expect(await (await speak(1, word.id)).json()).toEqual({ heard: "", match: false, noSpeech: true });
+    ctx.heard = `${word.he}.`;
+    expect(((await (await speak(1, word.id)).json()) as any).match).toBe(true);
   });
 
   it("ошибка распознавателя превращается в 502", async () => {

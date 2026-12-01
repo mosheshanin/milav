@@ -90,6 +90,8 @@ export const NO_SPEECH_PROB = 0.8;
 export interface Transcript {
   text: string;
   noSpeech: boolean;
+  /** Whisper повторил подсказку (несколько слов урока подряд), а не распознал речь: это не ответ ученика. */
+  echo?: boolean;
   /** Наибольшая вероятность «не речи» среди сегментов, для журнала (подбор порога). */
   noSpeechProb?: number;
 }
@@ -133,25 +135,55 @@ export function isSilencePhrase(text: string): boolean {
  * Совпавшую не трогаем: «תודה רבה» это ещё и слово урока, и сказанное верно должно засчитываться.
  */
 export function isNoSpeech(transcript: Transcript, match: boolean): boolean {
-  return transcript.noSpeech || (!match && isSilencePhrase(transcript.text));
+  return transcript.noSpeech || transcript.echo === true || (!match && isSilencePhrase(transcript.text));
 }
 
-/** Поля журнала про тишину: `nsp` (наибольшая вероятность «не речи») нужен, чтобы проверить порог NO_SPEECH_PROB. */
+/** Поля журнала про тишину: `nsp` (наибольшая вероятность «не речи») нужен, чтобы проверить порог NO_SPEECH_PROB; `echo`: повтор подсказки. */
 export function silenceLogFields(transcript: Transcript): LogFields {
-  return transcript.noSpeechProb !== undefined ? { nsp: Math.round(transcript.noSpeechProb * 100) / 100 } : {};
+  return {
+    ...(transcript.noSpeechProb !== undefined ? { nsp: Math.round(transcript.noSpeechProb * 100) / 100 } : {}),
+    ...(transcript.echo ? { echo: true } : {}),
+  };
+}
+
+// ---- Подсказка Whisper (вопрос 73, решение владельца 01.12.2026) ----
+// По журналу 30.11–01.12 Whisper засчитал только 29% попыток: короткое слово без контекста он пишет как другое слово (פה → בו,
+// אפילו → עשילו, בתוך → בטוח), а около 10% ответов вообще не на иврите (исландский, кириллица). Подсказка `initial_prompt` со
+// словами урока даёт Whisper контекст: он пишет слова как в словаре и на иврите. В подсказке все слова урока, а не одно ожидаемое,
+// поэтому она не подсказывает ответ: соседние слова урока по-прежнему не засчитываются. Если Whisper вместо распознавания
+// повторил подсказку (несколько слов урока подряд), это считается «голоса не слышно» (`echo`).
+
+/** Подсказка Whisper для урока: его слова через запятую. */
+export function lessonPrompt(words: readonly { he: string }[]): string {
+  return words.map((w) => w.he).join(", ");
+}
+
+/** Сколько слов подсказки в ответе значит «повторил подсказку». Ученик говорит одно слово урока, изредка два. */
+export const PROMPT_ECHO_WORDS = 3;
+
+/** Whisper повторил подсказку: в ответе не меньше PROMPT_ECHO_WORDS разных слов из неё. */
+export function isPromptEcho(text: string, prompt: string | undefined): boolean {
+  if (!prompt) return false;
+  const heard = ` ${normalizeWords(text.replace(/[,.!?;:]/g, " "))} `;
+  const words = new Set(prompt.split(",").map(normalizeWords).filter(Boolean));
+  let found = 0;
+  for (const w of words) if (heard.includes(` ${w} `)) found++;
+  return found >= PROMPT_ECHO_WORDS;
 }
 
 /**
- * Распознаёт речь на иврите (Whisper в Workers AI). null, если распознаватель не отработал.
- * Сначала с вырезанием тишины (`vad_filter`); если Workers AI этот параметр не примет, повторяем без него, чтобы проверка
- * произношения не сломалась совсем (событие `whisper_vad_error` в журнале скажет, что так случилось).
+ * Распознаёт речь на иврите (Whisper в Workers AI). null, если распознаватель не отработал. `prompt`: подсказка со словами урока
+ * (`lessonPrompt`). Сначала с вырезанием тишины (`vad_filter`) и подсказкой; если Workers AI их не примет, повторяем без них, чтобы
+ * проверка произношения не сломалась совсем (событие `whisper_vad_error` в журнале скажет, что так случилось).
  */
-export async function transcribeHebrew(ai: unknown, audio: Uint8Array): Promise<Transcript | null> {
+export async function transcribeHebrew(ai: unknown, audio: Uint8Array, prompt?: string): Promise<Transcript | null> {
   const input = { audio: toBase64(audio), language: "he", task: "transcribe" };
   const model = ai as SpeechModel;
   try {
-    return readTranscript(await model.run(WHISPER_MODEL, { ...input, vad_filter: true }));
+    const transcript = readTranscript(await model.run(WHISPER_MODEL, { ...input, vad_filter: true, ...(prompt ? { initial_prompt: prompt } : {}) }));
+    return isPromptEcho(transcript.text, prompt) ? { ...transcript, echo: true } : transcript;
   } catch (err) {
+    // Повтор без вырезания тишины и без подсказки: какой-то из этих параметров Workers AI мог не принять.
     logWarn("whisper_vad_error", describeError(err));
   }
   try {
