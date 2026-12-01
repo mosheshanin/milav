@@ -3,6 +3,7 @@
 // у глаголов ещё и каждую вкладку времени. Длинные слова и формы (כחלחלות, מפוספסים) раньше вылезали за край.
 // Нужен запущенный локальный Worker со свежей сборкой фронтенда (как для tools/e2e-lesson.mjs).
 // Запуск: node tools/e2e-overflow.mjs [каталог для скриншотов]. Только некоторые уроки: E2E_LESSON=colors-3 или E2E_LESSON=colors-3,city-1.
+// Часть уроков (CI делит проверку на машины, 01.12.2026): E2E_SHARD=2/3 — вторая треть (каждый третий урок со сдвигом).
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { chromium } from "playwright-core";
 import { revealLesson } from "./e2e-home.mjs";
@@ -25,6 +26,15 @@ const lessons = readdirSync(lessonsDir)
   .map((f) => JSON.parse(readFileSync(new URL(f, lessonsDir), "utf8")))
   .filter((l) => (l.free || paidOpen) && (!only || only.includes(l.id)))
   .sort((a, b) => (a.section === "alphabet" ? -1 : 0) - (b.section === "alphabet" ? -1 : 0) || a.id.localeCompare(b.id));
+const shard = /^(\d+)\/(\d+)$/.exec(process.env.E2E_SHARD ?? "");
+if (process.env.E2E_SHARD && !(shard && +shard[1] >= 1 && +shard[1] <= +shard[2])) throw new Error(`E2E_SHARD=${process.env.E2E_SHARD}: нужно k/n`);
+if (shard) {
+  // Через одного, а не подряд: алфавит и глаголы (самые долгие) расходятся по частям поровну.
+  const [k, n] = [+shard[1], +shard[2]];
+  const all = lessons.splice(0);
+  lessons.push(...all.filter((_, i) => i % n === k - 1));
+  console.log(`часть ${k}/${n}: уроков ${lessons.length} из ${all.length}`);
+}
 if (lessons.length === 0) throw new Error(`Нет уроков для проверки${only ? ` (E2E_LESSON=${only.join(",")})` : ""}`);
 const itemsOf = (l) => l.words ?? l.letters;
 
