@@ -1,0 +1,138 @@
+{
+  "2026-11-24-speech-speed": [
+    {
+      "file": "news/2026-11-24-speech-speed/01-settings-slow.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 189746
+    }
+  ],
+  "2026-11-24-home-progress": [
+    {
+      "file": "news/2026-11-24-home-progress/01-topic-family.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 166709
+    }
+  ],
+  "2026-11-24-alphabet-all-badge": [
+    {
+      "file": "news/2026-11-24-alphabet-all-badge/01-general-quiz.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 168729
+    },
+    {
+      "file": "news/2026-11-24-alphabet-all-badge/02-badge.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 135049
+    }
+  ],
+  "2026-11-24-book-numbers": [
+    {
+      "file": "news/2026-11-24-book-numbers/01-word-book.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 115602
+    }
+  ],
+  "2026-11-24-privacy": [
+    {
+      "file": "news/2026-11-24-privacy/01-settings-privacy.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 164487
+    }
+  ],
+  "2026-11-24-splash": [
+    {
+      "file": "news/2026-11-24-splash/01-splash.mp4",
+      "kind": "video",
+      "width": 780,
+      "height": 1688,
+      "bytes": 1021084
+    },
+    {
+      "file": "news/2026-11-24-splash/02-splash-first.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 141734
+    }
+  ],
+  "2026-11-25-leaderboard-all": [
+    {
+      "file": "news/2026-11-25-leaderboard-all/01-leaderboard.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 178096
+    }
+  ],
+  "2026-11-27-write-canvas": [
+    {
+      "file": "news/2026-11-27-write-canvas/01-write.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 116667
+    }
+  ],
+  "2026-11-30-icons-3d": [
+    {
+      "file": "news/2026-11-30-icons-3d/01-home-icons.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 172228
+    },
+    {
+      "file": "news/2026-11-30-icons-3d/02-verb-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 158167
+    }
+  ],
+  "2026-12-01-handwriting": [
+    {
+      "file": "news/2026-12-01-handwriting/01-write-passed.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 110965
+    }
+  ],
+  "2026-12-01-speak": [
+    {
+      "file": "news/2026-12-01-speak/01-speak-passed.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 160101
+    }
+  ],
+  "2026-12-01-palettes": [
+    {
+      "file": "news/2026-12-01-palettes/01-palettes.mp4",
+      "kind": "video",
+      "width": 780,
+      "height": 1688,
+      "bytes": 708787
+    },
+    {
+      "file": "news/2026-12-01-palettes/02-home-zefir-dark.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 202008
+    }
+  ]
+}

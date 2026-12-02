@@ -163,8 +163,30 @@ export const newsPending = (status: NewsStatus): boolean => {
   return state === "new" || state === "partial";
 };
 
+/**
+ * Снимок или видео новинки (этап 2, docs/NEWS.md): файл в `apps/web/public/<file>`, на сайте `https://milav.app/<file>`.
+ * Список всех файлов: `packages/shared/src/newsMedia.json`, его пишет `npm run news:shots`.
+ */
+export interface NewsMediaFile {
+  /** Путь от корня сайта: `news/<id новинки>/01-<имя>.png`. */
+  file: string;
+  kind: "photo" | "video";
+  width: number;
+  height: number;
+  bytes: number;
+}
+
+/** Файлы съёмки по id новинки. */
+export type NewsMediaIndex = Record<string, NewsMediaFile[]>;
+
+/** Пределы Telegram для файлов по ссылке: фото до 5 МБ, видео до 20 МБ. */
+export const NEWS_PHOTO_MAX_BYTES = 5 * 1024 * 1024;
+export const NEWS_VIDEO_MAX_BYTES = 20 * 1024 * 1024;
+
 export interface AdminNewsItem extends NewsItem {
   status: NewsStatus;
+  /** Снимки и видео (пусто, если ещё не сняли). */
+  media: NewsMediaFile[];
 }
 
 export interface AdminNewsResponse {

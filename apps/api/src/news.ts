@@ -1,5 +1,6 @@
 // Раздел панели «Что нового» (docs/NEWS.md): каталог новинок из кода (NEWS) с отметками из базы (news_status).
 // Этап 1: список и ручные отметки «сообщено в канале», «сообщено в боте», «не сообщаем». Каждое изменение в журнал.
+// Этап 2: у новинки её снимки и видео из newsMedia.json.
 import {
   EMPTY_NEWS_STATUS,
   NEWS,
@@ -9,8 +10,10 @@ import {
   type AdminNewsResponse,
   type AdminNewsSaveResponse,
   type NewsItem,
+  type NewsMediaIndex,
   type NewsStatus,
 } from "@milav/shared";
+import mediaIndex from "../../../packages/shared/src/newsMedia.json";
 import { adminRoutes, logStatement, readJson } from "./admin";
 import { logEvent } from "./telemetry";
 
@@ -36,7 +39,11 @@ const toStatus = (row: NewsStatusRow | undefined): NewsStatus =>
       }
     : EMPTY_NEWS_STATUS;
 
-const withStatus = (item: NewsItem, row: NewsStatusRow | undefined): AdminNewsItem => ({ ...item, status: toStatus(row) });
+/** Снимки и видео новинок (npm run news:shots, docs/NEWS.md, этап 2). */
+const MEDIA = mediaIndex as NewsMediaIndex;
+const mediaOf = (id: string) => MEDIA[id] ?? [];
+
+const withStatus = (item: NewsItem, row: NewsStatusRow | undefined): AdminNewsItem => ({ ...item, status: toStatus(row), media: mediaOf(item.id) });
 
 /** Коротко для журнала: что отмечено. */
 const marks = (s: NewsStatus) => ({ channel: s.channelAt !== null, bot: s.botAt !== null, skipped: s.skipped });
@@ -90,6 +97,6 @@ adminRoutes.put("/api/admin/news/:id", async (c) => {
     logStatement(c.env.DB, actor, "news.mark", item.id, before, after, now),
   ]);
   logEvent("admin_news_mark", { uid: actor, news: item.id, ...after });
-  const res: AdminNewsSaveResponse = { item: { ...item, status: { ...next, updatedAt: now, updatedBy: actor } }, changed: true };
+  const res: AdminNewsSaveResponse = { item: { ...item, status: { ...next, updatedAt: now, updatedBy: actor }, media: mediaOf(item.id) }, changed: true };
   return c.json(res);
 });

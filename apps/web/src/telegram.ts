@@ -111,14 +111,17 @@ export function initTelegram(): void {
 /**
  * Заголовок авторизации для API.
  * В Telegram это подписанные данные запуска. На локальной машине (без Telegram) подставляется
- * тестовый пользователь, номер можно задать в адресе: ?dev=1002. В остальных случаях null.
+ * тестовый пользователь, номер можно задать в адресе: ?dev=1002, имя: &devname=Аня. В остальных случаях null.
  */
 export function authHeader(): string | null {
   const initData = getTelegram()?.initData;
   if (initData) return `tma ${initData}`;
   if (import.meta.env.DEV || LOCAL_HOSTS.includes(location.hostname)) {
-    const id = new URLSearchParams(location.search).get("dev") ?? "1001";
-    return `dev ${/^\d{1,15}$/.test(id) ? id : "1001"}:Tester`;
+    const params = new URLSearchParams(location.search);
+    const id = params.get("dev") ?? "1001";
+    // ?devname=Аня — имя тестового ученика (снимки новинок, tools/news-shots); в заголовке оно закодировано.
+    const name = params.get("devname")?.trim().slice(0, 20) || "Tester";
+    return `dev ${/^\d{1,15}$/.test(id) ? id : "1001"}:${encodeURIComponent(name)}`;
   }
   return null;
 }

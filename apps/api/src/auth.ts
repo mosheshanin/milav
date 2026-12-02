@@ -98,11 +98,22 @@ export async function validateInitData(
   }
 }
 
-/** Тестовый вход для локальной разработки: заголовок `Authorization: dev <id>:<имя>`. */
+/**
+ * Тестовый вход для локальной разработки: заголовок `Authorization: dev <id>:<имя>`. Имя может быть закодировано
+ * (`%D0%90%D0%BD%D1%8F`): в заголовке запроса из браузера кириллица не проходит, а снимкам новинок нужна «Аня».
+ */
 export function parseDevUser(value: string): AuthUser | null {
   const match = /^(\d{1,15}):(.{1,64})$/.exec(value.trim());
   if (!match) return null;
-  return { id: Number(match[1]), firstName: match[2] as string };
+  let firstName = match[2] as string;
+  if (firstName.includes("%")) {
+    try {
+      firstName = decodeURIComponent(firstName);
+    } catch {
+      // Не код, а знак процента в имени: оставляем как есть.
+    }
+  }
+  return { id: Number(match[1]), firstName };
 }
 
 /**

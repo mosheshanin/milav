@@ -1,0 +1,87 @@
+# Снимки и видео новинок «Что нового» (docs/NEWS.md, этап 2). Запускается вручную: Actions → Снимки новинок → Run workflow.
+# Поднимает локальную копию приложения (как сквозной тест), снимает сценарии tools/news-shots/scenarios.ts от лица
+# демо-ученицы и сохраняет файлы в репозиторий (apps/web/public/news, packages/shared/src/newsMedia.json).
+# Обычно снимки делает Claude в конце задачи; этот запуск нужен, чтобы переснять без него (например, после смены дизайна).
+name: Снимки новинок
+
+on:
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "id новинок через запятую (пусто — только ещё не снятые)"
+        required: false
+        default: ""
+      all:
+        description: "Переснять все новинки"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: news-shots
+  cancel-in-progress: false
+
+jobs:
+  shots:
+    runs-on: ubuntu-latest
+    env:
+      PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.pw-browsers
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Установка зависимостей
+        run: npm ci
+
+      - name: Сборка фронтенда
+        run: npm run build
+
+      - name: Chromium и ffmpeg
+        run: |
+          npx playwright-core install chromium
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+
+      - name: Локальная база (миграции)
+        run: npx wrangler d1 migrations apply milav-db --local --env local
+
+      - name: Запуск Worker
+        run: |
+          npx wrangler dev --env local > wrangler-dev.log 2>&1 &
+          for i in $(seq 1 90); do
+            if curl -sf http://localhost:8787/api/health > /dev/null; then exit 0; fi
+            sleep 1
+          done
+          cat wrangler-dev.log
+          exit 1
+
+      - name: Съёмка
+        env:
+          IDS: ${{ inputs.ids }}
+        run: |
+          ARGS=()
+          if [ "${{ inputs.all }}" = "true" ]; then ARGS+=(--all); fi
+          IFS=',' read -ra LIST <<< "$IDS"
+          for id in "${LIST[@]}"; do id="$(echo "$id" | xargs)"; [ -n "$id" ] && ARGS+=("$id"); done
+          npm run news:shots -- "${ARGS[@]}"
+
+      - name: Кадры ошибок
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-shots-fail
+          path: /tmp/news-shots-*-fail.png
+          if-no-files-found: ignore
+
+      - name: Сохранить в репозиторий
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/web/public/news packages/shared/src/newsMedia.json
+          git diff --cached --quiet && echo "Нечего сохранять" && exit 0
+          git commit -m "Снимки новинок (Actions)"
+          git push

@@ -52,6 +52,8 @@ describe("проверка подписи initData", () => {
 describe("тестовый вход", () => {
   it("разбирает заголовок вида id:имя", () => {
     expect(parseDevUser("42:Тест")).toEqual({ id: 42, firstName: "Тест" });
+    expect(parseDevUser("42:%D0%90%D0%BD%D1%8F")).toEqual({ id: 42, firstName: "Аня" });
+    expect(parseDevUser("42:100%")).toEqual({ id: 42, firstName: "100%" });
   });
   it("отклоняет мусор", () => {
     expect(parseDevUser("abc")).toBeNull();

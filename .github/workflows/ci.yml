@@ -60,6 +60,8 @@ jobs:
                     [ -f "$f" ] && ids="$ids $(basename "$f" .json)"
                     ;;
                   content/registry.ts|content/manifest.json|apps/web/public/audio/*|apps/web/public/words/*|apps/web/public/emoji/*|apps/web/src/lib/homeEmoji.ts|docs/*|*.md) ;;
+                  # Снимки новинок и их съёмка (docs/NEWS.md): приложение учеников не меняют.
+                  apps/web/public/news/*|packages/shared/src/newsMedia.json|tools/news-shots.ts|tools/news-shots/*|.github/workflows/news-shots.yml) ;;
                   # Только тесты: их гоняет быстрая работа «Типы, тесты, сборка», сквозному тесту они не нужны.
                   *.test.ts|apps/api/src/test-utils/*) ;;
                   *) code=true ;;

@@ -286,6 +286,11 @@ await page.waitForSelector('[data-testid="admin-menu"]');
   check((await page.locator('[data-testid="news-list"] > li').count()) === all.length, "в списке все новинки");
   check((await page.locator('[data-testid="news-list"] > li').first().locator(`[data-testid="news-${newest.id}"]`).count()) === 1, "самая новая новинка сверху");
   check((await text(page, `news-${newest.id}-state`)) === "Ещё не сообщено", "у новинки статус «Ещё не сообщено»");
+  // Этап 2: снимки новинки видны в карточке и загружаются с сайта (/news/...).
+  await page.locator(`[data-testid="news-${newest.id}"] [data-testid="news-media"]`).scrollIntoViewIfNeeded();
+  const loaded = await page.locator(`[data-testid="news-${newest.id}"] [data-testid="news-media"] img`).first().evaluate((img) => img.complete && img.naturalWidth > 0).catch(() => false);
+  check(loaded, "снимок новинки загружается в карточке");
+  check((await page.locator(`[data-testid="news-${newest.id}"] video`).count()) === (newest.media.filter((f) => f.kind === "video").length), "видео новинки в карточке");
   await shot(page, "a4n-news");
   await page.click(`[data-testid="news-${newest.id}-channel"]`);
   await page.waitForFunction((id) => document.querySelector(`[data-testid="news-${id}-state"]`)?.textContent === "Сообщено частично", newest.id);

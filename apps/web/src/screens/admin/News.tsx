@@ -1,8 +1,8 @@
 // «Что нового» (docs/NEWS.md): список новинок приложения и отметки, рассказали ли о них ученикам.
 // Этап 1: новинки заносит Claude в конце задачи (NEWS в packages/shared/src/news.ts), здесь отметки вручную.
-// Дайджест-статья в канал и рассылка в боте (этапы 3 и 4) будут ставить отметки сами.
+// Этап 2: снимки и видео новинки под текстом. Дайджест-статья в канал и рассылка в боте (этапы 3 и 4) будут ставить отметки сами.
 import { useState } from "react";
-import { NEWS_STATE_TITLES, newsPending, newsState, type AdminNewsItem, type AdminNewsResponse, type NewsMark, type NewsState } from "@milav/shared";
+import { NEWS_STATE_TITLES, newsPending, newsState, type AdminNewsItem, type AdminNewsResponse, type NewsMark, type NewsMediaFile, type NewsState } from "@milav/shared";
 import { api } from "../../api";
 import { Toggle } from "../../components/Controls";
 import { Button, Card, Chip, type ChipTone } from "../../components/ui";
@@ -79,6 +79,26 @@ function NewsView({ first }: { first: AdminNewsResponse }) {
   );
 }
 
+/** Снимки и видео новинки, лентой с прокруткой вбок. Нажатие открывает файл целиком. */
+function NewsMedia({ files }: { files: NewsMediaFile[] }) {
+  if (files.length === 0) {
+    return <p className="text-sm text-ink-soft">Снимков ещё нет: их снимает Claude (npm run news:shots).</p>;
+  }
+  return (
+    <div className="-mx-3 flex gap-2 overflow-x-auto px-3 pb-1" data-testid="news-media">
+      {files.map((f) =>
+        f.kind === "video" ? (
+          <video key={f.file} src={`/${f.file}`} className="h-56 shrink-0 rounded-control border border-line" muted loop playsInline controls preload="metadata" />
+        ) : (
+          <a key={f.file} href={`/${f.file}`} target="_blank" rel="noreferrer" className="shrink-0">
+            <img src={`/${f.file}`} alt="" loading="lazy" className="h-56 w-auto rounded-control border border-line" width={f.width} height={f.height} />
+          </a>
+        ),
+      )}
+    </div>
+  );
+}
+
 function NewsCard({ item, onSaved }: { item: AdminNewsItem; onSaved: (item: AdminNewsItem) => void }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -111,6 +131,7 @@ function NewsCard({ item, onSaved }: { item: AdminNewsItem; onSaved: (item: Admi
         {item.where && <p className="text-sm text-ink-soft">Где: {item.where}</p>}
         <p className="text-sm text-ink-soft">Снять: {item.shots.join("; ")}</p>
       </div>
+      <NewsMedia files={item.media} />
       <div className="flex flex-col gap-2">
         <Toggle
           label="Рассказали в канале"

@@ -1,0 +1,234 @@
+// Сценарии съёмки новинок «Что нового» (docs/NEWS.md, этап 2): у каждой новинки из NEWS свой сценарий.
+// Сценарий готовит прогресс демо-ученицы (kit.ts: learn, pass, badge), открывает нужный экран, нажимает как человек
+// и снимает: kit.shot("имя") — скриншот, kit.startVideo() … kit.stopVideo("имя") — видео. Первый снимок — обложка статьи.
+// Новая новинка → новый сценарий здесь → npm run news:shots -- <id> (тест news-media.test.ts проверяет, что сценарий и файлы есть).
+import { alphabetLessons, badge, DEMO, itemsOf, learn, learnWord, lesson, pass, type Kit } from "./kit";
+// @ts-expect-error: модуль на JS без типов (общий со сквозными тестами).
+import { sql } from "../e2e-db.mjs";
+import { LEADERBOARD_TZ, localEpochDay, weekIndex } from "@milav/shared";
+
+export type Scenario = (kit: Kit) => Promise<void>;
+
+/** Своя строка в таблице лидеров за эту неделю. */
+function boardPoints(points: number): void {
+  const week = weekIndex(localEpochDay(LEADERBOARD_TZ, Date.now()));
+  sql(
+    `UPDATE user_stats SET lb_optin = 1, lb_week_idx = ${week}, lb_week_points = ${points}, lb_updated_at = ${Math.floor(Date.now() / 1000)} WHERE user_id = ${DEMO.id};
+     DELETE FROM board_snapshots;`,
+  );
+}
+
+/** Немного прогресса, чтобы главная выглядела живой: три урока алфавита и «Знакомые животные». */
+function someProgress(): void {
+  const abc = alphabetLessons().slice(0, 3).map((l) => l.id);
+  learn([...abc, "animals-1"]);
+  pass([...abc, "animals-1"]);
+}
+
+/** Пишет слово в «Пиши» по буквам почерком владельца; `stopBefore` — сколько последних букв не проверять. */
+async function writeLetters(kit: Kit, he: string, stopBefore = 0): Promise<void> {
+  const letters = [...he].filter((ch) => ch !== " ");
+  const slots = kit.page.locator('[data-testid="write-slots"] [data-slot]');
+  for (let k = 0; k < letters.length; k++) {
+    let ok = false;
+    for (let slot = 0; slot < 5 && !ok; slot++) {
+      await kit.drawLetter(letters[k]!, slot);
+      await kit.wait(250);
+      if (k >= letters.length - stopBefore) return;
+      await kit.tap('[data-testid="check"]');
+      await kit.wait(500);
+      ok = (await slots.nth(k).getAttribute("data-slot")) !== "pending";
+      if (!ok && (await kit.page.locator('[data-testid="clear"]').count())) await kit.tap('[data-testid="clear"]');
+    }
+    if (!ok) throw new Error(`буква ${letters[k]} не засчитана`);
+  }
+}
+
+export const SCENARIOS: Record<string, Scenario> = {
+  "2026-11-24-speech-speed": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-settings"]');
+    await kit.page.waitForSelector('[data-testid="settings"]');
+    await kit.scrollTo('[data-testid="audio-speed-normal"]', 0.35);
+    await kit.tap('[data-testid="audio-speed-slow"]');
+    await kit.wait(400);
+    await kit.shot("settings-slow");
+  },
+
+  "2026-11-24-home-progress": async (kit) => {
+    someProgress();
+    const family = lesson("family-1");
+    learn(["family-1"]);
+    pass(["family-1"]);
+    for (const w of itemsOf(lesson("family-2")).slice(0, 4)) learnWord("family-2", w.id, { listen: true, speak: true, write: true, type: true });
+    sql(`UPDATE word_progress SET completed_at = datetime('now') WHERE user_id = ${DEMO.id} AND lesson_id = 'family-2';`);
+    await kit.open();
+    await kit.home();
+    await kit.revealLesson(family.id);
+    await kit.scrollTo(`[data-testid="topic-family"]`, 0.12);
+    await kit.shot("topic-family");
+  },
+
+  "2026-11-24-alphabet-all-badge": async (kit) => {
+    const abc = alphabetLessons().map((l) => l.id);
+    learn(abc);
+    pass(abc.slice(0, 5));
+    await kit.open();
+    await kit.home();
+    await kit.revealLesson(abc[0]!);
+    await kit.scrollTo('[data-testid="general-quiz"]', 0.45);
+    await kit.shot("general-quiz");
+    badge("alphabet-all");
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-achievements"]');
+    await kit.page.waitForSelector('[data-testid="achievements"]');
+    await kit.scrollTo('[data-testid="badge-group-alphabet"]', 0.2);
+    await kit.shot("badge");
+  },
+
+  "2026-11-24-book-numbers": async (kit) => {
+    someProgress();
+    const numbers = lesson("numbers-2");
+    for (const w of itemsOf(numbers).slice(0, 3)) learnWord(numbers.id, w.id, { listen: true, speak: true, write: true, type: true });
+    await kit.open();
+    await kit.home();
+    await kit.openLesson(numbers.id);
+    await kit.tap('[data-testid="dot-3"]');
+    await kit.page.waitForSelector('[data-testid="word-book"]');
+    await kit.scrollTop();
+    await kit.shot("word-book");
+  },
+
+  "2026-11-24-privacy": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-settings"]');
+    await kit.page.waitForSelector('[data-testid="settings"]');
+    await kit.scrollTo('[data-testid="toggle-leaderboard"]', 0.22);
+    await kit.shot("settings-privacy");
+  },
+
+  "2026-11-24-splash": async (kit) => {
+    await kit.open();
+    await kit.home();
+    await kit.startVideo();
+    await kit.page.goto(kit.page.url().replace("splash=off", "splash=full"));
+    await kit.page.waitForSelector('[data-testid="splash"]', { timeout: 10000 });
+    await kit.page.waitForSelector('[data-testid="splash"]', { state: "detached", timeout: 40000 });
+    await kit.wait(1500);
+    await kit.stopVideo("splash");
+    // Обложка: первый слайд заставки.
+    await kit.page.goto(kit.page.url());
+    await kit.wait(1600);
+    await kit.shot("splash-first");
+  },
+
+  "2026-11-25-leaderboard-all": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    boardPoints(44);
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-leaderboard"]');
+    await kit.page.waitForSelector('[data-testid="board-top"]');
+    await kit.shot("leaderboard");
+  },
+
+  "2026-11-27-write-canvas": async (kit) => {
+    someProgress();
+    const animals = lesson("animals-1");
+    const dog = itemsOf(animals)[1]!;
+    learnWord(animals.id, itemsOf(animals)[0]!.id, { listen: true, speak: true, write: true, type: true });
+    learnWord(animals.id, dog.id, { listen: true, speak: true });
+    await kit.open();
+    await kit.home();
+    await kit.openLesson(animals.id);
+    await kit.tap('[data-testid="dot-1"]');
+    await kit.tap('[data-testid="tab-write"]');
+    await kit.page.waitForSelector('[data-testid="draw-canvas"]');
+    await kit.wait(600);
+    await writeLetters(kit, dog.he, 1);
+    await kit.shot("write");
+  },
+
+  "2026-11-30-icons-3d": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.revealLesson("family-1");
+    await kit.scrollTo('[data-testid="section-nouns"]', 0.05);
+    await kit.shot("home-icons");
+    await kit.openLesson("paal-1");
+    await kit.scrollTop();
+    await kit.shot("verb-card");
+  },
+
+  "2026-12-01-handwriting": async (kit) => {
+    someProgress();
+    const colors = lesson("colors-1");
+    const idx = 1;
+    const word = itemsOf(colors)[idx]!;
+    learnWord(colors.id, itemsOf(colors)[0]!.id, { listen: true, speak: true, write: true, type: true });
+    learnWord(colors.id, word.id, { listen: true, speak: true });
+    await kit.open();
+    await kit.home();
+    await kit.openLesson(colors.id);
+    await kit.tap(`[data-testid="dot-${idx}"]`);
+    await kit.tap('[data-testid="tab-write"]');
+    await kit.page.waitForSelector('[data-testid="draw-canvas"]');
+    await kit.wait(600);
+    await writeLetters(kit, word.he);
+    await kit.wait(700);
+    await kit.shot("write-passed");
+  },
+
+  "2026-12-01-speak": async (kit) => {
+    someProgress();
+    const family = lesson("family-1");
+    const word = itemsOf(family)[0]!;
+    learnWord(family.id, word.id, { listen: true });
+    await kit.open({ mic: true });
+    await kit.acceptSpeech(word);
+    await kit.home();
+    await kit.openLesson(family.id);
+    await kit.tap('[data-testid="tab-speak"]');
+    if (await kit.page.locator('[data-testid="mic-allow"]').count()) await kit.tap('[data-testid="mic-allow"]');
+    else await kit.tap('[data-testid="speak-start"]');
+    await kit.page.waitForSelector('[data-testid="speak-passed"]', { timeout: 15000 });
+    await kit.scrollTop();
+    await kit.shot("speak-passed");
+  },
+
+  "2026-12-01-palettes": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.startVideo();
+    await kit.wait(1200);
+    await kit.page.evaluate(() => window.scrollTo({ top: 350, behavior: "smooth" }));
+    await kit.wait(1200);
+    await kit.scrollTop();
+    await kit.tap('[data-testid="open-settings"]');
+    await kit.page.waitForSelector('[data-testid="palette-chrome"]');
+    await kit.wait(800);
+    for (const p of ["chrome", "chrome3d", "frost", "stickers", "zefir"]) {
+      await kit.tap(`[data-testid="palette-${p}"]`);
+      await kit.wait(1300);
+    }
+    await kit.tap('[data-testid="theme-dark"]');
+    await kit.wait(1400);
+    await kit.back();
+    await kit.page.waitForSelector('[data-testid="my-path"]');
+    await kit.wait(1400);
+    await kit.page.evaluate(() => window.scrollTo({ top: 350, behavior: "smooth" }));
+    await kit.wait(1600);
+    await kit.stopVideo("palettes");
+    await kit.scrollTop();
+    await kit.shot("home-zefir-dark");
+  },
+};
