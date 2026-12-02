@@ -58,7 +58,7 @@
 
 ## Этап 2: как сделано (02.12.2026)
 
-**Запуск:** `npm run news:shots` (без id — новинки, у которых ещё нет файлов; `-- <id> …` — переснять эти; `-- --all` — все). Нужны свежая сборка (`npm run build`), локальная база с миграциями и запущенный `npx wrangler dev --env local`, как для сквозных тестов; для видео `ffmpeg`. Без Claude: GitHub → Actions → «Снимки новинок» → Run workflow (`.github/workflows/news-shots.yml`, поле id через запятую или «Переснять все»), файлы сохраняются в репозиторий сами.
+**Запуск:** `npm run news:shots` (без id — новинки, у которых ещё нет файлов; `-- <id> …` — переснять эти; `-- --all` — все). Нужны свежая сборка (`npm run build`), локальная база с миграциями и запущенный `npx wrangler dev --env local`, как для сквозных тестов; для видео `ffmpeg`. Без Claude: GitHub → Actions → «Снимки новинок» → Run workflow (`.github/workflows/news-shots.yml`, поле id через запятую или «Переснять все»), файлы сохраняются в репозиторий сами (около минуты; коммит бота GitHub не запускает CI, его проверяет сборка Cloudflare: `npm run check` с тестом `news-media.test.ts`; `tools/wait-deploy.mjs` на таком коммите не дождётся CI, смотреть свой предыдущий).
 
 **Набор для съёмки** (`tools/news-shots/kit.ts`):
 
