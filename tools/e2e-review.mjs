@@ -189,7 +189,7 @@ const owner = await openPage(OWNER, { clipboard: true });
 await openSettings(owner);
 await owner.click('[data-testid="open-admin"]');
 await owner.waitForSelector('[data-testid="admin-menu"]');
-check((await owner.locator('[data-testid^="admin-open-"]').count()) === 11, "в меню панели 11 разделов (есть «Контент», «Сообщения бота», «Пост в канал», «Аналитика» и «Ученики»)");
+check((await owner.locator('[data-testid^="admin-open-"]').count()) === 12, "в меню панели 12 разделов (есть «Контент», «Сообщения бота», «Что нового», «Пост в канал», «Аналитика» и «Ученики»)");
 await owner.click('[data-testid="admin-open-content"]');
 await owner.waitForSelector('[data-testid="review-list"]');
 await owner.click('[data-testid="review-export-prepare"]');
