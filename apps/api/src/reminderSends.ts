@@ -11,18 +11,35 @@ import {
   reminderLift,
   type ReminderGroup,
   type ReminderReport,
+  type SendGroup,
   type ReminderReportRow,
   type SourceRow,
 } from "@milav/shared";
 
-/** Строка журнала: напоминание ушло (или не ушло нарочно, `grp = 'control'`). */
-export function sendLogStatement(db: D1Database, userId: number, textId: number | null, grp: ReminderGroup, now: number): D1PreparedStatement {
+/**
+ * Строка журнала: напоминание ушло (или не ушло нарочно, `grp = 'control'`). Статья «Что нового» в боте пишется
+ * сюда же с группой `news` (контроль `news_control`, docs/NEWS.md, этап 4).
+ */
+export function sendLogStatement(db: D1Database, userId: number, textId: number | null, grp: SendGroup, now: number): D1PreparedStatement {
   return db.prepare("INSERT INTO reminder_sends (user_id, text_id, grp, sent_at) VALUES (?, ?, ?, ?)").bind(userId, textId, grp, now);
 }
 
 /** Отметка у ученика: последняя строка журнала от `now`, открытие ещё не отмечено. */
 export function sendMarkStatement(db: D1Database, userId: number, now: number): D1PreparedStatement {
   return db.prepare("UPDATE reminders SET send_at = ?, send_open = 0 WHERE user_id = ?").bind(now, userId);
+}
+
+/**
+ * Отметка для ученика, у которого может не быть строки напоминаний (статья «Что нового» уходит всем): строка
+ * создаётся выключенной, со временем напоминаний по умолчанию, иначе как `sendMarkStatement`.
+ */
+export function sendMarkUpsertStatement(db: D1Database, userId: number, now: number, defaultMinute: number): D1PreparedStatement {
+  return db
+    .prepare(
+      `INSERT INTO reminders (user_id, minute, send_at, send_open, updated_at) VALUES (?1, ?2, ?3, 0, ?3)
+       ON CONFLICT (user_id) DO UPDATE SET send_at = excluded.send_at, send_open = 0`,
+    )
+    .bind(userId, defaultMinute, now);
 }
 
 /** Последняя строка журнала ученика, если она моложе суток (подзапрос по индексу user_id, sent_at). */
@@ -65,7 +82,7 @@ export function noteStudiedStatement(db: D1Database, userId: number, now: number
 }
 
 interface CountRow {
-  grp: ReminderGroup;
+  grp: SendGroup;
   text_id: number | null;
   sends: number;
   clicked: number;
@@ -100,7 +117,7 @@ export async function reminderReport(db: D1Database, now: number, days: number):
          FROM reminder_sends WHERE sent_at >= ? AND sent_at < ? GROUP BY grp, text_id`,
       )
       .bind(from, closed),
-    db.prepare("SELECT COUNT(*) AS n FROM reminder_sends WHERE sent_at >= ?").bind(closed),
+    db.prepare("SELECT COUNT(*) AS n FROM reminder_sends WHERE sent_at >= ? AND grp NOT IN ('news', 'news_control')").bind(closed),
     // Новые ученики периода по метке запуска: выучили ли хоть одно слово или букву, заходили ли в другой день.
     db
       .prepare(
@@ -116,10 +133,17 @@ export async function reminderReport(db: D1Database, now: number, days: number):
 
   const sent = emptyRow();
   const control = emptyRow();
-  const groups = new Map<ReminderGroup, ReminderReportRow>();
+  const newsSent = emptyRow();
+  const newsControl = emptyRow();
+  const groups = new Map<SendGroup, ReminderReportRow>();
   const texts = new Map<number, ReminderReportRow>();
   for (const r of (counts?.results ?? []) as CountRow[]) {
     const row: ReminderReportRow = { sends: Number(r.sends), clicked: Number(r.clicked), opened: Number(r.opened), studied: Number(r.studied) };
+    // Статьи «Что нового» считаются отдельно: это не напоминания.
+    if (r.grp === "news" || r.grp === "news_control") {
+      add(r.grp === "news" ? newsSent : newsControl, row);
+      continue;
+    }
     add(r.grp === "control" ? control : sent, row);
     if (!groups.has(r.grp)) groups.set(r.grp, emptyRow());
     add(groups.get(r.grp)!, row);
@@ -136,6 +160,7 @@ export async function reminderReport(db: D1Database, now: number, days: number):
     lift: reminderLift(sent, control),
     groups: REMINDER_GROUPS.filter((g) => groups.has(g)).map((group) => ({ group, ...groups.get(group)! })),
     texts: [...texts.entries()].map(([textId, row]) => ({ textId, ...row })).sort((a, b) => b.sends - a.sends),
+    news: { sent: newsSent, control: newsControl, lift: reminderLift(newsSent, newsControl) },
     sources: ((sources?.results ?? []) as SourceRow[]).map((s) => ({
       source: String(s.source ?? ""),
       users: Number(s.users),

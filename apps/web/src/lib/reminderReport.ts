@@ -24,6 +24,17 @@ export function liftText(report: ReminderReport): string {
   return `После напоминания занимаются реже, чем без него (на ${-report.lift} из 100). Стоит пересмотреть тексты или время.`;
 }
 
+/** Вывод по статьям «Что нового» в боте (docs/NEWS.md, этап 4): возвращают ли они учеников. */
+export function newsLiftText(news: ReminderReport["news"]): string {
+  if (news.sent.sends === 0) return "Итогов пока нет: статьи старше суток ещё не накопились.";
+  if (news.lift === null) {
+    return `Контрольная группа пока мала (${news.control.sends} из нужных ${REPORT_MIN_CONTROL}), поэтому честной разницы ещё нет.`;
+  }
+  if (news.lift > 0) return `Статья помогает: из каждых 100 получивших примерно ${news.lift} позанимались благодаря ей.`;
+  if (news.lift === 0) return "Разницы с контролем нет: после статьи занимаются так же часто, как без неё.";
+  return `После статьи занимаются реже, чем без неё (на ${-news.lift} из 100).`;
+}
+
 /** Метка ссылки запуска для таблицы источников. */
 export function sourceTitle(source: string): string {
   if (source === "") return "без метки";

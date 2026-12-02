@@ -24,6 +24,8 @@ import {
   type Stage,
   type TemplateSaveResponse,
   type TemplatesResponse,
+  LAUNCH_FROM_NEWS,
+  NEWS_OFF_CALLBACK,
   LAUNCH_FROM_REMINDER,
 } from "@milav/shared";
 import { requireUser, userFromHeader } from "./auth";
@@ -51,6 +53,7 @@ import "./botAdmin";
 import "./channelPost";
 import "./adminStudents";
 import "./news";
+import { handleNewsCallback } from "./newsBroadcast";
 import { loadBotTexts } from "./botTexts";
 import { isNoSpeech, lessonPrompt, readAudio, rivalsOf, silenceLogFields, speechLogFields, transcribeHebrew } from "./speech";
 import { ensureStats, loadStats, reconcileBadges, recordWordCompleted, totalsOf, type PlayOutcome } from "./stats";
@@ -200,7 +203,12 @@ app.post(BOT_WEBHOOK_PATH, async (c) => {
   // Кнопки под напоминаниями и под текстовым «Моим прогрессом»: ответ всплывающей подсказкой (answerCallbackQuery).
   if (update.callback_query) {
     const query = update.callback_query;
-    const answer = query.data === "prog:upd" ? await refreshProgressText(c.env, query, appUrl) : await handleReminderCallback(c.env, query);
+    const answer =
+      query.data === "prog:upd"
+        ? await refreshProgressText(c.env, query, appUrl)
+        : query.data === NEWS_OFF_CALLBACK
+          ? await handleNewsCallback(c.env, query)
+          : await handleReminderCallback(c.env, query);
     if (answer) logEvent("bot_callback", { uid: query.from?.id, data: query.data?.slice(0, 16) });
     return answer ? c.json(answer) : c.body(null, 200);
   }
@@ -272,9 +280,10 @@ app.get("/api/me", requireUser, async (c) => {
   }
   // Напоминания: открыли приложение после напоминания (статистика текста) и данные для «Настроек».
   const reminderRow = await loadReminderRow(c.env.DB, user.id);
-  // Учёт рассылок: приложение открыто кнопкой «Продолжить» под напоминанием (адрес ?from=reminder, приложение
-  // передаёт метку заголовком X-Launch-From при первом запросе профиля).
-  await noteAppOpen(c.env.DB, reminderRow, now, c.req.header("X-Launch-From") === LAUNCH_FROM_REMINDER);
+  // Учёт рассылок: приложение открыто кнопкой «Продолжить» под напоминанием (адрес ?from=reminder) или «Открыть Milav»
+  // под статьёй «Что нового» (?from=news); приложение передаёт метку заголовком X-Launch-From при первом запросе профиля.
+  const launchFrom = c.req.header("X-Launch-From");
+  await noteAppOpen(c.env.DB, reminderRow, now, launchFrom === LAUNCH_FROM_REMINDER || launchFrom === LAUNCH_FROM_NEWS);
   const staff = await staffOf(c.env, user.id);
   const body: MeResponse = {
     user: { id: user.id, firstName: user.firstName, username: user.username },

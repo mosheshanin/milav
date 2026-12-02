@@ -63,6 +63,8 @@ export interface Stats {
   cohortExcluded: boolean;
   /** Род ученика для фраз-примеров (миграция 0010). */
   gender: Gender;
+  /** Выключил «Новости о приложении» (миграция 0017). */
+  newsOff: boolean;
   badgesVer: number;
   createdAt: number;
 }
@@ -104,6 +106,7 @@ interface StatsRow {
   cohort_week: number;
   cohort_excluded: number;
   gender: string | null;
+  news_off?: number;
   badges_ver: number;
   created_at: number;
 }
@@ -148,6 +151,7 @@ function fromRow(r: StatsRow): Stats {
     cohortWeek: r.cohort_week,
     cohortExcluded: !!r.cohort_excluded,
     gender: isGender(r.gender) ? r.gender : DEFAULT_LEARNER_GENDER,
+    newsOff: !!r.news_off,
     badgesVer: r.badges_ver,
     createdAt: r.created_at,
   };
@@ -320,6 +324,7 @@ async function recount(db: D1Database, userId: number, tz: string, now: number):
     cohortWeek: weekIndex(localEpochDay(LEADERBOARD_TZ, created * 1000)),
     cohortExcluded: false,
     gender: DEFAULT_LEARNER_GENDER,
+    newsOff: false,
     badgesVer: 0,
     createdAt: now,
   };

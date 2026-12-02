@@ -1,7 +1,7 @@
 // «Что нового», этап 3: дайджест-статья Telegram (sendRichMessage). Доступ, проверка запроса, вид статьи, «Прислать мне»,
 // публикация в канал с отметками и журналом, защита от повторной публикации, ошибки Telegram.
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { NEWS, type AdminNewsDigestResponse, type AdminNewsResponse, type RichBlock } from "@milav/shared";
+import { NEWS, digestDay, type AdminNewsDigestResponse, type AdminNewsResponse, type RichBlock } from "@milav/shared";
 import type { Bindings } from "./env";
 import { setTelegramFetchForTests } from "./reminders";
 import { api, ctx, resetHarness } from "./test-utils/harness";
@@ -83,7 +83,7 @@ describe("дайджест: «Прислать мне»", () => {
     expect(body.disable_notification).toBeUndefined();
     const blocks = (body.rich_message as { blocks: RichBlock[] }).blocks;
     expect(blocks[0]).toEqual({ type: "heading", size: 1, text: "Что нового в Milav" });
-    expect(blocks[1]).toEqual({ type: "paragraph", text: "С 24 ноября по 1 декабря в Milav появилось 2 новинки. Рассказываем, что изменилось и где это найти." });
+    expect(blocks[1]).toEqual({ type: "paragraph", text: `С 24 ноября по ${digestDay(LAST.date)} в Milav появилось 2 новинки. Рассказываем, что изменилось и где это найти.` });
     const headings = blocks.filter((b) => b.type === "heading" && b.size === 2).map((b) => (b as { text: string }).text);
     expect(headings).toEqual([FIRST.title, LAST.title]);
     // Медиа только по ссылке https на сайт приложения.

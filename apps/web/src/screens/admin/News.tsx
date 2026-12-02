@@ -1,7 +1,7 @@
 // «Что нового» (docs/NEWS.md): список новинок приложения и отметки, рассказали ли о них ученикам.
 // Этап 1: новинки заносит Claude в конце задачи (NEWS в packages/shared/src/news.ts), здесь отметки вручную.
 // Этап 2: снимки и видео новинки под текстом. Этап 3: статья-дайджест в канал (NewsDigest.tsx) ставит отметку «в канале» сама.
-// Рассылка в боте (этап 4) будет отмечать «в боте».
+// Этап 4: рассылка статьи в бот (NewsBroadcast.tsx) ставит отметку «в боте» сама, когда очередь закончится.
 import { useState } from "react";
 import { NEWS_STATE_TITLES, newsPending, newsState, type AdminNewsItem, type AdminNewsResponse, type NewsMark, type NewsMediaFile, type NewsState } from "@milav/shared";
 import { api } from "../../api";
@@ -9,6 +9,7 @@ import { Toggle } from "../../components/Controls";
 import { Button, Card, Chip, type ChipTone } from "../../components/ui";
 import { adminErrorText, dateTimeText, dayText } from "../../lib/adminText";
 import { LoadView, useLoad } from "./load";
+import { NewsBroadcast } from "./NewsBroadcast";
 import { NewsDigest } from "./NewsDigest";
 
 type Filter = "pending" | "all";
@@ -45,9 +46,10 @@ function NewsView({ first, onOpenChannelPost }: { first: AdminNewsResponse; onOp
     <>
       <p className="text-sm text-ink-soft">
         Новинки приложения для статьи-дайджеста в канале и в боте. Их заносит Claude в конце каждой задачи. Статья в канал
-        отмечает новинки сама; рассылку в боте (её ещё нет) и то, о чём рассказали другим путём, отмечайте вручную.
+        и рассылка в бот отмечают новинки сами; то, о чём рассказали другим путём, отмечайте вручную.
       </p>
       <NewsDigest items={items} onPublished={updateMany} onOpenChannelPost={onOpenChannelPost} />
+      <NewsBroadcast items={items} onItems={setItems} />
       <div className="flex flex-wrap gap-2" role="group" aria-label="Какие новинки показать">
         <Button
           variant={filter === "pending" ? "secondary" : "ghost"}

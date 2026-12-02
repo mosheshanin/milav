@@ -349,6 +349,16 @@ await page.context().close();
   await p.reload();
   await p.waitForSelector('[data-testid="settings"]');
   check((await checked("gender-f")) === "true", "выбор «Женщины» сохранён на сервере и переживает перезагрузку");
+  // «Новости о приложении» (docs/NEWS.md, этап 4): по умолчанию включены, выключаются и сохраняются на сервере.
+  check(await p.locator('[data-testid="toggle-news"]').isChecked(), "«Новости о приложении» по умолчанию включены");
+  await p.click('[data-testid="toggle-news"]');
+  await p.waitForFunction(() => !document.querySelector('[data-testid="toggle-news"]')?.checked);
+  await p.waitForFunction(() => !document.querySelector('[data-testid="toggle-news"]')?.disabled);
+  await p.reload();
+  await p.waitForSelector('[data-testid="settings"]');
+  check(!(await p.locator('[data-testid="toggle-news"]').isChecked()), "выключенные новости сохранены на сервере и переживают перезагрузку");
+  await p.click('[data-testid="toggle-news"]');
+  await p.waitForFunction(() => document.querySelector('[data-testid="toggle-news"]')?.checked && !document.querySelector('[data-testid="toggle-news"]')?.disabled);
   await pressBack(p);
   await revealLesson(p, weak.id);
   await p.click(`[data-testid="lesson-${weak.id}"]`);

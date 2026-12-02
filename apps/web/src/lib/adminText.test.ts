@@ -31,6 +31,14 @@ describe("тексты панели", () => {
     expect(logEntryText(entry("news.mark", "2026-01-01-gone", {}, { channel: false, bot: true, skipped: true }))).toBe(
       "Новинка «2026-01-01-gone»: не сообщаем (в канале —, в боте ✓)",
     );
+    expect(logEntryText(entry("news.broadcast", "3", null, { ids: ["a"], total: 40 }))).toBe("Рассылка «Что нового» №3 в бот начата: 1 новинка, учеников в списке 40");
+    expect(logEntryText(entry("news.broadcast.done", "3", null, { total: 40, sent: 33, blocked: 2, held: 4, off: 1, failed: 0 }))).toBe(
+      "Рассылка «Что нового» №3 закончена: получили 33, бот заблокирован 2, контроль 4, выключили новости 1",
+    );
+    expect(logEntryText(entry("news.broadcast.stop", "3", null, { sent: 5 }))).toBe("Рассылка «Что нового» №3 остановлена: получили 5");
+    expect(logEntryText(entry("news.broadcast.error", "3", null, { error: "Bad Request: X" }))).toBe(
+      "Рассылка «Что нового» №3 остановлена: Telegram не принял статью («Bad Request: X»)",
+    );
     expect(logEntryText(entry("other", null, null, null))).toBe("other");
   });
 

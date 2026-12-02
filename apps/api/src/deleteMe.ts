@@ -16,6 +16,7 @@ export const USER_TABLES = [
   "repeat_state",
   "reminders",
   "reminder_sends",
+  "news_deliveries",
   "bot_cards",
   "activity_days",
   "user_stats",

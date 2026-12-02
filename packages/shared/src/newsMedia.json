@@ -134,5 +134,14 @@
       "height": 1688,
       "bytes": 202409
     }
+  ],
+  "2026-12-02-news-toggle": [
+    {
+      "file": "news/2026-12-02-news-toggle/01-settings-news.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 192083
+    }
   ]
 }

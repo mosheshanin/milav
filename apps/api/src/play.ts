@@ -25,6 +25,7 @@ import { buildCohort } from "./cohort";
 import { ensureUser } from "./db";
 import type { AppEnv, Bindings } from "./env";
 import { rateLimit } from "./rateLimit";
+import { logEvent } from "./telemetry";
 import { ensureStats, loadStats, metricsOf, nextTimezone, reconcileBadges, type Stats } from "./stats";
 
 export const nowSeconds = () => Math.floor(Date.now() / 1000);
@@ -88,7 +89,7 @@ export function buildPlayInfo(stats: Stats, unseenBadges: number, now: number, f
     activeDays: stats.play.activeDays,
     unseenBadges,
     recap: view.recap,
-    settings: { dailyGoal: stats.dailyGoal, leaderboard: stats.lbOptin && !stats.lbBanned, cohortExcluded: stats.cohortExcluded, gender: stats.gender },
+    settings: { dailyGoal: stats.dailyGoal, leaderboard: stats.lbOptin && !stats.lbBanned, cohortExcluded: stats.cohortExcluded, gender: stats.gender, news: !stats.newsOff },
     features,
   };
 }
@@ -152,9 +153,9 @@ playRoutes.post("/api/achievements/seen", requireUser, rateLimit("seen"), async 
   return c.json({ ok: true, marked: res.meta?.changes ?? 0 });
 });
 
-const SETTING_KEYS = new Set(["leaderboard", "dailyGoal", "tz", "cohortExcluded", "gender"]);
+const SETTING_KEYS = new Set(["leaderboard", "dailyGoal", "tz", "cohortExcluded", "gender", "news"]);
 
-// Настройки: цель дня, участие в таблице, учёт в сравнении, часовой пояс, род для фраз-примеров.
+// Настройки: цель дня, участие в таблице, учёт в сравнении, часовой пояс, род для фраз-примеров, новости о приложении.
 playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) => {
   const user = c.get("user");
   const body = await readJson<Record<string, unknown>>(c.req.raw);
@@ -164,6 +165,7 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
 
   if (req.leaderboard !== undefined && typeof req.leaderboard !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.cohortExcluded !== undefined && typeof req.cohortExcluded !== "boolean") return c.json({ error: "bad_request" }, 400);
+  if (req.news !== undefined && typeof req.news !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.gender !== undefined && !isGender(req.gender)) return c.json({ error: "bad_request" }, 400);
   if (req.dailyGoal !== undefined && !(DAILY_GOAL_OPTIONS as readonly unknown[]).includes(req.dailyGoal)) {
     return c.json({ error: "bad_goal" }, 400);
@@ -195,9 +197,15 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
     sets.push("gender = ?");
     values.push(req.gender);
   }
+  if (req.news !== undefined) {
+    sets.push("news_off = ?");
+    values.push(req.news ? 0 : 1);
+  }
   if (sets.length > 0) {
     await c.env.DB.prepare(`UPDATE user_stats SET ${sets.join(", ")} WHERE user_id = ?`).bind(...values, user.id).run();
   }
+  // «Новости о приложении» (docs/NEWS.md, этап 4): сколько выключают, видно в журналах Cloudflare.
+  if (req.news !== undefined && req.news === stats.newsOff) logEvent(req.news ? "news_on" : "news_off", { uid: user.id, where: "app" });
 
   const fresh = (await loadStats(c.env.DB, user.id)) ?? stats;
   return c.json({ play: buildPlayInfo(fresh, await countUnseen(c.env.DB, user.id), now, await featuresFor(c.env, user.id)) });

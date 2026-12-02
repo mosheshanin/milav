@@ -2,10 +2,12 @@ import type {
   AdminBotResponse,
   AdminBotSaveResponse,
   AdminChannelPostResponse,
+  AdminNewsBroadcastResponse,
   AdminNewsDigestResponse,
   AdminNewsResponse,
   AdminNewsSaveResponse,
   BotTextKey,
+  NewsBroadcastRequest,
   NewsDigestRequest,
   NewsMark,
 } from "@milav/shared";
@@ -235,6 +237,10 @@ export const api = {
     markNews: (id: string, mark: NewsMark) => request<AdminNewsSaveResponse>(`/api/admin/news/${encodeURIComponent(id)}`, jsonPut(mark)),
     /** Дайджест-статья: себе в чат с ботом или в канал (там новинки отмечаются сами). */
     newsDigest: (body: NewsDigestRequest) => request<AdminNewsDigestResponse>("/api/admin/news/digest", json(body)),
+    /** Рассылка статьи в бот (этап 4): состояние, запуск или «Прислать мне» (me), остановка. */
+    newsBroadcast: () => request<AdminNewsBroadcastResponse>("/api/admin/news/broadcast"),
+    startNewsBroadcast: (body: NewsBroadcastRequest) => request<AdminNewsBroadcastResponse & { ok: true }>("/api/admin/news/broadcast", json(body)),
+    stopNewsBroadcast: () => request<AdminNewsBroadcastResponse & { ok: true }>("/api/admin/news/broadcast/stop", json({})),
   },
 
   // ---- Проверка слов носителем (администраторы и проверяющие; выгрузка только администраторам) ----

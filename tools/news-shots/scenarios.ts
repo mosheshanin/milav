@@ -231,4 +231,14 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.scrollTop();
     await kit.shot("home-zefir-dark");
   },
+
+  "2026-12-02-news-toggle": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-settings"]');
+    await kit.page.waitForSelector('[data-testid="settings"]');
+    await kit.scrollTo('[data-testid="toggle-news"]', 0.3);
+    await kit.shot("settings-news");
+  },
 };

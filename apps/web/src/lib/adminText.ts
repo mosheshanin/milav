@@ -72,9 +72,31 @@ export function logEntryText(entry: AdminLogEntry): string {
       const n = Array.isArray(ids) ? ids.length : 0;
       return `Статья «Что нового» в канал ${target}: ${n} ${plural(n, "новинка", "новинки", "новинок")}`;
     }
+    case "news.broadcast": {
+      const value = (entry.newValue ?? {}) as { ids?: unknown; total?: number };
+      const n = Array.isArray(value.ids) ? value.ids.length : 0;
+      return `Рассылка «Что нового» №${target} в бот начата: ${n} ${plural(n, "новинка", "новинки", "новинок")}, учеников в списке ${value.total ?? 0}`;
+    }
+    case "news.broadcast.done":
+      return `Рассылка «Что нового» №${target} закончена: ${broadcastCountsText(entry.newValue)}`;
+    case "news.broadcast.stop":
+      return `Рассылка «Что нового» №${target} остановлена: ${broadcastCountsText(entry.newValue)}`;
+    case "news.broadcast.error":
+      return `Рассылка «Что нового» №${target} остановлена: Telegram не принял статью («${short((entry.newValue as { error?: string } | null)?.error)}»)`;
     default:
       return `${entry.action} ${target}`.trim();
   }
+}
+
+/** Итог рассылки для журнала: «получили 120, бот заблокирован 8, контроль 14». */
+export function broadcastCountsText(value: unknown): string {
+  const c = (value ?? {}) as { sent?: number; blocked?: number; held?: number; off?: number; failed?: number };
+  const parts = [`получили ${c.sent ?? 0}`];
+  if (c.blocked) parts.push(`бот заблокирован ${c.blocked}`);
+  if (c.held) parts.push(`контроль ${c.held}`);
+  if (c.off) parts.push(`выключили новости ${c.off}`);
+  if (c.failed) parts.push(`не дошло ${c.failed}`);
+  return parts.join(", ");
 }
 
 /** Отметки новинки для журнала: «в канале ✓, в боте —» или «не сообщаем». */
@@ -168,6 +190,12 @@ export function adminErrorText(error: unknown): string {
         return "О части этих новинок в канале уже рассказали (может быть, статью уже опубликовали). Обновите раздел.";
       case "digest_too_big":
         return "Статья не влезает в пределы Telegram. Уберите несколько новинок и попробуйте снова.";
+      case "broadcast_stale":
+        return "Часть этих новинок уже разослали в боте. Обновите раздел.";
+      case "broadcast_running":
+        return "Рассылка уже идёт. Дождитесь конца или остановите её.";
+      case "broadcast_not_running":
+        return "Рассылка уже закончена или остановлена. Обновите раздел.";
       case "rich_unsupported":
         return "Telegram не принял статью: бот пока не может отправлять статьи. Перенесите текст в «Пост в канал» кнопкой ниже.";
     }

@@ -32,7 +32,8 @@ const HELPER = 1003;
 const dev = (id) => ({ authorization: `dev ${id}:Tester` });
 
 // Чистое состояние: настройки по умолчанию, пустая команда и журнал. В конце то же самое, чтобы не мешать другим тестам.
-const reset = () => sql("DELETE FROM app_config; DELETE FROM staff; DELETE FROM admin_log; DELETE FROM daily_stats; DELETE FROM bot_texts; DELETE FROM news_status;");
+const reset = () =>
+  sql("DELETE FROM app_config; DELETE FROM staff; DELETE FROM admin_log; DELETE FROM daily_stats; DELETE FROM bot_texts; DELETE FROM news_status; DELETE FROM news_broadcasts; DELETE FROM news_deliveries;");
 reset();
 
 const browser = await chromium.launch({ executablePath: findChromium(), args: ["--no-sandbox"] });
@@ -184,7 +185,7 @@ await page.waitForSelector('[data-testid="bot-settings"]');
 for (const group of ["replies", "remindersCommand", "reminderButtons", "popups", "confirm", "profile"]) {
   check((await page.locator(`[data-testid="bot-group-${group}"]`).count()) === 1, `группа текстов «${group}» на месте`);
 }
-check((await page.locator('[data-testid^="bot-text-"][data-testid$="-edit"]').count()) === 29, "все 29 текстов бота можно изменить");
+check((await page.locator('[data-testid^="bot-text-"][data-testid$="-edit"]').count()) === 32, "все 32 текста бота можно изменить");
 check((await page.locator('[data-testid="config-shabbatFrom-900"]').getAttribute("aria-checked")) === "true", "пауза на шаббат по умолчанию с 15:00");
 await page.click('[data-testid="config-reminderMinute-540"]');
 await page.waitForFunction(() => document.querySelector('[data-testid="config-reminderMinute-540"]')?.getAttribute("aria-checked") === "true");
@@ -288,7 +289,21 @@ await page.waitForSelector('[data-testid="admin-menu"]');
   check((await text(page, `news-${newest.id}-state`)) === "Ещё не сообщено", "у новинки статус «Ещё не сообщено»");
   // Этап 2: снимки новинки видны в карточке и загружаются с сайта (/news/...).
   await page.locator(`[data-testid="news-${newest.id}"] [data-testid="news-media"]`).scrollIntoViewIfNeeded();
-  const loaded = await page.locator(`[data-testid="news-${newest.id}"] [data-testid="news-media"] img`).first().evaluate((img) => img.complete && img.naturalWidth > 0).catch(() => false);
+  // Картинка грузится лениво: ждём её загрузки (до 10 с), а не смотрим в первый же миг.
+  const loaded = await page
+    .locator(`[data-testid="news-${newest.id}"] [data-testid="news-media"] img`)
+    .first()
+    .evaluate(
+      (img) =>
+        img.complete && img.naturalWidth > 0
+          ? true
+          : new Promise((resolve) => {
+              img.addEventListener("load", () => resolve(img.naturalWidth > 0));
+              img.addEventListener("error", () => resolve(false));
+              setTimeout(() => resolve(img.complete && img.naturalWidth > 0), 10_000);
+            }),
+    )
+    .catch(() => false);
   check(loaded, "снимок новинки загружается в карточке");
   check((await page.locator(`[data-testid="news-${newest.id}"] video`).count()) === (newest.media.filter((f) => f.kind === "video").length), "видео новинки в карточке");
   await shot(page, "a4n-news");
@@ -337,6 +352,25 @@ await page.waitForSelector('[data-testid="admin-menu"]');
     (await page.request.post(`${BASE}/api/admin/news/digest`, { headers: dev(STUDENT), data: { target: "me", ids: [newest.id] } })).status() === 403,
     "ученику /api/admin/news/digest отвечает 403",
   );
+  // Этап 4: рассылка в бот. Все новинки предложены, «Прислать мне» и «Разослать» доходят до сервера (токена нет).
+  check((await page.locator('[data-testid^="broadcast-item-"]').count()) === all.length, "в рассылке предложены все новинки, о которых в боте не рассказали");
+  check((await text(page, "broadcast-audience")).includes("получат до"), "сколько учеников получат рассылку");
+  await page.locator('[data-testid="broadcast"]').scrollIntoViewIfNeeded();
+  await shot(page, "a4n-broadcast");
+  await page.click('[data-testid="broadcast-send-me"]');
+  await page.waitForFunction(() => /токена бота/.test(document.querySelector('[data-testid="broadcast-status"]')?.textContent ?? ""));
+  check(true, "рассылка, «Прислать мне»: сервер собрал статью и ответил «нет токена бота»");
+  dialogs.length = 0;
+  await page.click('[data-testid="broadcast-start"]');
+  await page.waitForFunction(() => /токена бота/.test(document.querySelector('[data-testid="broadcast-status"]')?.textContent ?? ""));
+  check(dialogs.some((d) => d.includes("Разослать статью")), "рассылка спрашивает подтверждение");
+  check(queryRow("SELECT COUNT(*) AS n FROM news_broadcasts").n === 0, "без токена рассылка не начинается");
+  check((await page.request.get(`${BASE}/api/admin/news/broadcast`, { headers: dev(STUDENT) })).status() === 403, "ученику /api/admin/news/broadcast отвечает 403");
+  // Идущая рассылка (как будто таймер уже отправил одному из двух): ход и «Остановить».
+  sql(
+    `INSERT INTO news_broadcasts (id, news_ids, state, created_by, created_at) VALUES (900, '["${newest.id}"]', 'running', ${OWNER}, strftime('%s','now'));` +
+      `INSERT INTO news_deliveries (broadcast_id, user_id, status) VALUES (900, ${OWNER}, 'sent'), (900, ${STUDENT}, 'pending');`,
+  );
   // Запасной путь: текст статьи в черновик «Пост в канал».
   await page.evaluate(() => localStorage.removeItem("milav.admin.channelDraft"));
   await page.click('[data-testid="digest-to-post"]');
@@ -348,6 +382,19 @@ await page.waitForSelector('[data-testid="admin-menu"]');
   await page.waitForSelector('[data-testid="admin-menu"]');
   await page.click('[data-testid="admin-open-news"]');
   await page.waitForSelector('[data-testid="news-list"]');
+  await page.waitForSelector('[data-testid="broadcast-progress"]');
+  check((await text(page, "broadcast-progress")).includes("Идёт рассылка №900"), "ход рассылки: идёт");
+  check((await text(page, "broadcast-counts")).includes("получили 1") && (await text(page, "broadcast-counts")).includes("В очереди 1"), "ход рассылки: получили и в очереди");
+  check((await page.locator(`[data-testid="broadcast-item-${newest.id}"]`).count()) === 0, "новинки идущей рассылки второй раз не предлагаются");
+  check(await page.locator('[data-testid="broadcast-start"]').isDisabled(), "пока идёт рассылка, новую не начать");
+  dialogs.length = 0;
+  await page.click('[data-testid="broadcast-stop"]');
+  await page.waitForFunction(() => /остановлена/.test(document.querySelector('[data-testid="broadcast-progress"]')?.textContent ?? ""));
+  check(dialogs.some((d) => d.includes("Остановить рассылку")), "остановка спрашивает подтверждение");
+  check(queryRow("SELECT state FROM news_broadcasts WHERE id = 900").state === "stopped", "рассылка остановлена на сервере");
+  check(queryRow("SELECT COUNT(*) AS n FROM admin_log WHERE action = 'news.broadcast.stop'").n === 1, "остановка в журнале");
+  check((await page.locator(`[data-testid="broadcast-item-${newest.id}"]`).count()) === 1, "после остановки новинку снова можно разослать");
+  sql("DELETE FROM news_broadcasts; DELETE FROM news_deliveries;");
   await page.click(`[data-testid="news-${newest.id}-channel"]`);
   await page.waitForFunction((id) => document.querySelector(`[data-testid="news-${id}-state"]`)?.textContent === "Сообщено частично", newest.id);
   check(true, "отметка «в канале»: «Сообщено частично»");

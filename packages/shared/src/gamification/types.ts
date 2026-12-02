@@ -25,6 +25,8 @@ export interface PlaySettings {
   cohortExcluded: boolean;
   /** От чьего лица показывать и озвучивать фразы-примеры: m мужчины (по умолчанию), f женщины (docs/SPEC.md, «Род во фразах-примерах»). */
   gender: Gender;
+  /** «Новости о приложении»: бот присылает статью «Что нового» (по умолчанию да, docs/NEWS.md, этап 4). */
+  news: boolean;
 }
 
 /** Блок «Мой путь» из GET /api/me. */
@@ -116,4 +118,5 @@ export interface SettingsRequest {
   tz?: string;
   cohortExcluded?: boolean;
   gender?: Gender;
+  news?: boolean;
 }

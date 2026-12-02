@@ -32,7 +32,7 @@ export type BotTextKind =
   /** Профиль бота и меню команд: сохраняется в Telegram сразу. */
   | "profile";
 
-export type BotTextGroup = "replies" | "remindersCommand" | "reminderButtons" | "popups" | "confirm" | "cards" | "profile";
+export type BotTextGroup = "replies" | "remindersCommand" | "reminderButtons" | "popups" | "confirm" | "cards" | "news" | "profile";
 
 export const BOT_TEXT_GROUPS: readonly { id: BotTextGroup; title: string; hint: string }[] = [
   { id: "replies", title: "Ответы на сообщения", hint: "Что бот отвечает на /start, /help и на любое другое сообщение. Под каждым ответом кнопка, открывающая приложение." },
@@ -41,6 +41,7 @@ export const BOT_TEXT_GROUPS: readonly { id: BotTextGroup; title: string; hint: 
   { id: "popups", title: "Ответы на кнопки", hint: "Всплывающая подсказка вверху чата после нажатия кнопки под напоминанием или под /reminders. Не больше 200 знаков." },
   { id: "confirm", title: "Запасное подтверждение", hint: "Уходит, когда ученик включил напоминания, а все тексты вида «Напоминания включены» в разделе «Напоминания» выключены." },
   { id: "cards", title: "Карточки в чате", hint: "Команда /progress и карточка /reminders. Подписи внутри карточек меняются только в коде; здесь подписи под карточками и запасной текст, который бот присылает, когда Telegram не принимает карточки (или они выключены в «Настройках приложения»)." },
+  { id: "news", title: "Новости о приложении", hint: "Кнопки под статьёй «Что нового», которую бот рассылает ученикам (панель «Что нового» → «Рассылка в бот»), и ответ на «Не присылать новости». Сама статья собирается из новинок." },
   { id: "profile", title: "Профиль бота и меню команд", hint: "Сохраняется в Telegram сразу. У людей описание обновится, когда они снова откроют чат; меню команд иногда только после перезапуска Telegram." },
 ];
 
@@ -294,6 +295,33 @@ export const BOT_TEXTS = {
     title: "Нажали «Обновить»",
     hint: "",
     default: "Обновлено",
+    placeholders: [],
+    max: POPUP_MAX,
+  },
+  "news.open": {
+    group: "news",
+    kind: "button",
+    title: "Кнопка «Открыть Milav»",
+    hint: "Под статьёй в чате с ботом. Открывает приложение.",
+    default: "📚 Открыть Milav",
+    placeholders: [],
+    max: BUTTON_MAX,
+  },
+  "news.off": {
+    group: "news",
+    kind: "button",
+    title: "Кнопка «Не присылать новости»",
+    hint: "Под статьёй в чате с ботом. Выключает «Новости о приложении».",
+    default: "Не присылать новости",
+    placeholders: [],
+    max: BUTTON_MAX,
+  },
+  "news.popupOff": {
+    group: "news",
+    kind: "popup",
+    title: "Нажали «Не присылать новости»",
+    hint: "",
+    default: "Хорошо, новости о приложении больше не пришлю. Включить снова: «Настройки» в приложении.",
     placeholders: [],
     max: POPUP_MAX,
   },

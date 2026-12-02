@@ -361,9 +361,21 @@ describe("настройки", () => {
     const res = await put("/api/settings", 1, { dailyGoal: 10, cohortExcluded: true, tz: "Asia/Tokyo" });
     expect(res.status).toBe(200);
     const { play } = (await res.json()) as any;
-    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m" });
+    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m", news: true });
     expect(play.tz).toBe("Asia/Tokyo");
     expect((await meOf(1)).play.settings.dailyGoal).toBe(10);
+  });
+
+  it("«Новости о приложении»: по умолчанию включены, выключаются и включаются снова", async () => {
+    expect((await meOf(1)).play.settings.news).toBe(true);
+    const off = await put("/api/settings", 1, { news: false });
+    expect(off.status).toBe(200);
+    expect(((await off.json()) as any).play.settings.news).toBe(false);
+    expect((await statsRow(1)).news_off).toBe(1);
+    expect((await meOf(1)).play.settings.news).toBe(false);
+    await put("/api/settings", 1, { news: true });
+    expect((await statsRow(1)).news_off).toBe(0);
+    expect((await put("/api/settings", 1, { news: "нет" })).status).toBe(400);
   });
 
   it("род для фраз-примеров: по умолчанию мужской, сохраняется и возвращается в профиле", async () => {

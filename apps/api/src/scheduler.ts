@@ -3,8 +3,11 @@
 // Почему не cron: на бесплатном тарифе расписаний 5 на весь аккаунт Cloudflare, а в аккаунте есть и другие проекты.
 // Будильник Durable Object бесплатен (SQLite-хранилище, лимиты docs/DEPLOY.md), каждый setAlarm это одна запись строки.
 // Заводит таймер ensure(): его вызывает Worker при включении напоминаний и когда приложение открывает владелец.
+// Он же рассылает статью «Что нового» частями (newsBroadcast.ts): пока очередь не пуста, срабатывает раз в минуту;
+// kick() будит его сразу после запуска рассылки в панели.
 import { DurableObject } from "cloudflare:workers";
 import type { Bindings } from "./env";
+import { FETCH_BUDGET, runNewsBroadcast } from "./newsBroadcast";
 import { runDueReminders } from "./reminders";
 import { describeError, logError, logEvent } from "./telemetry";
 
@@ -21,16 +24,38 @@ export class ReminderScheduler extends DurableObject<Bindings> {
     if ((await this.ctx.storage.getAlarm()) === null) await this.ctx.storage.setAlarm(nextTick(Date.now()));
   }
 
+  /** Срабатывает через секунду (если раньше не заведён): так рассылка, начатая в панели, не ждёт десятиминутки. */
+  async kick(origin: string): Promise<void> {
+    if ((await this.ctx.storage.get<string>("origin")) !== origin) await this.ctx.storage.put("origin", origin);
+    const soon = Date.now() + 1000;
+    const alarm = await this.ctx.storage.getAlarm();
+    if (alarm === null || alarm > soon) await this.ctx.storage.setAlarm(soon);
+  }
+
   async alarm(): Promise<void> {
+    const origin = (await this.ctx.storage.get<string>("origin")) ?? "";
+    let fetches = 0;
+    let newsAt: number | null = null;
     try {
-      const origin = (await this.ctx.storage.get<string>("origin")) ?? "";
       const summary = await runDueReminders(this.env, Date.now(), `${origin}/`);
       if (summary.due > 0) logEvent("reminder_run", { ...summary });
+      fetches = summary.sent + summary.blocked + summary.retry;
     } catch (err) {
       logError("reminder_run_error", describeError(err));
+      fetches = FETCH_BUDGET; // неизвестно, сколько запросов ушло: статьи подождут следующего запуска
+    }
+    try {
+      // Статья «Что нового»: остаток предела внешних запросов после напоминаний.
+      const news = await runNewsBroadcast(this.env, Date.now(), `${origin}/`, FETCH_BUDGET - fetches);
+      if (news.fetches + news.held + news.off + news.waiting > 0) logEvent("news_run", { ...news });
+      newsAt = news.active ? news.nextAt : null;
+    } catch (err) {
+      logError("news_run_error", describeError(err));
+      newsAt = Date.now() + 60_000;
     } finally {
       // Следующий запуск заводится всегда, даже после ошибки: иначе напоминания остановились бы навсегда.
-      await this.ctx.storage.setAlarm(nextTick(Date.now()));
+      const tick = nextTick(Date.now());
+      await this.ctx.storage.setAlarm(newsAt !== null && newsAt < tick ? newsAt : tick);
     }
   }
 }

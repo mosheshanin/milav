@@ -37,3 +37,4 @@ export * from "./botWidgets";
 export * from "./botWidgetHtml";
 export * from "./news";
 export * from "./newsDigest";
+export * from "./newsBroadcast";

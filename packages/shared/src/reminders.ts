@@ -262,6 +262,14 @@ export function reminderTextGroup(text: string): Exclude<ReminderGroup, "control
   return "joke";
 }
 
+/**
+ * Группы журнала рассылок, которые не напоминания: статья «Что нового» в боте (docs/NEWS.md, этап 4) и её контроль.
+ * В отчёт напоминаний они не входят, у них своя строка «Новости о приложении».
+ */
+export type NewsSendGroup = "news" | "news_control";
+/** Любая группа строки журнала reminder_sends. */
+export type SendGroup = ReminderGroup | NewsSendGroup;
+
 /** Окно учёта: нажал, открыл или занимался в течение суток после напоминания. */
 export const REMINDER_WINDOW_SECONDS = 86_400;
 
@@ -311,6 +319,8 @@ export interface ReminderReport {
   texts: (ReminderReportRow & { textId: number })[];
   /** Откуда пришли новые ученики за эти дни (метка ссылки запуска). */
   sources: SourceRow[];
+  /** Статьи «Что нового» в боте за эти дни: отправленные, контроль и разница с ним (как у напоминаний). */
+  news: { sent: ReminderReportRow; control: ReminderReportRow; lift: number | null };
 }
 
 /** Новые ученики по метке ссылки запуска: сколько пришло, сколько выучили хоть одно слово, сколько вернулись в другой день. */

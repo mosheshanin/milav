@@ -9,7 +9,7 @@ import {
 } from "@milav/shared";
 import { api } from "../../api";
 import { Button, Card } from "../../components/ui";
-import { cellText, liftText, shareText } from "../../lib/reminderReport";
+import { cellText, liftText, newsLiftText, shareText } from "../../lib/reminderReport";
 import { LoadView, useLoad } from "./load";
 
 const PERIODS = [7, 30, 90] as const;
@@ -93,6 +93,19 @@ function ReportView({ report, texts }: { report: ReminderReport; texts: Reminder
           {REMINDER_GROUP_TITLES.repeat.toLowerCase()}. «Контроль»: напоминания, которые нарочно не отправлены; сравнивайте
           «Учились» у отправленных и у контроля.
         </p>
+      )}
+      {(report.news.sent.sends > 0 || report.news.control.sends > 0) && (
+        <div className="flex flex-col gap-2" data-testid="reminders-report-news">
+          <h3 className="font-bold">Статьи «Что нового» в боте</h3>
+          <Card className="flex flex-col gap-2">
+            <p className="font-semibold">{newsLiftText(report.news)}</p>
+            <p className="text-sm text-ink-soft">
+              Получили статью <b>{report.news.sent.sends}</b>; нажали «Открыть Milav» {shareText(report.news.sent.clicked, report.news.sent.sends)}; учились
+              за сутки {shareText(report.news.sent.studied, report.news.sent.sends)}. В контроле (статью нарочно не прислали){" "}
+              <b>{report.news.control.sends}</b>, учились {shareText(report.news.control.studied, report.news.control.sends)}.
+            </p>
+          </Card>
+        </div>
       )}
       {report.texts.length > 0 && (
         <div className="flex flex-col gap-2" data-testid="reminders-report-texts">

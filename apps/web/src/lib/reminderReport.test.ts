@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { ReminderReport } from "@milav/shared";
-import { cellText, liftText, percentText, postLabel, shareText, sourceTitle } from "./reminderReport";
+import { cellText, liftText, newsLiftText, percentText, postLabel, shareText, sourceTitle } from "./reminderReport";
 
 const row = (sends: number, studied: number) => ({ sends, clicked: 0, opened: 0, studied });
 const report = (sent: number, control: number, lift: number | null): ReminderReport => ({
@@ -12,6 +12,7 @@ const report = (sent: number, control: number, lift: number | null): ReminderRep
   groups: [],
   texts: [],
   sources: [],
+  news: { sent: row(0, 0), control: row(0, 0), lift: null },
 });
 
 describe("отчёт «Учёт рассылок»", () => {
@@ -36,5 +37,14 @@ describe("отчёт «Учёт рассылок»", () => {
     expect(percentText(0, 0)).toBe("—");
     expect(sourceTitle("post-20261126")).toBe("post-20261126");
     expect(postLabel(new Date(2026, 10, 6))).toBe("post-20261106");
+  });
+
+  it("вывод по статьям «Что нового»", () => {
+    const news = (sent: number, control: number, lift: number | null) => ({ sent: row(sent, 0), control: row(control, 0), lift });
+    expect(newsLiftText(news(0, 0, null))).toContain("Итогов пока нет");
+    expect(newsLiftText(news(90, 8, null))).toContain("8 из нужных 30");
+    expect(newsLiftText(news(400, 40, 6))).toContain("примерно 6 позанимались");
+    expect(newsLiftText(news(400, 40, 0))).toContain("Разницы с контролем нет");
+    expect(newsLiftText(news(400, 40, -3))).toContain("на 3 из 100");
   });
 });
