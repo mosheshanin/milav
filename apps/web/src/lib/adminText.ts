@@ -5,6 +5,7 @@ import {
   CONFIG_KEYS,
   isBotTextKey,
   newsById,
+  plural,
   STAFF_ROLE_TITLES,
   configValueTitle,
   type AdminLogEntry,
@@ -66,6 +67,11 @@ export function logEntryText(entry: AdminLogEntry): string {
       return `Сообщение бота «${isBotTextKey(target) ? BOT_TEXTS[target].title : target}»: возвращён исходный текст`;
     case "news.mark":
       return `Новинка «${newsById(target)?.title ?? target}»: ${newsMarksText(entry.newValue)}`;
+    case "news.digest": {
+      const ids = (entry.newValue as { ids?: unknown } | null)?.ids;
+      const n = Array.isArray(ids) ? ids.length : 0;
+      return `Статья «Что нового» в канал ${target}: ${n} ${plural(n, "новинка", "новинки", "новинок")}`;
+    }
     default:
       return `${entry.action} ${target}`.trim();
   }
@@ -158,6 +164,12 @@ export function adminErrorText(error: unknown): string {
         return channelPostErrorText("too_many_photos", 10);
       case "no_token":
         return "На сервере нет токена бота: отправить пост нельзя.";
+      case "digest_stale":
+        return "О части этих новинок в канале уже рассказали (может быть, статью уже опубликовали). Обновите раздел.";
+      case "digest_too_big":
+        return "Статья не влезает в пределы Telegram. Уберите несколько новинок и попробуйте снова.";
+      case "rich_unsupported":
+        return "Telegram не принял статью: бот пока не может отправлять статьи. Перенесите текст в «Пост в канал» кнопкой ниже.";
     }
     if (error.code.startsWith("post_") || error.code.startsWith("photo_")) return channelPostErrorText(error.code);
     if (error.status !== 0) return "Сервер не принял изменение. Попробуйте ещё раз.";

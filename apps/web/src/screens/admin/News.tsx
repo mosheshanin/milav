@@ -1,6 +1,7 @@
 // «Что нового» (docs/NEWS.md): список новинок приложения и отметки, рассказали ли о них ученикам.
 // Этап 1: новинки заносит Claude в конце задачи (NEWS в packages/shared/src/news.ts), здесь отметки вручную.
-// Этап 2: снимки и видео новинки под текстом. Дайджест-статья в канал и рассылка в боте (этапы 3 и 4) будут ставить отметки сами.
+// Этап 2: снимки и видео новинки под текстом. Этап 3: статья-дайджест в канал (NewsDigest.tsx) ставит отметку «в канале» сама.
+// Рассылка в боте (этап 4) будет отмечать «в боте».
 import { useState } from "react";
 import { NEWS_STATE_TITLES, newsPending, newsState, type AdminNewsItem, type AdminNewsResponse, type NewsMark, type NewsMediaFile, type NewsState } from "@milav/shared";
 import { api } from "../../api";
@@ -8,17 +9,19 @@ import { Toggle } from "../../components/Controls";
 import { Button, Card, Chip, type ChipTone } from "../../components/ui";
 import { adminErrorText, dateTimeText, dayText } from "../../lib/adminText";
 import { LoadView, useLoad } from "./load";
+import { NewsDigest } from "./NewsDigest";
 
 type Filter = "pending" | "all";
 
 const STATE_TONES: Record<NewsState, ChipTone> = { new: "accent", partial: "accent", done: "success", skipped: "neutral" };
 
-export function News() {
+/** `onOpenChannelPost` открывает «Пост в канал» (запасной путь, если Telegram не примет статью). */
+export function News({ onOpenChannelPost }: { onOpenChannelPost?: () => void }) {
   const [value, reload] = useLoad(() => api.admin.news());
-  return <LoadView value={value} reload={reload}>{(data) => <NewsView first={data} />}</LoadView>;
+  return <LoadView value={value} reload={reload}>{(data) => <NewsView first={data} onOpenChannelPost={onOpenChannelPost} />}</LoadView>;
 }
 
-function NewsView({ first }: { first: AdminNewsResponse }) {
+function NewsView({ first, onOpenChannelPost }: { first: AdminNewsResponse; onOpenChannelPost?: () => void }) {
   const [items, setItems] = useState<AdminNewsItem[]>(first.items);
   const [filter, setFilter] = useState<Filter>("pending");
   // Отмеченные сейчас остаются на экране до смены фильтра: карточка не исчезает из-под пальца.
@@ -31,17 +34,20 @@ function NewsView({ first }: { first: AdminNewsResponse }) {
     setFilter(f);
     setTouched(new Set());
   };
-  const update = (item: AdminNewsItem) => {
-    setItems((prev) => prev.map((i) => (i.id === item.id ? item : i)));
-    setTouched((prev) => new Set(prev).add(item.id));
+  const update = (item: AdminNewsItem) => updateMany([item]);
+  const updateMany = (changed: AdminNewsItem[]) => {
+    const byId = new Map(changed.map((i) => [i.id, i]));
+    setItems((prev) => prev.map((i) => byId.get(i.id) ?? i));
+    setTouched((prev) => new Set([...prev, ...byId.keys()]));
   };
 
   return (
     <>
       <p className="text-sm text-ink-soft">
-        Новинки приложения для статьи-дайджеста в канале и в боте. Их заносит Claude в конце каждой задачи. Пока отмечайте
-        вручную, о чём уже рассказали; потом дайджест будет отмечать сам.
+        Новинки приложения для статьи-дайджеста в канале и в боте. Их заносит Claude в конце каждой задачи. Статья в канал
+        отмечает новинки сама; рассылку в боте (её ещё нет) и то, о чём рассказали другим путём, отмечайте вручную.
       </p>
+      <NewsDigest items={items} onPublished={updateMany} onOpenChannelPost={onOpenChannelPost} />
       <div className="flex flex-wrap gap-2" role="group" aria-label="Какие новинки показать">
         <Button
           variant={filter === "pending" ? "secondary" : "ghost"}

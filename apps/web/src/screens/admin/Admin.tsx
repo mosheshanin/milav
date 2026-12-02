@@ -82,7 +82,7 @@ export default function Admin({ onBack, onRecord }: { onBack: () => void; onReco
         {section === "students" && <Students openId={studentId} onOpen={setStudentId} />}
         {section === "config" && <AppSettings />}
         {section === "bot" && <BotMessages onOpenReminders={() => setSection("reminders")} />}
-        {section === "news" && <News />}
+        {section === "news" && <News onOpenChannelPost={() => setSection("channel")} />}
         {section === "channel" && <ChannelPost />}
         {section === "reminders" && <Reminders />}
         {section === "content" && <Content admin itemId={reviewItem} onItem={setReviewItem} />}

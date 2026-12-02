@@ -292,9 +292,66 @@ await page.waitForSelector('[data-testid="admin-menu"]');
   check(loaded, "снимок новинки загружается в карточке");
   check((await page.locator(`[data-testid="news-${newest.id}"] video`).count()) === (newest.media.filter((f) => f.kind === "video").length), "видео новинки в карточке");
   await shot(page, "a4n-news");
+  // Этап 3: статья в канал. Все новинки в статье, предпросмотр со снимками, счётчики; локально токена бота нет.
+  check(
+    (await page.locator('[data-testid^="digest-item-"]').count()) === all.length,
+    "в статье предложены все новинки, о которых в канале не рассказали",
+  );
+  check((await text(page, "digest-stats")).startsWith(`${all.length} новин`), "счётчик статьи: число новинок");
+  check((await text(page, "digest-stats")).includes("из 32"), "счётчик статьи: знаки из 32 768");
+  await page.click('[data-testid="digest-preview-toggle"]');
+  await page.waitForSelector('[data-testid="digest-preview"]');
+  check((await page.locator('[data-testid="digest-preview"] h3').textContent()) === "Что нового в Milav", "предпросмотр: заголовок статьи");
+  check(
+    (await page.locator('[data-testid="digest-preview"] h4').count()) === all.length,
+    "предпросмотр: заголовок у каждой новинки",
+  );
+  const coverLoaded = await page
+    .locator('[data-testid="digest-preview"] img')
+    .first()
+    .evaluate(async (img) => {
+      img.scrollIntoView();
+      if (!img.complete) await new Promise((r) => img.addEventListener("load", r, { once: true }));
+      return img.naturalWidth > 0;
+    })
+    .catch(() => false);
+  check(coverLoaded, "предпросмотр: снимки загружаются");
+  check(await noOverflow(page), "статья в канал без горизонтальной прокрутки");
+  await shot(page, "a4n-digest-preview");
+  await page.click(`[data-testid="digest-item-${second.id}"]`);
+  check((await text(page, "digest-stats")).startsWith(`${all.length - 1} новин`), "снятая галочка убирает новинку из статьи");
+  check((await page.locator('[data-testid="digest-preview"] h4').count()) === all.length - 1, "и из предпросмотра");
+  await page.click(`[data-testid="digest-item-${second.id}"]`);
+  await page.click('[data-testid="digest-send-me"]');
+  await page.waitForFunction(() => /токена бота/.test(document.querySelector('[data-testid="digest-status"]')?.textContent ?? ""));
+  check(true, "«Прислать мне»: сервер собрал статью и ответил «нет токена бота» (локально бот не настроен)");
+  dialogs.length = 0;
+  await page.click('[data-testid="digest-publish"]');
+  await page.waitForFunction(() => /токена бота/.test(document.querySelector('[data-testid="digest-status"]')?.textContent ?? ""));
+  check(dialogs.some((d) => d.includes("Опубликовать статью «Что нового в Milav»")), "публикация статьи спрашивает подтверждение");
+  check(
+    (await (await page.request.get(`${BASE}/api/admin/news`, { headers: dev(OWNER) })).json()).items.every((i) => i.status.channelAt === null),
+    "неудачная публикация ничего не отмечает",
+  );
+  check(
+    (await page.request.post(`${BASE}/api/admin/news/digest`, { headers: dev(STUDENT), data: { target: "me", ids: [newest.id] } })).status() === 403,
+    "ученику /api/admin/news/digest отвечает 403",
+  );
+  // Запасной путь: текст статьи в черновик «Пост в канал».
+  await page.evaluate(() => localStorage.removeItem("milav.admin.channelDraft"));
+  await page.click('[data-testid="digest-to-post"]');
+  await page.waitForSelector('[data-testid="channel-text"]');
+  const draft = await page.inputValue('[data-testid="channel-text"]');
+  check(draft.startsWith("**Что нового в Milav**") && draft.includes(`**${newest.title}**`), "«Перенести в „Пост в канал“»: текст статьи в черновике поста");
+  await page.evaluate(() => localStorage.removeItem("milav.admin.channelDraft"));
+  await page.click('header button[aria-label="Назад"]');
+  await page.waitForSelector('[data-testid="admin-menu"]');
+  await page.click('[data-testid="admin-open-news"]');
+  await page.waitForSelector('[data-testid="news-list"]');
   await page.click(`[data-testid="news-${newest.id}-channel"]`);
   await page.waitForFunction((id) => document.querySelector(`[data-testid="news-${id}-state"]`)?.textContent === "Сообщено частично", newest.id);
   check(true, "отметка «в канале»: «Сообщено частично»");
+  check((await page.locator(`[data-testid="digest-item-${newest.id}"]`).count()) === 0, "рассказанная в канале новинка уходит из статьи");
   await page.click(`[data-testid="news-${newest.id}-bot"]`);
   await page.waitForFunction((id) => document.querySelector(`[data-testid="news-${id}-state"]`)?.textContent === "Сообщено", newest.id);
   check((await page.locator(`[data-testid="news-${newest.id}"]`).count()) === 1, "отмеченная новинка не пропадает из-под пальца");

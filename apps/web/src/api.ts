@@ -1,4 +1,14 @@
-import type { AdminBotResponse, AdminBotSaveResponse, AdminChannelPostResponse, AdminNewsResponse, AdminNewsSaveResponse, BotTextKey, NewsMark } from "@milav/shared";
+import type {
+  AdminBotResponse,
+  AdminBotSaveResponse,
+  AdminChannelPostResponse,
+  AdminNewsDigestResponse,
+  AdminNewsResponse,
+  AdminNewsSaveResponse,
+  BotTextKey,
+  NewsDigestRequest,
+  NewsMark,
+} from "@milav/shared";
 import type {
   AdminConfigResponse,
   AdminRemindersResponse,
@@ -54,6 +64,8 @@ export class ApiError extends Error {
     readonly code: string,
     /** Для кода rate_limited: через сколько секунд можно повторить. */
     readonly retryAfter?: number,
+    /** Текст ошибки Telegram, если сервер его передал (статья «Что нового»). */
+    readonly detail?: string,
   ) {
     super(code);
   }
@@ -70,9 +82,14 @@ async function request<T>(path: string, init: RequestInit = {}): Promise<T> {
   } catch {
     throw new ApiError(0, "network");
   }
-  const data = (await response.json().catch(() => ({}))) as { error?: string; retryAfter?: number };
+  const data = (await response.json().catch(() => ({}))) as { error?: string; retryAfter?: number; detail?: unknown };
   if (!response.ok) {
-    throw new ApiError(response.status, data.error ?? "error", typeof data.retryAfter === "number" ? data.retryAfter : undefined);
+    throw new ApiError(
+      response.status,
+      data.error ?? "error",
+      typeof data.retryAfter === "number" ? data.retryAfter : undefined,
+      typeof data.detail === "string" ? data.detail : undefined,
+    );
   }
   return data as T;
 }
@@ -216,6 +233,8 @@ export const api = {
     /** «Что нового»: каталог новинок с отметками, ручная отметка (docs/NEWS.md). */
     news: () => request<AdminNewsResponse>("/api/admin/news"),
     markNews: (id: string, mark: NewsMark) => request<AdminNewsSaveResponse>(`/api/admin/news/${encodeURIComponent(id)}`, jsonPut(mark)),
+    /** Дайджест-статья: себе в чат с ботом или в канал (там новинки отмечаются сами). */
+    newsDigest: (body: NewsDigestRequest) => request<AdminNewsDigestResponse>("/api/admin/news/digest", json(body)),
   },
 
   // ---- Проверка слов носителем (администраторы и проверяющие; выгрузка только администраторам) ----

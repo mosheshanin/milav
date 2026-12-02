@@ -24,25 +24,7 @@ import { adminErrorText, channelPostErrorText } from "../../lib/adminText";
 import { shrinkPhoto } from "../../lib/shrinkPhoto";
 import { confirmAction, getTelegram } from "../../telegram";
 import { postLabel } from "../../lib/reminderReport";
-
-const DRAFT_KEY = "milav.admin.channelDraft";
-
-function loadDraft(): string {
-  try {
-    return localStorage.getItem(DRAFT_KEY) ?? "";
-  } catch {
-    return "";
-  }
-}
-
-function saveDraft(text: string): void {
-  try {
-    if (text) localStorage.setItem(DRAFT_KEY, text);
-    else localStorage.removeItem(DRAFT_KEY);
-  } catch {
-    // Хранилище недоступно: черновик просто не запомнится.
-  }
-}
+import { loadChannelDraft, saveChannelDraft } from "../../lib/channelDraft";
 
 function openLink(url: string): void {
   const tg = getTelegram();
@@ -72,7 +54,7 @@ const inputClass = "min-h-12 w-full rounded-control border border-line bg-page p
 
 export function ChannelPost() {
   const [channel, setChannel] = useState(CHANNEL_DEFAULT);
-  const [text, setText] = useState(loadDraft);
+  const [text, setText] = useState(loadChannelDraft);
   const [photos, setPhotos] = useState<Photo[]>([]);
   const [preparing, setPreparing] = useState(false);
   const [withButton, setWithButton] = useState(true);
@@ -86,7 +68,7 @@ export function ChannelPost() {
   const photosRef = useRef(photos);
   photosRef.current = photos;
 
-  useEffect(() => saveDraft(text), [text]);
+  useEffect(() => saveChannelDraft(text), [text]);
   // Адреса предпросмотра освобождаются, когда экран закрывают.
   useEffect(() => () => photosRef.current.forEach((p) => URL.revokeObjectURL(p.url)), []);
 

@@ -27,6 +27,7 @@ describe("тексты панели", () => {
     expect(logEntryText(entry("news.mark", "2026-12-01-palettes", {}, { channel: true, bot: false, skipped: false }))).toBe(
       "Новинка «Пять новых цветовых схем»: в канале ✓, в боте —",
     );
+    expect(logEntryText(entry("news.digest", "@milavnews", null, { ids: ["a", "b"], messageId: 7 }))).toBe("Статья «Что нового» в канал @milavnews: 2 новинки");
     expect(logEntryText(entry("news.mark", "2026-01-01-gone", {}, { channel: false, bot: true, skipped: true }))).toBe(
       "Новинка «2026-01-01-gone»: не сообщаем (в канале —, в боте ✓)",
     );
@@ -52,5 +53,7 @@ describe("тексты панели", () => {
     expect(adminErrorText(new ApiError(409, "self"))).toContain("Свою роль");
     expect(adminErrorText(new ApiError(500, "internal_error"))).toContain("Сервер не принял");
     expect(adminErrorText(new ApiError(0, "network"))).toContain("Нет связи");
+    expect(adminErrorText(new ApiError(409, "digest_stale"))).toContain("уже рассказали");
+    expect(adminErrorText(new ApiError(502, "rich_unsupported"))).toContain("«Пост в канал»");
   });
 });
