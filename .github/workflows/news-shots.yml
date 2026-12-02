@@ -25,7 +25,8 @@ concurrency:
 
 jobs:
   shots:
-    runs-on: ubuntu-latest
+    # Как сквозной тест (ci.yml): на ubuntu-latest (26.04) Playwright не ставит Chromium.
+    runs-on: ubuntu-24.04
     env:
       PLAYWRIGHT_BROWSERS_PATH: ${{ github.workspace }}/.pw-browsers
     steps:
