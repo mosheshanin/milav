@@ -56,4 +56,19 @@ if (leaks.length > 0) {
   for (const leak of leaks.slice(0, 20)) console.error(`  ${leak}`);
   process.exit(1);
 }
-console.log(`check-bundle: слов уроков в сборке нет (файлов ${files.length}, примет ${markers.length})`);
+// Новинки «Что нового» (packages/shared/src/news.ts, docs/NEWS.md) нужны только панели: в основной файл приложения
+// (index-*.js, его загружает каждый ученик) они попадают, если сборка не смогла выбросить каталог (вычисление над NEWS
+// на верхнем уровне модуля, импорт каталога в код учеников). Файлы команды (Admin-, Content-, Review-, Record-) можно.
+const newsIds = [...readFileSync(new URL("../packages/shared/src/news.ts", import.meta.url), "utf8").matchAll(/id: "(\d{4}-\d{2}-\d{2}-[a-z0-9-]+)"/g)].map((m) => m[1]);
+const studentFiles = files.filter((f) => !/(^|\/)(Admin|Content|Review|Record)-[^/]*\.js$/.test(f.path));
+const newsLeaks = studentFiles.flatMap((f) => newsIds.filter((id) => f.text.includes(id)).map((id) => `${f.path}: ${id}`));
+if (newsIds.length === 0) {
+  console.error("check-bundle: не нашёл id новинок в packages/shared/src/news.ts (поменялся формат каталога?)");
+  process.exit(1);
+}
+if (newsLeaks.length > 0) {
+  console.error(`check-bundle: новинки «Что нового» попали в файлы учеников (${newsLeaks.length}); каталог NEWS нужен только панели.`);
+  for (const leak of newsLeaks.slice(0, 10)) console.error(`  ${leak}`);
+  process.exit(1);
+}
+console.log(`check-bundle: слов уроков в сборке нет (файлов ${files.length}, примет ${markers.length}), новинок у учеников нет (${newsIds.length})`);

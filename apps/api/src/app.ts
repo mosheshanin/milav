@@ -50,6 +50,7 @@ import { apiSecurityHeaders } from "./security";
 import "./botAdmin";
 import "./channelPost";
 import "./adminStudents";
+import "./news";
 import { loadBotTexts } from "./botTexts";
 import { isNoSpeech, lessonPrompt, readAudio, rivalsOf, silenceLogFields, speechLogFields, transcribeHebrew } from "./speech";
 import { ensureStats, loadStats, reconcileBadges, recordWordCompleted, totalsOf, type PlayOutcome } from "./stats";

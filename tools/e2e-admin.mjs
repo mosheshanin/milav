@@ -32,7 +32,7 @@ const HELPER = 1003;
 const dev = (id) => ({ authorization: `dev ${id}:Tester` });
 
 // Чистое состояние: настройки по умолчанию, пустая команда и журнал. В конце то же самое, чтобы не мешать другим тестам.
-const reset = () => sql("DELETE FROM app_config; DELETE FROM staff; DELETE FROM admin_log; DELETE FROM daily_stats; DELETE FROM bot_texts;");
+const reset = () => sql("DELETE FROM app_config; DELETE FROM staff; DELETE FROM admin_log; DELETE FROM daily_stats; DELETE FROM bot_texts; DELETE FROM news_status;");
 reset();
 
 const browser = await chromium.launch({ executablePath: findChromium(), args: ["--no-sandbox"] });
@@ -89,7 +89,7 @@ check((await text(page, "staff-role")).includes("владелец"), "владе
 await page.click('[data-testid="open-admin"]');
 await page.waitForSelector('[data-testid="admin-menu"]');
 check((await scriptUrls(page)).some((u) => /\/Admin-/.test(u)), "код панели подгружается отдельным файлом при входе в панель");
-check((await page.locator('[data-testid^="admin-open-"]').count()) === 11, "в меню панели 11 разделов (обзор, аналитика, ученики, настройки, сообщения бота, пост в канал, напоминания, контент, команда, журнал, шаблоны)");
+check((await page.locator('[data-testid^="admin-open-"]').count()) === 12, "в меню панели 12 разделов (обзор, аналитика, ученики, настройки, сообщения бота, что нового, пост в канал, напоминания, контент, команда, журнал, шаблоны)");
 check(await noOverflow(page), "меню панели без горизонтальной прокрутки");
 await shot(page, "a2-menu");
 
@@ -275,6 +275,41 @@ await page.waitForSelector('[data-testid="admin-menu"]');
   await page.waitForSelector('[data-testid="admin-menu"]');
 }
 
+// «Что нового» (docs/NEWS.md): все новинки ещё не сообщены, отметки в канале и в боте, фильтр, «не рассказываем».
+{
+  const all = (await (await page.request.get(`${BASE}/api/admin/news`, { headers: dev(OWNER) })).json()).items;
+  check((await page.request.get(`${BASE}/api/admin/news`, { headers: dev(STUDENT) })).status() === 403, "ученику /api/admin/news отвечает 403");
+  const [newest, second] = all;
+  await page.click('[data-testid="admin-open-news"]');
+  await page.waitForSelector('[data-testid="news-list"]');
+  check((await text(page, "news-filter-pending")).includes(`· ${all.length}`), `«Ещё не сообщено»: все ${all.length} новинок`);
+  check((await page.locator('[data-testid="news-list"] > li').count()) === all.length, "в списке все новинки");
+  check((await page.locator('[data-testid="news-list"] > li').first().locator(`[data-testid="news-${newest.id}"]`).count()) === 1, "самая новая новинка сверху");
+  check((await text(page, `news-${newest.id}-state`)) === "Ещё не сообщено", "у новинки статус «Ещё не сообщено»");
+  await shot(page, "a4n-news");
+  await page.click(`[data-testid="news-${newest.id}-channel"]`);
+  await page.waitForFunction((id) => document.querySelector(`[data-testid="news-${id}-state"]`)?.textContent === "Сообщено частично", newest.id);
+  check(true, "отметка «в канале»: «Сообщено частично»");
+  await page.click(`[data-testid="news-${newest.id}-bot"]`);
+  await page.waitForFunction((id) => document.querySelector(`[data-testid="news-${id}-state"]`)?.textContent === "Сообщено", newest.id);
+  check((await page.locator(`[data-testid="news-${newest.id}"]`).count()) === 1, "отмеченная новинка не пропадает из-под пальца");
+  check((await text(page, "news-filter-pending")).includes(`· ${all.length - 1}`), "счётчик «Ещё не сообщено» уменьшился");
+  await page.click(`[data-testid="news-${second.id}-skip"]`);
+  await page.waitForFunction((id) => document.querySelector(`[data-testid="news-${id}-state"]`)?.textContent === "Не сообщаем", second.id);
+  await page.click('[data-testid="news-filter-all"]');
+  await page.click('[data-testid="news-filter-pending"]');
+  check((await page.locator(`[data-testid="news-${newest.id}"]`).count()) === 0, "после смены фильтра сообщённой новинки в «Ещё не сообщено» нет");
+  check((await page.locator(`[data-testid="news-${second.id}"]`).count()) === 0, "и той, о которой не рассказываем");
+  await page.click('[data-testid="news-filter-all"]');
+  check((await page.locator('[data-testid="news-list"] > li').count()) === all.length, "в «Все» видны все новинки");
+  const saved = (await (await page.request.get(`${BASE}/api/admin/news`, { headers: dev(OWNER) })).json()).items.find((i) => i.id === newest.id);
+  check(saved.status.channelAt !== null && saved.status.botAt !== null, "отметки сохранились на сервере");
+  check(await noOverflow(page), "«Что нового» без горизонтальной прокрутки");
+  await shot(page, "a4n-news-marked");
+  await page.click('header button[aria-label="Назад"]');
+  await page.waitForSelector('[data-testid="admin-menu"]');
+}
+
 // Команда: добавить проверяющего, сделать администратором, убрать.
 await page.click('[data-testid="admin-open-team"]');
 await page.waitForSelector('[data-testid="team-list"]');
@@ -328,6 +363,7 @@ check(log.includes(`Добавлен в команду: id ${HELPER}, прове
 check(log.includes(`Убран из команды: id ${HELPER}`), "в журнале удаление из команды");
 check(log.includes("Сообщение бота «Приветствие на /start»"), "в журнале изменение сообщения бота");
 check(log.includes("Время напоминаний по умолчанию: 20:00 → 9:00"), "в журнале изменение настройки бота");
+check(log.includes("в канале ✓, в боте ✓"), "в журнале отметка новинки");
 check(await noOverflow(page), "журнал без горизонтальной прокрутки");
 await shot(page, "a6-log");
 await page.click('header button[aria-label="Назад"]');

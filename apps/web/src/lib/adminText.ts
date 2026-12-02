@@ -4,6 +4,7 @@ import {
   BOT_TEXTS,
   CONFIG_KEYS,
   isBotTextKey,
+  newsById,
   STAFF_ROLE_TITLES,
   configValueTitle,
   type AdminLogEntry,
@@ -63,9 +64,18 @@ export function logEntryText(entry: AdminLogEntry): string {
     }
     case "bot.reset":
       return `Сообщение бота «${isBotTextKey(target) ? BOT_TEXTS[target].title : target}»: возвращён исходный текст`;
+    case "news.mark":
+      return `Новинка «${newsById(target)?.title ?? target}»: ${newsMarksText(entry.newValue)}`;
     default:
       return `${entry.action} ${target}`.trim();
   }
+}
+
+/** Отметки новинки для журнала: «в канале ✓, в боте —» или «не сообщаем». */
+export function newsMarksText(value: unknown): string {
+  const m = (value ?? {}) as { channel?: boolean; bot?: boolean; skipped?: boolean };
+  const marks = `в канале ${m.channel ? "✓" : "—"}, в боте ${m.bot ? "✓" : "—"}`;
+  return m.skipped ? `не сообщаем (${marks})` : marks;
 }
 
 /** Изменение к прошлой неделе: «+3», «−2», «0». */

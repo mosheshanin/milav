@@ -1,0 +1,143 @@
+// «Что нового» (docs/NEWS.md): список новинок приложения и отметки, рассказали ли о них ученикам.
+// Этап 1: новинки заносит Claude в конце задачи (NEWS в packages/shared/src/news.ts), здесь отметки вручную.
+// Дайджест-статья в канал и рассылка в боте (этапы 3 и 4) будут ставить отметки сами.
+import { useState } from "react";
+import { NEWS_STATE_TITLES, newsPending, newsState, type AdminNewsItem, type AdminNewsResponse, type NewsMark, type NewsState } from "@milav/shared";
+import { api } from "../../api";
+import { Toggle } from "../../components/Controls";
+import { Button, Card, Chip, type ChipTone } from "../../components/ui";
+import { adminErrorText, dateTimeText, dayText } from "../../lib/adminText";
+import { LoadView, useLoad } from "./load";
+
+type Filter = "pending" | "all";
+
+const STATE_TONES: Record<NewsState, ChipTone> = { new: "accent", partial: "accent", done: "success", skipped: "neutral" };
+
+export function News() {
+  const [value, reload] = useLoad(() => api.admin.news());
+  return <LoadView value={value} reload={reload}>{(data) => <NewsView first={data} />}</LoadView>;
+}
+
+function NewsView({ first }: { first: AdminNewsResponse }) {
+  const [items, setItems] = useState<AdminNewsItem[]>(first.items);
+  const [filter, setFilter] = useState<Filter>("pending");
+  // Отмеченные сейчас остаются на экране до смены фильтра: карточка не исчезает из-под пальца.
+  const [touched, setTouched] = useState<Set<string>>(new Set());
+
+  const pending = items.filter((i) => newsPending(i.status));
+  const shown = filter === "all" ? items : items.filter((i) => newsPending(i.status) || touched.has(i.id));
+
+  const choose = (f: Filter) => {
+    setFilter(f);
+    setTouched(new Set());
+  };
+  const update = (item: AdminNewsItem) => {
+    setItems((prev) => prev.map((i) => (i.id === item.id ? item : i)));
+    setTouched((prev) => new Set(prev).add(item.id));
+  };
+
+  return (
+    <>
+      <p className="text-sm text-ink-soft">
+        Новинки приложения для статьи-дайджеста в канале и в боте. Их заносит Claude в конце каждой задачи. Пока отмечайте
+        вручную, о чём уже рассказали; потом дайджест будет отмечать сам.
+      </p>
+      <div className="flex flex-wrap gap-2" role="group" aria-label="Какие новинки показать">
+        <Button
+          variant={filter === "pending" ? "secondary" : "ghost"}
+          className="min-h-10"
+          aria-pressed={filter === "pending"}
+          onClick={() => choose("pending")}
+          data-testid="news-filter-pending"
+        >
+          Ещё не сообщено · {pending.length}
+        </Button>
+        <Button
+          variant={filter === "all" ? "secondary" : "ghost"}
+          className="min-h-10"
+          aria-pressed={filter === "all"}
+          onClick={() => choose("all")}
+          data-testid="news-filter-all"
+        >
+          Все · {items.length}
+        </Button>
+      </div>
+      {shown.length === 0 ? (
+        <Card data-testid="news-empty">
+          <p className="text-ink-soft">Обо всём уже рассказали. Новые новинки появятся здесь после следующих задач.</p>
+        </Card>
+      ) : (
+        <ul className="flex flex-col gap-2" data-testid="news-list">
+          {shown.map((item) => (
+            <li key={item.id}>
+              <NewsCard item={item} onSaved={update} />
+            </li>
+          ))}
+        </ul>
+      )}
+    </>
+  );
+}
+
+function NewsCard({ item, onSaved }: { item: AdminNewsItem; onSaved: (item: AdminNewsItem) => void }) {
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+  const state = newsState(item.status);
+  const { channelAt, botAt, skipped } = item.status;
+
+  async function save(mark: NewsMark) {
+    setBusy(true);
+    setError(null);
+    try {
+      onSaved((await api.admin.markNews(item.id, mark)).item);
+    } catch (e) {
+      setError(adminErrorText(e));
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  return (
+    <Card className="flex flex-col gap-3 p-3" data-testid={`news-${item.id}`}>
+      <div className="flex flex-wrap items-center gap-2">
+        <span className="text-sm text-ink-soft">{dayText(item.date)}</span>
+        <span data-testid={`news-${item.id}-state`}>
+          <Chip tone={STATE_TONES[state]}>{NEWS_STATE_TITLES[state]}</Chip>
+        </span>
+      </div>
+      <div className="flex flex-col gap-1">
+        <h3 className="font-semibold">{item.title}</h3>
+        <p>{item.text}</p>
+        {item.where && <p className="text-sm text-ink-soft">Где: {item.where}</p>}
+        <p className="text-sm text-ink-soft">Снять: {item.shots.join("; ")}</p>
+      </div>
+      <div className="flex flex-col gap-2">
+        <Toggle
+          label="Рассказали в канале"
+          hint={channelAt !== null ? `Отмечено ${dateTimeText(channelAt)}` : "Пост в @milavnews"}
+          checked={channelAt !== null}
+          disabled={busy}
+          testId={`news-${item.id}-channel`}
+          onChange={(v) => void save({ channel: v })}
+        />
+        <Toggle
+          label="Разослали в боте"
+          hint={botAt !== null ? `Отмечено ${dateTimeText(botAt)}` : "Сообщение ученикам в чате с ботом"}
+          checked={botAt !== null}
+          disabled={busy}
+          testId={`news-${item.id}-bot`}
+          onChange={(v) => void save({ bot: v })}
+        />
+        <Toggle
+          label="Не рассказываем"
+          hint="Мелочь или уже неактуально: в дайджест не попадёт"
+          checked={skipped}
+          disabled={busy}
+          testId={`news-${item.id}-skip`}
+          onChange={(v) => void save({ skipped: v })}
+        />
+      </div>
+      {error && <p role="alert">{error}</p>}
+    </Card>
+  );
+}

@@ -24,6 +24,12 @@ describe("тексты панели", () => {
     expect(logEntryText(entry("staff.remove", "42", "admin", null))).toBe("Убран из команды: id 42 (был администратор)");
     expect(logEntryText(entry("student.leaderboard", "7", false, true))).toBe("Ученик id 7 убран из таблицы лидеров");
     expect(logEntryText(entry("student.leaderboard", "7", true, false))).toBe("Ученик id 7 возвращён в таблицу лидеров");
+    expect(logEntryText(entry("news.mark", "2026-12-01-palettes", {}, { channel: true, bot: false, skipped: false }))).toBe(
+      "Новинка «Пять новых цветовых схем»: в канале ✓, в боте —",
+    );
+    expect(logEntryText(entry("news.mark", "2026-01-01-gone", {}, { channel: false, bot: true, skipped: true }))).toBe(
+      "Новинка «2026-01-01-gone»: не сообщаем (в канале —, в боте ✓)",
+    );
     expect(logEntryText(entry("other", null, null, null))).toBe("other");
   });
 

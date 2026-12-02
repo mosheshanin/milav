@@ -1,4 +1,4 @@
-import type { AdminBotResponse, AdminBotSaveResponse, AdminChannelPostResponse, BotTextKey } from "@milav/shared";
+import type { AdminBotResponse, AdminBotSaveResponse, AdminChannelPostResponse, AdminNewsResponse, AdminNewsSaveResponse, BotTextKey, NewsMark } from "@milav/shared";
 import type {
   AdminConfigResponse,
   AdminRemindersResponse,
@@ -213,6 +213,9 @@ export const api = {
       request<{ ok: true; text: string; sent: boolean }>(`/api/admin/bot/${encodeURIComponent(key)}/send`, json({})),
     /** Пост в канал или себе в чат с ботом: форма с полями и картинкой (multipart). */
     postToChannel: (form: FormData) => request<AdminChannelPostResponse>("/api/admin/channel/post", { method: "POST", body: form }),
+    /** «Что нового»: каталог новинок с отметками, ручная отметка (docs/NEWS.md). */
+    news: () => request<AdminNewsResponse>("/api/admin/news"),
+    markNews: (id: string, mark: NewsMark) => request<AdminNewsSaveResponse>(`/api/admin/news/${encodeURIComponent(id)}`, jsonPut(mark)),
   },
 
   // ---- Проверка слов носителем (администраторы и проверяющие; выгрузка только администраторам) ----
