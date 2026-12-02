@@ -42,10 +42,15 @@ jobs:
       - name: Сборка фронтенда
         run: npm run build
 
+      # ffmpeg для видео: готовая сборка из npm (ffmpeg-static), за секунды. Через apt-get с зеркала Ubuntu
+      # установка шла 13 минут (02.12.2026, первый запуск).
       - name: Chromium и ffmpeg
         run: |
           npx playwright-core install chromium
-          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+          if ! which ffmpeg; then
+            npm install --no-save ffmpeg-static
+            dirname "$(node -p "require('ffmpeg-static')")" >> "$GITHUB_PATH"
+          fi
 
       - name: Локальная база (миграции)
         run: npx wrangler d1 migrations apply milav-db --local --env local

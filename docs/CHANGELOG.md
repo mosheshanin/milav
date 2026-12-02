@@ -256,5 +256,5 @@
 - [x] Workflow «Снимки новинок» (`.github/workflows/news-shots.yml`): переснять без Claude, файлы сохраняются в репозиторий.
 - [x] Тест `news-media.test.ts`: у каждой новинки сценарий и снимки, файлы на месте, пределы Telegram (фото 5 МБ, видео 20 МБ), лишних файлов нет. Правило в `CLAUDE.md`: новинка → сценарий → `news:shots`.
 - [x] Проверено: `npm run check`, сквозной `tools/e2e-admin.mjs` локально (снимок загружается, видео на месте).
-- [x] Workflow «Снимки новинок» проверен в GitHub: на `ubuntu-latest` (26.04) Playwright не ставит Chromium, закреплён `ubuntu-24.04`, как у CI.
+- [x] Workflow «Снимки новинок» проверен в GitHub (переснял видео цветовых схем и сохранил сам): на `ubuntu-latest` (26.04) Playwright не ставит Chromium, закреплён `ubuntu-24.04`, как у CI; ffmpeg через apt ставился 13 минут, заменён на `ffmpeg-static` из npm.
 
