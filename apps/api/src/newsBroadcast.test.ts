@@ -5,8 +5,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { NEWS, inNewsControl, type AdminNewsBroadcastResponse, type AdminNewsResponse, type ReminderReport } from "@milav/shared";
 import { webhookSecret } from "./bot";
 import type { Bindings } from "./env";
-import { NEWS_MAX_ATTEMPTS, NEWS_RETRY_SECONDS, NEWS_STEP_MS, runNewsBroadcast } from "./newsBroadcast";
-import { setTelegramFetchForTests } from "./reminders";
+import { FETCH_BUDGET, NEWS_MAX_ATTEMPTS, NEWS_PICK, NEWS_RETRY_SECONDS, NEWS_SEND_BATCH, NEWS_STEP_MS, runNewsBroadcast } from "./newsBroadcast";
+import { SEND_BATCH, setTelegramFetchForTests } from "./reminders";
 import { TOKEN, api, ctx, resetHarness } from "./test-utils/harness";
 
 const OWNER = 8301;
@@ -187,6 +187,22 @@ describe("рассылка: отправка частями", () => {
     expect((await state()).broadcast).toMatchObject({ state: "running", sent: 2, pending: 1 });
     expect(await run(0)).toMatchObject({ sent: 0, active: true });
     expect(await run(5)).toMatchObject({ sent: 1, active: false });
+  });
+
+  it(`за запуск не больше ${NEWS_SEND_BATCH} статей, даже при полном пределе (платный тариф, 03.12.2026)`, async () => {
+    const many = Array.from({ length: NEWS_SEND_BATCH + 4 }, (_, i) => 60_000 + i);
+    await students(...many);
+    await start([FIRST.id]);
+    expect(await run(FETCH_BUDGET)).toMatchObject({ sent: NEWS_SEND_BATCH, fetches: NEWS_SEND_BATCH, active: true });
+    expect(await run(FETCH_BUDGET)).toMatchObject({ sent: 5, active: false });
+    expect(new Set(rich().map((m) => m.body.chat_id)).size).toBe(NEWS_SEND_BATCH + 5);
+  });
+
+  it("предел запуска: после полной пачки напоминаний статьям остаётся на целую пачку", () => {
+    expect(FETCH_BUDGET - SEND_BATCH).toBeGreaterThanOrEqual(NEWS_SEND_BATCH);
+    // Внешние запросы и запросы к D1 за запуск далеко от пределов платного тарифа (10 000 и 1000).
+    expect(FETCH_BUDGET).toBeLessThan(10_000 / 10);
+    expect(NEWS_PICK).toBeGreaterThanOrEqual(NEWS_SEND_BATCH);
   });
 
   it("ночью по часам ученика ждём утра, днём другого пояса шлём", async () => {
