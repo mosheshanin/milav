@@ -12,6 +12,13 @@
   Referrer-Policy: no-referrer
   Permissions-Policy: microphone=(self), camera=(), geolocation=(), payment=(), usb=()
 
+# Временная страница проверки датчиков телефона (03.12.2026, docs/CHANGELOG.md): только для проверки идей с камерой, встряхиванием и компасом.
+# CSP остаётся общей строгой (страница без inline, скрипт и стили свои). Открыты только камера и геолокация для этого пути.
+# Удалить после проверки вместе с папкой apps/web/public/sensor-test.
+/sensor-test/*
+  ! Permissions-Policy
+  Permissions-Policy: microphone=(self), camera=(self), geolocation=(self), payment=(), usb=()
+
 # Озвучка: файл меняется только при переозвучке (`--force`, docs/AUDIO.md), поэтому телефон хранит его сутки
 # и не спрашивает сервер при каждом нажатии «послушать». После переозвучки старый звук может играть у ученика до суток.
 /audio/*

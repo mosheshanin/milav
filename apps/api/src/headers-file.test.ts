@@ -69,4 +69,14 @@ describe("_headers: политика безопасности статики", (
     expect(header("Referrer-Policy")).toBe("no-referrer");
     expect(header("Permissions-Policy")).toContain("microphone=(self)");
   });
+
+  it("временная страница датчиков: слабее только Permissions-Policy и только для /sensor-test/*", () => {
+    const lines = headersFile.split("\n");
+    const start = lines.findIndex((l) => l.trim() === "/sensor-test/*");
+    expect(start).toBeGreaterThan(-1);
+    const block: string[] = [];
+    for (let i = start + 1; i < lines.length && /^\s+\S/.test(lines[i]!); i++) block.push(lines[i]!.trim());
+    expect(block.some((l) => l.toLowerCase().startsWith("content-security-policy"))).toBe(false);
+    expect(block.filter((l) => l.startsWith("Permissions-Policy:"))).toHaveLength(1);
+  });
 });

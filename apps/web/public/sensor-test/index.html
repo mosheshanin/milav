@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Milav: тест датчиков</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/sensor-test/sensor-test.css">
+</head>
+<body>
+
+<h1>Тест датчиков телефона</h1>
+<p class="hint">Страница ничего не отправляет и не сохраняет: всё считается на вашем телефоне. Проходите разделы сверху вниз, затем нажмите «Составить отчёт» внизу и пришлите мне текст.</p>
+
+<h2>1. Где мы запущены</h2>
+<div id="env"></div>
+
+<h2>2. Движение: датчики Telegram и браузера</h2>
+<p class="hint">Нажмите «Запустить», потом потрясите телефон, а затем медленно повернитесь вокруг себя с телефоном в руке.</p>
+<button id="btnMotion">Запустить датчики</button>
+<button class="alt" id="btnMotionStop">Остановить</button>
+<div class="live" id="motionLive">Не запущено</div>
+<div class="mt8">Компас: <span id="arrow">⬆️</span> <span id="heading">—</span></div>
+<div id="motionRes"></div>
+
+<h2>3. Вибрация</h2>
+<p class="hint">Нажмите кнопку и скажите, почувствовали ли вы отдачу в руке.</p>
+<button data-h="impact-light">Лёгкий</button>
+<button data-h="impact-heavy">Сильный</button>
+<button data-h="selection">Тик</button>
+<button data-h="ok">Успех</button>
+<button data-h="err">Ошибка</button>
+<button data-h="vib">Вибро браузера</button>
+<div id="hapticAsk" hidden>Почувствовали? <button id="hYes">Да</button><button class="alt" id="hNo">Нет</button></div>
+<div id="hapticRes"></div>
+
+<h2>4. Микрофон</h2>
+<p class="hint">Скажите что-нибудь, затем подуйте на микрофон (нижний край телефона).</p>
+<button id="btnMic">Включить микрофон</button>
+<div class="bar"><i id="micBar"></i></div>
+<div class="live" id="micLive">—</div>
+<div id="micRes"></div>
+
+<h2>5. Камера</h2>
+<button id="btnCamBack">Задняя камера</button>
+<button id="btnCamFront">Фронтальная</button>
+<button class="alt" id="btnCamStop">Выключить</button>
+<video id="video" playsinline muted autoplay></video>
+<div class="live" id="camLive">—</div>
+<div id="camRes"></div>
+
+<h2>6. Положение на карте</h2>
+<button id="btnGeo">Определить место</button>
+<div class="live" id="geoLive">—</div>
+<div id="geoRes"></div>
+
+<h2>7. Прочие возможности</h2>
+<button id="btnQr">Проверить сканер QR</button>
+<div id="capsRes"></div>
+
+<h2>8. Отчёт</h2>
+<button id="btnReport">Составить отчёт</button>
+<button class="alt" id="btnCopy">Скопировать</button>
+<textarea id="report" readonly placeholder="Здесь появится текст отчёта. Выделите его и скопируйте, если кнопка не сработает."></textarea>
+
+<script src="/sensor-test/sensor-test.js"></script>
+</body>
+</html>
