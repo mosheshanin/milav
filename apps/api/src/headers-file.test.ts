@@ -79,4 +79,18 @@ describe("_headers: политика безопасности статики", (
     expect(block.some((l) => l.toLowerCase().startsWith("content-security-policy"))).toBe(false);
     expect(block.filter((l) => l.startsWith("Permissions-Policy:"))).toHaveLength(1);
   });
+  it("проба жестов: свой CSP отличается от общей только wasm-unsafe-eval и воркерами, только для /sensor-test/camera/*", () => {
+    const lines = headersFile.split("\n");
+    const start = lines.findIndex((l) => l.trim() === "/sensor-test/camera/*");
+    expect(start).toBeGreaterThan(-1);
+    const block: string[] = [];
+    for (let i = start + 1; i < lines.length && /^\s+\S/.test(lines[i]!); i++) block.push(lines[i]!.trim());
+    expect(block).toContain("! Content-Security-Policy");
+    const own = directives(block.find((l) => l.startsWith("Content-Security-Policy:"))!.slice("Content-Security-Policy:".length).trim());
+    const general = directives(header("Content-Security-Policy") ?? "");
+    expect(own.get("script-src")).toEqual([...general.get("script-src")!, "'wasm-unsafe-eval'"]);
+    expect(own.get("worker-src")).toEqual(["'self'", "blob:"]);
+    for (const [name, sources] of general) if (name !== "script-src") expect(own.get(name)).toEqual(sources);
+    expect([...own.keys()].filter((n) => !general.has(n))).toEqual(["worker-src"]);
+  });
 });

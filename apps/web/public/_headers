@@ -19,6 +19,13 @@
   ! Permissions-Policy
   Permissions-Policy: microphone=(self), camera=(self), geolocation=(self), payment=(), usb=()
 
+# Временная проба жестов рук (03.12.2026): библиотека MediaPipe работает на WebAssembly, поэтому для одного пути
+# к строгой политике добавлены только 'wasm-unsafe-eval' (не eval для скриптов) и воркеры со своего адреса. Остальное как в общей политике.
+# Удалить вместе с папкой apps/web/public/sensor-test.
+/sensor-test/camera/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
+
 # Озвучка: файл меняется только при переозвучке (`--force`, docs/AUDIO.md), поэтому телефон хранит его сутки
 # и не спрашивает сервер при каждом нажатии «послушать». После переозвучки старый звук может играть у ученика до суток.
 /audio/*

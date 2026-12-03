@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Milav: жесты рук (проба)</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/sensor-test/sensor-test.css">
+<link rel="stylesheet" href="/sensor-test/camera/camera.css">
+</head>
+<body>
+
+<p class="hint"><a href="/sensor-test/">← К странице датчиков</a></p>
+<h1>Жесты рук (проба)</h1>
+<p class="hint">Камера работает только на вашем телефоне: видео никуда не отправляется и не сохраняется. Лицо не распознаётся, считается только рука. Держите телефон перед собой или поставьте на стол, рука должна быть хорошо видна и освещена.</p>
+
+<section id="s0">
+  <button id="btnStart">Включить фронтальную камеру</button>
+  <div class="live" id="status" hidden></div>
+</section>
+
+<section id="s1" hidden>
+  <div class="vwrap" id="vwrap">
+    <video id="video" playsinline muted></video>
+    <canvas id="overlay"></canvas>
+  </div>
+  <div class="live" id="live">—</div>
+
+  <h2>Режим 1. Свободный показ</h2>
+  <p class="hint">Показывайте руке разные жесты и смотрите, что видит телефон: пальцы, большой палец вверх и вниз, кулак, ладонь, «победа», указательный палец, взмах вправо и влево.</p>
+
+  <h2>Режим 2. Задания</h2>
+  <p class="hint">Телефон просит показать жест, а вы показываете. На каждое задание 6 секунд. Задания: числа пальцами на иврите и несколько жестов.</p>
+  <button id="btnChallenge">Начать задания</button>
+  <div id="challengeBox" hidden>
+    <div class="ch-he" id="chHe" dir="rtl"></div>
+    <div class="ch-ru" id="chRu"></div>
+    <div class="fb" id="chFb"></div>
+    <div class="hint" id="chCount"></div>
+  </div>
+
+  <h2>Отчёт</h2>
+  <button id="btnReport">Составить отчёт</button>
+  <textarea id="report" readonly></textarea>
+  <button class="alt" id="btnCopy">Скопировать</button>
+  <button class="alt" id="btnStop">Выключить камеру</button>
+</section>
+
+<script src="/sensor-test/camera/mp/hands.js"></script>
+<script src="/sensor-test/camera/camera.js"></script>
+</body>
+</html>

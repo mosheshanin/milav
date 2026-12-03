@@ -1,0 +1,7 @@
+.vwrap { position: relative; width: 100%; max-width: 480px; margin: 0 auto 8px; background: #000; border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; }
+.vwrap video, .vwrap canvas { position: absolute; left: 0; top: 0; width: 100%; height: 100%; object-fit: cover; transform: scaleX(-1); }
+.ch-he { font-size: 52px; line-height: 1.1; text-align: center; margin-top: 8px; }
+.ch-ru { font-size: 22px; text-align: center; margin: 4px 0; }
+.fb { min-height: 26px; font-size: 18px; text-align: center; }
+.fb.ok { color: #1a9b3c; }
+.fb.err { color: #d33; }
