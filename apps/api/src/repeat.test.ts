@@ -14,7 +14,7 @@ import {
   type RepeatSessionResponse,
 } from "@milav/shared";
 import type { Bindings } from "./env";
-import { buildRepeatSession, countDueForReminders, loadLearned } from "./repeat";
+import { COUNT_DUE_CHUNK, buildRepeatSession, countDueForReminders, loadLearned } from "./repeat";
 import { ensureStats, loadStats, metricsOf } from "./stats";
 import { api, completeAlphabetLesson, completeLesson, ctx, lesson, resetHarness, statsRow } from "./test-utils/harness";
 
@@ -227,6 +227,19 @@ describe("повторение: подсчёт для напоминаний", (
     const learned = await loadLearned(ctx.env.DB, OWNER);
     expect(learned.every((i) => i.dueDay === TODAY + 1)).toBe(true);
     expect(await countDueForReminders(ctx.env.DB, [])).toEqual(new Map());
+  });
+
+  it("длинный список уходит частями: в D1 не больше 100 параметров на запрос", async () => {
+    await learnedOn(STUDENT, "2026-10-10");
+    await learnedOn(OWNER, "2026-10-10");
+    // 130 учеников: три части (50, 50, 30); ученики с выученными словами в первой и третьей.
+    const list = Array.from({ length: 130 }, (_, i) => ({ userId: 50_000 + i, day: TODAY }));
+    list[3] = { userId: STUDENT, day: TODAY };
+    list[2 * COUNT_DUE_CHUNK + 7] = { userId: OWNER, day: TODAY };
+    const counts = await countDueForReminders(ctx.env.DB, list);
+    expect(counts.get(STUDENT)).toBe(10);
+    expect(counts.get(OWNER)).toBe(10);
+    expect(counts.size).toBe(2);
   });
 });
 

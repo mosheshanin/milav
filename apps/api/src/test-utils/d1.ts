@@ -5,6 +5,13 @@ import { readFileSync, readdirSync } from "node:fs";
 
 type Params = (string | number | null)[];
 
+/**
+ * Предел настоящего D1: не больше 100 параметров на запрос (https://developers.cloudflare.com/d1/platform/limits/,
+ * сверено 03.12.2026). SQLite в тестах принимает тысячи, поэтому без этой проверки запрос со списком учеников
+ * проходил бы тесты и падал бы только в проде.
+ */
+export const D1_MAX_BOUND_PARAMS = 100;
+
 class Statement {
   constructor(
     private readonly db: DatabaseSync,
@@ -13,6 +20,9 @@ class Statement {
   ) {}
 
   bind(...params: unknown[]): Statement {
+    if (params.length > D1_MAX_BOUND_PARAMS) {
+      throw new Error(`D1: too many SQL variables (${params.length} > ${D1_MAX_BOUND_PARAMS}): ${this.sql.slice(0, 80)}`);
+    }
     return new Statement(this.db, this.sql, params.map((p) => (p === undefined ? null : p)) as Params);
   }
 

@@ -2,6 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { alphabetLesson, auth, api, completeLetter, completeLesson, completeWord, ctx, lesson, meOf, playQuiz, post, resetHarness, speak, startQuiz, stageBody, statsRow, word } from "./test-utils/harness";
 import { allLessons, catalog } from "@milav/content";
+import { MAX_SEEN_IDS } from "@milav/shared";
 
 const at = (iso: string) => vi.setSystemTime(new Date(iso));
 const put = (path: string, as: number, body: unknown, env = ctx.env) =>
@@ -453,10 +454,13 @@ describe("достижения", () => {
   });
 
   it("плохие тела «просмотрено» отклоняются", async () => {
-    for (const body of [{}, { ids: "first-word" }, { ids: [1] }, { ids: Array.from({ length: 101 }, (_, i) => `b${i}`) }]) {
+    const many = (n: number) => Array.from({ length: n }, (_, i) => `b${i}`);
+    for (const body of [{}, { ids: "first-word" }, { ids: [1] }, { ids: many(MAX_SEEN_IDS + 1) }]) {
       expect((await post("/api/achievements/seen", 1, body)).status).toBe(400);
     }
     expect((await post("/api/achievements/seen", 1, { ids: [] })).status).toBe(200);
+    // Самый длинный допустимый список вместе с id ученика укладывается в предел D1 (100 параметров на запрос).
+    expect((await post("/api/achievements/seen", 1, { ids: many(MAX_SEEN_IDS) })).status).toBe(200);
   });
 
   it("потерянная выдача лечится при открытии экрана достижений", async () => {

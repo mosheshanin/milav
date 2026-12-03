@@ -120,11 +120,20 @@ export async function repeatSummaryFor(db: D1Database, userId: number, tz: strin
  * Сколько слов пора повторить у нескольких учеников, одним запросом SQL (для напоминаний бота: за один запуск таймера
  * число обращений к базе ограничено). У каждого свой местный день. У слова без строки повторения день считается так же,
  * как в initialRepeatState: день изучения по UTC плюс один. Доступ к платным урокам здесь не проверяется: для текста
- * напоминания это неважно. Не больше 45 учеников за раз (в D1 до 100 параметров в запросе).
+ * напоминания это неважно. В D1 до 100 параметров в запросе (по 2 на ученика), поэтому список уходит частями по
+ * COUNT_DUE_CHUNK учеников: пачка напоминаний может быть любой (03.12.2026: SEND_BATCH 300 на платном тарифе).
  */
 export async function countDueForReminders(db: D1Database, list: readonly { userId: number; day: number }[]): Promise<Map<number, number>> {
   const out = new Map<number, number>();
-  if (list.length === 0) return out;
+  for (let i = 0; i < list.length; i += COUNT_DUE_CHUNK) await countDueChunk(db, list.slice(i, i + COUNT_DUE_CHUNK), out);
+  return out;
+}
+
+/** Учеников в одном запросе countDueForReminders: 2 параметра на ученика, предел D1 100. */
+export const COUNT_DUE_CHUNK = 50;
+
+async function countDueChunk(db: D1Database, list: readonly { userId: number; day: number }[], out: Map<number, number>): Promise<void> {
+  if (list.length === 0) return;
   const values = list.map(() => "(?, ?)").join(", ");
   const { results } = await db
     .prepare(
@@ -139,7 +148,6 @@ export async function countDueForReminders(db: D1Database, list: readonly { user
     .bind(...list.flatMap((x) => [x.userId, x.day]))
     .all<{ uid: number; n: number }>();
   for (const r of results) out.set(r.uid, r.n);
-  return out;
 }
 
 function shuffle<T>(items: T[], rng: Rng): T[] {
