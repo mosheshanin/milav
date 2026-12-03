@@ -1,6 +1,6 @@
 // Удаление своих данных и страница политики конфиденциальности (решение владельца 24.11).
 import { beforeEach, describe, expect, it } from "vitest";
-import { PRIVACY_UPDATED, privacySections } from "@milav/shared";
+import { LOG_RETENTION_TEXT, PRIVACY_UPDATED, privacySections } from "@milav/shared";
 import { USER_TABLES } from "./deleteMe";
 import { api, completeLesson, ctx, playQuiz, resetHarness, startQuiz } from "./test-utils/harness";
 
@@ -76,6 +76,14 @@ describe("страница /privacy", () => {
     expect(html).toContain(PRIVACY_UPDATED);
     expect(html).not.toContain("<script");
     for (const s of privacySections()) expect(html).toContain(s.title);
+  });
+
+  it("срок хранения журналов как у Workers Logs на платном тарифе: 7 дней, словами без ошибки", () => {
+    expect(LOG_RETENTION_TEXT).toBe("7 дней");
+    const text = JSON.stringify(privacySections());
+    expect(text).toContain("хранятся 7 дней");
+    expect(text).toContain("через 7 дней");
+    expect(text).not.toMatch(/\b3 дня\b/);
   });
 
   it("раздел «Связь» появляется, только если контакт указан", () => {
