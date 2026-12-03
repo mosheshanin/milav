@@ -1,7 +1,7 @@
 // Панель администратора (docs/ADMIN.md): этап 1 основа, этап 2 напоминания, этап 3 «Контент», этапы 4–5 «Аналитика» и «Ученики», «Что нового» (docs/NEWS.md). Подгружается отдельным файлом только для команды (App.tsx, lazy),
 // поэтому её код не попадает к ученикам. Доступ всё равно проверяет сервер: остальным он отвечает 403.
 import { useEffect, useState, type ReactNode } from "react";
-import { BarChart3, BellRing, BookCheck, Bot, ChevronRight, GraduationCap, History, LineChart, Megaphone, PenLine, Sparkles, SlidersHorizontal, Users } from "lucide-react";
+import { BarChart3, BellRing, BookCheck, Bot, ChevronRight, GraduationCap, History, LineChart, Megaphone, PenLine, Smartphone, Sparkles, SlidersHorizontal, Users } from "lucide-react";
 import { Header } from "../../components/Header";
 import { Card } from "../../components/ui";
 import { useBackButton } from "../../lib/useBackButton";
@@ -69,6 +69,15 @@ export default function Admin({ onBack, onRecord }: { onBack: () => void; onReco
               icon={<PenLine className="size-icon" aria-hidden />}
               testId="admin-open-record"
               onClick={onRecord}
+            />
+            {/* Временная страница проверки датчиков телефона (apps/web/public/sensor-test, docs/CHANGELOG.md, 03.12.2026).
+                Открываем в том же окне мини-приложения, чтобы работали датчики Telegram; удалить вместе со страницей. */}
+            <MenuRow
+              title="Проверка датчиков телефона"
+              hint="Временная страница: встряхивание, компас, вибрация, камера"
+              icon={<Smartphone className="size-icon" aria-hidden />}
+              testId="admin-sensors"
+              onClick={() => window.location.assign("/sensor-test/")}
             />
             <Card>
               <p className="text-sm text-ink-soft">

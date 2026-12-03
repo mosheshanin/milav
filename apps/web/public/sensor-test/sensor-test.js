@@ -1,7 +1,12 @@
 (function () {
   'use strict';
   var tg = window.Telegram && window.Telegram.WebApp ? window.Telegram.WebApp : null;
-  if (tg) { try { tg.ready(); tg.expand(); } catch (e) {} }
+  if (tg) {
+    try {
+      tg.ready(); tg.expand();
+      if (tg.BackButton) { tg.BackButton.show(); tg.BackButton.onClick(function () { window.location.href = '/'; }); }
+    } catch (e) {}
+  }
 
   var results = {}; // key -> {label, status, note}
   var order = [];

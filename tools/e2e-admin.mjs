@@ -91,6 +91,7 @@ await page.click('[data-testid="open-admin"]');
 await page.waitForSelector('[data-testid="admin-menu"]');
 check((await scriptUrls(page)).some((u) => /\/Admin-/.test(u)), "код панели подгружается отдельным файлом при входе в панель");
 check((await page.locator('[data-testid^="admin-open-"]').count()) === 12, "в меню панели 12 разделов (обзор, аналитика, ученики, настройки, сообщения бота, что нового, пост в канал, напоминания, контент, команда, журнал, шаблоны)");
+check((await page.locator('[data-testid="admin-sensors"]').count()) === 1, "в меню панели есть временная строка «Проверка датчиков телефона» (удалить вместе со страницей /sensor-test/)");
 check(await noOverflow(page), "меню панели без горизонтальной прокрутки");
 await shot(page, "a2-menu");
 
