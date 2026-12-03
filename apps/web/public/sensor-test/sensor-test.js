@@ -73,70 +73,101 @@
   }
 
   // ---------- 2. Движение ----------
-  var motion = {
-    on: false, tgAccel: null, tgGyro: null, tgOri: null,
-    accCount: 0, gyroCount: 0, oriCount: 0, startT: 0,
-    brwAcc: 0, brwOri: 0,
-    last: { acc: null, gyro: null, ori: null, bacc: null, bori: null },
-    avg: 9.8, shakes: 0, lastShakeT: 0,
-    headings: [], listeners: []
-  };
+  var motion = null;
 
   function fmt(v) { return (v == null || isNaN(v)) ? '—' : (Math.round(v * 100) / 100).toFixed(2); }
 
-  function onAccelSample(x, y, z, source) {
+  // Распознаватель встряхивания. Не зависит от единиц (м/с² или g) и от того, есть ли в данных сила тяжести:
+  // порог считается от базовой линии (медленного среднего длины вектора).
+  function makeDetector() { return { base: null, peak: 0, maxMag: 0, shakes: 0, lastT: 0, n: 0 }; }
+  function feedShake(d, x, y, z) {
     var m = Math.sqrt(x * x + y * y + z * z);
-    motion.avg = motion.avg * 0.9 + m * 0.1;
-    var dev = Math.abs(m - motion.avg);
+    d.n++;
+    if (d.base === null) d.base = m;
+    d.base = d.base * 0.95 + m * 0.05;
+    var dev = Math.abs(m - d.base);
+    if (m > d.maxMag) d.maxMag = m;
+    if (dev > d.peak) d.peak = dev;
+    var thr = 0.45 * Math.max(d.base, 1);
     var now = Date.now();
-    if (dev > 9 && now - motion.lastShakeT > 350) {
-      motion.lastShakeT = now;
-      motion.shakes++;
-      if (motion.shakes >= 3) {
-        setRes('motionRes', 'motion.shake', 'Встряхивание распознано (3 раза) через: ' + source, 'ok', 'Идеи со встряхиванием возможны');
-      }
-    }
+    if (d.n > 20 && dev > thr && now - d.lastT > 300) { d.lastT = now; d.shakes++; }
   }
 
-  function addHeading(h) {
+  function feedHeading(list, h) {
     if (h == null || isNaN(h)) return;
-    motion.headings.push(h);
-    $('heading').textContent = Math.round(h) + '°';
-    $('arrow').style.transform = 'rotate(' + (-h) + 'deg)';
-    if (motion.headings.length > 10) {
-      var mn = Math.min.apply(null, motion.headings), mx = Math.max.apply(null, motion.headings);
-      if (mx - mn > 90 && mx - mn < 270) {
-        setRes('motionRes', 'motion.compass', 'Компас (направление) работает', 'ok', 'Диапазон поворота ' + Math.round(mx - mn) + '°');
-      }
+    list.push(((h % 360) + 360) % 360);
+    if (list.length > 600) list.shift();
+  }
+  // Наименьшая дуга (в градусах), которая покрывает все замеренные направления.
+  function spread(list) {
+    if (list.length < 5) return 0;
+    var a = list.slice().sort(function (p, q) { return p - q; });
+    var maxGap = 0;
+    for (var i = 0; i < a.length; i++) {
+      var next = i === a.length - 1 ? a[0] + 360 : a[i + 1];
+      if (next - a[i] > maxGap) maxGap = next - a[i];
     }
+    return 360 - maxGap;
+  }
+
+  function newMotion() {
+    return {
+      on: true, startT: Date.now(), timer: 0, listeners: [],
+      cnt: { tgAcc: 0, tgGyro: 0, tgOri: 0, brAcc: 0, brOri: 0, brHead: 0 },
+      last: { tgAcc: null, tgGyro: null, tgOri: null, brAcc: null, brOri: null },
+      det: { tg: makeDetector(), br: makeDetector() },
+      heads: { tg: [], br: [] }, tgAbs: null, brAccuracy: null
+    };
   }
 
   function updateLive() {
-    if (!motion.on) return;
-    var dt = (Date.now() - motion.startT) / 1000;
+    var m = motion;
+    if (!m || !m.on) return;
+    var dt = (Date.now() - m.startT) / 1000;
+    function hz(n) { return dt > 0 ? Math.round(n / dt) : 0; }
     var s = '';
-    s += 'Акселерометр Telegram: ' + (motion.last.acc ? motion.last.acc.map(fmt).join(' ') : '—') + '  (' + (dt > 0 ? Math.round(motion.accCount / dt) : 0) + ' Гц)\n';
-    s += 'Гироскоп Telegram:     ' + (motion.last.gyro ? motion.last.gyro.map(fmt).join(' ') : '—') + '  (' + (dt > 0 ? Math.round(motion.gyroCount / dt) : 0) + ' Гц)\n';
-    s += 'Ориентация Telegram:   ' + (motion.last.ori ? motion.last.ori.map(fmt).join(' ') : '—') + '  (' + (dt > 0 ? Math.round(motion.oriCount / dt) : 0) + ' Гц)\n';
-    s += 'Акселерометр браузера: ' + (motion.last.bacc ? motion.last.bacc.map(fmt).join(' ') : '—') + '  (' + (dt > 0 ? Math.round(motion.brwAcc / dt) : 0) + ' Гц)\n';
-    s += 'Ориентация браузера:   ' + (motion.last.bori ? motion.last.bori.map(fmt).join(' ') : '—') + '\n';
-    s += 'Встряхиваний: ' + motion.shakes;
+    s += 'Акселерометр Telegram: ' + (m.last.tgAcc ? m.last.tgAcc.map(fmt).join(' ') : '—') + '  (' + hz(m.cnt.tgAcc) + ' Гц)\n';
+    s += '  основа ' + fmt(m.det.tg.base) + ', пик отклонения ' + fmt(m.det.tg.peak) + ', встряхиваний ' + m.det.tg.shakes + '\n';
+    s += 'Гироскоп Telegram:     ' + (m.last.tgGyro ? m.last.tgGyro.map(fmt).join(' ') : '—') + '  (' + hz(m.cnt.tgGyro) + ' Гц)\n';
+    s += 'Ориентация Telegram:   ' + (m.last.tgOri ? m.last.tgOri.map(fmt).join(' ') : '—') + '  (' + hz(m.cnt.tgOri) + ' Гц, absolute=' + m.tgAbs + ')\n';
+    s += 'Акселерометр браузера: ' + (m.last.brAcc ? m.last.brAcc.map(fmt).join(' ') : '—') + '  (' + hz(m.cnt.brAcc) + ' Гц)\n';
+    s += '  основа ' + fmt(m.det.br.base) + ', пик отклонения ' + fmt(m.det.br.peak) + ', встряхиваний ' + m.det.br.shakes + '\n';
+    s += 'Компас браузера: ' + (m.heads.br.length ? Math.round(m.heads.br[m.heads.br.length - 1]) + '°' : '—') + ', охвачено ' + Math.round(spread(m.heads.br)) + '°\n';
+    s += 'Компас Telegram: ' + (m.heads.tg.length ? Math.round(m.heads.tg[m.heads.tg.length - 1]) + '°' : '—') + ', охвачено ' + Math.round(spread(m.heads.tg)) + '°';
     $('motionLive').textContent = s;
 
-    if (motion.accCount > 10) setRes('motionRes', 'motion.tgacc', 'Акселерометр Telegram', 'ok', Math.round(motion.accCount / dt) + ' замеров в секунду');
-    if (motion.gyroCount > 10) setRes('motionRes', 'motion.tggyro', 'Гироскоп Telegram', 'ok', Math.round(motion.gyroCount / dt) + ' замеров в секунду');
-    if (motion.oriCount > 10) setRes('motionRes', 'motion.tgori', 'Ориентация Telegram', 'ok', Math.round(motion.oriCount / dt) + ' замеров в секунду');
-    if (motion.brwAcc > 10) setRes('motionRes', 'motion.bacc', 'Акселерометр браузера (запасной путь)', 'ok', Math.round(motion.brwAcc / dt) + ' замеров в секунду');
+    var h = m.heads.br.length ? m.heads.br[m.heads.br.length - 1] : (m.heads.tg.length ? m.heads.tg[m.heads.tg.length - 1] : null);
+    if (h != null) { $('heading').textContent = Math.round(h) + '°'; $('arrow').style.transform = 'rotate(' + (-h) + 'deg)'; }
+
+    if (m.cnt.tgAcc > 10) setRes('motionRes', 'motion.tgacc', 'Акселерометр Telegram', 'ok', hz(m.cnt.tgAcc) + ' замеров в секунду');
+    if (m.cnt.tgGyro > 10) setRes('motionRes', 'motion.tggyro', 'Гироскоп Telegram', 'ok', hz(m.cnt.tgGyro) + ' замеров в секунду');
+    if (m.cnt.tgOri > 10) setRes('motionRes', 'motion.tgori', 'Ориентация Telegram', 'ok', hz(m.cnt.tgOri) + ' замеров в секунду, absolute=' + m.tgAbs);
+    if (m.cnt.brAcc > 10) setRes('motionRes', 'motion.bacc', 'Акселерометр браузера', 'ok', hz(m.cnt.brAcc) + ' замеров в секунду');
+    if (m.det.tg.shakes >= 3) setRes('motionRes', 'motion.shake.tg', 'Встряхивание через Telegram: распознано', 'ok', 'пик ' + fmt(m.det.tg.peak) + ', основа ' + fmt(m.det.tg.base));
+    if (m.det.br.shakes >= 3) setRes('motionRes', 'motion.shake.br', 'Встряхивание через браузер: распознано', 'ok', 'пик ' + fmt(m.det.br.peak) + ', основа ' + fmt(m.det.br.base));
+    if (spread(m.heads.br) > 60) setRes('motionRes', 'motion.compass.br', 'Компас браузера (webkitCompassHeading)', 'ok', 'охват ' + Math.round(spread(m.heads.br)) + '°');
+    if (spread(m.heads.tg) > 60) setRes('motionRes', 'motion.compass.tg', 'Компас Telegram (ориентация)', 'ok', 'охват ' + Math.round(spread(m.heads.tg)) + '°, absolute=' + m.tgAbs);
   }
 
-  function startTgSensor(name, evName, failKey, label) {
+  // Что не подтвердилось, записывается в отчёт с цифрами: по ним видно, ошибка ли это теста.
+  function finalizeMotion() {
+    var m = motion;
+    if (!m) return;
+    function miss(key, label, note) { if (!results[key]) setRes('motionRes', key, label, 'fail', note); }
+    miss('motion.shake.tg', 'Встряхивание через Telegram', m.cnt.tgAcc ? 'не набралось 3 встряхиваний: пик ' + fmt(m.det.tg.peak) + ', основа ' + fmt(m.det.tg.base) + ', макс. длина ' + fmt(m.det.tg.maxMag) + ', замеров ' + m.cnt.tgAcc : 'нет данных акселерометра Telegram');
+    miss('motion.shake.br', 'Встряхивание через браузер', m.cnt.brAcc ? 'не набралось 3 встряхиваний: пик ' + fmt(m.det.br.peak) + ', основа ' + fmt(m.det.br.base) + ', макс. длина ' + fmt(m.det.br.maxMag) + ', замеров ' + m.cnt.brAcc : 'нет данных акселерометра браузера');
+    miss('motion.compass.br', 'Компас браузера (webkitCompassHeading)', m.cnt.brHead ? 'охват только ' + Math.round(spread(m.heads.br)) + '°, замеров ' + m.cnt.brHead : 'направление не приходило (замеров ориентации: ' + m.cnt.brOri + ')');
+    miss('motion.compass.tg', 'Компас Telegram (ориентация)', m.cnt.tgOri ? 'охват только ' + Math.round(spread(m.heads.tg)) + '°, absolute=' + m.tgAbs + ', замеров ' + m.cnt.tgOri : 'ориентация Telegram не приходила');
+  }
+
+  function startTgSensor(name, failKey, label) {
     var obj = tg && tg[name];
     if (!obj || !tgAtLeast('8.0')) {
       setRes('motionRes', failKey, label, tg ? 'fail' : 'na', tg ? 'Нет в этой версии Telegram' : 'нет Telegram');
       return;
     }
     try {
-      var params = { refresh_rate: 50 };
+      var params = { refresh_rate: 20 };
       if (name === 'DeviceOrientation') params.need_absolute = true;
       obj.start(params, function (started) {
         if (!started) setRes('motionRes', failKey, label, 'fail', 'Telegram не смог запустить датчик');
@@ -152,86 +183,79 @@
     motion.listeners.push([ev, fn]);
   }
 
+  function startBrowser(m) {
+    var dm = function (e) {
+      var a = e.accelerationIncludingGravity;
+      if (a && a.x != null) { m.cnt.brAcc++; m.last.brAcc = [a.x, a.y, a.z]; feedShake(m.det.br, a.x, a.y, a.z); }
+    };
+    var dor = function (e) {
+      m.cnt.brOri++;
+      m.last.brOri = [e.alpha, e.beta, e.gamma];
+      if (typeof e.webkitCompassHeading === 'number' && e.webkitCompassHeading >= 0) {
+        m.cnt.brHead++; m.brAccuracy = e.webkitCompassAccuracy; feedHeading(m.heads.br, e.webkitCompassHeading);
+      } else if (e.absolute && e.alpha != null) {
+        m.cnt.brHead++; feedHeading(m.heads.br, 360 - e.alpha);
+      }
+    };
+    window.addEventListener('devicemotion', dm);
+    window.addEventListener('deviceorientation', dor);
+    window.addEventListener('deviceorientationabsolute', dor);
+    m.listeners.push(['w', 'devicemotion', dm], ['w', 'deviceorientation', dor], ['w', 'deviceorientationabsolute', dor]);
+  }
+
   function startMotion() {
     stopMotion();
-    motion.on = true;
-    motion.startT = Date.now();
-    motion.accCount = motion.gyroCount = motion.oriCount = motion.brwAcc = motion.brwOri = 0;
-    motion.shakes = 0; motion.headings = []; motion.avg = 9.8;
+    // старые строки раздела убираем, чтобы в отчёте не было вчерашнего
+    order = order.filter(function (k) { if (containers[k] === 'motionRes') { delete results[k]; return false; } return true; });
     $('motionRes').innerHTML = '';
+    motion = newMotion();
+    var m = motion;
 
-    // Telegram
     onTgEvent('accelerometerChanged', function () {
-      var a = tg.Accelerometer; motion.accCount++;
-      motion.last.acc = [a.x, a.y, a.z];
-      onAccelSample(a.x, a.y, a.z, 'Telegram');
+      var a = tg.Accelerometer; m.cnt.tgAcc++; m.last.tgAcc = [a.x, a.y, a.z]; feedShake(m.det.tg, a.x, a.y, a.z);
     });
     onTgEvent('gyroscopeChanged', function () {
-      var g = tg.Gyroscope; motion.gyroCount++;
-      motion.last.gyro = [g.x, g.y, g.z];
+      var g = tg.Gyroscope; m.cnt.tgGyro++; m.last.tgGyro = [g.x, g.y, g.z];
     });
     onTgEvent('deviceOrientationChanged', function () {
-      var o = tg.DeviceOrientation; motion.oriCount++;
-      motion.last.ori = [o.alpha, o.beta, o.gamma];
-      if (o.absolute && o.alpha != null) addHeading((360 - o.alpha * 180 / Math.PI + 360) % 360);
+      var o = tg.DeviceOrientation; m.cnt.tgOri++; m.last.tgOri = [o.alpha, o.beta, o.gamma]; m.tgAbs = o.absolute;
+      if (o.alpha != null) feedHeading(m.heads.tg, 360 - o.alpha * 180 / Math.PI);
     });
     ['accelerometerFailed', 'gyroscopeFailed', 'deviceOrientationFailed'].forEach(function (ev) {
-      onTgEvent(ev, function (e) {
-        setRes('motionRes', 'motion.fail.' + ev, 'Telegram: ' + ev, 'fail', JSON.stringify(e || {}));
-      });
+      onTgEvent(ev, function (e) { setRes('motionRes', 'motion.fail.' + ev, 'Telegram: ' + ev, 'fail', JSON.stringify(e || {})); });
     });
-    startTgSensor('Accelerometer', 'accelerometerChanged', 'motion.tgacc', 'Акселерометр Telegram');
-    startTgSensor('Gyroscope', 'gyroscopeChanged', 'motion.tggyro', 'Гироскоп Telegram');
-    startTgSensor('DeviceOrientation', 'deviceOrientationChanged', 'motion.tgori', 'Ориентация Telegram');
+    startTgSensor('Accelerometer', 'motion.tgacc', 'Акселерометр Telegram');
+    startTgSensor('Gyroscope', 'motion.tggyro', 'Гироскоп Telegram');
+    startTgSensor('DeviceOrientation', 'motion.tgori', 'Ориентация Telegram');
 
-    // Браузер: запасной путь
-    function startBrowser() {
-      var dm = function (e) {
-        var a = e.accelerationIncludingGravity;
-        if (a && a.x != null) {
-          motion.brwAcc++;
-          motion.last.bacc = [a.x, a.y, a.z];
-          if (!motion.accCount) onAccelSample(a.x, a.y, a.z, 'браузер');
-        }
-      };
-      var dor = function (e) {
-        motion.brwOri++;
-        motion.last.bori = [e.alpha, e.beta, e.gamma];
-        if (typeof e.webkitCompassHeading === 'number') addHeading(e.webkitCompassHeading);
-        else if (e.absolute && e.alpha != null && !motion.oriCount) addHeading((360 - e.alpha) % 360);
-      };
-      window.addEventListener('devicemotion', dm);
-      window.addEventListener('deviceorientation', dor);
-      window.addEventListener('deviceorientationabsolute', dor);
-      motion.listeners.push(['w', 'devicemotion', dm], ['w', 'deviceorientation', dor], ['w', 'deviceorientationabsolute', dor]);
-    }
+    // Браузер: запросы разрешений вызываем сразу, в том же нажатии (иначе iPhone откажет).
     var needPerm = typeof DeviceMotionEvent !== 'undefined' && typeof DeviceMotionEvent.requestPermission === 'function';
     if (needPerm) {
-      DeviceMotionEvent.requestPermission().then(function (r) {
-        setRes('motionRes', 'motion.perm', 'Разрешение на датчики браузера (iPhone)', r === 'granted' ? 'ok' : 'fail', r);
-        if (r === 'granted') {
-          if (typeof DeviceOrientationEvent !== 'undefined' && DeviceOrientationEvent.requestPermission) {
-            DeviceOrientationEvent.requestPermission().catch(function () {});
-          }
-          startBrowser();
-        }
-      }).catch(function (e) {
-        setRes('motionRes', 'motion.perm', 'Разрешение на датчики браузера (iPhone)', 'fail', e.message);
+      var wrap = function (p) { return p.then(function (r) { return r; }, function (e) { return 'ошибка: ' + e.message; }); };
+      var p1 = wrap(DeviceMotionEvent.requestPermission());
+      var p2 = (typeof DeviceOrientationEvent !== 'undefined' && typeof DeviceOrientationEvent.requestPermission === 'function')
+        ? wrap(DeviceOrientationEvent.requestPermission()) : Promise.resolve('не нужно');
+      Promise.all([p1, p2]).then(function (rs) {
+        var ok = rs[0] === 'granted';
+        setRes('motionRes', 'motion.perm', 'Разрешение на датчики браузера (iPhone)', ok ? 'ok' : 'fail', 'движение: ' + rs[0] + ', ориентация: ' + rs[1]);
+        if (ok && motion === m) startBrowser(m);
       });
     } else {
-      startBrowser();
+      startBrowser(m);
     }
-    motion.timer = setInterval(updateLive, 250);
+    m.timer = setInterval(updateLive, 250);
   }
 
   function stopMotion() {
-    motion.on = false;
-    if (motion.timer) clearInterval(motion.timer);
-    motion.listeners.forEach(function (l) {
+    var m = motion;
+    if (!m) return;
+    m.on = false;
+    if (m.timer) clearInterval(m.timer);
+    m.listeners.forEach(function (l) {
       if (l[0] === 'w') window.removeEventListener(l[1], l[2]);
       else if (tg && tg.offEvent) tg.offEvent(l[0], l[1]);
     });
-    motion.listeners = [];
+    m.listeners = [];
     if (tg) {
       ['Accelerometer', 'Gyroscope', 'DeviceOrientation'].forEach(function (n) {
         try { if (tg[n] && tg[n].isStarted) tg[n].stop(); } catch (e) {}
@@ -240,22 +264,51 @@
   }
 
   // ---------- 3. Вибрация ----------
-  var pendingHaptic = null;
+  var pendingHaptic = null, pendingSeries = null;
+  var HNAMES = {
+    'impact-light': 'Лёгкий удар', 'impact-medium': 'Средний удар', 'impact-heavy': 'Сильный удар',
+    'impact-rigid': 'Жёсткий удар', 'impact-soft': 'Мягкий удар', selection: 'Тик',
+    ok: 'Сигнал «успех»', err: 'Сигнал «ошибка»', vib: 'Вибро браузера'
+  };
+
+  function series(n, gap) {
+    var h = tg && tg.HapticFeedback;
+    if (!h) { setRes('hapticRes', 'haptic.series' + n, 'Серия из ' + n + ' ударов', 'fail', 'Нет Telegram HapticFeedback'); return; }
+    pendingSeries = { n: n, gap: gap };
+    $('hapticAsk').hidden = true;
+    $('hapticCount').hidden = true;
+    for (var i = 0; i < n; i++) {
+      (function (k) { setTimeout(function () { try { h.impactOccurred('light'); } catch (e) {} }, k * gap); })(i);
+    }
+    setTimeout(function () { $('hapticCount').hidden = false; }, n * gap + 300);
+  }
+
+  function seriesAnswer(c) {
+    if (!pendingSeries) return;
+    var p = pendingSeries;
+    setRes('hapticRes', 'haptic.series' + p.n, 'Серия из ' + p.n + ' лёгких ударов, интервал ' + p.gap + ' мс', c === p.n ? 'ok' : 'fail', 'почувствовал ' + c + ' из ' + p.n);
+    pendingSeries = null;
+    $('hapticCount').hidden = true;
+  }
+
   function haptic(kind) {
     var h = tg && tg.HapticFeedback;
+    if (kind === 'series4') return series(4, 250);
+    if (kind === 'series6') return series(6, 120);
+    $('hapticCount').hidden = true;
     pendingHaptic = kind;
     try {
-      if (kind === 'impact-light') h.impactOccurred('light');
-      else if (kind === 'impact-heavy') h.impactOccurred('heavy');
+      if (kind.indexOf('impact-') === 0) h.impactOccurred(kind.slice(7));
       else if (kind === 'selection') h.selectionChanged();
       else if (kind === 'ok') h.notificationOccurred('success');
       else if (kind === 'err') h.notificationOccurred('error');
       else if (kind === 'vib') {
-        if (!navigator.vibrate) { setRes('hapticRes', 'haptic.vib', 'Вибро браузера (navigator.vibrate)', 'fail', 'Нет в этом браузере (на iPhone так и бывает)'); return; }
+        if (!navigator.vibrate) { setRes('hapticRes', 'haptic.vib', 'Вибро браузера (navigator.vibrate)', 'fail', 'Нет в этом браузере (на iPhone так и бывает)'); pendingHaptic = null; return; }
         navigator.vibrate([60, 40, 60]);
       }
     } catch (e) {
-      setRes('hapticRes', 'haptic.' + kind, 'Вибрация «' + kind + '»', 'fail', 'Ошибка: ' + e.message);
+      setRes('hapticRes', 'haptic.' + kind, 'Вибрация: ' + HNAMES[kind], 'fail', 'Ошибка: ' + e.message);
+      pendingHaptic = null;
       return;
     }
     $('hapticAsk').hidden = false;
@@ -263,8 +316,7 @@
 
   function hapticAnswer(yes) {
     if (!pendingHaptic) return;
-    var names = { 'impact-light': 'Лёгкий удар', 'impact-heavy': 'Сильный удар', selection: 'Тик', ok: 'Сигнал «успех»', err: 'Сигнал «ошибка»', vib: 'Вибро браузера' };
-    setRes('hapticRes', 'haptic.' + pendingHaptic, 'Вибрация: ' + names[pendingHaptic], yes ? 'ok' : 'fail', yes ? '' : 'не почувствовал');
+    setRes('hapticRes', 'haptic.' + pendingHaptic, 'Вибрация: ' + HNAMES[pendingHaptic], yes ? 'ok' : 'fail', yes ? '' : 'не почувствовал');
     pendingHaptic = null;
     $('hapticAsk').hidden = true;
   }
@@ -411,7 +463,8 @@
 
   // ---------- 8. Отчёт ----------
   function report() {
-    var lines = ['Тест датчиков Milav, ' + new Date().toISOString().slice(0, 16).replace('T', ' ')];
+    finalizeMotion();
+    var lines = ['Тест датчиков Milav v2, ' + new Date().toISOString().slice(0, 16).replace('T', ' ')];
     var sections = { env: 'Окружение', motionRes: 'Движение', hapticRes: 'Вибрация', micRes: 'Микрофон', camRes: 'Камера', geoRes: 'Геолокация', capsRes: 'Возможности' };
     Object.keys(sections).forEach(function (sec) {
       var keys = order.filter(function (k) { return containers[k] === sec; });
@@ -432,7 +485,10 @@
     envInfo();
     caps();
     $('btnMotion').onclick = startMotion;
-    $('btnMotionStop').onclick = function () { stopMotion(); $('motionLive').textContent = 'Остановлено'; };
+    $('btnMotionStop').onclick = function () { stopMotion(); finalizeMotion(); $('motionLive').textContent += '\n(остановлено)'; };
+    Array.prototype.forEach.call(document.querySelectorAll('[data-n]'), function (b) {
+      b.onclick = function () { seriesAnswer(parseInt(b.getAttribute('data-n'), 10)); };
+    });
     Array.prototype.forEach.call(document.querySelectorAll('[data-h]'), function (b) {
       b.onclick = function () { haptic(b.getAttribute('data-h')); };
     });

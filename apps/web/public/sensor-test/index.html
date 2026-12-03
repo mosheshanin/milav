@@ -11,14 +11,14 @@
 <body>
 
 <p class="hint"><a href="/">← Назад в приложение</a></p>
-<h1>Тест датчиков телефона</h1>
+<h1>Тест датчиков телефона (версия 2)</h1>
 <p class="hint">Страница ничего не отправляет и не сохраняет: всё считается на вашем телефоне. Проходите разделы сверху вниз, затем нажмите «Составить отчёт» внизу и пришлите мне текст.</p>
 
 <h2>1. Где мы запущены</h2>
 <div id="env"></div>
 
 <h2>2. Движение: датчики Telegram и браузера</h2>
-<p class="hint">Нажмите «Запустить», потом потрясите телефон, а затем медленно повернитесь вокруг себя с телефоном в руке.</p>
+<p class="hint">1) Нажмите «Запустить». 2) Секунд 10 сильно трясите телефон. 3) Потом медленно повернитесь вокруг себя на полный круг, держа телефон горизонтально экраном вверх. 4) Нажмите «Остановить».</p>
 <button id="btnMotion">Запустить датчики</button>
 <button class="alt" id="btnMotionStop">Остановить</button>
 <div class="live" id="motionLive">Не запущено</div>
@@ -28,16 +28,22 @@
 <h2>3. Вибрация</h2>
 <p class="hint">Нажмите кнопку и скажите, почувствовали ли вы отдачу в руке.</p>
 <button data-h="impact-light">Лёгкий</button>
+<button data-h="impact-medium">Средний</button>
 <button data-h="impact-heavy">Сильный</button>
+<button data-h="impact-rigid">Жёсткий</button>
+<button data-h="impact-soft">Мягкий</button>
 <button data-h="selection">Тик</button>
 <button data-h="ok">Успех</button>
 <button data-h="err">Ошибка</button>
 <button data-h="vib">Вибро браузера</button>
+<button data-h="series4">Серия 4 удара</button>
+<button data-h="series6">Серия 6 быстрых</button>
 <div id="hapticAsk" hidden>Почувствовали? <button id="hYes">Да</button><button class="alt" id="hNo">Нет</button></div>
+<div id="hapticCount" hidden>Сколько ударов вы почувствовали?<br><button data-n="0">0</button><button data-n="1">1</button><button data-n="2">2</button><button data-n="3">3</button><button data-n="4">4</button><button data-n="5">5</button><button data-n="6">6</button><button data-n="7">7</button></div>
 <div id="hapticRes"></div>
 
 <h2>4. Микрофон</h2>
-<p class="hint">Скажите что-нибудь, затем подуйте на микрофон (нижний край телефона).</p>
+<p class="hint">Нажмите «Включить микрофон», скажите «раз, два, три», затем подуйте на микрофон (нижний край телефона). Хватит 10 секунд.</p>
 <button id="btnMic">Включить микрофон</button>
 <div class="bar"><i id="micBar"></i></div>
 <div class="live" id="micLive">—</div>
