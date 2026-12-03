@@ -105,7 +105,10 @@
         "image": "/words/alphabet-2-yod-example.webp",
         "audio": "/audio/alphabet-2-yod-example.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-11-22"
+      },
       "audio": "/audio/alphabet-2-yod.mp3"
     }
   ]

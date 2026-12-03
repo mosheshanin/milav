@@ -127,10 +127,13 @@
       "example": {
         "he": "פתאום יורד גשם",
         "translit": "питом йоред гешем",
-        "ru": "Вдруг пошёл дождь",
+        "ru": "Вдруг идёт дождь",
         "audio": "/audio/adverbs-4-suddenly-phrase.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-12-03"
+      },
       "image": "/words/adverbs-4-suddenly.webp",
       "audio": "/audio/adverbs-4-suddenly.mp3"
     },

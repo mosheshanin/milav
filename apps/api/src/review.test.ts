@@ -12,7 +12,12 @@ import {
   type ReviewListResponse,
 } from "@milav/shared";
 import type { Bindings } from "./env";
-import { api, auth, ctx, letter, resetHarness, word } from "./test-utils/harness";
+import { api, auth, ctx, resetHarness } from "./test-utils/harness";
+
+// Слово и буква, которые носитель ещё не проверил: состояние «new» в тестах не зависит от перенесённых отзывов.
+const word = allLessons.flatMap((l) => (isAlphabetLesson(l) ? [] : l.words)).find((w) => !w.reviewed && !w.verb)!;
+const letterLesson = allLessons.filter(isAlphabetLesson).find((l) => l.letters.some((x) => !x.reviewed))!;
+const letter = letterLesson.letters.find((x) => !x.reviewed)!;
 
 const OWNER = 9101;
 const ADMIN = 9102;
@@ -203,7 +208,7 @@ describe("выгрузка для переноса", () => {
     await env().DB.prepare(
       "INSERT INTO content_reviews (item_id, reviewer, lesson_id, version, verdict, fixes, comment, updated_at) VALUES (?, ?, ?, 'old', 'ok', '{}', '', 0)",
     )
-      .bind(letter.id, REVIEWER, "alphabet-1")
+      .bind(letter.id, REVIEWER, letterLesson.id)
       .run();
     const data = await getJson<ReviewExportResponse>("/api/review/export");
     expect(data.items).toHaveLength(1);

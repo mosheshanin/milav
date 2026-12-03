@@ -25,7 +25,10 @@
         "image": "/words/alphabet-1-alef-example.webp",
         "audio": "/audio/alphabet-1-alef-example.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-10-16"
+      },
       "audio": "/audio/alphabet-1-alef.mp3"
     },
     {
@@ -45,7 +48,10 @@
         "image": "/words/food-2-banana.webp",
         "audio": "/audio/food-2-banana.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-10-22"
+      },
       "audio": "/audio/alphabet-1-bet.mp3"
     },
     {
@@ -85,7 +91,10 @@
         "image": "/words/animals-1-fish.webp",
         "audio": "/audio/animals-1-fish.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-10-16"
+      },
       "audio": "/audio/alphabet-1-dalet.mp3"
     },
     {

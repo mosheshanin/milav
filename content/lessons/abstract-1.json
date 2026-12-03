@@ -55,7 +55,10 @@
         "ru": "Это хорошее время",
         "audio": "/audio/abstract-1-time-phrase.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-10-22"
+      },
       "audio": "/audio/abstract-1-time.mp3"
     },
     {
@@ -71,7 +74,10 @@
         "ru": "Это красивое место",
         "audio": "/audio/abstract-1-place-phrase.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-10-22"
+      },
       "audio": "/audio/abstract-1-place.mp3",
       "image": "/words/abstract-1-place.webp"
     },
@@ -88,7 +94,10 @@
         "ru": "Это важная вещь",
         "audio": "/audio/abstract-1-thing-phrase.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-10-22"
+      },
       "image": "/words/abstract-1-thing.webp",
       "audio": "/audio/abstract-1-thing.mp3"
     },
@@ -105,7 +114,10 @@
         "ru": "Это новое слово",
         "audio": "/audio/abstract-1-word-phrase.mp3"
       },
-      "reviewed": false,
+      "reviewed": {
+        "by": "Моше",
+        "at": "2026-10-22"
+      },
       "image": "/words/abstract-1-word.webp",
       "audio": "/audio/abstract-1-word.mp3"
     },
