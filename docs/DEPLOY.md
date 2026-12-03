@@ -308,6 +308,7 @@ CI сам решает, что запускать (работа «Что изм�
 | `server_error` | error | необработанная ошибка сервера (ученик видит «internal_error») | `method`, `path`, `message`, `stack` |
 | `client_error` | error | ошибка в приложении на телефоне: скрипт, промис, падение экрана | `source` (`error` / `rejection` / `render`), `message`, `stack`, `screen`, `platform`, `tgVersion`, `app` (коммит сборки), `uid` |
 | `client_app_crash` | info | экран упал, ученик видит «Что-то пошло не так» и кнопку «Перезапустить» | `screen`, `platform`, … |
+| `client_contact_author` | info | ученик нажал внизу главной «Написать автору» (03.12.2026) | `screen`, `platform`, … |
 | `client_mic_problem` | info | не включился микрофон или он отдал мёртвую тишину и приложение включило его заново | `detail` (`denied` / `unsupported` / `dead`, 22.11: так бывает на iPhone), `platform`, … |
 | `whisper_error` | error | Workers AI не распознал запись (лимит, таймаут, формат) | `message` |
 | `whisper_vad_error` | warn | Workers AI не принял вызов с вырезанием тишины (`vad_filter`), запись распознана повторно без него (22.11) | `message` |

@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { CheckCircle2, ChevronDown, ChevronRight, Lock, RefreshCw } from "lucide-react";
+import { CheckCircle2, ChevronDown, ChevronRight, Lock, MessageCircle, RefreshCw } from "lucide-react";
 import {
   ALPHABET_ALL_ID,
   ALPHABET_ALL_QUIZ_RULES,
@@ -23,6 +23,7 @@ import { CelebrationSheet, GoalRing, StatusPathBar, WeekDots } from "../componen
 import { Button, Card, Chip, chipClass } from "../components/ui";
 import { ALPHABET_ALL_EMOJI, WELCOME_EMOJI, lessonEmoji, sectionEmoji, topicEmoji } from "../lib/homeEmoji";
 import { loadOpen, revealed, saveOpen, sectionKey, toggled, topicKey } from "../lib/homeFold";
+import { openAuthorChat } from "../lib/contact";
 import { alphabetAllLessonIds, alphabetMetas, lessonMetas, wordMetas } from "../lib/lessons";
 import { dismissRecap, plural, recapDismissed } from "../lib/play";
 import { repeatCardText } from "../lib/repeat";
@@ -362,6 +363,7 @@ export function Home({
             );
           })}
         </div>
+        <ContactCard />
       </main>
       {unseen && (
         <CelebrationSheet
@@ -374,6 +376,26 @@ export function Home({
         />
       )}
     </>
+  );
+}
+
+/** Внизу главной: написать автору об ошибке или с вопросом (личный Telegram владельца, 03.12.2026). */
+function ContactCard() {
+  return (
+    <Card className="flex flex-col gap-3" data-testid="home-contact">
+      <div className="flex items-center gap-3">
+        <span className="flex size-10 shrink-0 items-center justify-center rounded-control bg-accent-soft text-accent" aria-hidden>
+          <MessageCircle className="size-icon" />
+        </span>
+        <div className="min-w-0 flex-1">
+          <div className="font-semibold">Нашли ошибку или есть вопрос?</div>
+          <div className="text-sm text-ink-soft">Напишите мне в Telegram: я делаю Milav и читаю каждое сообщение.</div>
+        </div>
+      </div>
+      <Button variant="ghost" block onClick={openAuthorChat} data-testid="home-contact-open">
+        Написать автору
+      </Button>
+    </Card>
   );
 }
 

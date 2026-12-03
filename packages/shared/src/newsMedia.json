@@ -143,5 +143,14 @@
       "height": 1688,
       "bytes": 192083
     }
+  ],
+  "2026-12-03-contact": [
+    {
+      "file": "news/2026-12-03-contact/01-home-contact.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 167909
+    }
   ]
 }

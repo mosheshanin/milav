@@ -107,6 +107,20 @@ check((await page.locator('[data-testid="week-dots"] li').first().textContent())
 check((await text(page, "home-goal")).includes("0 из 5"), "цель дня включена: 0 из 5");
 check((await page.locator('[data-testid="unseen-dot"]').count()) === 0, "у новичка нет красной точки у статуса");
 check((await page.locator('[data-testid="open-leaderboard"]').count()) === 1, "кнопка «Таблица лидеров» есть (в локальной среде включена)");
+// Внизу главной «Нашли ошибку или есть вопрос?» → личный Telegram автора (03.12.2026).
+check((await text(page, "home-contact")).includes("Нашли ошибку или есть вопрос?"), "внизу главной карточка «Нашли ошибку или есть вопрос?»");
+check(
+  await page.evaluate(() => document.querySelector("main > :last-child")?.getAttribute("data-testid") === "home-contact"),
+  "карточка связи с автором последняя на главной",
+);
+await page.locator('[data-testid="home-contact-open"]').scrollIntoViewIfNeeded();
+await shot(page, "01b-home-contact");
+await page.click('[data-testid="home-contact-open"]');
+check(
+  JSON.stringify(await page.evaluate(() => window.__tg.links)) === JSON.stringify(["https://t.me/y_o_g_g_y"]),
+  "«Написать автору» открывает чат https://t.me/y_o_g_g_y средствами Telegram",
+);
+await page.evaluate(() => (window.__tg.links.length = 0));
 
 await revealLesson(page, alphabet.id);
 await page.click(`[data-testid="lesson-${alphabet.id}"]`);
