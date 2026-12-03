@@ -1,7 +1,7 @@
-// Нагрузка одного ученика на базу D1 за типичный день (docs/DEPLOY.md, «Нагрузка и бесплатный тариф»).
+// Нагрузка одного ученика на базу D1 за типичный день (docs/DEPLOY.md, «Нагрузка и тариф»).
 // Тест гоняет настоящие маршруты на SQLite и считает операторы: сколько запросов к базе, сколько строк записано и прочитано.
 // Он же стережёт бюджет: если правка резко увеличила расход записей D1, тест упадёт и подскажет пересчитать
-// «сколько учеников выдержит бесплатный тариф».
+// «сколько учеников выдержит тариф и сколько это стоит».
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { wordLetters, type RepeatSessionResponse } from "@milav/shared";
 import { api, answerQuestion, completeLesson, ctx, lesson, post, resetHarness, startQuiz } from "./test-utils/harness";
