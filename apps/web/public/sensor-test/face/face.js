@@ -35,7 +35,9 @@ function derived() {
     jaw: v('jawOpen'),
     wide: avg2('eyeWideLeft', 'eyeWideRight'),
     squint: avg2('eyeSquintLeft', 'eyeSquintRight'),
-    press: avg2('mouthPressLeft', 'mouthPressRight')
+    press: avg2('mouthPressLeft', 'mouthPressRight'),
+    shrug: Math.max(v('mouthShrugLower'), v('mouthRollLower')),
+    stretch: avg2('mouthStretchLeft', 'mouthStretchRight')
   };
 }
 
@@ -44,7 +46,8 @@ function classify(d) {
   if (d.jaw > 0.25 && d.browUp > 0.25 && d.smile < 0.3) return 'surprise';
   if (d.smile > 0.35) return 'joy';
   if (d.browDown > 0.3 && d.smile < 0.2) return 'anger';
-  if (d.browUp > 0.2 && (d.frown > 0.12 || d.press > 0.2) && d.jaw < 0.2 && d.smile < 0.15) return 'sad';
+  // грусть: у многих выражена слабо, поэтому пороги низкие; сначала всё более явное выше
+  if (d.jaw < 0.2 && d.smile < 0.15 && ((d.browUp > 0.08 && (d.frown > 0.06 || d.press > 0.1 || d.shrug > 0.12)) || d.browUp > 0.3)) return 'sad';
   return 'neutral';
 }
 var GNAME = { none: 'нет лица', neutral: 'спокойное', joy: 'радость', sad: 'грусть', surprise: 'удивление', anger: 'злость' };
@@ -115,6 +118,7 @@ function onFrame(t, cats) {
     cats.forEach(function (c) { B[c.categoryName] = c.score; });
     if (calib) calib.add(t);
     var d = derived(); lastD = d;
+    if (CH && CH.task && t >= CH.t0) { CH.peak = CH.peak || {}; for (var pk in d) if (!(CH.peak[pk] >= d[pk])) CH.peak[pk] = d[pk]; }
     var name = classify(d);
     feed(name, t);
     recFeed(t);
@@ -183,7 +187,7 @@ function nextTask(t) {
   $('chRu').textContent = CH.task.ru;
   $('chFb').textContent = ''; $('chFb').className = 'fb';
   $('chCount').textContent = 'Задание ' + (CH.i + 1) + ' из ' + CH.queue.length;
-  stable = 'none';
+  stable = 'none'; CH.peak = {};
 }
 function done(ok, t) {
   results.push({ key: CH.task.key, ok: ok, ms: Math.round(t - CH.t0) });
@@ -208,10 +212,8 @@ function checkChallenge(t) {
   // жест уже устойчив с начала задания (человек показал эмоцию заранее)
   if (CH.task && t >= CH.t0 && stable === CH.task.key) { done(true, t); return; }
   if (CH.task && t > CH.until) {
-    var d = lastD || {};
-    // что телефон видел в конце: помогает подогнать пороги
-    var k = CH.task.key + ' -> нет эмоции [улыбка ' + (d.smile || 0).toFixed(2) + ', хмурый рот ' + (d.frown || 0).toFixed(2) + ', брови вверх ' + (d.browUp || 0).toFixed(2) +
-      ', вниз ' + (d.browDown || 0).toFixed(2) + ', рот ' + (d.jaw || 0).toFixed(2) + ']';
+    var pk2 = CH.peak || {};
+    var k = CH.task.key + ' -> нет эмоции, пики за 6 с [' + Object.keys(pk2).map(function (n) { return n + ' ' + pk2[n].toFixed(2); }).join(', ') + ']';
     confus[k] = (confus[k] || 0) + 1;
     done(false, t);
   }
