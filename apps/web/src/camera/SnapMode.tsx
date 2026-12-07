@@ -11,7 +11,7 @@ const MIN_SCORE = 0.6;
 type State = { phase: "idle" } | { phase: "busy" } | { phase: "found"; word: Word } | { phase: "unknown" } | { phase: "error" };
 
 /** «Снять и узнать»: кадр замирает, классификатор называет предмет, даже если живой детектор его не знает. */
-export function SnapMode({ video }: { video: RefObject<HTMLVideoElement | null> }) {
+export function SnapMode({ video, onFind }: { video: RefObject<HTMLVideoElement | null>; onFind?: (wordId: string) => void }) {
   const [state, setState] = useState<State>({ phase: "idle" });
 
   const snap = async () => {
@@ -26,6 +26,7 @@ export function SnapMode({ video }: { video: RefObject<HTMLVideoElement | null> 
       const { lesson } = await api.lesson(entry.lessonId);
       const word = "words" in lesson ? lesson.words.find((w: Word) => w.id === entry.wordId) : undefined;
       setState(word ? { phase: "found", word } : { phase: "unknown" });
+      if (word) onFind?.(word.id);
     } catch {
       setState({ phase: "error" });
     }

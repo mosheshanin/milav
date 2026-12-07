@@ -43,6 +43,7 @@ import {
 import { parseJson, readBodyLimited } from "./body";
 import type { AppEnv } from "./env";
 import { applyTimezone, buildPlayInfo, countUnseen, featuresFor, nowSeconds, playRoutes, repeatOn } from "./play";
+import { cameraRoutes } from "./camera";
 import { numbersRoutes } from "./numbers";
 import { repeatRoutes, repeatSummaryFor } from "./repeat";
 import { generateLessonQuiz, isChoiceType, isWriteType } from "./quizGen";
@@ -603,6 +604,8 @@ app.route("/", playRoutes);
 // Повторение слов: подход, ответы, «Мои слова» (repeat.ts).
 app.route("/", repeatRoutes);
 app.route("/", numbersRoutes);
+// Камера «Охота за словами»: набор дня и находки (camera.ts).
+app.route("/", cameraRoutes);
 
 // Напоминания от бота: настройки ученика (reminders.ts). Таймер отправки: scheduler.ts.
 app.route("/", reminderRoutes);

@@ -195,6 +195,31 @@ for (const [results, expectWord] of [[[{ label: "coffee mug", score: 0.8 }], tru
   await page.context().close();
 }
 
+// ---------- «Охота»: первое задание (цвет) находится по кадру, засчитывается раз, повтор в тот же день не даёт счёта ----------
+{
+  const HUNT_STUDENT = STUDENT + 1;
+  const FILL = { red: "#d62020", blue: "#1f3fd0", green: "#1f9d3a", yellow: "#f2d21f", white: "#f5f5f5", black: "#101010", orange: "#f28a1f", purple: "#7a2fb8", pink: "#f7a0c8", brown: "#7a4a22" };
+  const huntRes = await fetch(`${BASE}/api/camera/hunt`, { headers: dev(HUNT_STUDENT) });
+  const hunt = await huntRes.json();
+  check(hunt.tasks?.length === 5, "охота: на сегодня пять заданий");
+  const target = hunt.tasks[0].wordId; // у новичка все задания цвета: colors-1-<цвет>
+  const colorName = target.replace("colors-1-", "");
+  const page = await openPage(`/camera/?dev=${HUNT_STUDENT}&splash=off`, { fillColor: FILL[colorName] });
+  await page.waitForSelector('[data-testid="camera-start"]');
+  await page.click('[data-testid="camera-start"]');
+  await page.click('[data-testid="camera-tab-hunt"]');
+  await page.waitForSelector('[data-testid="hunt-task-open"]');
+  await page.waitForSelector('[data-testid="hunt-task-done"]', { timeout: 20000 });
+  const count = (await page.locator('[data-testid="hunt-count"]').innerText()).trim();
+  check(count === "Найди: 1 из 5", `охота: цвет ${colorName} найден и отмечен (на экране: ${count})`);
+  await page.screenshot({ path: `${SHOTS}/08-hunt.png`, fullPage: true });
+  await page.context().close();
+  const after = await (await fetch(`${BASE}/api/camera/hunt`, { headers: dev(HUNT_STUDENT) })).json();
+  check(after.tasks.filter((t) => t.done).length === 1, "охота: находка сохранена на сервере");
+  const again = await (await fetch(`${BASE}/api/camera/found`, { method: "POST", headers: { ...dev(HUNT_STUDENT), "Content-Type": "application/json" }, body: JSON.stringify({ wordId: target }) })).json();
+  check(again.counted === false, "охота: повторная находка в тот же день не засчитывается");
+}
+
 // ---------- Отказ в камере: инструкция и «Попробовать снова» ----------
 {
   const page = await openPage(`/camera/?dev=${STUDENT}&splash=off`, { denyCamera: true });

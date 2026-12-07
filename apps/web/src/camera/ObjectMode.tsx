@@ -18,7 +18,7 @@ function toScreen(box: Detection["box"], video: HTMLVideoElement) {
 }
 
 /** Режим «Предметы»: рамка вокруг предмета и подпись на иврите. Слова берутся из уроков по API. */
-export function ObjectMode({ video }: { video: RefObject<HTMLVideoElement | null> }) {
+export function ObjectMode({ video, onFind }: { video: RefObject<HTMLVideoElement | null>; onFind?: (wordId: string) => void }) {
   const [status, setStatus] = useState<"loading" | "ready" | "error">("loading");
   const [found, setFound] = useState<{ label: string; word: Word } | null>(null);
   const overlay = useRef<HTMLCanvasElement>(null);
@@ -65,6 +65,7 @@ export function ObjectMode({ video }: { video: RefObject<HTMLVideoElement | null
           }
           const entry = labelToWord(stable.label);
           if (!entry) return;
+          onFind?.(entry.wordId);
           void words(entry.lessonId)
             .then((map) => {
               const word = map.get(entry.wordId);
@@ -80,7 +81,7 @@ export function ObjectMode({ video }: { video: RefObject<HTMLVideoElement | null
       alive = false;
       window.clearInterval(timer);
     };
-  }, [video]);
+  }, [video, onFind]);
 
   const word = found?.word;
   return (

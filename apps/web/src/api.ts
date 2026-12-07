@@ -46,6 +46,8 @@ import type {
   RepeatSessionResponse,
   BlitzAnswerRequest,
   BlitzAnswerResponse,
+  CameraFoundResponse,
+  CameraHuntResponse,
   BlitzSessionResponse,
   PlayInfo,
   SettingsRequest,
@@ -200,6 +202,10 @@ export const api = {
   blitzSession: () => request<BlitzSessionResponse>("/api/repeat/blitz"),
   /** «Быстрый круг»: пачка ответов, сервер проверяет и начисляет баллы (1 за каждые 10 верных). */
   blitzAnswers: (body: BlitzAnswerRequest) => request<BlitzAnswerResponse>("/api/repeat/blitz", json(body)),
+  /** Камера «Охота за словами»: пять заданий на сегодня с отметками. */
+  cameraHunt: () => request<CameraHuntResponse>("/api/camera/hunt"),
+  /** Камера: находка слова (раз в сутки, 10 находок = 1 балл). */
+  cameraFound: (wordId: string) => request<CameraFoundResponse>("/api/camera/found", json({ wordId })),
   /** «Мои слова»: все выученные слова с коробками. */
   myWords: () => request<MyWordsResponse>("/api/repeat/words"),
   /** Запись шаблонов букв (скрытый экран владельца): все записанные варианты. 403, если Telegram id не из секрета. */

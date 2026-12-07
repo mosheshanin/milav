@@ -1,17 +1,16 @@
 import { useEffect, useRef, useState, type RefObject } from "react";
-import { centerColor, classifyColor, COLOR_WORD_IDS, type ColorId, type Word } from "@milav/shared";
+import { COLOR_WORD_IDS, type ColorId, type Word } from "@milav/shared";
 import { api } from "../api";
 import { playWord } from "../lib/audio";
+import { createColorSampler } from "./colorSample";
 
-/** Сторона кадра, в который сжимается видео для измерения цвета (центр кадра не искажается). */
-const SAMPLE = 64;
 /** Как часто измеряем цвет, мс. */
 const EVERY_MS = 150;
 /** Сколько измерений подряд должны совпасть, чтобы название сменилось (без мелькания на границе цветов). */
 const HOLD = 2;
 
 /** Режим «Цвета»: прицел в центре кадра и название цвета на иврите. Слова берутся из урока `colors-1` по API. */
-export function ColorMode({ video }: { video: RefObject<HTMLVideoElement | null> }) {
+export function ColorMode({ video, onFind }: { video: RefObject<HTMLVideoElement | null>; onFind?: (wordId: string) => void }) {
   const [words, setWords] = useState<Map<string, Word> | null>(null);
   const [failed, setFailed] = useState(false);
   // undefined: ещё не измеряли, null: не уверены, иначе название цвета.
@@ -34,25 +33,21 @@ export function ColorMode({ video }: { video: RefObject<HTMLVideoElement | null>
   }, []);
 
   useEffect(() => {
-    const canvas = document.createElement("canvas");
-    canvas.width = SAMPLE;
-    canvas.height = SAMPLE;
-    const ctx = canvas.getContext("2d", { willReadFrequently: true });
-    if (!ctx) return;
+    const sample = createColorSampler();
     let candidate: ColorId | null | undefined;
     let streak = 0;
     const timer = window.setInterval(() => {
-      const el = video.current;
-      if (!el || el.videoWidth === 0) return;
-      ctx.drawImage(el, 0, 0, SAMPLE, SAMPLE);
-      const { data } = ctx.getImageData(0, 0, SAMPLE, SAMPLE);
-      const seen = classifyColor(centerColor(data, SAMPLE, SAMPLE));
+      const seen = sample(video.current);
+      if (seen === undefined) return;
       streak = seen === candidate ? streak + 1 : 1;
       candidate = seen;
-      if (streak >= HOLD) setColor(seen);
+      if (streak >= HOLD) {
+        setColor(seen);
+        if (seen) onFind?.(COLOR_WORD_IDS[seen]);
+      }
     }, EVERY_MS);
     return () => window.clearInterval(timer);
-  }, [video]);
+  }, [video, onFind]);
 
   const word = color ? words?.get(COLOR_WORD_IDS[color]) : undefined;
 
