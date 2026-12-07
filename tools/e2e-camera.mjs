@@ -57,7 +57,7 @@ const browser = await chromium.launch({
   args: ["--no-sandbox", "--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"],
 });
 
-async function openPage(path, { denyCamera = false, fillColor = null } = {}) {
+async function openPage(path, { denyCamera = false, fillColor = null, fakeLabel = null } = {}) {
   const context = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, hasTouch: true });
   const page = await context.newPage();
   await page.route("https://telegram.org/js/telegram-web-app.js", (route) => route.fulfill({ contentType: "text/javascript", body: fakeTelegram }));
@@ -83,6 +83,12 @@ async function openPage(path, { denyCamera = false, fillColor = null } = {}) {
         return canvas.captureStream(15);
       };
     }, fillColor);
+  }
+  if (fakeLabel) {
+    // Детектор подменён: всегда «видит» одну метку (модель MediaPipe в сквозном тесте не нужна).
+    await page.addInitScript((label) => {
+      window.__milavFakeDetector = { detect: () => [{ label, score: 0.9, box: { x: 40, y: 40, w: 120, h: 120 } }] };
+    }, fakeLabel);
   }
   page.on("pageerror", (e) => failures.push(`pageerror: ${e.message}`));
   page.on("console", (msg) => {
@@ -143,10 +149,23 @@ for (const [fill, he, name] of [["#d62020", "אדום", "красный"], ["#1f
   const page = await openPage(`/camera/?dev=${STUDENT}&splash=off`, { fillColor: fill });
   await page.waitForSelector('[data-testid="camera-start"]');
   await page.click('[data-testid="camera-start"]');
+  await page.click('[data-testid="camera-tab-colors"]');
   await page.waitForSelector('[data-testid="color-he"]', { timeout: 15000 });
   const shown = (await page.locator('[data-testid="color-he"]').innerText()).trim();
   check(shown === he, `режим «Цвета»: ${name} кадр называется ${he} (на экране: ${shown})`);
   await page.screenshot({ path: `${SHOTS}/05-color-${name}.png`, fullPage: true });
+  await page.context().close();
+}
+
+// ---------- Режим «Предметы»: подменённый детектор «видит» стул, через полсекунды подпись «כיסא» ----------
+{
+  const page = await openPage(`/camera/?dev=${STUDENT}&splash=off`, { fakeLabel: "chair" });
+  await page.waitForSelector('[data-testid="camera-start"]');
+  await page.click('[data-testid="camera-start"]');
+  await page.waitForSelector('[data-testid="object-he"]', { timeout: 15000 });
+  const shown = (await page.locator('[data-testid="object-he"]').innerText()).trim();
+  check(shown === "כיסא", `режим «Предметы»: стул подписан כיסא (на экране: ${shown})`);
+  await page.screenshot({ path: `${SHOTS}/06-object-chair.png`, fullPage: true });
   await page.context().close();
 }
 

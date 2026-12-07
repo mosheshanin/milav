@@ -39,3 +39,4 @@ export * from "./news";
 export * from "./newsDigest";
 export * from "./newsBroadcast";
 export * from "./colorName";
+export * from "./arLabels";
