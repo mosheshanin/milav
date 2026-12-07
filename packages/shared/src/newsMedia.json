@@ -161,5 +161,28 @@
       "height": 1688,
       "bytes": 133889
     }
+  ],
+  "2026-12-07-blitz": [
+    {
+      "file": "news/2026-12-07-blitz/01-home-blitz.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 128067
+    },
+    {
+      "file": "news/2026-12-07-blitz/02-blitz-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 80965
+    },
+    {
+      "file": "news/2026-12-07-blitz/03-blitz.mp4",
+      "kind": "video",
+      "width": 780,
+      "height": 1688,
+      "bytes": 506966
+    }
   ]
 }

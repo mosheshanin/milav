@@ -257,4 +257,36 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.scrollTo('[data-testid="home-repeat"]', 0.4);
     await kit.shot("home-repeat");
   },
+
+  "2026-12-07-blitz": async (kit) => {
+    someProgress();
+    // Режим по умолчанию выключен для учеников: для съёмки включаем (только в локальной базе).
+    const res = await fetch(`${process.env.BASE ?? "http://localhost:8787"}/api/admin/config`, {
+      method: "PUT",
+      headers: { authorization: "dev 1001:Owner", "Content-Type": "application/json" },
+      body: JSON.stringify({ key: "repeatBlitz", value: "all" }),
+    });
+    if (!res.ok) throw new Error(`не удалось включить «Быстрый круг» для съёмки: ${res.status}`);
+    await kit.open();
+    await kit.home();
+    await kit.scrollTo('[data-testid="home-blitz-start"]', 0.5);
+    await kit.shot("home-blitz");
+    await kit.tap('[data-testid="home-blitz-start"]');
+    await kit.page.waitForSelector('[data-testid="blitz-card"]');
+    await kit.wait(600);
+    await kit.shot("blitz-card");
+    await kit.startVideo();
+    const answer = async (wantTrue: boolean) => {
+      await kit.page.waitForSelector('[data-testid="blitz-card"][data-answerable="true"]');
+      const isTrue = (await kit.page.locator('[data-testid="blitz-ru"]').getAttribute("data-true")) === "true";
+      // Верный ответ (yes == isTrue) или ошибка.
+      await kit.tap(`[data-testid="${isTrue === wantTrue ? "blitz-yes" : "blitz-no"}"]`);
+    };
+    await kit.wait(500);
+    await answer(false);
+    await kit.wait(2400);
+    await answer(true);
+    await kit.wait(1800);
+    await kit.stopVideo("blitz");
+  },
 };
