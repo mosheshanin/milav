@@ -5,3 +5,5 @@
 .fb { min-height: 26px; font-size: 18px; text-align: center; }
 .fb.ok { color: #1a9b3c; }
 .fb.err { color: #d33; }
+#replay { display: block; width: 100%; max-width: 360px; margin: 8px auto; border-radius: 12px; background: #10151c; }
+#recJson { width: 100%; height: 80px; font-size: 11px; }

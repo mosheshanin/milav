@@ -96,6 +96,7 @@
 
     ctx.clearRect(0, 0, overlay.width, overlay.height);
     var ls = res.multiHandLandmarks || [];
+    recFeed(ls, t);
     var info;
     if (ls.length) {
       S.withHand++;
@@ -213,6 +214,159 @@
     $('report').value = L.join('\n');
   }
 
+
+  // ---------- Режим 3: записать и показать (проба «свой жест», 07.12.2026) ----------
+  // Записываются только 21 точка руки (до двух рук) примерно 25 раз в секунду, без видео. Запись сглаживается, дырки (рука пропала) заполняются
+  // по соседним кадрам, потом жест проигрывается схемой: кости, точки, след запястья. Координаты зеркальные, как видел себя ученик.
+  var REC_MS = 3000, REC_STEP = 40;
+  var rec = { state: 'idle', t0: 0, last: 0, frames: [], data: null, timer: 0 };
+  var rp = { raf: 0, t0: 0 };
+
+  function recFeed(ls, t) {
+    if (rec.state !== 'rec') return;
+    if (t - rec.last < REC_STEP) return;
+    rec.last = t;
+    var hs = ls.slice(0, 2).map(function (l) {
+      return l.map(function (p) { return [1 - p.x, p.y]; });
+    });
+    hs.sort(function (a, b) { return a[0][0] - b[0][0]; });
+    rec.frames.push({ t: Math.round(t - rec.t0), h: hs });
+    var left = Math.max(0, REC_MS - (t - rec.t0));
+    $('recMsg').textContent = 'Запись… ' + (left / 1000).toFixed(1) + ' с';
+    if (t - rec.t0 >= REC_MS) finishRec();
+  }
+
+  function startRec() {
+    if (!running) { $('recMsg').textContent = 'Сначала включите камеру.'; return; }
+    stopReplay();
+    rec.state = 'count'; rec.frames = []; rec.data = null;
+    $('recBox').hidden = true;
+    var n = 3;
+    $('recMsg').textContent = 'Приготовьтесь: ' + n;
+    clearInterval(rec.timer);
+    rec.timer = setInterval(function () {
+      n--;
+      if (n > 0) { $('recMsg').textContent = 'Приготовьтесь: ' + n; return; }
+      clearInterval(rec.timer);
+      rec.state = 'rec'; rec.t0 = now(); rec.last = 0;
+      $('recMsg').textContent = 'Запись… 3.0 с';
+    }, 1000);
+  }
+
+  // Обе руки ищем по номеру в кадре; если руки в кадре нет, берём ближайший кадр, где она была.
+  function fillAndSmooth(frames) {
+    var out = frames.map(function (f) { return { t: f.t, h: f.h.slice() }; });
+    var maxH = 0;
+    frames.forEach(function (f) { if (f.h.length > maxH) maxH = f.h.length; });
+    for (var k = 0; k < maxH; k++) {
+      // заполнить пропуски соседним кадром (сначала вперёд, потом назад)
+      var last = null, i;
+      for (i = 0; i < out.length; i++) { if (out[i].h[k]) last = out[i].h[k]; else if (last) out[i].h[k] = last; }
+      last = null;
+      for (i = out.length - 1; i >= 0; i--) { if (out[i].h[k]) last = out[i].h[k]; else if (last) out[i].h[k] = last; }
+      // скользящее среднее по трём кадрам
+      var src = out.map(function (f) { return f.h[k]; });
+      for (i = 0; i < out.length; i++) {
+        var a = src[Math.max(0, i - 1)], b = src[i], c = src[Math.min(out.length - 1, i + 1)];
+        if (!a || !b || !c) continue;
+        out[i].h[k] = b.map(function (p, j) { return [(a[j][0] + p[0] + c[j][0]) / 3, (a[j][1] + p[1] + c[j][1]) / 3]; });
+      }
+    }
+    return out;
+  }
+
+  function finishRec() {
+    rec.state = 'idle';
+    var withHand = rec.frames.filter(function (f) { return f.h.length; }).length;
+    if (rec.frames.length < 8 || withHand < rec.frames.length * 0.3) {
+      $('recMsg').textContent = 'Рука почти не была видна (кадров с рукой ' + withHand + ' из ' + rec.frames.length + '). Попробуйте ещё раз ближе к камере и при хорошем свете.';
+      haptic(false); return;
+    }
+    var fr = fillAndSmooth(rec.frames);
+    fr.forEach(function (f) { f.h = f.h.map(function (h) { return h.map(function (p) { return [Math.round(p[0] * 1000) / 1000, Math.round(p[1] * 1000) / 1000]; }); }); });
+    rec.data = { v: 1, ms: fr[fr.length - 1].t, frames: fr };
+    var bytes = JSON.stringify(rec.data).length;
+    var hands = 0; fr.forEach(function (f) { if (f.h.length > hands) hands = f.h.length; });
+    $('recMsg').textContent = 'Записано: кадров ' + fr.length + ', с рукой ' + withHand + ', рук ' + hands + ', ' + (rec.data.ms / 1000).toFixed(1) + ' с, размер ' + (bytes / 1024).toFixed(1) + ' КБ.';
+    haptic(true);
+    $('recBox').hidden = false;
+    startReplay();
+  }
+
+  var RP = $('replay'), rctx = null;
+  function fitBox(frames) {
+    var mnx = 9, mny = 9, mxx = -9, mxy = -9;
+    frames.forEach(function (f) { f.h.forEach(function (h) { h.forEach(function (p) {
+      if (p[0] < mnx) mnx = p[0]; if (p[0] > mxx) mxx = p[0]; if (p[1] < mny) mny = p[1]; if (p[1] > mxy) mxy = p[1];
+    }); }); });
+    var w = Math.max(mxx - mnx, 0.05), h = Math.max(mxy - mny, 0.05);
+    var size = RP.width, pad = size * 0.1;
+    var sc = (size - 2 * pad) / Math.max(w, h);
+    return { sc: sc, ox: pad + ((size - 2 * pad) - w * sc) / 2 - mnx * sc, oy: pad + ((size - 2 * pad) - h * sc) / 2 - mny * sc };
+  }
+
+  function drawHand(h, fb, color) {
+    function X(p) { return p[0] * fb.sc + fb.ox; }
+    function Y(p) { return p[1] * fb.sc + fb.oy; }
+    // ладонь
+    rctx.fillStyle = color + '33';
+    rctx.beginPath();
+    [0, 1, 5, 9, 13, 17].forEach(function (i, n) { if (n === 0) rctx.moveTo(X(h[i]), Y(h[i])); else rctx.lineTo(X(h[i]), Y(h[i])); });
+    rctx.closePath(); rctx.fill();
+    // кости
+    rctx.lineWidth = 5; rctx.lineCap = 'round'; rctx.strokeStyle = color;
+    rctx.beginPath();
+    CONN.forEach(function (c) { rctx.moveTo(X(h[c[0]]), Y(h[c[0]])); rctx.lineTo(X(h[c[1]]), Y(h[c[1]])); });
+    rctx.stroke();
+    // суставы и кончики
+    h.forEach(function (p, i) {
+      var tip = i === 4 || i === 8 || i === 12 || i === 16 || i === 20;
+      rctx.fillStyle = tip ? '#ff3b6b' : '#fff';
+      rctx.strokeStyle = color; rctx.lineWidth = 2;
+      rctx.beginPath(); rctx.arc(X(p), Y(p), tip ? 6 : 4, 0, 6.3); rctx.fill(); rctx.stroke();
+    });
+  }
+
+  function replayFrame(ts) {
+    var data = rec.data;
+    if (!data) return;
+    rctx = rctx || RP.getContext('2d');
+    var el = (ts - rp.t0) % (data.ms + 600);
+    var tt = Math.min(el, data.ms);
+    var fr = data.frames, i = 0;
+    while (i < fr.length - 1 && fr[i + 1].t <= tt) i++;
+    var f = fr[i];
+    if (!rp.fb) rp.fb = fitBox(fr);
+    var fb = rp.fb;
+    rctx.clearRect(0, 0, RP.width, RP.height);
+    rctx.fillStyle = '#10151c'; rctx.fillRect(0, 0, RP.width, RP.height);
+    // след запястья
+    var colors = ['#2ee6a8', '#4da3ff'];
+    for (var k = 0; k < 2; k++) {
+      rctx.strokeStyle = colors[k] + '66'; rctx.lineWidth = 3; rctx.beginPath(); var started = false;
+      for (var j = 0; j <= i; j++) {
+        var hh = fr[j].h[k]; if (!hh) continue;
+        var px = hh[0][0] * fb.sc + fb.ox, py = hh[0][1] * fb.sc + fb.oy;
+        if (!started) { rctx.moveTo(px, py); started = true; } else rctx.lineTo(px, py);
+      }
+      rctx.stroke();
+    }
+    f.h.forEach(function (h, k) { drawHand(h, fb, colors[k % 2]); });
+    rctx.fillStyle = '#ffffff99'; rctx.font = '14px sans-serif';
+    rctx.fillText((tt / 1000).toFixed(1) + ' / ' + (data.ms / 1000).toFixed(1) + ' с', 10, RP.height - 10);
+    rp.raf = requestAnimationFrame(replayFrame);
+  }
+  function startReplay() { stopReplay(); if (!rec.data) return; rp.fb = null; rp.t0 = performance.now(); rp.raf = requestAnimationFrame(replayFrame); }
+  function stopReplay() { if (rp.raf) cancelAnimationFrame(rp.raf); rp.raf = 0; }
+
+  function copyJson() {
+    if (!rec.data) return;
+    var t = $('recJson'); t.hidden = false; t.value = JSON.stringify(rec.data); t.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (!ok && navigator.clipboard) navigator.clipboard.writeText(t.value).catch(function () {});
+  }
+
   // ---------- Запуск ----------
   function status(text, bad) { var s = $('status'); s.hidden = false; s.textContent = text; }
 
@@ -254,7 +408,7 @@
   }
 
   function stop() {
-    running = false;
+    running = false; rec.state = 'idle'; clearInterval(rec.timer);
     try { if (stream) stream.getTracks().forEach(function (t) { t.stop(); }); } catch (e) {}
     try { if (hands) hands.close(); } catch (e) {}
     $('live').textContent = 'Камера выключена.';
@@ -264,6 +418,9 @@
   $('btnStart').onclick = start;
   $('btnChallenge').onclick = startChallenge;
   $('btnReport').onclick = report;
+  $('btnRec').onclick = startRec;
+  $('btnReplay').onclick = startReplay;
+  $('btnJson').onclick = copyJson;
   $('btnStop').onclick = stop;
   $('btnCopy').onclick = function () {
     var t = $('report'); t.select(); var ok = false;

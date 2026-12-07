@@ -40,6 +40,17 @@
     <div class="hint" id="chCount"></div>
   </div>
 
+  <h2>Режим 3. Записать и показать свой жест</h2>
+  <p class="hint">Нажмите «Записать», после отсчёта 3-2-1 покажите любой жест рукой (например, «пить» или «идти пальцами»), запись идёт 3 секунды. Видео не пишется, сохраняются только точки руки. Дальше жест проигрывается схемой: кости, суставы и след запястья.</p>
+  <button id="btnRec">Записать</button>
+  <div class="live" id="recMsg">—</div>
+  <div id="recBox" hidden>
+    <canvas id="replay" width="360" height="360"></canvas>
+    <button class="alt" id="btnReplay">Показать ещё раз</button>
+    <button class="alt" id="btnJson">Скопировать данные жеста</button>
+    <textarea id="recJson" readonly hidden></textarea>
+  </div>
+
   <h2>Отчёт</h2>
   <button id="btnReport">Составить отчёт</button>
   <textarea id="report" readonly></textarea>
