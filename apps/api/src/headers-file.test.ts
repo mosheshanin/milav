@@ -79,9 +79,9 @@ describe("_headers: политика безопасности статики", (
     expect(block.some((l) => l.toLowerCase().startsWith("content-security-policy"))).toBe(false);
     expect(block.filter((l) => l.startsWith("Permissions-Policy:"))).toHaveLength(1);
   });
-  it("проба жестов: свой CSP отличается от общей только wasm-unsafe-eval и воркерами, только для /sensor-test/camera/*", () => {
+  it.each(["/sensor-test/camera/*", "/sensor-test/face/*"])("проба жестов и лица: свой CSP отличается от общей только wasm-unsafe-eval и воркерами, только для %s", (path) => {
     const lines = headersFile.split("\n");
-    const start = lines.findIndex((l) => l.trim() === "/sensor-test/camera/*");
+    const start = lines.findIndex((l) => l.trim() === path);
     expect(start).toBeGreaterThan(-1);
     const block: string[] = [];
     for (let i = start + 1; i < lines.length && /^\s+\S/.test(lines[i]!); i++) block.push(lines[i]!.trim());
