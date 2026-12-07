@@ -16,8 +16,9 @@ import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { Button, Card, Notice } from "../components/ui";
 import { haptic } from "../lib/haptic";
+import { parseColor, startBurn, type Burn } from "../lib/burn";
 import { motionEnabled, motionSupported, startMotion } from "../lib/motion";
-import { TILT, createCalibrator, createTiltTracker, type Vec } from "../lib/tilt";
+import { createCalibrator, createTiltTracker, type Vec } from "../lib/tilt";
 import { useBackButton } from "../lib/useBackButton";
 
 type Load = { kind: "loading" } | { kind: "error"; fewWords?: boolean } | { kind: "ready"; session: BlitzSessionResponse };
@@ -93,7 +94,9 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
   const calibrator = useRef(createCalibrator());
   const tracker = useRef<ReturnType<typeof createTiltTracker> | null>(null);
   const cardEl = useRef<HTMLDivElement | null>(null);
-  const needleEl = useRef<HTMLElement | null>(null);
+  const hostEl = useRef<HTMLDivElement | null>(null);
+  const burnCanvas = useRef<HTMLCanvasElement | null>(null);
+  const burn = useRef<Burn | null>(null);
   const fetching = useRef(false);
   const lastCalibUi = useRef(0);
 
@@ -149,17 +152,38 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
   const show = useCallback(() => {
     awaiting.current = true;
     setFeedback(null);
+    // Огонь и свечение прошлого ответа убираем, новая карточка появляется сразу по центру (анимация «blitz-in»).
+    burn.current?.stop();
+    burn.current = null;
     const el = cardEl.current;
     if (el) {
-      // Новая карточка появляется сразу на месте, без «возврата» с края экрана: переход выключаем на один кадр.
-      el.style.transition = "none";
-      el.style.transform = "";
-      el.style.opacity = "0";
+      el.classList.remove("blitz-ok", "blitz-wrong", "blitz-in");
       void el.offsetWidth;
-      el.style.transition = "";
-      el.style.opacity = "1";
+      el.classList.add("blitz-in");
     }
+    if (hostEl.current) hostEl.current.dataset.fx = "";
   }, []);
+
+  /** Верно: карточка вспыхивает зелёным и рассыпает искры. Неверно: огонь сжигает карточку (запасной вид без WebGL: красная тряска). */
+  const playEffect = useCallback((correct: boolean) => {
+    const el = cardEl.current;
+    const host = hostEl.current;
+    if (!el || !host) return;
+    if (correct) {
+      el.classList.add("blitz-ok");
+      host.dataset.fx = "ok";
+      return;
+    }
+    const canvas = burnCanvas.current;
+    const style = getComputedStyle(document.body);
+    const page = parseColor(style.backgroundColor, [1, 1, 1]);
+    const paper = parseColor(getComputedStyle(el).backgroundColor, [1, 1, 1]);
+    const started = canvas ? startBurn(canvas, host, 1300, page, paper) : null;
+    if (started) burn.current = started;
+    else el.classList.add("blitz-wrong");
+  }, []);
+
+  useEffect(() => () => burn.current?.stop(), []);
 
   const answer = useCallback(
     (yes: boolean, how: "tilt" | "button") => {
@@ -172,11 +196,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
       const word = words[card.wordId];
       setFeedback({ correct, text: correct ? "Верно!" : `Ошибка: ${word?.he ?? ""} = ${word?.ru ?? ""}` });
       if (how === "button") tracker.current?.holdOff(performance.now(), SHOW_WRONG_MS);
-      if (cardEl.current) {
-        // Ответивший остаётся на месте и тускнеет, чтобы разбор читался; следующая карточка придёт в `show`.
-        cardEl.current.style.transform = `translateX(${yes ? 12 : -12}%) rotate(${yes ? 3 : -3}deg)`;
-        cardEl.current.style.opacity = "0.45";
-      }
+      playEffect(correct);
       if (pending.current.length >= BLITZ_BATCH) void flush(false);
       window.clearTimeout(timer.current);
       timer.current = window.setTimeout(() => {
@@ -184,7 +204,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
         show();
       }, correct ? SHOW_RIGHT_MS : SHOW_WRONG_MS);
     },
-    [card, words, flush, show],
+    [card, words, flush, show, playEffect],
   );
   const answerRef = useRef(answer);
   answerRef.current = answer;
@@ -206,10 +226,6 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
           }
         } else if (phaseRef.current === "play" && tracker.current) {
           const frame = tracker.current.feed(v, t);
-          if (needleEl.current) needleEl.current.style.left = `${50 + frame.shown * 40}%`;
-          if (cardEl.current && awaiting.current) {
-            cardEl.current.style.transform = `translateX(${frame.shown * 22}%) rotate(${frame.shown * 6}deg)`;
-          }
           if (frame.hit) answerRef.current(frame.hit === 1, "tilt");
         }
       },
@@ -355,10 +371,10 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
           Верна ли пара: слово и его перевод? Каждые {REPEAT_POINT_EVERY} верных ответов дают 1 балл.
         </p>
 
-        <div className="relative h-52 overflow-hidden">
+        <div ref={hostEl} className="blitz-host relative flex h-52 items-center justify-center overflow-hidden" data-testid="blitz-host" data-fx="">
           <div
             ref={cardEl}
-            className="skin-card absolute inset-x-[12%] top-3 flex flex-col items-center gap-2 rounded-card border border-line bg-surface px-3 py-6 text-center transition-[transform,opacity] duration-300"
+            className="blitz-card skin-card relative flex w-[76%] flex-col items-center gap-2 rounded-card border border-line bg-surface px-3 py-6 text-center"
             data-testid="blitz-card"
             data-answerable={feedback === null}
           >
@@ -375,20 +391,19 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
               <div className="text-ink-soft">Загрузка…</div>
             )}
           </div>
+          <div className="blitz-burst" aria-hidden>
+            {Array.from({ length: 12 }, (_, i) => (
+              <i key={i} style={{ ["--a" as string]: `${i * 30}deg` }} />
+            ))}
+          </div>
+          <canvas ref={burnCanvas} aria-hidden data-testid="blitz-burn" className="pointer-events-none absolute inset-0 size-full" style={{ display: "none" }} />
         </div>
 
         {usingMotion && (
-          <div aria-hidden>
-            <div className="relative mx-2 h-4 rounded-full bg-line">
-              <span className="absolute inset-y-0 w-0.5 bg-ink-soft" style={{ left: `${50 - TILT.trigger * 40}%` }} />
-              <span className="absolute inset-y-0 w-0.5 bg-ink-soft" style={{ left: `${50 + TILT.trigger * 40}%` }} />
-              <i ref={(el) => void (needleEl.current = el)} className="absolute -top-1 h-6 w-2 -translate-x-1/2 rounded-full bg-accent" style={{ left: "50%" }} />
-            </div>
-            <div className="mx-2 mt-1 flex justify-between text-sm text-ink-soft">
-              <span>← неверно</span>
-              <span>верно →</span>
-            </div>
-          </div>
+          <p className="flex justify-between px-2 text-sm text-ink-soft" aria-hidden>
+            <span>← неверно</span>
+            <span>верно →</span>
+          </p>
         )}
 
         <p className={`min-h-7 text-center text-lg font-semibold ${feedback ? (feedback.correct ? "text-success" : "text-danger") : "text-ink-soft"}`} data-testid="blitz-feedback" role="status">

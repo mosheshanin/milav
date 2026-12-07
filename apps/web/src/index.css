@@ -980,3 +980,49 @@
 }
 @keyframes splash-calm-out { to { opacity: 0; visibility: hidden; } }
 @keyframes splash-calm-in { from { opacity: 0; } }
+
+/* «Быстрый круг»: вид карточки после ответа (07.12.2026). Верно: зелёная вспышка и искры; неверно: огонь на холсте
+   (lib/burn.ts), а без WebGL карточка краснеет и дрожит. Новая карточка выплывает по центру. */
+@keyframes blitz-in {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes blitz-pop {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.07); }
+  100% { transform: scale(1); }
+}
+@keyframes blitz-shake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-8px); }
+  40% { transform: translateX(8px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+}
+@keyframes blitz-spark {
+  0% { opacity: 1; transform: rotate(var(--a)) translateY(-40px) scale(1); }
+  100% { opacity: 0; transform: rotate(var(--a)) translateY(-120px) scale(0.2); }
+}
+.blitz-card.blitz-in { animation: blitz-in 0.25s ease-out both; }
+.blitz-card.blitz-ok {
+  animation: blitz-pop 0.45s ease-out;
+  border-color: var(--color-success) !important;
+  background-color: var(--color-success-soft) !important;
+  box-shadow: 0 0 0 3px var(--color-success), 0 0 28px var(--color-success) !important;
+}
+.blitz-card.blitz-wrong {
+  animation: blitz-shake 0.4s ease-out;
+  border-color: var(--color-danger) !important;
+  box-shadow: 0 0 0 3px var(--color-danger) !important;
+  opacity: 0.55;
+}
+.blitz-burst { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; }
+.blitz-burst i {
+  position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 9999px;
+  background: var(--color-success); opacity: 0;
+}
+.blitz-host[data-fx="ok"] .blitz-burst i { animation: blitz-spark 0.7s ease-out both; }
+@media (prefers-reduced-motion: reduce) {
+  .blitz-card.blitz-in, .blitz-card.blitz-ok, .blitz-card.blitz-wrong { animation: none; }
+  .blitz-host[data-fx="ok"] .blitz-burst i { animation: none; }
+}
