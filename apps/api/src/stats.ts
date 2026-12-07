@@ -10,6 +10,7 @@ import {
   LEADERBOARD_DEFAULT_OPTIN,
   LEADERBOARD_TZ,
   POINTS_PER_WORD,
+  creditPoints,
   REPEAT_LAST_BOX,
   SECTION_BITS,
   applyActivity,
@@ -49,6 +50,8 @@ export interface Stats {
   /** Повторение слов: сколько раз вспомнил и сколько слов дошло до последней коробки. */
   repeatsDone: number;
   wordsMastered: number;
+  /** Верных ответов в повторении за всё время: за каждые 10 один балл (миграция 0018, `creditPoints`). */
+  repeatCredit: number;
   tz: string;
   tzChangedDay: number;
   /** Дни, недели ритма, цель дня и возвращения (минимальный конечный автомат из пакета shared). */
@@ -81,6 +84,7 @@ interface StatsRow {
   sections_mask: number;
   repeats_done: number;
   words_mastered: number;
+  repeat_credit?: number | null;
   returns: number;
   tz: string;
   tz_changed_day: number;
@@ -124,6 +128,7 @@ function fromRow(r: StatsRow): Stats {
     sectionsMask: r.sections_mask,
     repeatsDone: r.repeats_done ?? 0,
     wordsMastered: r.words_mastered ?? 0,
+    repeatCredit: r.repeat_credit ?? 0,
     tz: r.tz,
     tzChangedDay: r.tz_changed_day,
     play: {
@@ -186,7 +191,7 @@ export interface Totals {
 /** Очки и статус из счётчиков (раньше считались двумя COUNT(*) по таблицам прогресса при каждом запросе). */
 export function totalsOf(s: Stats): Totals {
   return {
-    points: (s.wordsDone + s.lettersDone) * POINTS_PER_WORD,
+    points: (s.wordsDone + s.lettersDone) * POINTS_PER_WORD + creditPoints(s.repeatCredit),
     passedLessons: s.passedLessons,
     status: statusForPassedLessons(s.passedLessons),
   };
@@ -312,6 +317,7 @@ async function recount(db: D1Database, userId: number, tz: string, now: number):
     sectionsMask,
     repeatsDone: repeat.reps ?? 0,
     wordsMastered: repeat.mastered ?? 0,
+    repeatCredit: 0,
     tz,
     tzChangedDay: 0,
     play,
@@ -520,8 +526,9 @@ export async function recordWordCompleted(db: D1Database, initial: Stats, isLett
 }
 
 /**
- * Ответ на повторение слова (repeat.ts): слово засчитывается в цель дня и ритм (очков не даёт, решение владельца
- * 16.10), бейджи «Память». Счётчики repeats_done и words_mastered уже увеличены в одном пакете с ответом.
+ * Ответ на повторение слова (repeat.ts): слово засчитывается в цель дня и ритм, бейджи «Память». Баллы за повторение
+ * (с 07.12.2026: 1 балл за 10 верных ответов) считает `creditStatement` в repeat.ts. Счётчики repeats_done,
+ * words_mastered и repeat_credit уже увеличены в одном пакете с ответом.
  */
 export async function recordRepeatAnswer(
   db: D1Database,

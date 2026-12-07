@@ -6,6 +6,7 @@ import {
   ALPHABET_ALL_TITLE,
   ALPHABET_GROUPS,
   ALPHABET_TITLE,
+  BLITZ_MIN_WORDS,
   SECTION_TITLES,
   PAID_LESSONS_OPEN,
   STAGE_TITLES,
@@ -46,6 +47,7 @@ export function Home({
   onLeaderboard,
   onSettings,
   onRepeat,
+  onBlitz,
   onWords,
   onNumbers,
 }: {
@@ -55,6 +57,7 @@ export function Home({
   onLeaderboard: () => void;
   onSettings: () => void;
   onRepeat: () => void;
+  onBlitz: () => void;
   onWords: () => void;
   onNumbers: () => void;
 }) {
@@ -221,7 +224,9 @@ export function Home({
             </Button>
           )}
         </Card>
-        {me.play.features.repeat && repeat && repeat.total > 0 && <RepeatCard summary={repeat} onRepeat={onRepeat} onWords={onWords} />}
+        {me.play.features.repeat && repeat && repeat.total > 0 && (
+          <RepeatCard summary={repeat} onRepeat={onRepeat} onWords={onWords} onBlitz={me.play.features.repeatBlitz && repeat.total >= BLITZ_MIN_WORDS ? onBlitz : undefined} />
+        )}
         {resume && resumeLesson && !steps && (
           <Card className="flex flex-col gap-3" >
             <div>
@@ -400,10 +405,10 @@ function ContactCard() {
 }
 
 /**
- * Карточка «Повторение»: сколько слов пора повторить, кнопки «Повторить» и «Мои слова». Появляется, когда есть хотя бы
+ * Карточка «Повторение»: сколько слов пора повторить, кнопки «Повторить» и «Мои слова», при включённом «Быстром круге» ещё и он. Появляется, когда есть хотя бы
  * одно выученное слово. Когда повторять нечего, карточка тише (без главной кнопки) и говорит, когда следующие слова.
  */
-function RepeatCard({ summary, onRepeat, onWords }: { summary: RepeatSummary; onRepeat: () => void; onWords: () => void }) {
+function RepeatCard({ summary, onRepeat, onWords, onBlitz }: { summary: RepeatSummary; onRepeat: () => void; onWords: () => void; onBlitz?: () => void }) {
   const { line, canRepeat } = repeatCardText(summary);
   return (
     <Card className="flex flex-col gap-3" data-testid="home-repeat" data-due={summary.due}>
@@ -428,6 +433,11 @@ function RepeatCard({ summary, onRepeat, onWords }: { summary: RepeatSummary; on
           Мои слова
         </Button>
       </div>
+      {onBlitz && (
+        <Button variant="secondary" block onClick={onBlitz} data-testid="home-blitz-start">
+          Быстрый круг: 10 верных ответов дают 1 балл
+        </Button>
+      )}
     </Card>
   );
 }

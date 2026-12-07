@@ -62,6 +62,15 @@ export interface TelegramWebApp {
   setBackgroundColor?: (color: string) => void;
   /** Цвет нижней панели (с версии 7.10). */
   setBottomBarColor?: (color: string) => void;
+  /** Акселерометр (с версии 8.0): значения в м/с² вместе с тяжестью; события `accelerometerChanged` и `accelerometerFailed`. */
+  Accelerometer?: {
+    x: number;
+    y: number;
+    z: number;
+    isStarted: boolean;
+    start: (params?: { refresh_rate?: number }, callback?: (started: boolean) => void) => void;
+    stop: (callback?: (stopped: boolean) => void) => void;
+  };
   /** События Telegram: смена темы (`themeChanged`), безопасной зоны (`safeAreaChanged`, `contentSafeAreaChanged`). */
   onEvent?: (event: string, handler: () => void) => void;
   offEvent?: (event: string, handler: () => void) => void;

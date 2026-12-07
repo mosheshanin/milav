@@ -66,6 +66,11 @@ export const APP_CONFIG = {
     title: "Повторение слов",
     hint: "Карточка «Повторить» на главной, подход повторения и «Мои слова». При выключении коробки слов сохраняются.",
   },
+  repeatBlitz: {
+    kind: "feature",
+    title: "Повторение: «Быстрый круг»",
+    hint: "Кнопка «Быстрый круг» на карточке «Повторение»: карточки «верна ли пара?» по всем выученным словам, ответ движением телефона или кнопками, 1 балл за 10 верных. «Команда»: только администраторам и проверяющим (для проверки на телефоне). Баллы за обычное повторение выключатель не касается.",
+  },
   numbersTrainer: {
     kind: "feature",
     title: "Тренажёр «Числа на слух»",
@@ -134,6 +139,7 @@ export interface AppConfig {
   reminders: FeatureMode;
   repeat: FeatureMode;
   numbersTrainer: FeatureMode;
+  repeatBlitz: FeatureMode;
   botWidgets: FeatureMode;
   defaultDailyGoal: number;
   reminderMinute: number;

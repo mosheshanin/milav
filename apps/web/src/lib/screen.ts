@@ -15,6 +15,8 @@ export type Screen =
   | { name: "leaderboard" }
   /** Подход «Повторить» (повторение слов): после перезагрузки начинается заново, поэтому возвращает на главную. */
   | { name: "repeat" }
+  /** «Быстрый круг»: карточки «верна ли пара?»; после перезагрузки начинается заново, поэтому возвращает на главную. */
+  | { name: "blitz" }
   /** Тренажёр «Числа на слух»: подход после перезагрузки начинается заново, поэтому возвращает на главную. */
   | { name: "numbers" }
   /** «Мои слова»: выученные слова и когда их повторять. */
@@ -42,6 +44,7 @@ export const LEADERBOARD: Screen = { name: "leaderboard" };
 export const REPEAT: Screen = { name: "repeat" };
 export const WORDS: Screen = { name: "words" };
 export const NUMBERS: Screen = { name: "numbers" };
+export const BLITZ: Screen = { name: "blitz" };
 
 /** Ключ в sessionStorage. Его же читает отчёт об ошибке (lib/telemetry.ts), чтобы знать экран. */
 export const SCREEN_KEY = "milav:screen";
@@ -104,7 +107,7 @@ export function restoreScreen(storage: ScreenStorage | null, lessonExists: (less
   if (name === "leaderboard") return LEADERBOARD;
   if (name === "words") return WORDS;
   // Подход повторения после перезагрузки начнётся заново: возвращаем на главную, там карточка «Повторить».
-  if (name === "repeat" || name === "numbers") return HOME;
+  if (name === "repeat" || name === "numbers" || name === "blitz") return HOME;
   if (name === "settings" || name === "privacy") {
     const from = (raw as { from?: unknown }).from;
     return { name, from: from === "achievements" ? "achievements" : "home" };

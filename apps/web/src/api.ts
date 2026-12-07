@@ -44,6 +44,9 @@ import type {
   RepeatAnswerRequest,
   RepeatAnswerResponse,
   RepeatSessionResponse,
+  BlitzAnswerRequest,
+  BlitzAnswerResponse,
+  BlitzSessionResponse,
   PlayInfo,
   SettingsRequest,
   QuizAnswerRequest,
@@ -193,6 +196,10 @@ export const api = {
   repeatSession: () => request<RepeatSessionResponse>("/api/repeat/session"),
   /** Ответ на повторение одного слова: сервер проверяет его и двигает слово по коробкам. */
   repeatAnswer: (body: RepeatAnswerRequest) => request<RepeatAnswerResponse>("/api/repeat/answer", json(body)),
+  /** «Быстрый круг»: карточки «верна ли пара?» по всем выученным словам. */
+  blitzSession: () => request<BlitzSessionResponse>("/api/repeat/blitz"),
+  /** «Быстрый круг»: пачка ответов, сервер проверяет и начисляет баллы (1 за каждые 10 верных). */
+  blitzAnswers: (body: BlitzAnswerRequest) => request<BlitzAnswerResponse>("/api/repeat/blitz", json(body)),
   /** «Мои слова»: все выученные слова с коробками. */
   myWords: () => request<MyWordsResponse>("/api/repeat/words"),
   /** Запись шаблонов букв (скрытый экран владельца): все записанные варианты. 403, если Telegram id не из секрета. */

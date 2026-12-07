@@ -51,14 +51,22 @@ export async function numbersTrainerOn(env: Bindings, userId: number): Promise<b
   return featureOn(numbersTrainer, await staffOf(env, userId));
 }
 
+/** Включён ли «Быстрый круг» для этого человека (настройка в панели и его роль). Нужно ещё и включённое повторение. */
+export async function repeatBlitzOn(env: Bindings, userId: number): Promise<boolean> {
+  const { repeatBlitz } = await loadConfig(env);
+  if (repeatBlitz !== "team") return repeatBlitz === "all";
+  return featureOn(repeatBlitz, await staffOf(env, userId));
+}
+
 /** Какие функции включены для человека (приложение прячет кнопки выключенных). */
 export async function featuresFor(env: Bindings, userId: number): Promise<PlayInfo["features"]> {
-  const [leaderboard, repeat, numbersTrainer] = await Promise.all([
+  const [leaderboard, repeat, numbersTrainer, repeatBlitz] = await Promise.all([
     leaderboardOn(env, userId),
     repeatOn(env, userId),
     numbersTrainerOn(env, userId),
+    repeatBlitzOn(env, userId),
   ]);
-  return { leaderboard, repeat, numbersTrainer };
+  return { leaderboard, repeat, numbersTrainer, repeatBlitz: repeat && repeatBlitz };
 }
 
 /** Сколько бейджей человек ещё не видел (поздравление не показано или ответ потерялся). */

@@ -9,6 +9,7 @@ import { DataDeleted, DeleteData } from "../components/DeleteData";
 import { RemindersSettings } from "../components/RemindersSettings";
 import { Button } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
+import { motionEnabled, motionSupported, setMotionEnabled } from "../lib/motion";
 import { AUDIO_SPEEDS, AUDIO_SPEED_TITLES, loadAudioSpeed, setAudioSpeed, type AudioSpeed } from "../lib/audioSpeed";
 import { hapticsEnabled, setHapticsEnabled } from "../lib/haptic";
 import { plural } from "../lib/play";
@@ -49,6 +50,7 @@ export function Settings({
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const [vibration, setVibration] = useState(hapticsEnabled);
+  const [motion, setMotion] = useState(motionEnabled);
   const [speed, setSpeed] = useState<AudioSpeed>(loadAudioSpeed);
   const [deleted, setDeleted] = useState(false);
   const [theme, setTheme] = useState<ThemeChoice>(loadThemeChoice);
@@ -160,6 +162,18 @@ export function Settings({
               setVibration(v);
             }}
           />
+          {features.repeatBlitz && motionSupported() && (
+            <Toggle
+              label="Отвечать движением телефона"
+              hint="В «Быстром круге» можно отвечать наклоном: вправо «верно», влево «неверно». Кнопки остаются. Настройка хранится только на этом устройстве."
+              checked={motion}
+              testId="toggle-motion"
+              onChange={(v) => {
+                setMotionEnabled(v);
+                setMotion(v);
+              }}
+            />
+          )}
         </Section>
 
         <Section title="Приватность">

@@ -15,6 +15,28 @@ export const REPEAT_LAST_BOX = REPEAT_INTERVALS.length - 1;
 export const REPEAT_SESSION_SIZE = 10;
 
 /**
+ * Баллы за повторение (решение владельца 07.12.2026): 1 балл за каждые REPEAT_POINT_EVERY верных ответов, остаток
+ * копится. Считают и обычное повторение, и «Быстрый круг». Потолка нет (решение владельца): накрутку ограничивает только
+ * частота запросов (`RATE_LIMITS.blitz`).
+ */
+export const REPEAT_POINT_EVERY = 10;
+/** Сколько баллов даёт счётчик верных ответов `credit`. */
+export const creditPoints = (credit: number): number => Math.floor(credit / REPEAT_POINT_EVERY);
+/** Сколько верных ответов набрано до следующего балла (0–9). */
+export const creditProgress = (credit: number): number => credit % REPEAT_POINT_EVERY;
+
+/**
+ * «Быстрый круг»: все выученные слова, карточки «верна ли пара?» с ответом движением телефона или кнопками.
+ * Нужно выучить не меньше BLITZ_MIN_WORDS слов; сервер выдаёт BLITZ_FETCH карточек за раз, приложение отправляет ответы
+ * пачками по BLITZ_BATCH (за пачку набирается ровно один балл).
+ */
+export const BLITZ_MIN_WORDS = 10;
+export const BLITZ_FETCH = 20;
+export const BLITZ_BATCH = 10;
+/** Пачка ответов на сервере не больше этого числа (с запасом на последнюю неполную пачку). */
+export const BLITZ_MAX_ANSWERS = 25;
+
+/**
  * Упражнения повторения: на слух выбрать перевод, по ивриту выбрать перевод, по-русски выбрать иврит, набрать слово
  * на клавиатуре. Без микрофона и рисования (решение владельца: повторять можно где угодно, 2–3 минуты на подход).
  */
@@ -205,6 +227,9 @@ export interface RepeatAnswerResponse {
   box: number;
   /** Через сколько дней слово вернётся. */
   dueIn: number;
+  /** Баллы за повторение: сколько баллов получено этим ответом (0 или 1) и сколько верных ответов до следующего (0–9). */
+  points: number;
+  creditProgress: number;
   /** Цель дня и бейджи: повторённое слово засчитывается в цель и ритм, очков не даёт. */
   play: PlayEvent;
 }
@@ -222,3 +247,36 @@ export interface MyWordsResponse {
   items: MyWordItem[];
   summary: RepeatSummary;
 }
+
+/** Карточка «Быстрого круга»: слово и показанный перевод (того же слова или соседнего слова урока). */
+export interface BlitzCard {
+  wordId: string;
+  /** Слово, чей перевод показан; верно, если совпадает с `wordId`. */
+  shownId: string;
+}
+
+/** GET /api/repeat/blitz. */
+export interface BlitzSessionResponse {
+  cards: BlitzCard[];
+  words: Record<string, RepeatWord>;
+  /** Верных ответов до следующего балла (0–9) и сколько слов выучено. */
+  creditProgress: number;
+  learned: number;
+}
+
+/** POST /api/repeat/blitz: пачка ответов. */
+export interface BlitzAnswerRequest {
+  answers: { wordId: string; shownId: string; yes: boolean }[];
+}
+
+export interface BlitzAnswerResponse {
+  /** Сколько ответов принято и сколько из них верных. */
+  accepted: number;
+  correct: number;
+  /** Баллы, полученные этой пачкой, и верных ответов до следующего (0–9). */
+  points: number;
+  creditProgress: number;
+}
+
+/** Верен ли ответ: «верно» правильно на настоящей паре, «неверно» на подмене. */
+export const blitzCorrect = (card: BlitzCard, yes: boolean): boolean => (card.wordId === card.shownId) === yes;

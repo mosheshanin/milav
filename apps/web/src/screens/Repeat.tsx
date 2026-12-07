@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState, type ReactNode } from "react";
 import { CheckCircle2, XCircle } from "lucide-react";
 import {
   GERESH,
+  REPEAT_POINT_EVERY,
   REPEAT_TYPE_TITLES,
   spacedTyped,
   typedLetters,
@@ -22,6 +23,7 @@ import { SpeakerButton } from "../components/SpeakerButton";
 import { CelebrationSheet } from "../components/play";
 import { Button, Card, Chip, Notice } from "../components/ui";
 import { haptic } from "../lib/haptic";
+import { plural } from "../lib/play";
 import { drillQueue, lettersHint, localCorrect, repeatCardText, repeatVerdict, returnsText, wordsCount } from "../lib/repeat";
 import { useBackButton } from "../lib/useBackButton";
 
@@ -139,6 +141,8 @@ function RepeatRun({
   const [failed, setFailed] = useState<Answer | null>(null);
   /** Бейджи и цель дня за подход: поздравление в конце, чтобы не прерывать повторение. */
   const [play, setPlay] = useState<{ newBadges: string[]; goalMet: boolean }>({ newBadges: [], goalMet: false });
+  /** Баллы за повторение (1 за каждые 10 верных ответов): получено в этом подходе и сколько верных до следующего. */
+  const [credit, setCredit] = useState<{ points: number; progress: number } | null>(null);
 
   const question = session.questions[index];
   const finished = index >= total;
@@ -157,6 +161,7 @@ function RepeatRun({
         });
         setCurrent({ question: q, correct: res.correct, dueIn: res.dueIn, chosen: answer.choice });
         mergePlay(setPlay, res.play);
+        setCredit((c) => ({ points: (c?.points ?? 0) + res.points, progress: res.creditProgress }));
         invalidate();
         haptic(res.correct ? "success" : "light");
       } catch (e) {
@@ -188,6 +193,7 @@ function RepeatRun({
           words={session.words}
           moreDue={Math.max(0, session.summary.due - total)}
           play={play}
+          credit={credit}
           onAgain={onAgain}
           onDrill={() => onDrill(answered.filter((a) => !a.correct).map((a) => a.question))}
           onWords={onWords}
@@ -609,6 +615,7 @@ function RepeatResult({
   words,
   moreDue,
   play,
+  credit,
   onAgain,
   onDrill,
   onWords,
@@ -618,6 +625,7 @@ function RepeatResult({
   words: Record<string, RepeatWord>;
   moreDue: number;
   play: { newBadges: string[]; goalMet: boolean };
+  credit: { points: number; progress: number } | null;
   onAgain: () => void;
   onDrill: () => void;
   onWords: () => void;
@@ -633,6 +641,12 @@ function RepeatResult({
           {right} из {answered.length}
         </div>
         <p className="font-semibold">{repeatVerdict(right, answered.length)}</p>
+        {credit && (
+          <p className="text-sm text-ink-soft" data-testid="repeat-credit" data-points={credit.points}>
+            {credit.points > 0 ? `+${credit.points} ${plural(credit.points, "балл", "балла", "баллов")} за повторение. ` : ""}
+            До следующего балла: {credit.progress} из {REPEAT_POINT_EVERY} верных ответов.
+          </p>
+        )}
       </Card>
       {forgotten.length > 0 && (
         <Card className="flex flex-col gap-2" data-testid="repeat-forgotten">

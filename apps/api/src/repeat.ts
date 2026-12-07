@@ -2,13 +2,21 @@
 //
 // Состояние слова живёт в repeat_state и появляется при первом ответе. Пока строки нет, слово в первой коробке и его
 // пора повторить на следующий день после изучения (initialRepeatState). Ответ проверяет сервер: выбор сверяет
-// с id слова, набор с написанием. Повторённое слово засчитывается в цель дня и ритм, очков не даёт (решение владельца),
-// поэтому накручивать нечего; к тому же одно слово можно повторить не чаще раза в день (после ответа оно не «пора»).
+// с id слова, набор с написанием. Повторённое слово засчитывается в цель дня и ритм; с 07.12.2026 за каждые 10 верных
+// ответов ещё и 1 балл (счётчик user_stats.repeat_credit, `creditStatement`). Одно слово в обычном подходе можно повторить
+// не чаще раза в день (после ответа оно не «пора»). «Быстрый круг» (карточки «верна ли пара?» по всем выученным
+// словам) коробок не двигает, только копит верные ответы для баллов; потолка баллов нет (решение владельца 07.12.2026).
 import { Hono } from "hono";
 import { lessons } from "@milav/content";
 import {
+  BLITZ_FETCH,
+  BLITZ_MAX_ANSWERS,
+  BLITZ_MIN_WORDS,
   PAID_LESSONS_OPEN,
   ALL_REPEAT_TYPES,
+  blitzCorrect,
+  creditPoints,
+  creditProgress,
   REPEAT_FORM_SHARE,
   applyRepeatAnswer,
   formQuestion,
@@ -25,6 +33,10 @@ import {
   repeatSummary,
   repeatTypesFor,
   utcEpochDay,
+  type BlitzAnswerRequest,
+  type BlitzAnswerResponse,
+  type BlitzCard,
+  type BlitzSessionResponse,
   type Lesson,
   type MyWordsResponse,
   type RepeatAnswerResponse,
@@ -39,7 +51,8 @@ import {
 import { requireUser } from "./auth";
 import { parseJson, readBodyLimited } from "./body";
 import type { AppEnv } from "./env";
-import { nowSeconds, repeatOn, statsFor } from "./play";
+import { boardWeekNow } from "./board";
+import { nowSeconds, repeatBlitzOn, repeatOn, statsFor } from "./play";
 import { secureRandom, type Rng } from "./quizGen";
 import { rateLimit } from "./rateLimit";
 import { verifyTyped } from "./stageProof";
@@ -200,6 +213,69 @@ export function buildRepeatSession(items: readonly LearnedItem[], today: number,
   return { questions, words };
 }
 
+/**
+ * Оператор «записать итог повторения в счётчики ученика»: повторы и прочные слова, верные ответы для баллов и, когда
+ * набирается очередной балл, недельные очки таблицы лидеров. В SQLite все выражения в SET считаются по старой строке,
+ * поэтому целая часть от деления на 10 до и после даёт ровно число полученных баллов (CAST: деление должно быть целым, даже если число пришло как дробное). `afterWrite`: оператор идёт
+ * сразу за записью коробки и срабатывает, только если она прошла (changes() относится к предыдущему оператору).
+ */
+export function creditStatement(
+  db: D1Database,
+  userId: number,
+  delta: { repeats: number; mastered: number; credit: number },
+  now: number,
+  afterWrite: boolean,
+): D1PreparedStatement {
+  return db
+    .prepare(
+      `UPDATE user_stats SET
+         repeats_done = repeats_done + ?1,
+         words_mastered = words_mastered + ?2,
+         lb_week_points = CASE WHEN lb_week_idx = ?4 THEN lb_week_points ELSE 0 END + CAST(repeat_credit + ?3 AS INTEGER) / 10 - repeat_credit / 10,
+         lb_updated_at = CASE WHEN CAST(repeat_credit + ?3 AS INTEGER) / 10 > repeat_credit / 10 THEN ?5 ELSE lb_updated_at END,
+         lb_week_idx = ?4,
+         repeat_credit = repeat_credit + ?3
+       WHERE user_id = ?6${afterWrite ? " AND changes() > 0" : ""}`,
+    )
+    .bind(delta.repeats, delta.mastered, delta.credit, boardWeekNow(now), now, userId);
+}
+
+/**
+ * Карточки «Быстрого круга»: слова по кругу из всех выученных (одно слово не идёт два раза подряд), в половине случаев
+ * показан перевод соседнего слова того же урока (как неверные варианты в подходе). Слово без соседей всегда с верной парой.
+ */
+export function buildBlitzCards(
+  items: readonly LearnedItem[],
+  n: number,
+  rng: Rng = secureRandom,
+): { cards: BlitzCard[]; words: Record<string, RepeatWord> } {
+  const cards: BlitzCard[] = [];
+  const words: Record<string, RepeatWord> = {};
+  if (items.length === 0) return { cards, words };
+  let pool: LearnedItem[] = [];
+  let last = "";
+  while (cards.length < n) {
+    if (pool.length === 0) {
+      pool = shuffle(items.slice(), rng);
+      if (pool.length > 1 && pool[0]!.wordId === last) pool.push(pool.shift()!);
+    }
+    const item = pool.shift()!;
+    last = item.wordId;
+    words[item.wordId] = toRepeatWord(item.lesson, item.word);
+    let shownId = item.wordId;
+    if (rng() < 0.5) {
+      const others = item.lesson.words.filter((w) => w.id !== item.wordId && w.ru !== item.word.ru && w.he !== item.word.he);
+      const pick = others.length > 0 ? others[Math.floor(rng() * others.length)]! : undefined;
+      if (pick) {
+        shownId = pick.id;
+        words[pick.id] = toRepeatWord(item.lesson, pick);
+      }
+    }
+    cards.push({ wordId: item.wordId, shownId });
+  }
+  return { cards, words };
+}
+
 async function readJson<T>(request: Request): Promise<T | null> {
   const bytes = await readBodyLimited(request, 8 * 1024);
   return bytes ? parseJson<T>(bytes) : null;
@@ -287,17 +363,77 @@ repeatRoutes.post("/api/repeat/answer", rateLimit("repeat"), async (c) => {
         )
         .bind(user.id, item.wordId, item.lesson.id, state.box, state.dueDay, state.bestBox, state.reps, state.lapses, today);
   const delta = { repeats: correct ? 1 : 0, mastered: mastered ? 1 : 0 };
-  const [written] = await db.batch([
-    write,
-    db
-      .prepare("UPDATE user_stats SET repeats_done = repeats_done + ?, words_mastered = words_mastered + ? WHERE user_id = ? AND changes() > 0")
-      .bind(delta.repeats, delta.mastered, user.id),
-  ]);
+  const [written] = await db.batch([write, creditStatement(db, user.id, { ...delta, credit: delta.repeats }, now, true)]);
   if ((written?.meta?.changes ?? 0) === 0) return c.json({ error: "answer_conflict" }, 409);
 
   const play = await recordRepeatAnswer(db, stats, delta, now);
   logEvent("repeat_answer", { uid: user.id, word: item.wordId, type, correct, box: state.box });
-  const response: RepeatAnswerResponse = { correct, box: state.box, dueIn: repeatDueIn(state.dueDay, today), play };
+  const credit = stats.repeatCredit + delta.repeats;
+  const response: RepeatAnswerResponse = {
+    correct,
+    box: state.box,
+    dueIn: repeatDueIn(state.dueDay, today),
+    points: creditPoints(credit) - creditPoints(stats.repeatCredit),
+    creditProgress: creditProgress(credit),
+    play,
+  };
+  return c.json(response);
+});
+
+// «Быстрый круг»: карточки «верна ли пара?» по всем выученным словам. Ничего не пишет.
+repeatRoutes.get("/api/repeat/blitz", async (c) => {
+  const user = c.get("user");
+  if (!(await repeatBlitzOn(c.env, user.id))) return c.json({ error: "feature_off" }, 403);
+  const now = nowSeconds();
+  const stats = await statsFor(c.env, user, now);
+  const items = await loadLearned(c.env.DB, user.id);
+  if (items.length < BLITZ_MIN_WORDS) return c.json({ error: "not_enough_words", learned: items.length }, 409);
+  const { cards, words } = buildBlitzCards(items, BLITZ_FETCH);
+  const body: BlitzSessionResponse = { cards, words, creditProgress: creditProgress(stats.repeatCredit), learned: items.length };
+  logEvent("blitz_start", { uid: user.id, learned: items.length });
+  return c.json(body);
+});
+
+// Пачка ответов «Быстрого круга»: { answers: [{ wordId, shownId, yes }] }. Верность считает сервер; коробки не двигаются,
+// верные ответы копятся для баллов (1 балл за 10, потолка нет). Слово должно быть выучено этим учеником.
+repeatRoutes.post("/api/repeat/blitz", rateLimit("blitz"), async (c) => {
+  const user = c.get("user");
+  if (!(await repeatBlitzOn(c.env, user.id))) return c.json({ error: "feature_off" }, 403);
+  const body = await readJson<Partial<BlitzAnswerRequest>>(c.req.raw);
+  const list = body?.answers;
+  if (!Array.isArray(list) || list.length === 0 || list.length > BLITZ_MAX_ANSWERS) return c.json({ error: "bad_request" }, 400);
+  const answers: { wordId: string; shownId: string; yes: boolean }[] = [];
+  for (const a of list as Record<string, unknown>[]) {
+    if (!a || typeof a.wordId !== "string" || typeof a.shownId !== "string" || typeof a.yes !== "boolean" || a.wordId.length > 128 || a.shownId.length > 128) {
+      return c.json({ error: "bad_request" }, 400);
+    }
+    answers.push({ wordId: a.wordId, shownId: a.shownId, yes: a.yes });
+  }
+
+  // Какие из слов ответов ученик действительно выучил (один запрос, до 26 параметров).
+  const ids = [...new Set(answers.map((a) => a.wordId))];
+  const { results } = await c.env.DB
+    .prepare(
+      `SELECT word_id FROM word_progress WHERE user_id = ? AND completed_at IS NOT NULL AND lesson_id NOT LIKE 'alphabet-%'
+         AND word_id IN (${ids.map(() => "?").join(", ")})`,
+    )
+    .bind(user.id, ...ids)
+    .all<{ word_id: string }>();
+  const learned = new Set(results.map((r) => r.word_id).filter((id) => repeatable(id)));
+  const accepted = answers.filter((a) => learned.has(a.wordId) && WORDS.has(a.shownId));
+  const correct = accepted.filter((a) => blitzCorrect(a, a.yes)).length;
+
+  const now = nowSeconds();
+  const stats = await statsFor(c.env, user, now);
+  if (correct > 0) await creditStatement(c.env.DB, user.id, { repeats: 0, mastered: 0, credit: correct }, now, false).run();
+  const credit = stats.repeatCredit + correct;
+  const response: BlitzAnswerResponse = {
+    accepted: accepted.length,
+    correct,
+    points: creditPoints(credit) - creditPoints(stats.repeatCredit),
+    creditProgress: creditProgress(credit),
+  };
+  logEvent("blitz_answers", { uid: user.id, n: accepted.length, correct, points: response.points });
   return c.json(response);
 });
 

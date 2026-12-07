@@ -249,4 +249,12 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.scrollTo('[data-testid="home-contact"]', 0.6);
     await kit.shot("home-contact");
   },
+
+  "2026-12-07-repeat-points": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.scrollTo('[data-testid="home-repeat"]', 0.4);
+    await kit.shot("home-repeat");
+  },
 };
