@@ -195,7 +195,7 @@
     show('game');
     deck = buildDeck();
     answers = [];
-    G = { i: -1, cardReady: false, awaiting: false, locked: false, cooldownUntil: 0, holdStart: 0, shownAt: 0, base: N.slice(), p: 0, buttons: 0, centerWaits: 0 };
+    G = { i: -1, cardReady: false, awaiting: false, locked: false, cooldownUntil: 0, holdStart: 0, shownAt: 0, base: N.slice(), p: 0, vis: 0, buttons: 0, centerWaits: 0 };
     $('modeLabel').textContent = MODE_NAME[mode];
     try { if (tg && tg.lockOrientation) tg.lockOrientation(); } catch (e) {}
     try { if (navigator.wakeLock) navigator.wakeLock.request('screen').catch(function () {}); } catch (e) {}
@@ -268,10 +268,14 @@
       p = dot(sub(raw, G.base), u) / rn;
     }
     G.p = p;
-    var pc = clamp(p, -1.2, 1.2);
+    // Для показа: мёртвая зона (мелкая дрожь руки не двигает карточку) и сильное сглаживание. На решение это не влияет.
+    var dz = 0.15;
+    var tgt = Math.abs(p) < dz ? 0 : p - (p > 0 ? dz : -dz);
+    G.vis += (tgt - G.vis) * (mode === 'tilt' ? 0.08 : 0.35);
+    var pc = clamp(G.vis, -1.2, 1.2);
     $('needle').style.left = (50 + pc * 40) + '%';
     if (mode === 'tilt' && G.awaiting) {
-      $('card').style.transform = 'translateX(' + (pc * $('stage').clientWidth * 0.28) + 'px) rotate(' + (pc * 10) + 'deg)';
+      $('card').style.transform = 'translateX(' + (pc * $('stage').clientWidth * 0.22) + 'px) rotate(' + (pc * 6) + 'deg)';
     }
     readyCheck(t);
     if (!G.awaiting) return;

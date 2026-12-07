@@ -60,11 +60,13 @@
     n1: '1 палец', n2: '2 пальца', n3: '3 пальца', n4: '4 пальца', n5: '5 пальцев'
   };
 
-  // Устойчивый жест: одно и то же название не меньше 5 кадров подряд.
-  var cur = 'none', streak = 0, stable = 'none', stableSince = 0;
-  function feedName(name, t) {
-    if (name === cur) streak++; else { cur = name; streak = 1; }
-    if (streak >= 5 && stable !== cur) { stable = cur; stableSince = t; onStable(stable, t); }
+  // Устойчивый жест: одно и то же название не меньше 0,28 с подряд (на 50 кадрах в секунду пять кадров были лишь 0,1 с).
+  var HOLD_MS = 280;
+  var cur = 'none', curSince = 0, stable = 'none', stableSince = 0, lastExt = '';
+  function feedName(name, t, extStr) {
+    if (name !== cur) { cur = name; curSince = t; }
+    lastExt = extStr || '';
+    if (t - curSince >= HOLD_MS && stable !== cur) { stable = cur; stableSince = t; onStable(stable, t); }
   }
 
   // Взмахи: положение запястья на экране (зеркально, вправо значит вправо для пользователя).
@@ -99,12 +101,12 @@
       S.withHand++;
       var a = analyze(ls[0]);
       draw(ls);
-      feedName(a.name, t);
+      feedName(a.name, t, a.ext.map(function (e) { return e ? '1' : '0'; }).join(''));
       feedSwipe(a.wristX, t);
       info = 'рук: ' + ls.length + ' | жест: ' + GNAME[a.name] + ' | пальцы: ' + a.ext.map(function (e, i) { return e ? NAMES[i] : ''; }).filter(Boolean).join(', ') +
         '\nотношения: ' + a.ratios.map(function (r) { return r.toFixed(2); }).join(' ');
     } else {
-      feedName('none', t);
+      feedName('none', t, '');
       hist = [];
       info = 'руки не видно';
     }
@@ -171,7 +173,7 @@
     if (!CH || !CH.task || t < CH.t0 || CH.task.swipe) return;
     if (g === 'none') return;
     if (CH.task.match(g)) done(true, t);
-    else { var k = CH.task.key + ' -> ' + g; confus[k] = (confus[k] || 0) + 1; }
+    else { var k = CH.task.key + ' -> ' + g + ' [пальцы ' + lastExt + ']'; confus[k] = (confus[k] || 0) + 1; }
   }
   function onSwipe(dir, t) {
     if (!CH || !CH.task || t < CH.t0 || !CH.task.swipe) return;
@@ -206,7 +208,7 @@
       var ok = results.filter(function (r) { return r.ok; });
       L.push('Засчитано ' + ok.length + ' из ' + results.length + (ok.length ? ', среднее время ' + (ok.reduce(function (s, r) { return s + r.ms; }, 0) / ok.length / 1000).toFixed(1) + ' с' : ''));
       var ck = Object.keys(confus);
-      if (ck.length) { L.push('Путаница (задание -> что увидел телефон):'); ck.forEach(function (k) { L.push('  ' + k + ' x' + confus[k]); }); }
+      if (ck.length) { L.push('Путаница (задание -> что увидел телефон [пальцы: большой, указ., средний, безымян., мизинец; 1 = поднят]):'); ck.forEach(function (k) { L.push('  ' + k + ' x' + confus[k]); }); }
     } else { L.push('Задания не проходились.'); }
     $('report').value = L.join('\n');
   }
