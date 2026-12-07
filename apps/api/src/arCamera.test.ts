@@ -1,4 +1,7 @@
 // Выключатель «Камера: найди и назови» (07.12.2026, docs/superpowers/specs/2026-12-07-ar-camera-design.md).
+import { readFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { COLOR_IDS, COLOR_WORD_IDS } from "@milav/shared";
 import { beforeEach, describe, expect, it } from "vitest";
 import type { Bindings } from "./env";
 import { api, ctx, resetHarness } from "./test-utils/harness";
@@ -31,5 +34,14 @@ describe("выключатель arCamera", () => {
     await setMode("arCamera", "all");
     await setMode("repeat", "off");
     expect((await meOf(STUDENT)).play.features.arCamera).toBe(true);
+  });
+});
+
+describe("слова цветов для камеры", () => {
+  it("у каждого цвета есть слово в уроке colors-1", () => {
+    const file = fileURLToPath(new URL("../../../content/lessons/colors-1.json", import.meta.url));
+    const lesson = JSON.parse(readFileSync(file, "utf8")) as { words: { id: string }[] };
+    const ids = new Set(lesson.words.map((w) => w.id));
+    for (const color of COLOR_IDS) expect(ids.has(COLOR_WORD_IDS[color]), color).toBe(true);
   });
 });

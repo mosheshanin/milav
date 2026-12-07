@@ -57,7 +57,7 @@ const browser = await chromium.launch({
   args: ["--no-sandbox", "--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"],
 });
 
-async function openPage(path, { denyCamera = false } = {}) {
+async function openPage(path, { denyCamera = false, fillColor = null } = {}) {
   const context = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, hasTouch: true });
   const page = await context.newPage();
   await page.route("https://telegram.org/js/telegram-web-app.js", (route) => route.fulfill({ contentType: "text/javascript", body: fakeTelegram }));
@@ -65,6 +65,24 @@ async function openPage(path, { denyCamera = false } = {}) {
     await page.addInitScript(() => {
       navigator.mediaDevices.getUserMedia = () => Promise.reject(Object.assign(new Error("denied"), { name: "NotAllowedError" }));
     });
+  }
+  if (fillColor) {
+    // Камера вместо тестовой картинки отдаёт одноцветный кадр (канвас → поток), чтобы проверить название цвета.
+    await page.addInitScript((color) => {
+      navigator.mediaDevices.getUserMedia = async () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = 320;
+        canvas.height = 240;
+        const ctx = canvas.getContext("2d");
+        const paint = () => {
+          ctx.fillStyle = color;
+          ctx.fillRect(0, 0, 320, 240);
+          requestAnimationFrame(paint);
+        };
+        paint();
+        return canvas.captureStream(15);
+      };
+    }, fillColor);
   }
   page.on("pageerror", (e) => failures.push(`pageerror: ${e.message}`));
   page.on("console", (msg) => {
@@ -117,6 +135,18 @@ await setConfig("arCamera", "all");
     return stream.getTracks().map((t) => t.readyState);
   });
   check(stateAfter.every((s) => s === "ended"), "при закрытии страницы камера отпущена (дорожки ended)");
+  await page.context().close();
+}
+
+// ---------- Режим «Цвета»: красный кадр называется «אדום», потом синий кадр «כחול» ----------
+for (const [fill, he, name] of [["#d62020", "אדום", "красный"], ["#1f3fd0", "כחול", "синий"]]) {
+  const page = await openPage(`/camera/?dev=${STUDENT}&splash=off`, { fillColor: fill });
+  await page.waitForSelector('[data-testid="camera-start"]');
+  await page.click('[data-testid="camera-start"]');
+  await page.waitForSelector('[data-testid="color-he"]', { timeout: 15000 });
+  const shown = (await page.locator('[data-testid="color-he"]').innerText()).trim();
+  check(shown === he, `режим «Цвета»: ${name} кадр называется ${he} (на экране: ${shown})`);
+  await page.screenshot({ path: `${SHOTS}/05-color-${name}.png`, fullPage: true });
   await page.context().close();
 }
 
