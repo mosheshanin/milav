@@ -9,7 +9,7 @@ import { DataDeleted, DeleteData } from "../components/DeleteData";
 import { RemindersSettings } from "../components/RemindersSettings";
 import { Button } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
-import { motionEnabled, motionSupported, setMotionEnabled } from "../lib/motion";
+import { TILT_LEVELS_ORDER, TILT_LEVEL_TITLES, loadTiltLevel, setTiltLevel, motionEnabled, motionSupported, setMotionEnabled } from "../lib/motion";
 import { AUDIO_SPEEDS, AUDIO_SPEED_TITLES, loadAudioSpeed, setAudioSpeed, type AudioSpeed } from "../lib/audioSpeed";
 import { hapticsEnabled, setHapticsEnabled } from "../lib/haptic";
 import { plural } from "../lib/play";
@@ -51,6 +51,7 @@ export function Settings({
   const [message, setMessage] = useState<string | null>(null);
   const [vibration, setVibration] = useState(hapticsEnabled);
   const [motion, setMotion] = useState(motionEnabled);
+  const [tiltLevel, setTiltLevelState] = useState(loadTiltLevel);
   const [speed, setSpeed] = useState<AudioSpeed>(loadAudioSpeed);
   const [deleted, setDeleted] = useState(false);
   const [theme, setTheme] = useState<ThemeChoice>(loadThemeChoice);
@@ -171,6 +172,19 @@ export function Settings({
               onChange={(v) => {
                 setMotionEnabled(v);
                 setMotion(v);
+              }}
+            />
+          )}
+          {features.repeatBlitz && motionSupported() && motion && (
+            <Choice
+              label="Чуткость наклона"
+              hint="Если ответы срабатывают от случайных движений, выберите «Спокойная»: наклон нужно сделать глубже и подержать дольше. Хранится на этом устройстве."
+              options={TILT_LEVELS_ORDER.map((l) => ({ value: l, title: TILT_LEVEL_TITLES[l] }))}
+              value={tiltLevel}
+              testId="tilt-level"
+              onChange={(l) => {
+                setTiltLevel(l);
+                setTiltLevelState(l);
               }}
             />
           )}

@@ -1,6 +1,6 @@
 import { BURN_FRAG, BURN_VERT } from "./burnShader";
 
-/** Огонь выжигает область `host` кругом от её центра (WebGL), пока `ms` не истекут; область остаётся закрашенной цветом страницы. */
+/** Огонь идёт кругом от центра `origin` по всему экрану (холст `canvas` на весь экран, WebGL), `ms` миллисекунд. */
 export interface Burn {
   /** Убрать огонь и очистить холст. */
   stop: () => void;
@@ -14,13 +14,9 @@ const sstep = (a: number, b: number, v: number) => {
   return t * t * (3 - 2 * t);
 };
 
-/** Цвет из строки браузера `rgb(...)`/`rgba(...)`; если разобрать нельзя, `fallback`. */
-export function parseColor(text: string, fallback: Rgb): Rgb {
-  const m = /rgba?\(\s*(\d+(?:\.\d+)?)[ ,]+(\d+(?:\.\d+)?)[ ,]+(\d+(?:\.\d+)?)(?:[ ,/]+([\d.]+))?/.exec(text);
-  if (!m) return fallback;
-  if (m[4] !== undefined && Number(m[4]) === 0) return fallback;
-  return [Number(m[1]) / 255, Number(m[2]) / 255, Number(m[3]) / 255];
-}
+/** Цвет обугленного края и «белого жара» перед огнём. */
+const CHAR: Rgb = [0.05, 0.03, 0.03];
+const PAPER: Rgb = [1, 0.97, 0.9];
 
 const FIRE: { c0: Rgb; c1: Rgb; c2: Rgb; c3: Rgb; glow: Rgb } = {
   c0: [0.43, 0.06, 0.08],
@@ -34,7 +30,13 @@ const FIRE: { c0: Rgb; c1: Rgb; c2: Rgb; c3: Rgb; glow: Rgb } = {
  * Запускает огонь на холсте поверх `host`. Возвращает null, если WebGL недоступен (тогда вызывающий показывает запасной
  * вид) или пользователь просит поменьше движения.
  */
-export function startBurn(canvas: HTMLCanvasElement, host: HTMLElement, ms: number, page: Rgb, paper: Rgb): Burn | null {
+export function startBurn(
+  canvas: HTMLCanvasElement,
+  origin: { x: number; y: number },
+  ms: number,
+  /** Вызывается каждый кадр: радиус выжженного круга в пикселях экрана (по нему прячется сама карточка). */
+  onHole?: (radiusPx: number) => void,
+): Burn | null {
   if (typeof window === "undefined" || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return null;
   let gl: WebGLRenderingContext | null = null;
   try {
@@ -68,15 +70,15 @@ export function startBurn(canvas: HTMLCanvasElement, host: HTMLElement, ms: numb
   g.vertexAttribPointer(loc, 2, g.FLOAT, false, 0, 0);
   const u = (name: string) => g.getUniformLocation(prog, name);
 
-  const rect = host.getBoundingClientRect();
-  const w = Math.max(1, rect.width);
-  const h = Math.max(1, rect.height);
-  const dpr = clamp(window.devicePixelRatio || 1, 1, 2);
+  const w = Math.max(1, window.innerWidth);
+  const h = Math.max(1, window.innerHeight);
+  // Как в исходном компоненте: меньше точек на очень больших экранах.
+  const dpr = clamp(Math.min(window.devicePixelRatio || 1, Math.sqrt(2.2e6 / (w * h))), 0.75, 2);
   canvas.width = Math.round(w * dpr);
   canvas.height = Math.round(h * dpr);
   canvas.style.display = "block";
-  const ox = w / 2;
-  const oy = h / 2;
+  const ox = origin.x;
+  const oy = origin.y;
   const S = Math.max(1, Math.min(w, h));
   let far = 0;
   for (const [cx, cy] of [[0, 0], [w, 0], [0, h], [w, h]] as const) far = Math.max(far, Math.hypot(((cx - ox) / S) * 0.86, (cy - oy) / S));
@@ -109,8 +111,9 @@ export function startBurn(canvas: HTMLCanvasElement, host: HTMLElement, ms: numb
     v3("u_c2", FIRE.c2);
     v3("u_c3", FIRE.c3);
     v3("u_glow", FIRE.glow);
-    v3("u_dark", page);
-    v3("u_paper", paper);
+    v3("u_dark", CHAR);
+    v3("u_paper", PAPER);
+    onHole?.(r * S);
     g.drawArrays(g.TRIANGLE_STRIP, 0, 4);
     // Когда огонь прошёл всё поле, кадр больше не меняется: можно перестать перерисовывать.
     if (p < 1) raf = requestAnimationFrame(draw);

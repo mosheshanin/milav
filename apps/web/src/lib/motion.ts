@@ -2,7 +2,7 @@
 // у него не нужно спрашивать разрешение, как у браузерного датчика на iPhone. Нет датчика (компьютер, старый Telegram)
 // или он молчит: экран остаётся с кнопками. Настройка «Отвечать движением телефона» хранится только на этом устройстве.
 import { getTelegram } from "../telegram";
-import type { Vec } from "./tilt";
+import type { TiltLevel, Vec } from "./tilt";
 
 const KEY = "milav:blitz-motion";
 
@@ -18,6 +18,28 @@ export function motionEnabled(): boolean {
 export function setMotionEnabled(on: boolean): void {
   try {
     window.localStorage.setItem(KEY, on ? "on" : "off");
+  } catch {
+    // Хранилище недоступно: выбор не запомнится.
+  }
+}
+
+const LEVEL_KEY = "milav:blitz-sensitivity";
+export const TILT_LEVEL_TITLES: Record<TiltLevel, string> = { low: "Спокойная", normal: "Обычная", high: "Чуткая" };
+export const TILT_LEVELS_ORDER: TiltLevel[] = ["low", "normal", "high"];
+
+/** Чуткость наклона на этом устройстве (по умолчанию «Обычная»). */
+export function loadTiltLevel(): TiltLevel {
+  try {
+    const v = window.localStorage.getItem(LEVEL_KEY);
+    return v === "low" || v === "high" ? v : "normal";
+  } catch {
+    return "normal";
+  }
+}
+
+export function setTiltLevel(level: TiltLevel): void {
+  try {
+    window.localStorage.setItem(LEVEL_KEY, level);
   } catch {
     // Хранилище недоступно: выбор не запомнится.
   }

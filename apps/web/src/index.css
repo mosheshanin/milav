@@ -999,16 +999,27 @@
   60% { transform: translateX(-5px); }
   80% { transform: translateX(5px); }
 }
-@keyframes blitz-spark {
-  0% { opacity: 1; transform: rotate(var(--a)) translateY(-40px) scale(1); }
-  100% { opacity: 0; transform: rotate(var(--a)) translateY(-120px) scale(0.2); }
+@keyframes blitz-shine {
+  from { background-position: 160% 0; }
+  to { background-position: -60% 0; }
+}
+@keyframes blitz-plus {
+  0% { opacity: 0; transform: translateY(10px) scale(0.6); }
+  25% { opacity: 1; transform: translateY(-30px) scale(1.25); }
+  100% { opacity: 0; transform: translateY(-110px) scale(1); }
 }
 .blitz-card.blitz-in { animation: blitz-in 0.25s ease-out both; }
 .blitz-card.blitz-ok {
-  animation: blitz-pop 0.45s ease-out;
+  animation: blitz-pop 0.5s ease-out;
   border-color: var(--color-success) !important;
   background-color: var(--color-success-soft) !important;
-  box-shadow: 0 0 0 3px var(--color-success), 0 0 28px var(--color-success) !important;
+  box-shadow: 0 0 0 3px var(--color-success), 0 0 34px var(--color-success) !important;
+}
+.blitz-card.blitz-ok::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(105deg, transparent 38%, rgba(255, 255, 255, 0.75) 50%, transparent 62%);
+  background-size: 250% 100%;
+  animation: blitz-shine 0.7s ease-out 0.05s both;
 }
 .blitz-card.blitz-wrong {
   animation: blitz-shake 0.4s ease-out;
@@ -1016,13 +1027,12 @@
   box-shadow: 0 0 0 3px var(--color-danger) !important;
   opacity: 0.55;
 }
-.blitz-burst { position: absolute; left: 50%; top: 50%; width: 0; height: 0; pointer-events: none; }
-.blitz-burst i {
-  position: absolute; left: -5px; top: -5px; width: 10px; height: 10px; border-radius: 9999px;
-  background: var(--color-success); opacity: 0;
+.blitz-plus {
+  position: absolute; left: 50%; top: 18%; margin-left: -3rem; width: 6rem; text-align: center; pointer-events: none;
+  font-weight: 800; font-size: 1.5rem; color: var(--color-success); text-shadow: 0 2px 8px var(--color-success-soft);
+  animation: blitz-plus 1.1s ease-out both; z-index: 5;
 }
-.blitz-host[data-fx="ok"] .blitz-burst i { animation: blitz-spark 0.7s ease-out both; }
 @media (prefers-reduced-motion: reduce) {
   .blitz-card.blitz-in, .blitz-card.blitz-ok, .blitz-card.blitz-wrong { animation: none; }
-  .blitz-host[data-fx="ok"] .blitz-burst i { animation: none; }
+  .blitz-card.blitz-ok::after, .blitz-plus { animation: none; }
 }

@@ -8,27 +8,36 @@ export type Vec = readonly [number, number, number];
 const sub = (a: Vec, b: Vec): Vec => [a[0] - b[0], a[1] - b[1], a[2] - b[2]];
 const dot = (a: Vec, b: Vec): number => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
 const len = (a: Vec): number => Math.sqrt(dot(a, a));
-const clamp = (v: number, lo: number, hi: number): number => Math.max(lo, Math.min(hi, v));
 
 /** Сглаживание замеров перед решением: 70% прошлого значения, 30% нового (на 50 замерах в секунду это около 50 мс). */
 const SMOOTH = 0.3;
 
-export const TILT = {
+export type TiltLevel = "low" | "normal" | "high";
+
+const HIGH = {
   /** Наклон засчитывается при отклонении от покоя на эту долю наклона из калибровки... */
   trigger: 0.6,
   /** ...если он продержался столько миллисекунд. */
   holdMs: 150,
   /** Следующий ответ возможен, когда телефон вернулся ближе этой доли к покою. */
   rearm: 0.25,
-  /** Пауза после ответа, пока карточка улетает и приходит следующая. */
+  /** Пауза после ответа, пока показывается разбор и приходит следующая карточка. */
   cooldownMs: 900,
-  /** Показ: пока отклонение меньше этой доли, карточка стоит (мелкая дрожь руки её не двигает). */
-  deadZone: 0.15,
-  /** Показ: во сколько раз за замер карточка догоняет наклон (чем меньше, тем плавнее). */
-  follow: 0.08,
   /** Покой медленно подстраивается под осанку, пока телефон вблизи центра (за 20 секунд сдвиг уходит почти целиком). */
   drift: 0.001,
-} as const;
+};
+
+/**
+ * Три уровня чуткости (07.12.2026, по отзыву владельца «слишком чутко»). «Обычная» по умолчанию: надо почти полностью
+ * повторить наклон из калибровки и подержать его чуть дольше четверти секунды; «Чуткая» это прежние значения.
+ */
+export const TILT_LEVELS: Record<TiltLevel, typeof HIGH> = {
+  low: { ...HIGH, trigger: 1.0, holdMs: 420, rearm: 0.35, cooldownMs: 1100 },
+  normal: { ...HIGH, trigger: 0.85, holdMs: 300, rearm: 0.3, cooldownMs: 1000 },
+  high: HIGH,
+};
+
+export const TILT = TILT_LEVELS.normal;
 
 export interface Calibration {
   neutral: Vec;
@@ -54,7 +63,7 @@ const NEUTRAL_MS = 1200;
 const NEUTRAL_MIN_SAMPLES = 15;
 const RIGHT_WINDOW_MS = 600;
 const RIGHT_MIN_SAMPLES = 15;
-const RIGHT_MIN_SIZE = 1.5;
+const RIGHT_MIN_SIZE = 2.2;
 const RIGHT_STEADY = 0.35;
 const RIGHT_TIMEOUT_MS = 12_000;
 
@@ -114,17 +123,15 @@ export function createCalibrator() {
 export interface TiltFrame {
   /** Положение для решения: 0 покой, +1 наклон вправо из калибровки, −1 влево. */
   position: number;
-  /** Положение для показа: с мёртвой зоной и сглаживанием (карточка и стрелка). */
-  shown: number;
   /** Ответ: 1 вправо («верно»), −1 влево («неверно»), 0 пока нет. */
   hit: 1 | -1 | 0;
 }
 
 /** Следит за наклоном после калибровки и сообщает, когда человек ответил. */
-export function createTiltTracker(cal: Calibration, armedAtStart = true) {
+export function createTiltTracker(cal: Calibration, armedAtStart = true, level: TiltLevel = "normal") {
+  const P = TILT_LEVELS[level];
   let neutral: Vec = cal.neutral;
   let sm: Vec | null = null;
-  let shown = 0;
   let holdStart = 0;
   // После калибровки человек ещё держит телефон наклонённым вправо: первый ответ считаем только после возврата в центр.
   let armed = armedAtStart;
@@ -143,28 +150,25 @@ export function createTiltTracker(cal: Calibration, armedAtStart = true) {
       const position = dot(sub(sm, neutral), cal.unit) / cal.size;
 
       // Покой подстраивается под осанку, но только пока телефон около центра: сам наклон в покой не превращается.
-      if (Math.abs(position) < TILT.rearm) {
-        neutral = [neutral[0] + (sm[0] - neutral[0]) * TILT.drift, neutral[1] + (sm[1] - neutral[1]) * TILT.drift, neutral[2] + (sm[2] - neutral[2]) * TILT.drift];
+      if (Math.abs(position) < P.rearm) {
+        neutral = [neutral[0] + (sm[0] - neutral[0]) * P.drift, neutral[1] + (sm[1] - neutral[1]) * P.drift, neutral[2] + (sm[2] - neutral[2]) * P.drift];
       }
 
-      const target = Math.abs(position) < TILT.deadZone ? 0 : position - Math.sign(position) * TILT.deadZone;
-      shown += (target - shown) * TILT.follow;
-
-      if (!armed && Math.abs(position) < TILT.rearm && t >= cooldownUntil) armed = true;
+      if (!armed && Math.abs(position) < P.rearm && t >= cooldownUntil) armed = true;
       let hit: 1 | -1 | 0 = 0;
-      if (armed && Math.abs(position) >= TILT.trigger) {
+      if (armed && Math.abs(position) >= P.trigger) {
         if (!holdStart) holdStart = t;
-        if (t - holdStart >= TILT.holdMs) {
+        if (t - holdStart >= P.holdMs) {
           hit = position > 0 ? 1 : -1;
           armed = false;
           holdStart = 0;
-          cooldownUntil = t + TILT.cooldownMs;
+          cooldownUntil = t + P.cooldownMs;
           lastHitDir = hit;
         }
-      } else if (Math.abs(position) < TILT.trigger) {
+      } else if (Math.abs(position) < P.trigger) {
         holdStart = 0;
       }
-      return { position, shown: clamp(shown, -1.2, 1.2), hit };
+      return { position, hit };
     },
     /** Для проверок: куда был последний ответ. */
     lastHit: () => lastHitDir,

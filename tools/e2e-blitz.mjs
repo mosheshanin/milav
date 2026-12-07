@@ -165,6 +165,7 @@ await setConfig("repeatBlitz", "all");
   await acc(page, rest, 250);
   await page.waitForFunction(() => document.querySelector('[data-testid="blitz-feedback"]')?.textContent?.includes("Ошибка"), null, { timeout: 5000 });
   check((await text(page, "blitz-feedback")).includes("="), "после ошибки показан верный перевод");
+  check(!(await page.locator('[data-testid="blitz-card"]').evaluate((el) => el.classList.contains("blitz-wrong"))), "ошибка: запущен огонь (WebGL), а не запасной вид");
   await page.screenshot({ path: `${SHOTS}/03-wrong.png`, fullPage: true });
 
   // Кнопка работает так же.
@@ -226,6 +227,9 @@ await setConfig("repeatBlitz", "all");
   const page = await openPage(STUDENT);
   await page.click('[aria-label="Настройки"]');
   await page.waitForSelector('[data-testid="toggle-motion"]');
+  check((await page.getAttribute('[data-testid="tilt-level-normal"]', "aria-checked")) === "true", "чуткость наклона по умолчанию «Обычная»");
+  await page.click('[data-testid="tilt-level-low"]');
+  check((await page.getAttribute('[data-testid="tilt-level-low"]', "aria-checked")) === "true", "чуткость наклона переключается на «Спокойная»");
   await page.click('[data-testid="toggle-motion"]');
   await page.click('[aria-label="Назад"]');
   await page.click('[data-testid="home-blitz-start"]');

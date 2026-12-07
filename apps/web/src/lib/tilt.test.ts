@@ -59,7 +59,7 @@ describe("калибровка наклона", () => {
 describe("наклон во время игры", () => {
   const run = (cal: Calibration, t0: number, seconds: number, at: (i: number) => Vec, tracker = createTiltTracker(cal)) => {
     const hits: { dir: number; at: number }[] = [];
-    let last = { position: 0, shown: 0 };
+    let last = { position: 0 };
     for (let i = 0; i < (seconds * 1000) / STEP; i++) {
       const frame = tracker.feed(at(i), t0 + i * STEP);
       last = frame;
@@ -74,7 +74,7 @@ describe("наклон во время игры", () => {
     cal.neutral[2] + cal.unit[2] * cal.size * k + noise(i + 2, amp),
   ];
 
-  it("наклон вправо даёт «верно», влево «неверно», после выдержки 150 мс", () => {
+  it("наклон вправо даёт «верно», влево «неверно», после выдержки", () => {
     const { cal } = calibrate();
     const right = run(cal, 10_000, 1, (i) => lean(cal, i < 5 ? 0 : 1));
     expect(right.hits.map((h) => h.dir)).toEqual([1]);
@@ -83,13 +83,12 @@ describe("наклон во время игры", () => {
     expect(left.hits.map((h) => h.dir)).toEqual([-1]);
   });
 
-  it("короткий взмах без выдержки и дрожь руки ответа не дают, карточка при дрожи стоит", () => {
+  it("короткий взмах без выдержки и дрожь руки ответа не дают", () => {
     const { cal } = calibrate();
     const twitch = run(cal, 10_000, 1, (i) => lean(cal, i >= 10 && i < 14 ? 1.2 : 0)); // 80 мс
     expect(twitch.hits).toEqual([]);
     const shaky = run(cal, 10_000, 3, (i) => lean(cal, 0, i, 0.4));
     expect(shaky.hits).toEqual([]);
-    expect(Math.abs(shaky.last.shown)).toBeLessThan(0.01);
   });
 
   it("повторный ответ возможен только после возврата в центр и паузы", () => {
@@ -141,5 +140,23 @@ describe("трекер после калибровки", () => {
     for (; t < 2000; t += 20) tr.feed([0, 9.8, 0], t);
     for (; t < 2800; t += 20) if (tr.feed([3.4, 9.2, 0], t).hit) hits++;
     expect(hits).toBe(1);
+  });
+});
+
+describe("уровни чуткости", () => {
+  const cal: Calibration = { neutral: [0, 9.8, 0], unit: [1, 0, 0], size: 3.4 };
+  const hitsAt = (level: "low" | "normal" | "high", k: number) => {
+    const tr = createTiltTracker(cal, true, level);
+    let hits = 0;
+    for (let t = 0; t < 2000; t += 20) if (tr.feed([k * 3.4, 9.8, 0], t).hit) hits++;
+    return hits;
+  };
+  it("неглубокий наклон чуткая настройка считает ответом, обычная и спокойная нет", () => {
+    expect(hitsAt("high", 0.7)).toBe(1);
+    expect(hitsAt("normal", 0.7)).toBe(0);
+    expect(hitsAt("low", 0.9)).toBe(0);
+  });
+  it("полный наклон из калибровки засчитывается на любом уровне", () => {
+    for (const level of ["low", "normal", "high"] as const) expect(hitsAt(level, 1.05)).toBe(1);
   });
 });

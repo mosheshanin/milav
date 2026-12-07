@@ -16,8 +16,9 @@ import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { Button, Card, Notice } from "../components/ui";
 import { haptic } from "../lib/haptic";
-import { parseColor, startBurn, type Burn } from "../lib/burn";
-import { motionEnabled, motionSupported, startMotion } from "../lib/motion";
+import { startBurn, type Burn } from "../lib/burn";
+import { startCelebration, type Celebration } from "../lib/confetti";
+import { loadTiltLevel, motionEnabled, motionSupported, startMotion } from "../lib/motion";
 import { createCalibrator, createTiltTracker, type Vec } from "../lib/tilt";
 import { useBackButton } from "../lib/useBackButton";
 
@@ -96,7 +97,11 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
   const cardEl = useRef<HTMLDivElement | null>(null);
   const hostEl = useRef<HTMLDivElement | null>(null);
   const burnCanvas = useRef<HTMLCanvasElement | null>(null);
+  const fxCanvas = useRef<HTMLCanvasElement | null>(null);
   const burn = useRef<Burn | null>(null);
+  const party = useRef<Celebration | null>(null);
+  const okCount = useRef(0);
+  const [plusKey, setPlusKey] = useState(0);
   const fetching = useRef(false);
   const lastCalibUi = useRef(0);
 
@@ -155,35 +160,52 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
     // Огонь и свечение прошлого ответа убираем, новая карточка появляется сразу по центру (анимация «blitz-in»).
     burn.current?.stop();
     burn.current = null;
+    party.current?.stop();
+    party.current = null;
     const el = cardEl.current;
     if (el) {
+      el.style.webkitMaskImage = el.style.maskImage = "";
       el.classList.remove("blitz-ok", "blitz-wrong", "blitz-in");
       void el.offsetWidth;
       el.classList.add("blitz-in");
     }
-    if (hostEl.current) hostEl.current.dataset.fx = "";
   }, []);
 
-  /** Верно: карточка вспыхивает зелёным и рассыпает искры. Неверно: огонь сжигает карточку (запасной вид без WebGL: красная тряска). */
-  const playEffect = useCallback((correct: boolean) => {
+  /**
+   * Верно: зелёная вспышка карточки, конфетти и кольца света; когда набран очередной балл, ещё пушки из углов и «+1 балл».
+   * Неверно: огонь идёт от карточки по всему экрану и сжигает её (запасной вид без WebGL: красная рамка и дрожь).
+   */
+  const playEffect = useCallback((correct: boolean, big: boolean) => {
     const el = cardEl.current;
-    const host = hostEl.current;
-    if (!el || !host) return;
+    if (!el) return;
+    const rect = el.getBoundingClientRect();
+    const origin = { x: rect.left + rect.width / 2, y: rect.top + rect.height / 2 };
     if (correct) {
       el.classList.add("blitz-ok");
-      host.dataset.fx = "ok";
+      if (big) setPlusKey((k) => k + 1);
+      const canvas = fxCanvas.current;
+      if (canvas) party.current = startCelebration(canvas, origin, big);
       return;
     }
     const canvas = burnCanvas.current;
-    const style = getComputedStyle(document.body);
-    const page = parseColor(style.backgroundColor, [1, 1, 1]);
-    const paper = parseColor(getComputedStyle(el).backgroundColor, [1, 1, 1]);
-    const started = canvas ? startBurn(canvas, host, 1300, page, paper) : null;
+    const started = canvas
+      ? startBurn(canvas, origin, 1400, (r) => {
+          // Карточка исчезает там, где прошёл огонь (ту же форму кольца рисует шейдер).
+          const mask = `radial-gradient(ellipse ${((r / 0.86) * 0.78).toFixed(1)}px ${(r * 0.76).toFixed(1)}px at 50% 50%, transparent 84%, #000 100%)`;
+          el.style.webkitMaskImage = el.style.maskImage = mask;
+        })
+      : null;
     if (started) burn.current = started;
     else el.classList.add("blitz-wrong");
   }, []);
 
-  useEffect(() => () => burn.current?.stop(), []);
+  useEffect(
+    () => () => {
+      burn.current?.stop();
+      party.current?.stop();
+    },
+    [],
+  );
 
   const answer = useCallback(
     (yes: boolean, how: "tilt" | "button") => {
@@ -196,7 +218,8 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
       const word = words[card.wordId];
       setFeedback({ correct, text: correct ? "Верно!" : `Ошибка: ${word?.he ?? ""} = ${word?.ru ?? ""}` });
       if (how === "button") tracker.current?.holdOff(performance.now(), SHOW_WRONG_MS);
-      playEffect(correct);
+      if (correct) okCount.current += 1;
+      playEffect(correct, correct && (session.creditProgress + okCount.current) % REPEAT_POINT_EVERY === 0);
       if (pending.current.length >= BLITZ_BATCH) void flush(false);
       window.clearTimeout(timer.current);
       timer.current = window.setTimeout(() => {
@@ -204,7 +227,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
         show();
       }, correct ? SHOW_RIGHT_MS : SHOW_WRONG_MS);
     },
-    [card, words, flush, show, playEffect],
+    [card, words, flush, show, playEffect, session.creditProgress],
   );
   const answerRef = useRef(answer);
   answerRef.current = answer;
@@ -217,7 +240,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
         if (phaseRef.current === "calibrate") {
           const state = calibrator.current.feed(v, t);
           if (state.step === "done" && state.result) {
-            tracker.current = createTiltTracker(state.result, false);
+            tracker.current = createTiltTracker(state.result, false, loadTiltLevel());
             setPhase("play");
             show();
           } else if (t - lastCalibUi.current > 120) {
@@ -371,7 +394,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
           Верна ли пара: слово и его перевод? Каждые {REPEAT_POINT_EVERY} верных ответов дают 1 балл.
         </p>
 
-        <div ref={hostEl} className="blitz-host relative flex h-52 items-center justify-center overflow-hidden" data-testid="blitz-host" data-fx="">
+        <div ref={hostEl} className="blitz-host relative flex h-52 items-center justify-center" data-testid="blitz-host">
           <div
             ref={cardEl}
             className="blitz-card skin-card relative flex w-[76%] flex-col items-center gap-2 rounded-card border border-line bg-surface px-3 py-6 text-center"
@@ -391,13 +414,15 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
               <div className="text-ink-soft">Загрузка…</div>
             )}
           </div>
-          <div className="blitz-burst" aria-hidden>
-            {Array.from({ length: 12 }, (_, i) => (
-              <i key={i} style={{ ["--a" as string]: `${i * 30}deg` }} />
-            ))}
-          </div>
-          <canvas ref={burnCanvas} aria-hidden data-testid="blitz-burn" className="pointer-events-none absolute inset-0 size-full" style={{ display: "none" }} />
+          {plusKey > 0 && (
+            <div key={plusKey} className="blitz-plus" aria-hidden data-testid="blitz-plus">
+              +1 балл
+            </div>
+          )}
         </div>
+
+        <canvas ref={fxCanvas} aria-hidden data-testid="blitz-party" className="pointer-events-none fixed inset-0 z-40 size-full" style={{ display: "none" }} />
+        <canvas ref={burnCanvas} aria-hidden data-testid="blitz-burn" className="pointer-events-none fixed inset-0 z-50 size-full" style={{ display: "none" }} />
 
         {usingMotion && (
           <p className="flex justify-between px-2 text-sm text-ink-soft" aria-hidden>
