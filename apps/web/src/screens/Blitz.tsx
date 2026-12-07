@@ -149,9 +149,15 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
   const show = useCallback(() => {
     awaiting.current = true;
     setFeedback(null);
-    if (cardEl.current) {
-      cardEl.current.style.transform = "";
-      cardEl.current.style.opacity = "1";
+    const el = cardEl.current;
+    if (el) {
+      // Новая карточка появляется сразу на месте, без «возврата» с края экрана: переход выключаем на один кадр.
+      el.style.transition = "none";
+      el.style.transform = "";
+      el.style.opacity = "0";
+      void el.offsetWidth;
+      el.style.transition = "";
+      el.style.opacity = "1";
     }
   }, []);
 
@@ -167,8 +173,9 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
       setFeedback({ correct, text: correct ? "Верно!" : `Ошибка: ${word?.he ?? ""} = ${word?.ru ?? ""}` });
       if (how === "button") tracker.current?.holdOff(performance.now(), SHOW_WRONG_MS);
       if (cardEl.current) {
-        cardEl.current.style.transform = `translateX(${yes ? 120 : -120}%) rotate(${yes ? 20 : -20}deg)`;
-        cardEl.current.style.opacity = "0";
+        // Ответивший остаётся на месте и тускнеет, чтобы разбор читался; следующая карточка придёт в `show`.
+        cardEl.current.style.transform = `translateX(${yes ? 12 : -12}%) rotate(${yes ? 3 : -3}deg)`;
+        cardEl.current.style.opacity = "0.45";
       }
       if (pending.current.length >= BLITZ_BATCH) void flush(false);
       window.clearTimeout(timer.current);
@@ -343,6 +350,10 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
             <div className="h-full bg-accent transition-all" style={{ width: `${(progress / REPEAT_POINT_EVERY) * 100}%` }} />
           </div>
         </div>
+
+        <p className="text-center text-sm text-ink-soft" data-testid="blitz-hint">
+          Верна ли пара: слово и его перевод? Каждые {REPEAT_POINT_EVERY} верных ответов дают 1 балл.
+        </p>
 
         <div className="relative h-52 overflow-hidden">
           <div

@@ -435,7 +435,7 @@ function RepeatCard({ summary, onRepeat, onWords, onBlitz }: { summary: RepeatSu
       </div>
       {onBlitz && (
         <Button variant="secondary" block onClick={onBlitz} data-testid="home-blitz-start">
-          Быстрый круг: 10 верных ответов дают 1 балл
+          Быстрый круг
         </Button>
       )}
     </Card>
