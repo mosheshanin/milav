@@ -5,3 +5,4 @@
   13 836 895 байт, sha256 40338edf5ec70d43e318b0a716a84d4564cd1802759a7a07170c7e43796dbf58.
   Официальная ссылка: https://storage.googleapis.com/mediapipe-models/object_detector/efficientdet_lite0/float32/latest/efficientdet_lite0.tflite
   (из рабочей среды Google недоступен, файл взят из публичной копии github.com/torinmb/mediapipe-touchdesigner; хеш совпадает с указателем LFS).
+Файлы подаются как есть (без сжатия в репозитории); подробнее docs/CHANGELOG.md, 07.12.2026.
