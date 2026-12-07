@@ -20,8 +20,13 @@ declare global {
 }
 
 /** Нужная нам часть MediaPipe (пакета с типами в проекте нет: библиотека подключается готовым файлом). */
-interface VisionLib {
+export interface VisionLib {
   FilesetResolver: { forVisionTasks(base: string): Promise<unknown> };
+  ImageClassifier: {
+    createFromOptions(vision: unknown, options: object): Promise<{
+      classify(frame: HTMLVideoElement): { classifications: { categories: { categoryName: string; score: number }[] }[] };
+    }>;
+  };
   ObjectDetector: {
     createFromOptions(vision: unknown, options: object): Promise<{
       detectForVideo(
@@ -32,7 +37,8 @@ interface VisionLib {
   };
 }
 
-const BASE = "/camera/mp";
+export const MP_BASE = "/camera/mp";
+const BASE = MP_BASE;
 let cached: Promise<Detector> | null = null;
 
 /** Загружает детектор один раз; при ошибке следующий вызов пробует снова. */
@@ -45,10 +51,23 @@ export function loadDetector(): Promise<Detector> {
   return cached;
 }
 
-async function create(): Promise<Detector> {
+let visionCache: Promise<{ lib: VisionLib; vision: unknown }> | null = null;
+
+/** Библиотека MediaPipe и её wasm, загружаются один раз на страницу (общие для детектора и классификатора). */
+export function loadVision(): Promise<{ lib: VisionLib; vision: unknown }> {
   // Библиотека лежит готовым файлом рядом с моделью, поэтому подключается по адресу, а не через сборку.
-  const lib = (await import(/* @vite-ignore */ `${BASE}/vision_bundle.mjs`)) as VisionLib;
-  const vision = await lib.FilesetResolver.forVisionTasks(BASE);
+  visionCache ??= (async () => {
+    const lib = (await import(/* @vite-ignore */ `${BASE}/vision_bundle.mjs`)) as VisionLib;
+    return { lib, vision: await lib.FilesetResolver.forVisionTasks(BASE) };
+  })().catch((error) => {
+    visionCache = null;
+    throw error;
+  });
+  return visionCache;
+}
+
+async function create(): Promise<Detector> {
+  const { lib, vision } = await loadVision();
   const options = (delegate: "GPU" | "CPU") => ({
     baseOptions: { modelAssetPath: `${BASE}/efficientdet_lite0.tflite`, delegate },
     runningMode: "VIDEO" as const,

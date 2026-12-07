@@ -1,7 +1,7 @@
 // Выключатель «Камера: найди и назови» (07.12.2026, docs/superpowers/specs/2026-12-07-ar-camera-design.md).
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
-import { AMBIGUOUS_LABELS, COLOR_IDS, COLOR_WORD_IDS, OBJECT_LABELS } from "@milav/shared";
+import { AMBIGUOUS_LABELS, COLOR_IDS, COLOR_WORD_IDS, CLASS_LABELS, OBJECT_LABELS } from "@milav/shared";
 import { beforeEach, describe, expect, it } from "vitest";
 import type { Bindings } from "./env";
 import { api, ctx, resetHarness } from "./test-utils/harness";
@@ -48,7 +48,7 @@ describe("слова цветов для камеры", () => {
 
 describe("слова предметов для камеры", () => {
   it("каждое слово таблицы есть в своём уроке, неоднозначные метки в таблице не стоят", () => {
-    for (const entry of OBJECT_LABELS) {
+    for (const entry of [...OBJECT_LABELS, ...CLASS_LABELS]) {
       const file = fileURLToPath(new URL(`../../../content/lessons/${entry.lessonId}.json`, import.meta.url));
       const lesson = JSON.parse(readFileSync(file, "utf8")) as { id: string; words: { id: string }[] };
       expect(lesson.id).toBe(entry.lessonId);

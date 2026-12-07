@@ -57,7 +57,7 @@ const browser = await chromium.launch({
   args: ["--no-sandbox", "--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"],
 });
 
-async function openPage(path, { denyCamera = false, fillColor = null, fakeLabel = null } = {}) {
+async function openPage(path, { denyCamera = false, fillColor = null, fakeLabel = null, fakeClass = null } = {}) {
   const context = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, hasTouch: true });
   const page = await context.newPage();
   await page.route("https://telegram.org/js/telegram-web-app.js", (route) => route.fulfill({ contentType: "text/javascript", body: fakeTelegram }));
@@ -89,6 +89,12 @@ async function openPage(path, { denyCamera = false, fillColor = null, fakeLabel 
     await page.addInitScript((label) => {
       window.__milavFakeDetector = { detect: () => [{ label, score: 0.9, box: { x: 40, y: 40, w: 120, h: 120 } }] };
     }, fakeLabel);
+  }
+  if (fakeClass) {
+    // Классификатор подменён: отвечает заданным списком меток с уверенностью.
+    await page.addInitScript((results) => {
+      window.__milavFakeClassifier = { classify: () => results };
+    }, fakeClass);
   }
   page.on("pageerror", (e) => failures.push(`pageerror: ${e.message}`));
   page.on("console", (msg) => {
@@ -166,6 +172,26 @@ for (const [fill, he, name] of [["#d62020", "אדום", "красный"], ["#1f
   const shown = (await page.locator('[data-testid="object-he"]').innerText()).trim();
   check(shown === "כיסא", `режим «Предметы»: стул подписан כיסא (на экране: ${shown})`);
   await page.screenshot({ path: `${SHOTS}/06-object-chair.png`, fullPage: true });
+  await page.context().close();
+}
+
+// ---------- «Снять и узнать»: подменённый классификатор видит «coffee mug» → «כוס»; низкая уверенность → «не узнал» ----------
+for (const [results, expectWord] of [[[{ label: "coffee mug", score: 0.8 }], true], [[{ label: "coffee mug", score: 0.4 }], false]]) {
+  const page = await openPage(`/camera/?dev=${STUDENT}&splash=off`, { fakeClass: results });
+  await page.waitForSelector('[data-testid="camera-start"]');
+  await page.click('[data-testid="camera-start"]');
+  await page.waitForSelector('[data-testid="snap-button"]');
+  await page.waitForFunction(() => document.querySelector('[data-testid="camera-video"]')?.videoWidth > 0);
+  await page.click('[data-testid="snap-button"]');
+  if (expectWord) {
+    await page.waitForSelector('[data-testid="snap-he"]', { timeout: 15000 });
+    const shown = (await page.locator('[data-testid="snap-he"]').innerText()).trim();
+    check(shown === "כוס", `«Снять и узнать»: кружка названа כוס (на экране: ${shown})`);
+    await page.screenshot({ path: `${SHOTS}/07-snap-found.png`, fullPage: true });
+  } else {
+    await page.waitForSelector('[data-testid="snap-unknown"]', { timeout: 15000 });
+    check(true, "«Снять и узнать»: при низкой уверенности «не узнал»");
+  }
   await page.context().close();
 }
 

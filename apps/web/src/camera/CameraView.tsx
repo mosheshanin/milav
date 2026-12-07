@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import { Header } from "../components/Header";
 import { ColorMode } from "./ColorMode";
 import { ObjectMode } from "./ObjectMode";
+import { SnapMode } from "./SnapMode";
 
 const MODES = [
   { id: "objects", title: "Предметы" },
@@ -47,6 +48,7 @@ export function CameraView({ stream, onBack }: { stream: MediaStream; onBack: ()
         <video ref={video} autoPlay playsInline muted className="aspect-[3/4] w-full bg-ink object-cover" data-testid="camera-video" />
         {mode === "objects" ? <ObjectMode video={video} /> : <ColorMode video={video} />}
       </main>
+      <SnapMode video={video} />
     </>
   );
 }
