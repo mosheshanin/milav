@@ -1,0 +1,142 @@
+// Сквозная проверка страницы «Камера: найди и назови» (07.12.2026, docs/superpowers/specs/2026-12-07-ar-camera-design.md):
+// карточка на главной только когда режим включён, страница /camera/ со своей политикой безопасности, приглашение,
+// настоящая (поддельная) камера Chromium даёт видео, отказ в камере показывает инструкцию, камера отпускается.
+// Нужен запущенный локальный Worker со свежей сборкой (как для tools/e2e-blitz.mjs).
+// Запуск: node tools/e2e-camera.mjs [каталог для скриншотов]
+import { existsSync, mkdirSync, readdirSync } from "node:fs";
+import { chromium } from "playwright-core";
+
+const BASE = process.env.BASE ?? "http://localhost:8787";
+const SHOTS = process.argv[2] ?? "e2e-shots/camera";
+mkdirSync(SHOTS, { recursive: true });
+
+function findChromium() {
+  const root = process.env.PLAYWRIGHT_BROWSERS_PATH ?? "/opt/pw-browsers";
+  for (const dir of readdirSync(root)) {
+    // Папка распаковки называется по-разному: chrome-linux (CI) или chrome-linux64 (новые сборки Playwright).
+    for (const folder of ["chrome-linux", "chrome-linux64"]) {
+      const exe = `${root}/${dir}/${folder}/chrome`;
+      if (dir.startsWith("chromium-") && existsSync(exe)) return exe;
+    }
+  }
+  throw new Error("Chromium не найден");
+}
+
+const failures = [];
+function check(condition, text) {
+  console.log(`${condition ? "ok  " : "FAIL"} ${text}`);
+  if (!condition) failures.push(text);
+}
+
+const OWNER = 1001;
+const STUDENT = 350000 + Math.floor(Math.random() * 600000);
+const dev = (id) => ({ authorization: `dev ${id}:Tester` });
+
+async function setConfig(key, value) {
+  const res = await fetch(`${BASE}/api/admin/config`, {
+    method: "PUT",
+    headers: { ...dev(OWNER), "Content-Type": "application/json" },
+    body: JSON.stringify({ key, value }),
+  });
+  if (!res.ok) throw new Error(`не удалось переключить ${key}: ${res.status}`);
+}
+
+/** Имитация Telegram: платформа iOS, кнопка «назад» без действия. */
+const fakeTelegram = `
+  window.Telegram = { WebApp: {
+    initData: "", initDataUnsafe: {}, version: "9.6", platform: "ios", colorScheme: "light",
+    ready() {}, expand() {}, isVersionAtLeast: () => true, onEvent() {}, offEvent() {},
+    BackButton: { show() {}, hide() {}, onClick() {}, offClick() {} },
+    HapticFeedback: { notificationOccurred() {}, impactOccurred() {} },
+  } };
+`;
+
+// Поддельная камера Chromium: тестовая картинка вместо настоящего устройства, запрос разрешения подтверждается сам.
+const browser = await chromium.launch({
+  executablePath: findChromium(),
+  args: ["--no-sandbox", "--use-fake-device-for-media-stream", "--use-fake-ui-for-media-stream"],
+});
+
+async function openPage(path, { denyCamera = false } = {}) {
+  const context = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, hasTouch: true });
+  const page = await context.newPage();
+  await page.route("https://telegram.org/js/telegram-web-app.js", (route) => route.fulfill({ contentType: "text/javascript", body: fakeTelegram }));
+  if (denyCamera) {
+    await page.addInitScript(() => {
+      navigator.mediaDevices.getUserMedia = () => Promise.reject(Object.assign(new Error("denied"), { name: "NotAllowedError" }));
+    });
+  }
+  page.on("pageerror", (e) => failures.push(`pageerror: ${e.message}`));
+  page.on("console", (msg) => {
+    if (/content security policy/i.test(msg.text())) failures.push(`CSP: ${msg.text().slice(0, 200)}`);
+  });
+  await page.goto(`${BASE}${path}`);
+  return page;
+}
+
+// ---------- Режим «команда»: ученику карточки нет, страница не пускает ----------
+await setConfig("arCamera", "team");
+{
+  const page = await openPage(`/?dev=${STUDENT}&splash=off`);
+  await page.waitForSelector('[data-testid="home-goal"], [data-testid="continue"], header');
+  await page.waitForTimeout(500);
+  check((await page.locator('[data-testid="home-camera"]').count()) === 0, "режим «команда»: ученику карточки «Камера» нет");
+  await page.context().close();
+  const closed = await openPage(`/camera/?dev=${STUDENT}&splash=off`);
+  await closed.waitForSelector('[data-testid="camera-home"]');
+  check((await closed.locator('[data-testid="camera-start"]').count()) === 0, "режим «команда»: страница камеры ученика не включает камеру");
+  await closed.context().close();
+}
+
+// ---------- Режим «все»: вход с главной, приглашение, видео, отпускание камеры ----------
+await setConfig("arCamera", "all");
+{
+  const page = await openPage(`/?dev=${STUDENT}&splash=off`);
+  await page.waitForSelector('[data-testid="home-camera"]');
+  await page.screenshot({ path: `${SHOTS}/01-home.png`, fullPage: true });
+  await page.click('[data-testid="home-camera-start"]');
+  await page.waitForURL(/\/camera\//);
+  await page.waitForSelector('[data-testid="camera-start"]');
+  check(true, "карточка «Камера» ведёт на /camera/ и показывает приглашение");
+  check((await page.locator("video").count()) === 0, "до нажатия «Включить камеру» видео нет");
+  await page.screenshot({ path: `${SHOTS}/02-intro.png`, fullPage: true });
+  await page.click('[data-testid="camera-start"]');
+  await page.waitForSelector('[data-testid="camera-video"]');
+  await page.waitForFunction(() => {
+    const v = document.querySelector('[data-testid="camera-video"]');
+    return v && v.videoWidth > 0 && !v.paused;
+  });
+  check(true, "после нажатия видео с камеры играет");
+  await page.screenshot({ path: `${SHOTS}/03-live.png`, fullPage: true });
+  const stateBefore = await page.evaluate(() => document.querySelector('[data-testid="camera-video"]').srcObject.getTracks().map((t) => t.readyState));
+  check(stateBefore.length > 0 && stateBefore.every((s) => s === "live"), "камера включена (дорожки live)");
+  // Закрытие страницы отпускает камеру: проверяем по событию pagehide.
+  const stateAfter = await page.evaluate(() => {
+    const stream = document.querySelector('[data-testid="camera-video"]').srcObject;
+    window.dispatchEvent(new Event("pagehide"));
+    return stream.getTracks().map((t) => t.readyState);
+  });
+  check(stateAfter.every((s) => s === "ended"), "при закрытии страницы камера отпущена (дорожки ended)");
+  await page.context().close();
+}
+
+// ---------- Отказ в камере: инструкция и «Попробовать снова» ----------
+{
+  const page = await openPage(`/camera/?dev=${STUDENT}&splash=off`, { denyCamera: true });
+  await page.waitForSelector('[data-testid="camera-start"]');
+  await page.click('[data-testid="camera-start"]');
+  await page.waitForSelector('[data-testid="camera-error"]');
+  const textOf = await page.locator('[data-testid="camera-error"]').innerText();
+  check(textOf.includes("Нет доступа к камере") && textOf.includes("Настройки"), "отказ в камере: понятная инструкция для iPhone");
+  check((await page.locator('[data-testid="camera-retry"]').count()) === 1, "после отказа есть кнопка «Попробовать снова»");
+  await page.screenshot({ path: `${SHOTS}/04-denied.png`, fullPage: true });
+  await page.context().close();
+}
+
+await setConfig("arCamera", "team");
+await browser.close();
+if (failures.length) {
+  console.error(`\nНе прошло ${failures.length}:\n- ${failures.join("\n- ")}`);
+  process.exit(1);
+}
+console.log("\nКамера: всё прошло");

@@ -79,7 +79,7 @@ describe("_headers: политика безопасности статики", (
     expect(block.some((l) => l.toLowerCase().startsWith("content-security-policy"))).toBe(false);
     expect(block.filter((l) => l.startsWith("Permissions-Policy:"))).toHaveLength(1);
   });
-  it.each(["/sensor-test/camera/*", "/sensor-test/face/*"])("проба жестов и лица: свой CSP отличается от общей только wasm-unsafe-eval и воркерами, только для %s", (path) => {
+  it.each(["/camera/*", "/sensor-test/camera/*", "/sensor-test/face/*"])("проба жестов и лица: свой CSP отличается от общей только wasm-unsafe-eval и воркерами, только для %s", (path) => {
     const lines = headersFile.split("\n");
     const start = lines.findIndex((l) => l.trim() === path);
     expect(start).toBeGreaterThan(-1);
@@ -92,5 +92,18 @@ describe("_headers: политика безопасности статики", (
     expect(own.get("worker-src")).toEqual(["'self'", "blob:"]);
     for (const [name, sources] of general) if (name !== "script-src") expect(own.get(name)).toEqual(sources);
     expect([...own.keys()].filter((n) => !general.has(n))).toEqual(["worker-src"]);
+  });
+  it("страница камеры /camera/*: камера открыта только для неё, общая политика камеру закрывает", () => {
+    expect(header("Permissions-Policy")).toContain("camera=()");
+    const lines = headersFile.split("\n");
+    const start = lines.findIndex((l) => l.trim() === "/camera/*");
+    expect(start).toBeGreaterThan(-1);
+    const block: string[] = [];
+    for (let i = start + 1; i < lines.length && /^\s+\S/.test(lines[i]!); i++) block.push(lines[i]!.trim());
+    expect(block).toContain("! Permissions-Policy");
+    const policy = block.find((l) => l.startsWith("Permissions-Policy:"))!;
+    expect(policy).toContain("camera=(self)");
+    expect(policy).toContain("microphone=(self)");
+    expect(policy).toContain("geolocation=()");
   });
 });

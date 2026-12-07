@@ -54,6 +54,7 @@ export const GROUPS = {
     step("геймификация", "e2e-gamification.mjs"),
     step("повторение слов", "e2e-repeat.mjs"),
     step("«Быстрый круг» и баллы за повторение", "e2e-blitz.mjs"),
+    step("камера: найди и назови", "e2e-camera.mjs", "camera"),
     step("тренажёр «Числа на слух»", "e2e-numbers.mjs"),
     step("заставка при запуске", "e2e-splash.mjs"),
     step("iPad: низ окна за краем экрана", "e2e-tablet.mjs"),

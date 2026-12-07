@@ -58,15 +58,23 @@ export async function repeatBlitzOn(env: Bindings, userId: number): Promise<bool
   return featureOn(repeatBlitz, await staffOf(env, userId));
 }
 
+/** Включена ли «Камера: найди и назови» для этого человека (настройка в панели и его роль). */
+export async function arCameraOn(env: Bindings, userId: number): Promise<boolean> {
+  const { arCamera } = await loadConfig(env);
+  if (arCamera !== "team") return arCamera === "all";
+  return featureOn(arCamera, await staffOf(env, userId));
+}
+
 /** Какие функции включены для человека (приложение прячет кнопки выключенных). */
 export async function featuresFor(env: Bindings, userId: number): Promise<PlayInfo["features"]> {
-  const [leaderboard, repeat, numbersTrainer, repeatBlitz] = await Promise.all([
+  const [leaderboard, repeat, numbersTrainer, repeatBlitz, arCamera] = await Promise.all([
     leaderboardOn(env, userId),
     repeatOn(env, userId),
     numbersTrainerOn(env, userId),
     repeatBlitzOn(env, userId),
+    arCameraOn(env, userId),
   ]);
-  return { leaderboard, repeat, numbersTrainer, repeatBlitz: repeat && repeatBlitz };
+  return { leaderboard, repeat, numbersTrainer, repeatBlitz: repeat && repeatBlitz, arCamera };
 }
 
 /** Сколько бейджей человек ещё не видел (поздравление не показано или ответ потерялся). */

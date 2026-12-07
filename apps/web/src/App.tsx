@@ -104,6 +104,8 @@ export function App() {
           onBlitz={() => setScreen(BLITZ)}
           onWords={() => setScreen(WORDS)}
           onNumbers={() => setScreen(NUMBERS)}
+          // Камера живёт на отдельной странице со своей политикой безопасности (public/_headers).
+          onCamera={() => window.location.assign(`/camera/${window.location.search}`)}
         />
       )}
       {screen.name === "repeat" && <Repeat onBack={() => setScreen(HOME)} onWords={() => setScreen(WORDS)} />}

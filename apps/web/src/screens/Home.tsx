@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { CheckCircle2, ChevronDown, ChevronRight, Lock, MessageCircle, RefreshCw } from "lucide-react";
+import { Camera, CheckCircle2, ChevronDown, ChevronRight, Lock, MessageCircle, RefreshCw } from "lucide-react";
 import {
   ALPHABET_ALL_ID,
   ALPHABET_ALL_QUIZ_RULES,
@@ -50,6 +50,7 @@ export function Home({
   onBlitz,
   onWords,
   onNumbers,
+  onCamera,
 }: {
   onOpen: (lessonId: string) => void;
   onOpenQuiz: (lessonId: string) => void;
@@ -60,6 +61,7 @@ export function Home({
   onBlitz: () => void;
   onWords: () => void;
   onNumbers: () => void;
+  onCamera: () => void;
 }) {
   const { me, refreshIfStale } = useApp();
   const [recapHidden, setRecapHidden] = useState(false);
@@ -226,6 +228,20 @@ export function Home({
         </Card>
         {me.play.features.repeat && repeat && repeat.total > 0 && (
           <RepeatCard summary={repeat} onRepeat={onRepeat} onWords={onWords} onBlitz={me.play.features.repeatBlitz && repeat.total >= BLITZ_MIN_WORDS ? onBlitz : undefined} />
+        )}
+        {me.play.features.arCamera && (
+          <Card className="flex items-center gap-3" data-testid="home-camera">
+            <span className="flex size-10 shrink-0 items-center justify-center rounded-control bg-accent-soft text-accent" aria-hidden>
+              <Camera className="size-icon" />
+            </span>
+            <div className="min-w-0 flex-1">
+              <div className="font-semibold">Камера</div>
+              <div className="text-sm text-ink-soft">Наведите на предмет: как это на иврите?</div>
+            </div>
+            <Button variant="secondary" onClick={onCamera} data-testid="home-camera-start">
+              Открыть
+            </Button>
+          </Card>
         )}
         {resume && resumeLesson && !steps && (
           <Card className="flex flex-col gap-3" >

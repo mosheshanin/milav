@@ -12,6 +12,8 @@ const APP_VERSION = (buildEnv.WORKERS_CI_COMMIT_SHA ?? buildEnv.GITHUB_SHA ?? "d
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   define: { __APP_VERSION__: JSON.stringify(APP_VERSION) },
+  // Два входа: основное приложение и страница камеры /camera/ (у неё своя политика безопасности, public/_headers).
+  build: { rollupOptions: { input: { main: "index.html", camera: "camera/index.html" } } },
   server: {
     proxy: {
       "/api": "http://localhost:8787",

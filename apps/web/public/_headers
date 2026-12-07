@@ -32,6 +32,16 @@
   ! Content-Security-Policy
   Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
 
+# Режим «Камера: найди и назови» (07.12.2026, docs/superpowers/specs/2026-12-07-ar-camera-design.md): отдельная страница /camera/.
+# Камера открыта только для этого пути (в остальном приложении она закрыта). Распознавание (MediaPipe) работает на WebAssembly,
+# поэтому к строгой политике добавлены только 'wasm-unsafe-eval' (не eval для скриптов) и воркеры со своего адреса. Остальное как в общей политике.
+# Видео остаётся на телефоне: connect-src только свой адрес, кадры никуда не уходят. Проверяет apps/api/src/headers-file.test.ts.
+/camera/*
+  ! Permissions-Policy
+  Permissions-Policy: microphone=(self), camera=(self), geolocation=(), payment=(), usb=()
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
+
 # Озвучка: файл меняется только при переозвучке (`--force`, docs/AUDIO.md), поэтому телефон хранит его сутки
 # и не спрашивает сервер при каждом нажатии «послушать». После переозвучки старый звук может играть у ученика до суток.
 /audio/*
