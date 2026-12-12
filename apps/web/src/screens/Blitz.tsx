@@ -71,9 +71,12 @@ type Calib = { step: "neutral" | "right"; live: number; retry: boolean };
 
 /** Пауза показа после ответа: верный быстрее, ошибка дольше, чтобы успеть прочитать верный перевод. */
 const SHOW_RIGHT_MS = 800;
-const SHOW_WRONG_MS = 1600;
+/** После ошибки: огонь, чёрный экран с крупным верным ответом и гашение (ответ должен успеть прочитаться, 12.12.2026). */
+const SHOW_WRONG_MS = 3800;
+/** Сколько идёт огонь после ошибки. */
+const BURN_MS = 1800;
 /** За сколько до новой карточки гаснет чёрное после огня. */
-const BLACKOUT_FADE_MS = 250;
+const BLACKOUT_FADE_MS = 300;
 
 function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse; onBack: () => void; onAgain: () => void }) {
   const { invalidate } = useApp();
@@ -84,7 +87,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
   const [cards, setCards] = useState<BlitzCard[]>(session.cards);
   const [words, setWords] = useState<Record<string, RepeatWord>>(session.words);
   const [index, setIndex] = useState(0);
-  const [feedback, setFeedback] = useState<{ correct: boolean; text: string } | null>(null);
+  const [feedback, setFeedback] = useState<{ correct: boolean; text: string; answer?: { he: string; ru: string } } | null>(null);
   const [stats, setStats] = useState({ answered: 0, correct: 0 });
   const [offline, setOffline] = useState(false);
 
@@ -93,8 +96,8 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
   const awaiting = useRef(true);
   const timer = useRef<number | undefined>(undefined);
   const fadeTimer = useRef<number | undefined>(undefined);
-  /** Экран залит чёрным после огня: подсказка с верным ответом поднимается над ним светлым цветом. */
-  const [blackout, setBlackout] = useState(false);
+  /** Экран залит чёрным после огня: по центру крупно показываем верный ответ («out» — чёрное и ответ гаснут). */
+  const [blackout, setBlackout] = useState<"off" | "on" | "out">("off");
   const pending = useRef<BlitzAnswerRequest["answers"]>([]);
   const sending = useRef(false);
   const calibrator = useRef(createCalibrator());
@@ -164,7 +167,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
     setFeedback(null);
     // Огонь и свечение прошлого ответа убираем, новая карточка появляется сразу по центру (анимация «blitz-in»).
     window.clearTimeout(fadeTimer.current);
-    setBlackout(false);
+    setBlackout("off");
     burn.current?.stop();
     burn.current = null;
     party.current?.stop();
@@ -196,7 +199,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
     }
     const canvas = burnCanvas.current;
     const started = canvas
-      ? startBurn(canvas, origin, 1400, (r) => {
+      ? startBurn(canvas, origin, BURN_MS, (r) => {
           // Карточка исчезает там, где прошёл огонь (ту же форму кольца рисует шейдер).
           const mask = `radial-gradient(ellipse ${((r / 0.86) * 0.78).toFixed(1)}px ${(r * 0.76).toFixed(1)}px at 50% 50%, transparent 84%, #000 100%)`;
           el.style.webkitMaskImage = el.style.maskImage = mask;
@@ -204,12 +207,12 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
       : null;
     if (started) {
       burn.current = started;
-      setBlackout(true);
+      setBlackout("on");
       // Огонь оставляет чёрное; перед новой карточкой оно плавно гаснет.
       window.clearTimeout(fadeTimer.current);
       fadeTimer.current = window.setTimeout(() => {
         burn.current?.fadeOut(BLACKOUT_FADE_MS);
-        setBlackout(false);
+        setBlackout("out");
       }, SHOW_WRONG_MS - BLACKOUT_FADE_MS);
     } else el.classList.add("blitz-wrong");
   }, []);
@@ -232,7 +235,11 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
       setStats((s) => ({ answered: s.answered + 1, correct: s.correct + (correct ? 1 : 0) }));
       haptic(correct ? "success" : "light");
       const word = words[card.wordId];
-      setFeedback({ correct, text: correct ? "Верно!" : `Ошибка: ${word?.he ?? ""} = ${word?.ru ?? ""}` });
+      setFeedback({
+        correct,
+        text: correct ? "Верно!" : `Ошибка: ${word?.he ?? ""} = ${word?.ru ?? ""}`,
+        answer: !correct && word ? { he: word.he, ru: word.ru } : undefined,
+      });
       if (how === "button") tracker.current?.holdOff(performance.now(), SHOW_WRONG_MS);
       if (correct) okCount.current += 1;
       playEffect(correct, correct && (session.creditProgress + okCount.current) % REPEAT_POINT_EVERY === 0);
@@ -440,6 +447,21 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
         <canvas ref={fxCanvas} aria-hidden data-testid="blitz-party" className="pointer-events-none fixed inset-0 z-40 size-full" style={{ display: "none" }} />
         <canvas ref={burnCanvas} aria-hidden data-testid="blitz-burn" className="pointer-events-none fixed inset-0 z-50 size-full" style={{ display: "none" }} />
 
+        {blackout !== "off" && feedback?.answer && (
+          // Верный ответ по центру экрана поверх чёрного: крупно, чтобы успеть прочитать.
+          <div
+            aria-hidden
+            data-testid="blitz-answer"
+            className={`blitz-answer pointer-events-none fixed inset-0 z-[60] flex flex-col items-center justify-center gap-4 px-6 text-center text-white${blackout === "out" ? " is-out" : ""}`}
+          >
+            <div className="text-lg text-white/70">Верно так:</div>
+            <div dir="rtl" lang="he" className="font-hebrew text-7xl font-bold">
+              {feedback.answer.he}
+            </div>
+            <div className="text-4xl font-semibold">{feedback.answer.ru}</div>
+          </div>
+        )}
+
         {usingMotion && (
           <p className="flex justify-between px-2 text-sm text-ink-soft" aria-hidden>
             <span>← неверно</span>
@@ -447,7 +469,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
           </p>
         )}
 
-        <p className={`min-h-7 text-center text-lg font-semibold ${blackout ? "relative z-[60] text-white" : feedback ? (feedback.correct ? "text-success" : "text-danger") : "text-ink-soft"}`} data-testid="blitz-feedback" role="status">
+        <p className={`min-h-7 text-center text-lg font-semibold ${feedback ? (feedback.correct ? "text-success" : "text-danger") : "text-ink-soft"}`} data-testid="blitz-feedback" role="status">
           {feedback ? (
             <span className="inline-flex items-center gap-1">
               {feedback.correct ? <CheckCircle2 className="size-icon" aria-hidden /> : <XCircle className="size-icon" aria-hidden />}

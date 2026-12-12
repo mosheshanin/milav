@@ -1008,6 +1008,16 @@
   25% { opacity: 1; transform: translateY(-30px) scale(1.25); }
   100% { opacity: 0; transform: translateY(-110px) scale(1); }
 }
+@keyframes blitz-answer-in {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes blitz-answer-out {
+  to { opacity: 0; }
+}
+/* Верный ответ посреди чёрного экрана после ошибки: появляется, когда огонь уже выжег середину (12.12.2026). */
+.blitz-answer { animation: blitz-answer-in 0.5s ease-out 0.7s both; }
+.blitz-answer.is-out { animation: blitz-answer-out 0.3s ease-in both; }
 .blitz-card.blitz-in { animation: blitz-in 0.25s ease-out both; }
 .blitz-card.blitz-ok {
   animation: blitz-pop 0.5s ease-out;
