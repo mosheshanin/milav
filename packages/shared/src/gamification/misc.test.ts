@@ -1,7 +1,23 @@
 import { describe, expect, it } from "vitest";
-import { cleanDisplayName } from "./names";
+import { cleanDisplayName, cleanFullName, cleanPhotoUrl } from "./names";
 import { quantile, quartiles, ranksOf, sortBoard } from "./ranking";
 import { statusLegend, statusPath } from "../status";
+
+describe("полное имя и фото в тройке", () => {
+  it("имя и фамилия очищаются так же, пустое заменяется", () => {
+    expect(cleanFullName("Анна", "Кравец")).toBe("Анна Кравец");
+    expect(cleanFullName("Анна", null)).toBe("Анна");
+    expect(cleanFullName("Анна", "https://evil.example @x")).toBe("Анна x");
+    expect(cleanFullName("", "")).toBe("Игрок");
+    expect(Array.from(cleanFullName("А".repeat(30), "Б".repeat(30))).length).toBeLessThanOrEqual(40);
+  });
+  it("фото принимается только ссылкой Telegram на аватар", () => {
+    expect(cleanPhotoUrl("https://t.me/i/userpic/320/AbC_123-xyz.jpg")).toBe("https://t.me/i/userpic/320/AbC_123-xyz.jpg");
+    for (const bad of ["http://t.me/i/userpic/320/a.jpg", "https://evil.example/i/userpic/320/a.jpg", "https://t.me/i/userpic/320/a.jpg?x=1", "https://t.me/i/userpic/320/../a.jpg", null, 5, ""]) {
+      expect(cleanPhotoUrl(bad)).toBeNull();
+    }
+  });
+});
 
 describe("имя в таблице", () => {
   it("обычное имя остаётся как есть", () => {

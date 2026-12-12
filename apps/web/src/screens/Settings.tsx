@@ -201,6 +201,16 @@ export function Settings({
               onChange={(v) => void change({ leaderboard: v })}
             />
           )}
+          {features.leaderboard && settings.leaderboard && (
+            <Toggle
+              label="Показывать моё фото и полное имя в тройке лидеров"
+              hint="Если вы войдёте в тройку, другие увидят вашу фамилию и аватар из Telegram. Выключено: в тройке только имя и фигура статуса."
+              checked={settings.leaderboardProfile}
+              disabled={busy}
+              testId="toggle-leaderboard-profile"
+              onChange={(v) => void change({ leaderboardProfile: v })}
+            />
+          )}
           <Toggle
             label="Учитывать меня в сравнении"
             hint="Ваши очки попадают в общую картину «как у тех, кто пришёл в одно время». Имя не показывается."

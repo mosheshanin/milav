@@ -1,5 +1,5 @@
 // Имя в таблице лидеров: очищается при выводе (docs/GAMIFICATION.md, 8.1).
-import { DISPLAY_NAME_FALLBACK, DISPLAY_NAME_MAX } from "./constants";
+import { DISPLAY_NAME_FALLBACK, DISPLAY_NAME_MAX, FULL_NAME_MAX } from "./constants";
 
 /**
  * Управляющие знаки, невидимые и двунаправленные знаки (ими прячут текст и ломают вёрстку).
@@ -30,4 +30,21 @@ export function cleanDisplayName(name: string | null | undefined): string {
   const cleaned = visible.replace(LINK, "").replace(/@/g, "").replace(/\s+/gu, " ").trim();
   const clipped = Array.from(cleaned).slice(0, DISPLAY_NAME_MAX).join("").trim();
   return clipped || DISPLAY_NAME_FALLBACK;
+}
+
+/** Полное имя для тройки лидеров: имя и фамилия, очищенные так же, но до FULL_NAME_MAX знаков. */
+export function cleanFullName(first: string | null | undefined, last: string | null | undefined): string {
+  const joined = `${first ?? ""} ${last ?? ""}`;
+  const visible = Array.from(joined)
+    .filter((ch) => !isInvisible(ch.codePointAt(0)!))
+    .join("");
+  const cleaned = visible.replace(LINK, "").replace(/@/g, "").replace(/\s+/gu, " ").trim();
+  const clipped = Array.from(cleaned).slice(0, FULL_NAME_MAX).join("").trim();
+  return clipped || DISPLAY_NAME_FALLBACK;
+}
+
+/** Ссылка на аватар Telegram: только https://t.me/i/userpic/..., без параметров и запросов. Иначе null. */
+export function cleanPhotoUrl(url: unknown): string | null {
+  if (typeof url !== "string" || url.length > 200) return null;
+  return /^https:\/\/t\.me\/i\/userpic\/\d{1,4}\/[A-Za-z0-9_-]{1,120}\.(?:jpg|jpeg|svg|png|webp)$/.test(url) ? url : null;
 }

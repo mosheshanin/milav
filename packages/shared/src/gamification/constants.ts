@@ -38,6 +38,10 @@ export const LEADERBOARD_DEFAULT_OPTIN = true;
 /** Сколько знаков имени показывается в таблице. */
 export const DISPLAY_NAME_MAX = 20;
 export const DISPLAY_NAME_FALLBACK = "Игрок";
+/** Полное имя в тройке лидеров (имя и фамилия через пробел), только у согласившихся. */
+export const FULL_NAME_MAX = 40;
+/** Сколько первых мест показываем подробно (пьедестал). */
+export const PODIUM_PLACES = 3;
 
 /** Сравнение с теми, кто пришёл в одно время: минимальный размер группы, окно в неделях, как часто пересчитывать (секунды). */
 export const COHORT_MIN_SIZE = 20;

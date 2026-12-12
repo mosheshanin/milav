@@ -1,6 +1,7 @@
 // Геймификация на настоящем SQLite (docs/GAMIFICATION.md, раздел 14): счётчики, бейджи, ритм по дням, цель, настройки.
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { alphabetLesson, auth, api, completeLetter, completeLesson, completeWord, ctx, lesson, meOf, playQuiz, post, resetHarness, speak, startQuiz, stageBody, statsRow, word } from "./test-utils/harness";
+import { alphabetLesson, auth, api, completeLetter, completeLesson, completeWord, ctx, lesson, meOf, playQuiz, post, resetHarness, speak, startQuiz, stageBody, statsRow, TOKEN, word } from "./test-utils/harness";
+import { signInitData } from "./test-utils/telegram";
 import { allLessons, catalog } from "@milav/content";
 import { MAX_SEEN_IDS } from "@milav/shared";
 
@@ -362,7 +363,7 @@ describe("настройки", () => {
     const res = await put("/api/settings", 1, { dailyGoal: 10, cohortExcluded: true, tz: "Asia/Tokyo" });
     expect(res.status).toBe(200);
     const { play } = (await res.json()) as any;
-    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m", news: true });
+    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m", news: true, leaderboardProfile: false });
     expect(play.tz).toBe("Asia/Tokyo");
     expect((await meOf(1)).play.settings.dailyGoal).toBe(10);
   });
@@ -506,6 +507,45 @@ describe("таблица лидеров", () => {
   it("плохая таблица это 400", async () => {
     expect((await api("/api/leaderboard?board=year", { as: 1 }, lb())).status).toBe(400);
     expect((await api("/api/leaderboard", { as: 1 }, lb())).status).toBe(200);
+  });
+
+  it("фото и фамилия: только у согласившихся, только на пьедестале, ссылка только t.me, выключение стирает фото", async () => {
+    const PHOTO = "https://t.me/i/userpic/320/AbC_123-xyz.jpg";
+    const signedIn = (id: number, user: Record<string, unknown>) => ({
+      Authorization: `tma ${signInitData(TOKEN, { id, first_name: "Анна", ...user })}`,
+    });
+    // Анна входит с фамилией и фото, ничего не включая: ни фамилии, ни фото нет ни в таблице, ни в базе.
+    await api("/api/me", { headers: signedIn(21, { last_name: "Кравец", photo_url: PHOTO }) }, lb());
+    await finishWord(21, 0);
+    await finishWord(21, 1);
+    let top = (await board(21)).top;
+    expect(top[0].name).toBe("Анна");
+    expect(top[0].profile).toBeUndefined();
+    expect((await ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>())!.p).toBeNull();
+
+    // Включает согласие (initData с фото в этом же запросе): появляются полное имя и фото.
+    const on = await api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { last_name: "Кравец", photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify({ leaderboardProfile: true }) }, lb());
+    expect(on.status).toBe(200);
+    expect(((await on.json()) as any).play.settings.leaderboardProfile).toBe(true);
+    top = (await board(21)).top;
+    expect(top[0].profile).toEqual({ fullName: "Анна Кравец", photo: PHOTO });
+    // Чужая ссылка в данных входа не принимается: вместо фото null.
+    await api("/api/me", { headers: signedIn(21, { last_name: "Кравец", photo_url: "https://evil.example/a.jpg" }) }, lb());
+    expect((await board(21)).top[0].profile).toEqual({ fullName: "Анна Кравец", photo: null });
+
+    // Согласие без попадания в тройку ничего не раскрывает: четвёртое место показывается без фамилии.
+    await seedParticipants(4);
+    await ctx.env.DB.prepare("UPDATE users SET lb_profile = 1, last_name = 'Секрет' WHERE id = 103").run();
+    const all = (await board(21, "all")).top as any[];
+    expect(all.find((r) => r.name === "Игрок 4").rank).toBe(4);
+    for (const row of all) if (row.rank > 3) expect(row.profile).toBeUndefined();
+    expect(JSON.stringify(all)).not.toContain("Секрет");
+
+    // Выключает: профиль и ссылка стираются.
+    expect((await put("/api/settings", 21, { leaderboardProfile: false }, lb())).status).toBe(200);
+    expect((await board(21)).top[0].profile).toBeUndefined();
+    expect((await ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>())!.p).toBeNull();
+    expect((await put("/api/settings", 21, { leaderboardProfile: "да" }, lb())).status).toBe(400);
   });
 
   it("места по очкам, ничья делит место, вышедшие и забаненные не видны, id и username наружу не уходят", async () => {

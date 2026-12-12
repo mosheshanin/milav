@@ -135,7 +135,7 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.open();
     await kit.home();
     await kit.tap('[data-testid="open-leaderboard"]');
-    await kit.page.waitForSelector('[data-testid="board-top"]');
+    await kit.page.waitForSelector('[data-testid="board-podium"]');
     await kit.shot("leaderboard");
   },
 
@@ -256,6 +256,58 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.home();
     await kit.scrollTo('[data-testid="home-repeat"]', 0.4);
     await kit.shot("home-repeat");
+  },
+
+  "2026-12-12-podium": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    // Тройка из выдуманных учеников; у Ани (демо) включены фото и полное имя. Фото в кадре рисуется заглушкой.
+    const week = weekIndex(localEpochDay(LEADERBOARD_TZ, Date.now()));
+    const now = Math.floor(Date.now() / 1000);
+    const people = [
+      { id: 9201, first: "Михаил", last: "Левин", points: 212, lessons: 31, profile: 1 },
+      { id: DEMO.id, first: DEMO.name, last: "Лаптева", points: 190, lessons: 4, profile: 1 },
+      { id: 9203, first: "Давид", last: "Сегал", points: 140, lessons: 12, profile: 0 },
+    ];
+    const ids = people.map((p) => p.id).join(", ");
+    try {
+      sql(
+        `DELETE FROM user_stats WHERE user_id IN (9201, 9203); DELETE FROM users WHERE id IN (9201, 9203);` +
+          people
+            .filter((p) => p.id !== DEMO.id)
+            .map((p) => `INSERT INTO users (id, first_name, last_name, lb_profile) VALUES (${p.id}, '${p.first}', '${p.last}', ${p.profile});`)
+            .join(" ") +
+          people
+            .filter((p) => p.id !== DEMO.id)
+            .map(
+              (p) =>
+                `INSERT INTO user_stats (user_id, passed_lessons, lb_optin, lb_week_idx, lb_week_points, lb_updated_at, created_at) VALUES (${p.id}, ${p.lessons}, 1, ${week}, ${p.points}, ${now}, 1);`,
+            )
+            .join(" ") +
+          `UPDATE users SET last_name = 'Лаптева', lb_profile = 1, photo_url = 'https://t.me/i/userpic/320/demo-anya.svg' WHERE id = ${DEMO.id};
+           UPDATE user_stats SET lb_optin = 1, lb_week_idx = ${week}, lb_week_points = 190, passed_lessons = 4, lb_updated_at = ${now} WHERE user_id = ${DEMO.id};
+           DELETE FROM board_snapshots;`,
+      );
+      await kit.page.context().route("https://t.me/**", (r) =>
+        r.fulfill({
+          status: 200,
+          contentType: "image/svg+xml",
+          body: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#fde68a"/><circle cx="50" cy="38" r="18" fill="#f59e0b"/><path d="M14 100c4-26 22-38 36-38s32 12 36 38z" fill="#f59e0b"/></svg>',
+        }),
+      );
+      await kit.tap('[data-testid="open-leaderboard"]');
+      await kit.page.waitForSelector('[data-testid="board-podium"]');
+      await kit.wait(600);
+      await kit.shot("podium");
+      await kit.tap('[data-testid="board-podium-place"][data-place="1"]');
+      await kit.page.waitForSelector('[data-testid="person-card"]');
+      await kit.wait(400);
+      await kit.shot("person-card");
+    } finally {
+      sql(`UPDATE users SET lb_profile = 0, photo_url = NULL, last_name = NULL WHERE id = ${DEMO.id}; DELETE FROM user_stats WHERE user_id IN (9201, 9203); DELETE FROM users WHERE id IN (9201, 9203);`);
+      void ids;
+    }
   },
 
   "2026-12-07-blitz": async (kit) => {

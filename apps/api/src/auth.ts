@@ -1,4 +1,5 @@
 import { createMiddleware } from "hono/factory";
+import { cleanPhotoUrl } from "@milav/shared";
 import type { AppEnv } from "./env";
 
 export interface AuthUser {
@@ -7,6 +8,8 @@ export interface AuthUser {
   lastName?: string;
   username?: string;
   languageCode?: string;
+  /** Ссылка на аватар Telegram (`photo_url` из initData), только если она допустима (`cleanPhotoUrl`). */
+  photoUrl?: string;
   /** Метка ссылки запуска (`startapp=<метка>`), если приложение открыто такой ссылкой: откуда пришёл ученик. */
   startParam?: string;
 }
@@ -91,6 +94,7 @@ export async function validateInitData(
       lastName: typeof u.last_name === "string" ? u.last_name : undefined,
       username: typeof u.username === "string" ? u.username : undefined,
       languageCode: typeof u.language_code === "string" ? u.language_code : undefined,
+      photoUrl: cleanPhotoUrl(u.photo_url) ?? undefined,
       startParam: cleanStartParam(params.get("start_param")),
     };
   } catch {

@@ -1,10 +1,12 @@
 import { useCallback, useEffect, useState } from "react";
 import { BookOpen, Star } from "lucide-react";
-import { cleanDisplayName, type BoardRow, type LeaderboardResponse } from "@milav/shared";
+import { PODIUM_PLACES, cleanDisplayName, type BoardRow, type LeaderboardResponse, type SettingsRequest } from "@milav/shared";
 import { ApiError, api } from "../api";
 import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { Icon3D, statusIcon } from "../components/Icon3D";
+import { Toggle } from "../components/Controls";
+import { Podium } from "../components/Podium";
 import { Button, Card, Chip } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
 import { useBackButton } from "../lib/useBackButton";
@@ -43,11 +45,15 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
   }, [board, fetchBoard]);
 
   async function setParticipation(on: boolean) {
+    await saveSetting({ leaderboard: on });
+  }
+
+  async function saveSetting(body: SettingsRequest) {
     if (busy) return;
     setBusy(true);
     setMessage(null);
     try {
-      const res = await api.settings({ leaderboard: on });
+      const res = await api.settings(body);
       applyPlay(res.play);
       await fetchBoard(board);
     } catch (e) {
@@ -102,12 +108,17 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
               </Card>
             ) : (
               <>
-                <ColumnTitles week={data.board === "week"} />
-                <ol className="flex flex-col gap-1" data-testid="board-top">
-                  {data.top.map((row) => (
-                    <Row key={`${row.rank}-${row.name}-${row.points}`} row={row} week={data.board === "week"} />
-                  ))}
-                </ol>
+                <Podium rows={data.top.slice(0, PODIUM_PLACES)} week={data.board === "week"} />
+                {data.top.length > PODIUM_PLACES && (
+                  <>
+                    <ColumnTitles week={data.board === "week"} />
+                    <ol className="flex flex-col gap-1" data-testid="board-top">
+                      {data.top.slice(PODIUM_PLACES).map((row) => (
+                        <Row key={`${row.rank}-${row.name}-${row.points}`} row={row} week={data.board === "week"} />
+                      ))}
+                    </ol>
+                  </>
+                )}
               </>
             )}
 
@@ -150,6 +161,14 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
                   Вы в таблице: другие видят ваше имя из Telegram («{myName}», без фамилии и имени пользователя), статус, число сданных уроков и очки.
                   Не хотите — выйдите, и вы сразу исчезнете из таблицы. Вернуться можно в любой момент.
                 </p>
+                <Toggle
+                  label="Показывать моё фото и полное имя"
+                  hint="Только если вы войдёте в тройку лидеров: тогда другие увидят вашу фамилию и аватар из Telegram. Без этого в тройке только имя и фигура статуса. По умолчанию выключено, выключить можно в любой момент."
+                  checked={me.play.settings.leaderboardProfile}
+                  disabled={busy}
+                  testId="toggle-leaderboard-profile"
+                  onChange={(v) => void saveSetting({ leaderboardProfile: v })}
+                />
                 <Button variant="ghost" block disabled={busy} onClick={() => void setParticipation(false)} data-testid="board-leave-button">
                   Выйти из таблицы
                 </Button>

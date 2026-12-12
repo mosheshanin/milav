@@ -27,6 +27,8 @@ export interface PlaySettings {
   gender: Gender;
   /** «Новости о приложении»: бот присылает статью «Что нового» (по умолчанию да, docs/NEWS.md, этап 4). */
   news: boolean;
+  /** Показывать моё фото и полное имя, если попаду в тройку таблицы лидеров (по умолчанию нет, 12.12.2026). */
+  leaderboardProfile: boolean;
 }
 
 /** Блок «Мой путь» из GET /api/me. */
@@ -80,6 +82,8 @@ export interface BoardRow {
   status: Pick<StatusInfo, "key" | "name" | "symbol">;
   /** Сданных уроков на момент чтения (25.11.2026, просьба владельца: уроки и очки в строке рядом). */
   lessons: number;
+  /** Только у первых мест и только если человек разрешил: полное имя и ссылка на аватар Telegram (12.12.2026). */
+  profile?: { fullName: string; photo: string | null };
   me?: true;
 }
 
@@ -119,4 +123,5 @@ export interface SettingsRequest {
   cohortExcluded?: boolean;
   gender?: Gender;
   news?: boolean;
+  leaderboardProfile?: boolean;
 }

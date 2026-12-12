@@ -42,7 +42,7 @@ import {
 } from "./db";
 import { parseJson, readBodyLimited } from "./body";
 import type { AppEnv } from "./env";
-import { applyTimezone, buildPlayInfo, countUnseen, featuresFor, nowSeconds, playRoutes, repeatOn } from "./play";
+import { applyTimezone, buildPlayInfo, countUnseen, featuresFor, nowSeconds, playRoutes, profileConsent, repeatOn } from "./play";
 import { cameraRoutes } from "./camera";
 import { numbersRoutes } from "./numbers";
 import { repeatRoutes, repeatSummaryFor } from "./repeat";
@@ -289,7 +289,7 @@ app.get("/api/me", requireUser, async (c) => {
   const body: MeResponse = {
     user: { id: user.id, firstName: user.firstName, username: user.username },
     ...totalsOf(stats),
-    play: buildPlayInfo(stats, await countUnseen(c.env.DB, user.id), now, await featuresFor(c.env, user.id)),
+    play: buildPlayInfo(stats, await countUnseen(c.env.DB, user.id), now, await featuresFor(c.env, user.id), await profileConsent(c.env.DB, user.id)),
     ...((await remindersOn(c.env, user.id)) ? { reminders: reminderInfo(reminderRow, now, reminderSettings(config)) } : {}),
     ...(staff ? { staff } : {}),
   };

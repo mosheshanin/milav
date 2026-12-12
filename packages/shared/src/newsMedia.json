@@ -184,5 +184,21 @@
       "height": 1688,
       "bytes": 506966
     }
+  ],
+  "2026-12-12-podium": [
+    {
+      "file": "news/2026-12-12-podium/01-podium.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 189294
+    },
+    {
+      "file": "news/2026-12-12-podium/02-person-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 148631
+    }
   ]
 }

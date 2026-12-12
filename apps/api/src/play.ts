@@ -86,8 +86,14 @@ export async function countUnseen(db: D1Database, userId: number): Promise<numbe
   return row?.n ?? 0;
 }
 
+/** Разрешил ли человек показывать своё фото и полное имя в тройке лидеров. */
+export async function profileConsent(db: D1Database, userId: number): Promise<boolean> {
+  const row = await db.prepare("SELECT lb_profile FROM users WHERE id = ?").bind(userId).first<{ lb_profile: number }>();
+  return row?.lb_profile === 1;
+}
+
 /** Блок «Мой путь» для приложения. */
-export function buildPlayInfo(stats: Stats, unseenBadges: number, now: number, features: PlayInfo["features"]): PlayInfo {
+export function buildPlayInfo(stats: Stats, unseenBadges: number, now: number, features: PlayInfo["features"], leaderboardProfile = false): PlayInfo {
   const view = viewPlay(stats.play, localEpochDay(stats.tz, now * 1000), stats.dailyGoal);
   return {
     tz: stats.tz,
@@ -105,7 +111,7 @@ export function buildPlayInfo(stats: Stats, unseenBadges: number, now: number, f
     activeDays: stats.play.activeDays,
     unseenBadges,
     recap: view.recap,
-    settings: { dailyGoal: stats.dailyGoal, leaderboard: stats.lbOptin && !stats.lbBanned, cohortExcluded: stats.cohortExcluded, gender: stats.gender, news: !stats.newsOff },
+    settings: { dailyGoal: stats.dailyGoal, leaderboard: stats.lbOptin && !stats.lbBanned, cohortExcluded: stats.cohortExcluded, gender: stats.gender, news: !stats.newsOff, leaderboardProfile },
     features,
   };
 }
@@ -169,7 +175,7 @@ playRoutes.post("/api/achievements/seen", requireUser, rateLimit("seen"), async 
   return c.json({ ok: true, marked: res.meta?.changes ?? 0 });
 });
 
-const SETTING_KEYS = new Set(["leaderboard", "dailyGoal", "tz", "cohortExcluded", "gender", "news"]);
+const SETTING_KEYS = new Set(["leaderboard", "dailyGoal", "tz", "cohortExcluded", "gender", "news", "leaderboardProfile"]);
 
 // Настройки: цель дня, участие в таблице, учёт в сравнении, часовой пояс, род для фраз-примеров, новости о приложении.
 playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) => {
@@ -182,6 +188,7 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
   if (req.leaderboard !== undefined && typeof req.leaderboard !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.cohortExcluded !== undefined && typeof req.cohortExcluded !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.news !== undefined && typeof req.news !== "boolean") return c.json({ error: "bad_request" }, 400);
+  if (req.leaderboardProfile !== undefined && typeof req.leaderboardProfile !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.gender !== undefined && !isGender(req.gender)) return c.json({ error: "bad_request" }, 400);
   if (req.dailyGoal !== undefined && !(DAILY_GOAL_OPTIONS as readonly unknown[]).includes(req.dailyGoal)) {
     return c.json({ error: "bad_goal" }, 400);
@@ -217,6 +224,12 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
     sets.push("news_off = ?");
     values.push(req.news ? 0 : 1);
   }
+  // Согласие на фото и полное имя в тройке (12.12.2026): ссылку на аватар берём из подписанных данных входа и храним только при согласии.
+  if (req.leaderboardProfile !== undefined) {
+    await c.env.DB.prepare("UPDATE users SET lb_profile = ?, photo_url = ? WHERE id = ?")
+      .bind(req.leaderboardProfile ? 1 : 0, req.leaderboardProfile ? (user.photoUrl ?? null) : null, user.id)
+      .run();
+  }
   if (sets.length > 0) {
     await c.env.DB.prepare(`UPDATE user_stats SET ${sets.join(", ")} WHERE user_id = ?`).bind(...values, user.id).run();
   }
@@ -224,7 +237,7 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
   if (req.news !== undefined && req.news === stats.newsOff) logEvent(req.news ? "news_on" : "news_off", { uid: user.id, where: "app" });
 
   const fresh = (await loadStats(c.env.DB, user.id)) ?? stats;
-  return c.json({ play: buildPlayInfo(fresh, await countUnseen(c.env.DB, user.id), now, await featuresFor(c.env, user.id)) });
+  return c.json({ play: buildPlayInfo(fresh, await countUnseen(c.env.DB, user.id), now, await featuresFor(c.env, user.id), await profileConsent(c.env.DB, user.id)) });
 });
 
 // Таблица лидеров: «неделя» или «всё время». Выключатель в панели администратора (настройка «Таблица лидеров»).

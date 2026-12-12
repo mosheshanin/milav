@@ -283,9 +283,16 @@ check((await page.locator('[data-testid="board-row-me"]').textContent()).include
   check((await myRow.locator('[data-testid="board-status"]').getAttribute("title")) === "Пешка", "у значка подсказка с названием статуса");
   check((await myRow.locator('[data-testid="board-points"]').textContent()).trim() === "+1", "на «Неделе» очки со звездой и плюсом (+1)");
   check((await myRow.locator('[data-testid="board-lessons"]').textContent()).trim() === "0", "в строке число сданных уроков с книжкой (0)");
-  check((await text(page, "board-columns")).includes("за неделю"), "над списком подписи столбцов: уроки и очки за неделю");
+  check((await page.locator('[data-testid="board-podium"]').count()) === 1, "первые места показаны пьедесталом");
+  check((await page.locator('[data-testid="toggle-leaderboard-profile"]').count()) === 1 && !(await page.locator('[data-testid="toggle-leaderboard-profile"]').isChecked()), "выключатель «Показывать моё фото и полное имя» есть и по умолчанию выключен");
+  await myRow.click();
+  await page.waitForSelector('[data-testid="person-card"]');
+  check((await text(page, "person-name")).includes("Tester"), "по нажатию на место открывается карточка человека с именем");
+  await page.click('[aria-label="Закрыть"] >> nth=0');
+  await page.waitForSelector('[data-testid="person-card"]', { state: "detached" });
+  check((await myRow.locator('[data-testid="board-points"]').getAttribute("aria-label")).includes("за неделю"), "на пьедестале очки подписаны «за неделю»");
   await page.click('[data-testid="board-all"]');
-  await page.waitForFunction(() => document.querySelector('[data-testid="board-columns"]')?.textContent.includes("очки"));
+  await page.waitForFunction(() => document.querySelector('[data-testid="board-row-me"] [data-testid="board-points"]')?.textContent.trim() === "1");
   check((await page.locator('[data-testid="board-row-me"] [data-testid="board-points"]').textContent()).trim() === "1", "на «Всё время» очки без плюса");
   await page.click('[data-testid="board-week"]');
   await page.waitForSelector('[data-testid="board-row-me"]');

@@ -9,7 +9,10 @@ import {
   LEADERBOARD_AROUND,
   LEADERBOARD_TOP,
   LEADERBOARD_TZ,
+  PODIUM_PLACES,
   cleanDisplayName,
+  cleanFullName,
+  cleanPhotoUrl,
   creditPoints,
   epochDayToIso,
   localEpochDay,
@@ -86,6 +89,8 @@ export async function ensureSnapshot(db: D1Database, board: Board, now: number):
 
 interface Participant {
   name: string;
+  /** Полное имя и аватар: только у тех, кто разрешил (users.lb_profile), и только для первых мест. */
+  profile?: { fullName: string; photo: string | null };
   status: BoardRow["status"];
   lessons: number;
 }
@@ -99,15 +104,16 @@ async function participants(db: D1Database, ids: number[]): Promise<Map<number, 
   const marks = ids.map(() => "?").join(", ");
   const { results } = await db
     .prepare(
-      `SELECT u.id AS id, u.first_name AS name, s.passed_lessons AS passed FROM users u JOIN user_stats s ON s.user_id = u.id
+      `SELECT u.id AS id, u.first_name AS name, u.last_name AS last, u.lb_profile AS profile, u.photo_url AS photo, s.passed_lessons AS passed FROM users u JOIN user_stats s ON s.user_id = u.id
        WHERE u.id IN (${marks}) AND s.lb_optin = 1 AND s.lb_banned = 0`,
     )
     .bind(...ids)
-    .all<{ id: number; name: string; passed: number }>();
+    .all<{ id: number; name: string; last: string | null; profile: number; photo: string | null; passed: number }>();
   return new Map(
     results.map((r) => {
       const { key, name, symbol } = statusForPassedLessons(r.passed);
-      return [r.id, { name: cleanDisplayName(r.name), status: { key, name, symbol }, lessons: r.passed }];
+      const profile = r.profile === 1 ? { fullName: cleanFullName(r.name, r.last), photo: cleanPhotoUrl(r.photo) } : undefined;
+      return [r.id, { name: cleanDisplayName(r.name), ...(profile ? { profile } : {}), status: { key, name, symbol }, lessons: r.passed }];
     }),
   );
 }
@@ -132,7 +138,10 @@ export async function buildLeaderboard(db: D1Database, board: Board, viewer: Sta
     const [id, points] = snap.entries[i]!;
     const person = people.get(id);
     if (person === undefined) return null;
-    return { rank: ranks[i]!, name: person.name, points, status: person.status, lessons: person.lessons, ...(id === viewer.userId ? { me: true as const } : {}) };
+    const rank = ranks[i]!;
+    // Полное имя и аватар видны только на пьедестале и только тем, кто это разрешил.
+    const profile = rank <= PODIUM_PLACES ? person.profile : undefined;
+    return { rank, name: person.name, points, status: person.status, lessons: person.lessons, ...(profile ? { profile } : {}), ...(id === viewer.userId ? { me: true as const } : {}) };
   };
   const rows = (indexes: number[]) => indexes.map(rowAt).filter((r): r is BoardRow => r !== null);
 
