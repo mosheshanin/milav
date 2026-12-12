@@ -200,5 +200,28 @@
       "height": 1688,
       "bytes": 148631
     }
+  ],
+  "2026-12-12-icons3d": [
+    {
+      "file": "news/2026-12-12-icons3d/01-home.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 154507
+    },
+    {
+      "file": "news/2026-12-12-icons3d/02-badges.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 175841
+    },
+    {
+      "file": "news/2026-12-12-icons3d/03-home-zefir.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 227282
+    }
   ]
 }

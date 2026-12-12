@@ -258,6 +258,22 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.shot("home-repeat");
   },
 
+  "2026-12-12-icons3d": async (kit) => {
+    someProgress();
+    for (const id of ["first-word", "words-10", "alphabet-all"]) badge(id);
+    // Схема «Стикеры»: цвета логотипа и чёрная обводка, значки видны лучше всего.
+    await kit.open({ palette: "stickers" });
+    await kit.home();
+    await kit.shot("home");
+    await kit.tap('[data-testid="open-achievements"]');
+    await kit.page.waitForSelector('[data-testid="achievements"]');
+    await kit.scrollTo('[data-testid="badge-group-alphabet"]', 0.2);
+    await kit.shot("badges");
+    await kit.open({ palette: "zefir" });
+    await kit.home();
+    await kit.shot("home-zefir");
+  },
+
   "2026-12-12-podium": async (kit) => {
     someProgress();
     await kit.open();
