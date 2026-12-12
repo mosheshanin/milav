@@ -730,7 +730,7 @@ function Result({
       <CelebrationSheet
         badgeIds={play.newBadges}
         goalMet={play.goalMet}
-        status={result.statusChanged ? { name: result.status.name, symbol: result.status.symbol } : undefined}
+        status={result.statusChanged ? { key: result.status.key, name: result.status.name } : undefined}
         onClose={() => setCelebrating(false)}
       />
     )}

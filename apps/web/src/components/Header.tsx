@@ -1,5 +1,6 @@
-import { ArrowLeft, Settings, Star } from "lucide-react";
+import { ArrowLeft } from "lucide-react";
 import { useApp } from "../AppContext";
+import { Icon3D, statusIcon } from "./Icon3D";
 import { Chip } from "./ui";
 
 export function Header({
@@ -38,7 +39,7 @@ export function Header({
         {subtitle && <p className="truncate text-sm text-ink-soft">{subtitle}</p>}
       </div>
       <Chip tone="accent">
-        <Star className="size-4 fill-brand-yellow text-brand-yellow" aria-hidden />
+        <Icon3D name="star" className="size-5" />
         <span data-testid="points">{me.points}</span>
       </Chip>
       {onStatus ? (
@@ -50,7 +51,7 @@ export function Header({
           data-testid="status-button"
           className="relative flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl key key-accent-soft leading-none active:opacity-80"
         >
-          {me.status.symbol}
+          <Icon3D name={statusIcon(me.status.key)} className="size-8" />
           {me.play.unseenBadges > 0 && (
             <span className="absolute right-0 top-0 size-3 rounded-full bg-danger" data-testid="unseen-dot" aria-hidden />
           )}
@@ -61,7 +62,7 @@ export function Header({
           aria-label={`Статус: ${me.status.name}`}
           className="flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl key key-accent-soft leading-none"
         >
-          {me.status.symbol}
+          <Icon3D name={statusIcon(me.status.key)} className="size-8" />
         </span>
       )}
       {onSettings && (
@@ -73,7 +74,7 @@ export function Header({
           data-testid="open-settings"
           className="flex size-10 shrink-0 items-center justify-center rounded-control text-ink-soft active:bg-page"
         >
-          <Settings className="size-icon" aria-hidden />
+          <Icon3D name="gear" className="size-8" />
         </button>
       )}
     </header>

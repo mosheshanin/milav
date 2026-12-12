@@ -4,6 +4,7 @@ import { cleanDisplayName, type BoardRow, type LeaderboardResponse } from "@mila
 import { ApiError, api } from "../api";
 import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
+import { Icon3D, statusIcon } from "../components/Icon3D";
 import { Button, Card, Chip } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
 import { useBackButton } from "../lib/useBackButton";
@@ -196,7 +197,7 @@ function Row({ row, week }: { row: BoardRow; week: boolean }) {
         data-testid="board-status"
         className="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent-soft text-xl leading-none"
       >
-        {row.status.symbol}
+        <Icon3D name={statusIcon(row.status.key)} className="size-6" />
       </span>
       <span className="min-w-0 flex-1 truncate">{row.name}</span>
       {row.me && <Chip tone="accent">Вы</Chip>}

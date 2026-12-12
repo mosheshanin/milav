@@ -17,6 +17,7 @@ import { haptic } from "../lib/haptic";
 import { catalog } from "../lib/lessons";
 import { RARITY_CLASSES, formatEarnedDate, statusPathText, statusRangeText, weekdayLabels, type BadgeView } from "../lib/play";
 import { shareText } from "../lib/share";
+import { Icon3D, statusIcon } from "./Icon3D";
 import { Button, Card } from "./ui";
 
 export function BadgeIconView({ badge, className = "size-icon-lg" }: { badge: BadgeDef; className?: string }) {
@@ -163,13 +164,9 @@ export function StatusPathBar({ path }: { path: StatusPath }) {
   return (
     <div className="flex flex-col gap-2" data-testid="status-path">
       <div className="flex items-center justify-between gap-2">
-        <span className="text-2xl" aria-hidden>
-          {path.symbol}
-        </span>
+        <Icon3D name={statusIcon(path.key)} className="size-10" />
         <span className="font-semibold">{text.title}</span>
-        <span className="text-2xl" aria-hidden>
-          {path.next?.symbol ?? path.symbol}
-        </span>
+        <Icon3D name={statusIcon(path.next?.key ?? path.key)} className="size-10" />
       </div>
       <svg viewBox="0 0 100 4" preserveAspectRatio="none" className="h-2 w-full" role="img" aria-label={text.progress}>
         <rect width="100" height="4" rx="2" className="fill-line" />
@@ -195,9 +192,7 @@ export function StatusLegend({ currentKey }: { currentKey: StatusPath["key"] }) 
               aria-current={current ? "true" : undefined}
               className={`flex items-center gap-2 rounded-lg px-2 py-1 ${current ? "bg-accent-soft font-semibold" : ""}`}
             >
-              <span className="w-7 text-center text-xl" aria-hidden>
-                {row.symbol}
-              </span>
+              <Icon3D name={statusIcon(row.key)} className="size-8" />
               <span className="flex-1">{row.name}</span>
               <span className={current ? "" : "text-ink-soft"}>{statusRangeText(row)}</span>
             </li>
@@ -280,7 +275,7 @@ export function CelebrationSheet({
   badgeIds: string[];
   goalMet?: boolean;
   /** Новый статус, если он изменился. */
-  status?: { name: string; symbol: string };
+  status?: { key: string; name: string };
   title?: string;
   onClose: () => void;
 }) {
@@ -305,9 +300,7 @@ export function CelebrationSheet({
       <div className="flex flex-col items-center gap-4 text-center" data-testid="celebration">
         {status && (
           <div className="flex flex-col items-center gap-1" data-testid="celebration-status">
-            <span className="animate-pop text-6xl" aria-hidden>
-              {status.symbol}
-            </span>
+            <Icon3D name={statusIcon(status.key)} className="animate-pop size-24" />
             <span className="font-semibold">{status.name}</span>
           </div>
         )}

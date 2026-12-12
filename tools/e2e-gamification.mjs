@@ -279,7 +279,7 @@ await shot(page, "07-board");
 check((await page.locator('[data-testid="board-row-me"]').textContent()).includes("Tester"), "в таблице есть своя строка с именем из Telegram");
 {
   const myRow = page.locator('[data-testid="board-row-me"]');
-  check((await myRow.locator('[data-testid="board-status"]').textContent()) === "♟", "в строке значок статуса (Пешка)");
+  check((await myRow.locator('[data-testid="board-status"] [data-icon="pawn"]').count()) === 1, "в строке значок статуса (Пешка)");
   check((await myRow.locator('[data-testid="board-status"]').getAttribute("title")) === "Пешка", "у значка подсказка с названием статуса");
   check((await myRow.locator('[data-testid="board-points"]').textContent()).trim() === "+1", "на «Неделе» очки со звездой и плюсом (+1)");
   check((await myRow.locator('[data-testid="board-lessons"]').textContent()).trim() === "0", "в строке число сданных уроков с книжкой (0)");
