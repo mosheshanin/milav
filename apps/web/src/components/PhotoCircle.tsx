@@ -1,6 +1,7 @@
 // Аватар Telegram по ссылке (12.12.2026, решение владельца: «Моё фото» в шапке и в таблице).
-// Фото грузится с t.me (CSP: `img-src ... https://t.me`). Нет ссылки или фото не загрузилось: показываем запасное (фигуру статуса).
+// Фото отдаёт наш сервер (`/api/avatar/...`, `avatarSrc`): ссылка t.me перенаправляет на CDN, который CSP блокирует. Нет ссылки или фото не загрузилось: показываем запасное (фигуру статуса).
 import { useState, type ReactNode } from "react";
+import { avatarSrc } from "@milav/shared";
 
 export function PhotoCircle({
   photo,
@@ -19,7 +20,7 @@ export function PhotoCircle({
   if (photo && broken !== photo) {
     return (
       <img
-        src={photo}
+        src={avatarSrc(photo)}
         alt=""
         aria-hidden
         draggable={false}

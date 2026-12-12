@@ -305,7 +305,7 @@ export const SCENARIOS: Record<string, Scenario> = {
            UPDATE user_stats SET lb_optin = 1, lb_week_idx = ${week}, lb_week_points = 190, passed_lessons = 4, lb_updated_at = ${now} WHERE user_id = ${DEMO.id};
            DELETE FROM board_snapshots;`,
       );
-      await kit.page.context().route("https://t.me/**", (r) =>
+      await kit.page.context().route("**/api/avatar/**", (r) =>
         r.fulfill({
           status: 200,
           contentType: "image/svg+xml",
@@ -337,7 +337,7 @@ export const SCENARIOS: Record<string, Scenario> = {
       const c = colors[(url.length + [...url].reduce((a, ch) => a + ch.charCodeAt(0), 0)) % colors.length]!;
       return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="${c}"/><circle cx="50" cy="38" r="18" fill="#f59e0b"/><path d="M14 100c4-26 22-38 36-38s32 12 36 38z" fill="#f59e0b"/></svg>`;
     };
-    await kit.page.context().route("https://t.me/**", (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: photoFor(r.request().url()) }));
+    await kit.page.context().route("**/api/avatar/**", (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: photoFor(r.request().url()) }));
     await kit.page.context().route("**/api/me", async (r) => {
       const res = await r.fetch();
       const body = (await res.json()) as { play: { photoUrl: string | null; settings: { showPhoto: boolean } } };

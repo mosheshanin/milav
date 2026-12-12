@@ -43,6 +43,11 @@ export function cleanFullName(first: string | null | undefined, last: string | n
   return clipped || DISPLAY_NAME_FALLBACK;
 }
 
+/** Адрес картинки в приложении: аватар отдаёт наш сервер (`/api/avatar/...`), потому что t.me перенаправляет на CDN, а CSP его блокирует. */
+export function avatarSrc(url: string): string {
+  return url.replace("https://t.me/i/userpic/", "/api/avatar/");
+}
+
 /** Ссылка на аватар Telegram: только https://t.me/i/userpic/..., без параметров и запросов. Иначе null. */
 export function cleanPhotoUrl(url: unknown): string | null {
   if (typeof url !== "string" || url.length > 200) return null;

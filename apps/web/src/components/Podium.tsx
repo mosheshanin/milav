@@ -1,9 +1,9 @@
 // Тройка лидеров: пьедестал и карточка человека по нажатию (12.12.2026, решение владельца).
 // Полное имя и фото приходят только у тех, кто сам разрешил (`BoardRow.profile`); у остальных имя без фамилии
-// и фигура статуса вместо фото. Фото грузится с t.me (CSP: `img-src ... https://t.me`); не загрузилось, показываем фигуру статуса.
+// и фигура статуса вместо фото. Фото отдаёт наш сервер (`avatarSrc`, `/api/avatar/...`); не загрузилось, показываем фигуру статуса.
 import { useState } from "react";
 import { BookOpen, Star } from "lucide-react";
-import type { BoardRow } from "@milav/shared";
+import { avatarSrc, type BoardRow } from "@milav/shared";
 import { Icon3D, statusIcon } from "./Icon3D";
 import { Overlay } from "./play";
 import { Chip } from "./ui";
@@ -35,7 +35,7 @@ function Avatar({ row, className }: { row: BoardRow; className: string }) {
   if (photo && !broken) {
     return (
       <img
-        src={photo}
+        src={avatarSrc(photo)}
         alt=""
         aria-hidden
         draggable={false}

@@ -7,7 +7,7 @@
 # - frame-ancestors: приложение можно встраивать только в Telegram (веб-версии открывают мини-приложение во фрейме).
 # Если Telegram что-то ломает, смотрите консоль браузера: нарушения CSP видны там. Откат: revert коммита с этим файлом.
 /*
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org; style-src 'self'; img-src 'self' data: blob: https://t.me; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Permissions-Policy: microphone=(self), camera=(), geolocation=(), payment=(), usb=()
@@ -24,13 +24,13 @@
 # Удалить вместе с папкой apps/web/public/sensor-test.
 /sensor-test/camera/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob: https://t.me; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
 
 # Временная проба выражений лица (07.12.2026): тоже WebAssembly (MediaPipe Face Landmarker), та же политика, что у пробы жестов, только для этого пути.
 # Удалить вместе с папкой apps/web/public/sensor-test.
 /sensor-test/face/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob: https://t.me; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
 
 # Режим «Камера: найди и назови» (07.12.2026, docs/superpowers/specs/2026-12-07-ar-camera-design.md): отдельная страница /camera/.
 # Камера открыта только для этого пути (в остальном приложении она закрыта). Распознавание (MediaPipe) работает на WebAssembly,
@@ -40,7 +40,7 @@
   ! Permissions-Policy
   Permissions-Policy: microphone=(self), camera=(self), geolocation=(), payment=(), usb=()
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob: https://t.me; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
+  Content-Security-Policy: default-src 'none'; script-src 'self' https://telegram.org 'wasm-unsafe-eval'; worker-src 'self' blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' blob:; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors https://web.telegram.org https://*.telegram.org
 
 # Озвучка: файл меняется только при переозвучке (`--force`, docs/AUDIO.md), поэтому телефон хранит его сутки
 # и не спрашивает сервер при каждом нажатии «послушать». После переозвучки старый звук может играть у ученика до суток.

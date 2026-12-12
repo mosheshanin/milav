@@ -42,6 +42,7 @@ import {
 } from "./db";
 import { parseJson, readBodyLimited } from "./body";
 import type { AppEnv } from "./env";
+import { avatarRoutes } from "./avatar";
 import { applyTimezone, buildPlayInfo, countUnseen, featuresFor, nowSeconds, playRoutes, profileConsent, repeatOn } from "./play";
 import { cameraRoutes } from "./camera";
 import { numbersRoutes } from "./numbers";
@@ -600,6 +601,7 @@ app.delete("/api/templates", requireUser, requireAdmin, rateLimit("templates"), 
 
 // Геймификация: достижения, настройки, таблица лидеров, сравнение (play.ts).
 app.route("/", playRoutes);
+app.route("/", avatarRoutes);
 
 // Повторение слов: подход, ответы, «Мои слова» (repeat.ts).
 app.route("/", repeatRoutes);
