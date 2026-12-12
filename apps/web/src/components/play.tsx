@@ -1,7 +1,7 @@
 // Общие части геймификации: значок бейджа, плитка, кольцо цели, точки недели, полоса пути, поздравление.
 // Анимации только прозрачность и сдвиг (классы animate-* в index.css), inline-стилей нет: CSP их запрещает.
 import { useEffect } from "react";
-import { Flame, Share2, Target, X } from "lucide-react";
+import { Flame, Share2, X } from "lucide-react";
 import {
   RARITY_TITLES,
   shareText as badgeShareText,
@@ -12,7 +12,7 @@ import {
   type StatusPath,
 } from "@milav/shared";
 import { api } from "../api";
-import { BADGE_ICON_COMPONENTS } from "../lib/badgeIcons";
+import { BADGE_ICON_MODEL } from "../lib/icons3d";
 import { haptic } from "../lib/haptic";
 import { catalog } from "../lib/lessons";
 import { RARITY_CLASSES, formatEarnedDate, statusPathText, statusRangeText, weekdayLabels, type BadgeView } from "../lib/play";
@@ -20,9 +20,8 @@ import { shareText } from "../lib/share";
 import { Icon3D, statusIcon } from "./Icon3D";
 import { Button, Card } from "./ui";
 
-export function BadgeIconView({ badge, className = "size-icon-lg" }: { badge: BadgeDef; className?: string }) {
-  const Icon = BADGE_ICON_COMPONENTS[badge.icon];
-  return <Icon className={`${className} ${RARITY_CLASSES[badge.rarity].icon}`} aria-hidden />;
+export function BadgeIconView({ badge, className = "size-12" }: { badge: BadgeDef; className?: string }) {
+  return <Icon3D name={BADGE_ICON_MODEL[badge.icon]} className={className} />;
 }
 
 /** Плитка бейджа на экране «Достижения». Неполученный бейдж серый, с прогрессом. */
@@ -63,7 +62,7 @@ export function BadgeDetails({ view, tz, onClose }: { view: BadgeView; tz?: stri
       <div className="flex flex-col items-center gap-3 text-center">
         <span className={`flex size-20 items-center justify-center rounded-full ${earned ? RARITY_CLASSES[def.rarity].soft : "bg-page"}`}>
           <span className={earned ? "" : "opacity-30 grayscale"}>
-            <BadgeIconView badge={def} className="size-10" />
+            <BadgeIconView badge={def} className="size-14" />
           </span>
         </span>
         <h2 className="text-xl font-bold">{def.title}</h2>
@@ -238,7 +237,7 @@ export function PlayToast({ event, onDone }: { event: PlayEvent; onDone: () => v
       data-testid="play-toast"
       className="animate-sheet pointer-events-none fixed inset-x-block bottom-toast z-20 mx-auto flex max-w-md items-center gap-3 rounded-card border border-line bg-surface p-block shadow-lg"
     >
-      {badges[0] ? <BadgeIconView badge={badges[0]} /> : <Target className="size-icon-lg text-success" aria-hidden />}
+      {badges[0] ? <BadgeIconView badge={badges[0]} /> : <Icon3D name="target" className="size-12" />}
       <div className="min-w-0 flex-1 text-sm">
         {badges.map((b) => (
           <div key={b.id} className="font-semibold">
@@ -308,7 +307,7 @@ export function CelebrationSheet({
         {shown.map((b) => (
           <div key={b.id} className="flex w-full items-center gap-3 text-left" data-testid={`celebrate-${b.id}`}>
             <span className={`animate-pop flex size-14 shrink-0 items-center justify-center rounded-full ${RARITY_CLASSES[b.rarity].soft}`}>
-              <BadgeIconView badge={b} className="size-8" />
+              <BadgeIconView badge={b} className="size-10" />
             </span>
             <span>
               <span className="block font-semibold">{b.title}</span>

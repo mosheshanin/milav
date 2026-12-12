@@ -26,8 +26,7 @@
     "deploy": "npm run typecheck && npm run build && wrangler deploy",
     "images:inbox": "vite-node tools/images-inbox.ts",
     "emoji:icons": "vite-node tools/emoji-icons.ts",
-    "news:shots": "vite-node tools/news-shots.ts",
-    "icons3d:css": "node tools/icons3d-css.mjs"
+    "news:shots": "vite-node tools/news-shots.ts"
   },
   "devDependencies": {
     "ajv": "^8.20.0",

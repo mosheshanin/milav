@@ -2,6 +2,7 @@ import * as THREE from "three";
 import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment.js";
 import { mergeVertices } from "three/examples/jsm/utils/BufferGeometryUtils.js";
 import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeometry.js";
+import makeHome from "./home.js";
 
 const V2 = (x, y) => new THREE.Vector2(x, y);
 function lathe(pts, seg = 72, smooth = true) {
@@ -243,24 +244,12 @@ const THEMES = {
     queen: () => queen(pl("#9340ee"), mt("#ffd24a", { roughness: 0.2 })), king: () => king(mt("#ffc93a", { roughness: 0.16 }), pl("#e0402f")),
     gear: () => gear(mt("#aab6c9", { roughness: 0.28 }), pl("#4f93ff")), star: () => star(pl("#ffb300", { roughness: 0.22 })),
     trophy: () => trophy(mt("#ffc93a", { roughness: 0.18 }), pl("#6a4a2f")), medal: () => medal(mt("#ffc93a", { roughness: 0.2 }), pl("#e0402f"), pl("#3f7be8"), mt("#ffd869", { roughness: 0.3 })),
-    gem: () => gem(pl("#17b0e8", { roughness: 0.06, ...GEMO })),
-    alef: () => alef(pl("#2c7bf5")), dice: () => dice(pl("#ff5a4a"), pl("#ffffff")), clock: () => clock(pl("#9340ee"), pl("#fbf7ff"), pl("#2a2230")),
-    paw: () => paw(pl("#c98a54")), apple: () => apple(pl("#ef3b3b"), pl("#6a4a2f"), pl("#22b873")), house: () => house(pl("#ffd4a0"), pl("#e0402f"), pl("#2c7bf5"), pl("#8fd3ff")),
-    palette: () => palette(pl("#ffc15a"), pl("#ef3b3b"), pl("#2c7bf5"), pl("#22b873")), heart: () => heart(pl("#ef4a6a")),
-    city: () => city(pl("#8e9cb5"), pl("#2c7bf5"), pl("#ffe27a")), person: () => person(pl("#ffc7a0"), pl("#22b873")),
-    bricks: () => bricks(pl("#ef5a3a"), pl("#ffb300"), pl("#2c7bf5")), box: () => box(pl("#d9a56a"), pl("#c98a54"), pl("#ffe0a0")),
-    bolt: () => bolt(pl("#ffb300")), rainbow: () => rainbow(pl("#ef3b3b"), pl("#ffb300"), pl("#2c7bf5"), pl("#ffffff")), book: () => book(pl("#2c7bf5"), pl("#fff7e6"), pl("#ffb300")), } },
+    gem: () => gem(pl("#17b0e8", { roughness: 0.06, ...GEMO })) } },
   stickers: { tone: "none", exp: 1, env: 0.5, key: 1.5, rim: 0.5, rimColor: 0xffffff, outline: 0.05, spec: {
     pawn: () => pawn(tt(S, N)), knight: () => knight(tt(G, GD), plain(K)), bishop: () => bishop(tt(Y, O), plain(K)), rook: () => rook(tt(O, R)),
     queen: () => queen(tt(R, Y), plain(Y)), king: () => king(tt(Y, O), plain(R)), gear: () => gear(tt(S, N), plain(Y)), star: () => star(tt(Y, O)),
     trophy: () => trophy(tt(Y, O), plain(N)), medal: () => medal(tt(Y, O), plain(R), plain(S), plain(O)),
-    gem: () => gem(tt(S, N, [0.6, 1, 0.4], -0.05, { ...GEMO, roughness: 0.15 })),
-    alef: () => alef(tt(Y,O)), dice: () => dice(tt(R,O), plain("#ffffff")), clock: () => clock(tt(N,S), plain("#fff4d0"), plain(K)),
-    paw: () => paw(tt(O,R)), apple: () => apple(tt(R,O), plain(K), tt(G,GD)), house: () => house(tt(Y,O), tt(R,O), plain(N), plain(S)),
-    palette: () => palette(tt(Y,O), tt(R,O), tt(S,N), tt(G,GD)), heart: () => heart(tt(R,O)),
-    city: () => city(tt(S,N), tt(G,GD), plain(Y)), person: () => person(tt(Y,O), tt(S,N)),
-    bricks: () => bricks(tt(R,O), tt(Y,O), tt(S,N)), box: () => box(tt(O,R), tt(Y,O), plain(K)),
-    bolt: () => bolt(tt(Y,O)), rainbow: () => rainbow(tt(R,O), tt(Y,O), tt(S,N), plain("#ffffff")), book: () => book(tt(S,N), plain("#fff4d0"), tt(Y,O)), } },
+    gem: () => gem(tt(S, N, [0.6, 1, 0.4], -0.05, { ...GEMO, roughness: 0.15 })) } },
   chrome: { tone: "aces", exp: 1.0, env: 1.35, key: 1.1, rim: 1.2, rimColor: 0xdfeaff, outline: 0, spec: {
     pawn: () => pawn(cr("#5b6575")), knight: () => knight(cr("#3b73b0"), pl("#0f1a2a", { roughness: 0.2 })),
     bishop: () => bishop(cr("#a9bdd3"), pl("#1f2a38", { roughness: 0.3 })), rook: () => rook(cr("#eef2f7")),
@@ -281,6 +270,21 @@ const THEMES = {
     gear: () => gear(sf("#c3b3f7"), sf("#ff9a76")), star: () => star(sf("#ffd25e")), trophy: () => trophy(sf("#ffd25e"), sf("#c3b3f7")),
     medal: () => medal(sf("#ffd25e"), sf("#ff9a76"), sf("#7cb9ff"), sf("#ffe083")), gem: () => gem(sf("#8fd3ff", GEMO)) } },
 };
+
+// Цвета по ролям: модель просит роль («red»), схема выдаёт материал. Так одна модель рисуется во всех схемах.
+const HEX = { red:"#ef3b3b", orange:"#ff8a2b", yellow:"#ffc21a", green:"#2fb872", blue:"#2c7bf5", sky:"#5bb8f0", purple:"#9340ee", pink:"#ff6f9c", brown:"#a8693b", tan:"#d9a56a", gray:"#8e9cb5", white:"#fbfbfd", cream:"#fff3d6", skin:"#ffc7a0", dark:"#2a2230", gold:"#ffc93a", navy:"#24408f" };
+const mix = (hex, k) => { const c = new THREE.Color(hex); c.lerp(new THREE.Color("#ffffff"), k); return "#" + c.getHexString(); };
+const STK = { red:[R,O], orange:[O,R], yellow:[Y,O], green:[G,GD], blue:[S,N], sky:["#4cc3ff",S], purple:["#9b6cf5","#5a3cc8"], pink:["#ff8ab0",R], brown:["#c0762f","#7d4a1f"], tan:[Y,"#c98a54"], gray:["#b5bdca","#7f8898"], skin:["#ffd2ae","#f2a974"], gold:[Y,O], navy:[N,"#003454"] };
+const COLOR_MAKERS = {
+  classic: (r) => pl(HEX[r], r === "gold" ? { metalness: 0.9, roughness: 0.2 } : {}),
+  stickers: (r) => r === "white" ? plain("#ffffff") : r === "cream" ? plain("#fff4d0") : r === "dark" ? plain(K) : tt(STK[r][0], STK[r][1]),
+  chrome: (r) => r === "dark" ? pl("#1f2a38", { roughness: 0.25 }) : (r === "white" || r === "cream") ? pl(HEX[r], { roughness: 0.2 }) : cr(r === "gold" ? "#e9b93c" : mix(HEX[r], 0.1), { roughness: 0.14 }),
+  frost: (r) => r === "dark" ? pl("#0d2236", { roughness: 0.25 }) : glass(r === "white" ? "#e6f2ff" : HEX[r]),
+  zefir: (r) => sf(r === "dark" ? "#3a2a55" : mix(HEX[r], r === "white" ? 0 : 0.18)),
+};
+const HOME = makeHome({ THREE, V2, lathe, mesh, sphere, torus, rb, shapeExt, RoundedBoxGeometry, mergeVertices, alef, dice, clock, paw, apple, house, palette, heart, city, person, bricks, box, bolt, rainbow, book, gem, medal, trophy, star });
+window.homeNames = Object.keys(HOME);
+
 const YAW = { pawn: -0.5, rook: -0.5, bishop: -0.5, queen: -0.5, king: -0.5, knight: -0.55, trophy: -0.5, gear: 0, star: 0, medal: 0, gem: 0 };
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
@@ -296,7 +300,7 @@ window.render = (theme, name, bg) => {
   const scene = new THREE.Scene(); scene.environment = env; scene.environmentIntensity = T.env;
   const key = new THREE.DirectionalLight(0xffffff, T.key); key.position.set(-3, 5, 4); scene.add(key);
   const rim = new THREE.DirectionalLight(T.rimColor, T.rim); rim.position.set(4, 2, -3); scene.add(rim);
-  const obj = T.spec[name](); const holder = new THREE.Group(); holder.add(obj); holder.rotation.y = theme === "stickers" ? (YAW[name] ?? 0) : (YAW[name] ?? 0); scene.add(holder);
+  const obj = T.spec[name] ? T.spec[name]() : HOME[name](COLOR_MAKERS[theme]); const holder = new THREE.Group(); holder.add(obj); holder.rotation.y = theme === "stickers" ? (YAW[name] ?? 0) : (YAW[name] ?? 0); scene.add(holder);
   if (T.outline) outline(holder, T.outline);
   const box = new THREE.Box3().setFromObject(holder); const c = box.getCenter(new THREE.Vector3()); const sz = box.getSize(new THREE.Vector3());
   holder.position.sub(c);

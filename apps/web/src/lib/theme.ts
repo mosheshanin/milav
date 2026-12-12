@@ -127,13 +127,29 @@ export function onThemeChange(listener: (theme: Theme) => void): () => void {
   return () => listeners.delete(listener);
 }
 
+const paletteListeners = new Set<() => void>();
+
+/** Подписка на смену цветовой схемы (для `useSyncExternalStore`: объёмные значки берут набор картинок по схеме). */
+export function subscribePalette(listener: () => void): () => void {
+  paletteListeners.add(listener);
+  return () => paletteListeners.delete(listener);
+}
+
+/** Цветовая схема, применённая к странице сейчас. */
+export function currentPalette(): Palette {
+  const value = typeof document === "undefined" ? "" : document.documentElement.dataset.palette;
+  return PALETTES.includes(value as Palette) ? (value as Palette) : "classic";
+}
+
 /** Применяет тему к странице и красит шапку и фон Telegram в цвета приложения. Старые версии Telegram пропускаются. */
 export function applyTheme(choice: ThemeChoice = loadThemeChoice(), palette: Palette = loadPalette()): Theme {
   const tg = getTelegram();
   const theme = resolveTheme(choice, tg?.colorScheme, prefersDark());
   const root = document.documentElement;
   root.dataset.theme = theme;
+  const paletteChanged = root.dataset.palette !== palette;
   root.dataset.palette = palette;
+  if (paletteChanged) for (const listener of paletteListeners) listener();
   root.style.colorScheme = theme;
   const page = cssToken("--color-page", theme === "dark" ? "#0f172a" : "#f8fafc");
   const surface = cssToken("--color-surface", theme === "dark" ? "#1e293b" : "#ffffff");
