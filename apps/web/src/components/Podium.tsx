@@ -31,7 +31,7 @@ function initials(fullName: string): string {
 /** Аватар: фото, если человек разрешил и оно загрузилось; иначе инициалы (разрешил без фото) или фигура статуса. */
 function Avatar({ row, className }: { row: BoardRow; className: string }) {
   const [broken, setBroken] = useState(false);
-  const photo = row.profile?.photo;
+  const photo = row.profile?.photo ?? row.photo;
   if (photo && !broken) {
     return (
       <img

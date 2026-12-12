@@ -1,6 +1,7 @@
 import { ArrowLeft } from "lucide-react";
 import { useApp } from "../AppContext";
 import { Icon3D, statusIcon } from "./Icon3D";
+import { PhotoCircle } from "./PhotoCircle";
 import { Chip } from "./ui";
 
 export function Header({
@@ -51,7 +52,7 @@ export function Header({
           data-testid="status-button"
           className="relative flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl key key-accent-soft leading-none active:opacity-80"
         >
-          <Icon3D name={statusIcon(me.status.key)} className="size-8" />
+          <PhotoCircle photo={me.play.photoUrl} className="size-10" testId="header-photo" fallback={<Icon3D name={statusIcon(me.status.key)} className="size-8" />} />
           {me.play.unseenBadges > 0 && (
             <span className="absolute right-0 top-0 size-3 rounded-full bg-danger" data-testid="unseen-dot" aria-hidden />
           )}
@@ -62,7 +63,7 @@ export function Header({
           aria-label={`Статус: ${me.status.name}`}
           className="flex size-10 items-center justify-center rounded-full bg-accent-soft text-2xl key key-accent-soft leading-none"
         >
-          <Icon3D name={statusIcon(me.status.key)} className="size-8" />
+          <PhotoCircle photo={me.play.photoUrl} className="size-10" testId="header-photo" fallback={<Icon3D name={statusIcon(me.status.key)} className="size-8" />} />
         </span>
       )}
       {onSettings && (

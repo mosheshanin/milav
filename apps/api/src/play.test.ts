@@ -363,7 +363,7 @@ describe("настройки", () => {
     const res = await put("/api/settings", 1, { dailyGoal: 10, cohortExcluded: true, tz: "Asia/Tokyo" });
     expect(res.status).toBe(200);
     const { play } = (await res.json()) as any;
-    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m", news: true, leaderboardProfile: false });
+    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m", news: true, leaderboardProfile: false, showPhoto: false });
     expect(play.tz).toBe("Asia/Tokyo");
     expect((await meOf(1)).play.settings.dailyGoal).toBe(10);
   });
@@ -546,6 +546,48 @@ describe("таблица лидеров", () => {
     expect((await board(21)).top[0].profile).toBeUndefined();
     expect((await ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>())!.p).toBeNull();
     expect((await put("/api/settings", 21, { leaderboardProfile: "да" }, lb())).status).toBe(400);
+  });
+
+  it("«Моё фото»: аватар в шапке и в таблице на любом месте, фамилия по-прежнему только в тройке, выключение стирает фото", async () => {
+    const PHOTO = "https://t.me/i/userpic/320/AbC_123-xyz.jpg";
+    const signedIn = (id: number, user: Record<string, unknown>) => ({
+      Authorization: `tma ${signInitData(TOKEN, { id, first_name: "Анна", ...user })}`,
+    });
+    await seedParticipants(4);
+    await ctx.env.DB.prepare("UPDATE users SET show_photo = 1, photo_url = ?, last_name = 'Секрет' WHERE id = 103").bind(PHOTO).run();
+    await ctx.env.DB.prepare("UPDATE users SET lb_profile = 1, photo_url = ? WHERE id = 102").bind(PHOTO).run();
+    const all = (await board(21, "all")).top as any[];
+    // Четвёртое место с включённым «Моим фото» показывает аватар, но не фамилию; без него фото не видно, даже при старом согласии.
+    const four = all.find((r) => r.rank === 4);
+    expect(four.photo).toBe(PHOTO);
+    expect(four.profile).toBeUndefined();
+    expect(JSON.stringify(all)).not.toContain("Секрет");
+    expect(all.filter((r) => r.rank !== 4).every((r) => r.photo === undefined)).toBe(true);
+
+    // Анна: по умолчанию выключено, ссылка не хранится, в шапку фото не идёт.
+    const me0 = (await (await api("/api/me", { headers: signedIn(21, { photo_url: PHOTO }) }, lb())).json()) as any;
+    expect(me0.play.photoUrl).toBeNull();
+    expect(me0.play.settings.showPhoto).toBe(false);
+
+    // Включает: ссылка сохраняется и приходит для шапки; чужая ссылка не принимается.
+    const on = await api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify({ showPhoto: true }) }, lb());
+    const onBody = (await on.json()) as any;
+    expect(onBody.play.settings.showPhoto).toBe(true);
+    expect(onBody.play.photoUrl).toBe(PHOTO);
+    const evil = (await (await api("/api/me", { headers: signedIn(21, { photo_url: "https://evil.example/a.jpg" }) }, lb())).json()) as any;
+    expect(evil.play.photoUrl).toBeNull();
+    await api("/api/me", { headers: signedIn(21, { photo_url: PHOTO }) }, lb());
+
+    // Выключает «Моё фото»: фото стирается; если включено старое согласие, ссылка остаётся для тройки.
+    await api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify({ leaderboardProfile: true }) }, lb());
+    const putWithPhoto = (body: unknown) =>
+      api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify(body) }, lb());
+    expect((await putWithPhoto({ showPhoto: false })).status).toBe(200);
+    const q = () => ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>();
+    expect((await q())!.p).toBe(PHOTO);
+    expect((await putWithPhoto({ leaderboardProfile: false })).status).toBe(200);
+    expect((await q())!.p).toBeNull();
+    expect((await put("/api/settings", 21, { showPhoto: "да" }, lb())).status).toBe(400);
   });
 
   it("места по очкам, ничья делит место, вышедшие и забаненные не видны, id и username наружу не уходят", async () => {

@@ -29,6 +29,8 @@ export interface PlaySettings {
   news: boolean;
   /** Показывать моё фото и полное имя, если попаду в тройку таблицы лидеров (по умолчанию нет, 12.12.2026). */
   leaderboardProfile: boolean;
+  /** Показывать моё фото из Telegram в шапке и в таблице лидеров на любом месте (по умолчанию нет, 12.12.2026). */
+  showPhoto: boolean;
 }
 
 /** Блок «Мой путь» из GET /api/me. */
@@ -50,6 +52,8 @@ export interface PlayInfo {
   goal: { target: number; done: number; met: boolean } | null;
   activeDays: number;
   unseenBadges: number;
+  /** Ссылка на аватар Telegram для шапки: только если включено «Моё фото» и ссылка есть (12.12.2026). */
+  photoUrl: string | null;
   /** Итоги прошлой недели, если на ней были слова. */
   recap: { weekIdx: number; words: number; days: number } | null;
   settings: PlaySettings;
@@ -84,6 +88,8 @@ export interface BoardRow {
   lessons: number;
   /** Только у первых мест и только если человек разрешил: полное имя и ссылка на аватар Telegram (12.12.2026). */
   profile?: { fullName: string; photo: string | null };
+  /** Аватар Telegram у тех, кто включил «Моё фото» (`showPhoto`), на любом месте (12.12.2026). */
+  photo?: string;
   me?: true;
 }
 
@@ -124,4 +130,5 @@ export interface SettingsRequest {
   gender?: Gender;
   news?: boolean;
   leaderboardProfile?: boolean;
+  showPhoto?: boolean;
 }

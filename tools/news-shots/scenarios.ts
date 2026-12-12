@@ -326,6 +326,62 @@ export const SCENARIOS: Record<string, Scenario> = {
     }
   },
 
+  "2026-12-12-my-photo": async (kit) => {
+    someProgress();
+    await kit.open();
+    // Фото в кадре рисуется заглушкой разного цвета (по имени файла); в шапку ссылка подставляется в ответе /api/me:
+    // тестовый вход без initData стирает сохранённую ссылку, у настоящего ученика она приходит из Telegram.
+    const colors = ["#fde68a", "#bfdbfe", "#fbcfe8", "#bbf7d0", "#ddd6fe"];
+    const PHOTO_ME = "https://t.me/i/userpic/320/demo-anya.svg";
+    const photoFor = (url: string): string => {
+      const c = colors[(url.length + [...url].reduce((a, ch) => a + ch.charCodeAt(0), 0)) % colors.length]!;
+      return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="${c}"/><circle cx="50" cy="38" r="18" fill="#f59e0b"/><path d="M14 100c4-26 22-38 36-38s32 12 36 38z" fill="#f59e0b"/></svg>`;
+    };
+    await kit.page.context().route("https://t.me/**", (r) => r.fulfill({ status: 200, contentType: "image/svg+xml", body: photoFor(r.request().url()) }));
+    await kit.page.context().route("**/api/me", async (r) => {
+      const res = await r.fetch();
+      const body = (await res.json()) as { play: { photoUrl: string | null; settings: { showPhoto: boolean } } };
+      body.play.photoUrl = PHOTO_ME;
+      body.play.settings.showPhoto = true;
+      await r.fulfill({ response: res, json: body });
+    });
+    await kit.page.reload();
+    await kit.home();
+    await kit.scrollTop();
+    await kit.shot("header");
+    const week = weekIndex(localEpochDay(LEADERBOARD_TZ, Date.now()));
+    const now = Math.floor(Date.now() / 1000);
+    const people = [
+      { id: 9201, first: "Михаил", points: 212, lessons: 31, photo: "m" },
+      { id: 9202, first: "Давид", points: 190, lessons: 12, photo: "" },
+      { id: 9203, first: "Рита", points: 170, lessons: 20, photo: "r" },
+      { id: 9204, first: "Лея", points: 150, lessons: 9, photo: "l" },
+      { id: 9205, first: "Йоси", points: 110, lessons: 6, photo: "" },
+      { id: 9206, first: "Нета", points: 70, lessons: 3, photo: "n" },
+    ];
+    const ids = people.map((p) => p.id).join(", ");
+    try {
+      sql(
+        `DELETE FROM user_stats WHERE user_id IN (${ids}); DELETE FROM users WHERE id IN (${ids});` +
+          people
+            .map((p) => `INSERT INTO users (id, first_name, show_photo, photo_url) VALUES (${p.id}, '${p.first}', ${p.photo ? 1 : 0}, ${p.photo ? `'https://t.me/i/userpic/320/${p.photo}.svg'` : "NULL"});`)
+            .join(" ") +
+          people
+            .map((p) => `INSERT INTO user_stats (user_id, passed_lessons, lb_optin, lb_week_idx, lb_week_points, lb_updated_at, created_at) VALUES (${p.id}, ${p.lessons}, 1, ${week}, ${p.points}, ${now}, 1);`)
+            .join(" ") +
+          `UPDATE users SET show_photo = 1, photo_url = '${PHOTO_ME}' WHERE id = ${DEMO.id};
+           UPDATE user_stats SET lb_optin = 1, lb_week_idx = ${week}, lb_week_points = 130, passed_lessons = 4, lb_updated_at = ${now} WHERE user_id = ${DEMO.id};
+           DELETE FROM board_snapshots;`,
+      );
+      await kit.tap('[data-testid="open-leaderboard"]');
+      await kit.page.waitForSelector('[data-testid="board-podium"]');
+      await kit.wait(600);
+      await kit.shot("board");
+    } finally {
+      sql(`UPDATE users SET show_photo = 0, photo_url = NULL WHERE id = ${DEMO.id}; DELETE FROM user_stats WHERE user_id IN (${ids}); DELETE FROM users WHERE id IN (${ids});`);
+    }
+  },
+
   "2026-12-07-blitz": async (kit) => {
     someProgress();
     // Режим по умолчанию выключен для учеников: для съёмки включаем (только в локальной базе).

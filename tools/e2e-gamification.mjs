@@ -290,6 +290,16 @@ check((await page.locator('[data-testid="board-row-me"]').textContent()).include
   check((await text(page, "person-name")).includes("Tester"), "по нажатию на место открывается карточка человека с именем");
   await page.click('[aria-label="Закрыть"] >> nth=0');
   await page.waitForSelector('[data-testid="person-card"]', { state: "detached" });
+  // «Моё фото из Telegram»: по умолчанию выключено, включается и выключается, в базе отражается (в тестовом входе фото у Telegram нет).
+  const photoToggle = page.locator('[data-testid="toggle-show-photo"]');
+  check((await photoToggle.count()) === 1 && !(await photoToggle.isChecked()), "выключатель «Моё фото из Telegram» есть и по умолчанию выключен");
+  check((await page.locator('[data-testid="header-photo"]').count()) === 0, "без фото в шапке нет аватара");
+  await photoToggle.click();
+  await page.waitForFunction(() => document.querySelector('[data-testid="toggle-show-photo"]')?.checked === true);
+  check(queryRow(`SELECT show_photo AS s FROM users WHERE id=${A}`).s === 1, "«Моё фото» включено и сохранено на сервере");
+  await photoToggle.click();
+  await page.waitForFunction(() => document.querySelector('[data-testid="toggle-show-photo"]')?.checked === false);
+  check(queryRow(`SELECT show_photo AS s FROM users WHERE id=${A}`).s === 0, "«Моё фото» выключено и сохранено на сервере");
   check((await myRow.locator('[data-testid="board-points"]').getAttribute("aria-label")).includes("за неделю"), "на пьедестале очки подписаны «за неделю»");
   await page.click('[data-testid="board-all"]');
   await page.waitForFunction(() => document.querySelector('[data-testid="board-row-me"] [data-testid="board-points"]')?.textContent.trim() === "1");

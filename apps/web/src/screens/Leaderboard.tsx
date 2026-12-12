@@ -6,6 +6,7 @@ import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { Icon3D, statusIcon } from "../components/Icon3D";
 import { Toggle } from "../components/Controls";
+import { PhotoCircle } from "../components/PhotoCircle";
 import { Podium } from "../components/Podium";
 import { Button, Card, Chip } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
@@ -129,7 +130,7 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
                   {data.me.around.length > 0 ? (
                     data.me.around.map((row) => <Row key={`${row.rank}-${row.name}-${row.points}`} row={row} week={data.board === "week"} />)
                   ) : (
-                    <Row row={{ rank: data.me.rank ?? 0, name: myName, points: data.me.points, status: me.status, lessons: me.passedLessons, me: true }} week={data.board === "week"} />
+                    <Row row={{ rank: data.me.rank ?? 0, name: myName, points: data.me.points, status: me.status, lessons: me.passedLessons, me: true, ...(me.play.photoUrl ? { photo: me.play.photoUrl } : {}) }} week={data.board === "week"} />
                   )}
                 </ol>
               </section>
@@ -163,11 +164,19 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
                 </p>
                 <Toggle
                   label="Показывать моё фото и полное имя"
-                  hint="Только если вы войдёте в тройку лидеров: тогда другие увидят вашу фамилию и аватар из Telegram. Без этого в тройке только имя и фигура статуса. По умолчанию выключено, выключить можно в любой момент."
+                  hint="Только если вы войдёте в тройку лидеров: тогда другие увидят вашу фамилию и аватар из Telegram. Без этого в тройке только имя. По умолчанию выключено, выключить можно в любой момент."
                   checked={me.play.settings.leaderboardProfile}
                   disabled={busy}
                   testId="toggle-leaderboard-profile"
                   onChange={(v) => void saveSetting({ leaderboardProfile: v })}
+                />
+                <Toggle
+                  label="Моё фото из Telegram"
+                  hint="Ваш аватар виден в шапке приложения вместо фигуры статуса и другим в таблице на любом месте. Фамилия при этом не показывается. По умолчанию выключено."
+                  checked={me.play.settings.showPhoto}
+                  disabled={busy}
+                  testId="toggle-show-photo"
+                  onChange={(v) => void saveSetting({ showPhoto: v })}
                 />
                 <Button variant="ghost" block disabled={busy} onClick={() => void setParticipation(false)} data-testid="board-leave-button">
                   Выйти из таблицы
@@ -216,7 +225,7 @@ function Row({ row, week }: { row: BoardRow; week: boolean }) {
         data-testid="board-status"
         className="flex size-8 shrink-0 items-center justify-center rounded-full bg-accent-soft text-xl leading-none"
       >
-        <Icon3D name={statusIcon(row.status.key)} className="size-6" />
+        <PhotoCircle photo={row.photo} className="size-8" testId="board-photo" fallback={<Icon3D name={statusIcon(row.status.key)} className="size-6" />} />
       </span>
       <span className="min-w-0 flex-1 truncate">{row.name}</span>
       {row.me && <Chip tone="accent">Вы</Chip>}

@@ -49,8 +49,18 @@ export async function touchUser(db: D1Database, user: AuthUser): Promise<void> {
     )
     .bind(user.id, user.firstName, user.lastName ?? null, user.username ?? null, user.languageCode ?? null, user.startParam ?? "")
     .run();
-  // Аватар хранится только у тех, кто разрешил показывать его в тройке лидеров; у остальных остаётся пустым.
-  await db.prepare("UPDATE users SET photo_url = ? WHERE id = ? AND lb_profile = 1").bind(user.photoUrl ?? null, user.id).run();
+  await syncPhoto(db, user.id, user.photoUrl ?? null);
+}
+
+/**
+ * Аватар хранится только у тех, кто разрешил его показ (фото в тройке `lb_profile` или фото везде `show_photo`);
+ * у остальных поле пустое. Ссылка приходит из подписанных данных входа.
+ */
+export async function syncPhoto(db: D1Database, userId: number, photoUrl: string | null): Promise<void> {
+  await db
+    .prepare("UPDATE users SET photo_url = CASE WHEN lb_profile = 1 OR show_photo = 1 THEN ? ELSE NULL END WHERE id = ?")
+    .bind(photoUrl, userId)
+    .run();
 }
 
 export async function getLessonProgress(

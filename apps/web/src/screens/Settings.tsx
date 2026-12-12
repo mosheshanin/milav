@@ -201,6 +201,14 @@ export function Settings({
               onChange={(v) => void change({ leaderboard: v })}
             />
           )}
+          <Toggle
+            label="Моё фото из Telegram"
+            hint="Ваш аватар виден в шапке приложения вместо фигуры статуса. Если вы в таблице лидеров, другие тоже увидят его на любом месте (без фамилии). Статус остаётся на экране достижений. По умолчанию выключено."
+            checked={settings.showPhoto}
+            disabled={busy}
+            testId="toggle-show-photo"
+            onChange={(v) => void change({ showPhoto: v })}
+          />
           {features.leaderboard && settings.leaderboard && (
             <Toggle
               label="Показывать моё фото и полное имя в тройке лидеров"

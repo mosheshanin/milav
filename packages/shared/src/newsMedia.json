@@ -223,5 +223,21 @@
       "height": 1688,
       "bytes": 227282
     }
+  ],
+  "2026-12-12-my-photo": [
+    {
+      "file": "news/2026-12-12-my-photo/01-header.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 135955
+    },
+    {
+      "file": "news/2026-12-12-my-photo/02-board.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 174578
+    }
   ]
 }

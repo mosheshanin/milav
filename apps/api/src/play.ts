@@ -2,6 +2,7 @@
 // Клиент присылает только свои настройки и часовой пояс: очки, бейджи, дни и места считает сервер.
 import { Hono } from "hono";
 import {
+  cleanPhotoUrl,
   DAILY_GOAL_OPTIONS,
   featureOn,
   MAX_SEEN_IDS,
@@ -22,7 +23,7 @@ import { loadConfig, staffOf } from "./admin";
 import { buildLeaderboard, type Board } from "./board";
 import { parseJson, readBodyLimited } from "./body";
 import { buildCohort } from "./cohort";
-import { ensureUser } from "./db";
+import { ensureUser, syncPhoto } from "./db";
 import type { AppEnv, Bindings } from "./env";
 import { rateLimit } from "./rateLimit";
 import { logEvent } from "./telemetry";
@@ -86,14 +87,24 @@ export async function countUnseen(db: D1Database, userId: number): Promise<numbe
   return row?.n ?? 0;
 }
 
-/** Разрешил ли человек показывать своё фото и полное имя в тройке лидеров. */
-export async function profileConsent(db: D1Database, userId: number): Promise<boolean> {
-  const row = await db.prepare("SELECT lb_profile FROM users WHERE id = ?").bind(userId).first<{ lb_profile: number }>();
-  return row?.lb_profile === 1;
+/** Согласия на фото: в тройке лидеров с фамилией (`lb_profile`) и везде (`show_photo`), плюс сохранённая ссылка на аватар. */
+export interface ProfileInfo {
+  leaderboardProfile: boolean;
+  showPhoto: boolean;
+  photoUrl: string | null;
+}
+
+export async function profileConsent(db: D1Database, userId: number): Promise<ProfileInfo> {
+  const row = await db
+    .prepare("SELECT lb_profile, show_photo, photo_url FROM users WHERE id = ?")
+    .bind(userId)
+    .first<{ lb_profile: number; show_photo: number; photo_url: string | null }>();
+  const showPhoto = row?.show_photo === 1;
+  return { leaderboardProfile: row?.lb_profile === 1, showPhoto, photoUrl: showPhoto ? cleanPhotoUrl(row?.photo_url) : null };
 }
 
 /** Блок «Мой путь» для приложения. */
-export function buildPlayInfo(stats: Stats, unseenBadges: number, now: number, features: PlayInfo["features"], leaderboardProfile = false): PlayInfo {
+export function buildPlayInfo(stats: Stats, unseenBadges: number, now: number, features: PlayInfo["features"], profile: ProfileInfo = { leaderboardProfile: false, showPhoto: false, photoUrl: null }): PlayInfo {
   const view = viewPlay(stats.play, localEpochDay(stats.tz, now * 1000), stats.dailyGoal);
   return {
     tz: stats.tz,
@@ -110,8 +121,9 @@ export function buildPlayInfo(stats: Stats, unseenBadges: number, now: number, f
     goal: view.goal,
     activeDays: stats.play.activeDays,
     unseenBadges,
+    photoUrl: profile.photoUrl,
     recap: view.recap,
-    settings: { dailyGoal: stats.dailyGoal, leaderboard: stats.lbOptin && !stats.lbBanned, cohortExcluded: stats.cohortExcluded, gender: stats.gender, news: !stats.newsOff, leaderboardProfile },
+    settings: { dailyGoal: stats.dailyGoal, leaderboard: stats.lbOptin && !stats.lbBanned, cohortExcluded: stats.cohortExcluded, gender: stats.gender, news: !stats.newsOff, leaderboardProfile: profile.leaderboardProfile, showPhoto: profile.showPhoto },
     features,
   };
 }
@@ -175,7 +187,7 @@ playRoutes.post("/api/achievements/seen", requireUser, rateLimit("seen"), async 
   return c.json({ ok: true, marked: res.meta?.changes ?? 0 });
 });
 
-const SETTING_KEYS = new Set(["leaderboard", "dailyGoal", "tz", "cohortExcluded", "gender", "news", "leaderboardProfile"]);
+const SETTING_KEYS = new Set(["leaderboard", "dailyGoal", "tz", "cohortExcluded", "gender", "news", "leaderboardProfile", "showPhoto"]);
 
 // Настройки: цель дня, участие в таблице, учёт в сравнении, часовой пояс, род для фраз-примеров, новости о приложении.
 playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) => {
@@ -189,6 +201,7 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
   if (req.cohortExcluded !== undefined && typeof req.cohortExcluded !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.news !== undefined && typeof req.news !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.leaderboardProfile !== undefined && typeof req.leaderboardProfile !== "boolean") return c.json({ error: "bad_request" }, 400);
+  if (req.showPhoto !== undefined && typeof req.showPhoto !== "boolean") return c.json({ error: "bad_request" }, 400);
   if (req.gender !== undefined && !isGender(req.gender)) return c.json({ error: "bad_request" }, 400);
   if (req.dailyGoal !== undefined && !(DAILY_GOAL_OPTIONS as readonly unknown[]).includes(req.dailyGoal)) {
     return c.json({ error: "bad_goal" }, 400);
@@ -224,11 +237,13 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
     sets.push("news_off = ?");
     values.push(req.news ? 0 : 1);
   }
-  // Согласие на фото и полное имя в тройке (12.12.2026): ссылку на аватар берём из подписанных данных входа и храним только при согласии.
-  if (req.leaderboardProfile !== undefined) {
-    await c.env.DB.prepare("UPDATE users SET lb_profile = ?, photo_url = ? WHERE id = ?")
-      .bind(req.leaderboardProfile ? 1 : 0, req.leaderboardProfile ? (user.photoUrl ?? null) : null, user.id)
+  // Согласия на фото (12.12.2026): «фамилия и фото в тройке» и «моё фото везде». Ссылку на аватар берём из подписанных
+  // данных входа и храним, пока включено хотя бы одно согласие.
+  if (req.leaderboardProfile !== undefined || req.showPhoto !== undefined) {
+    await c.env.DB.prepare("UPDATE users SET lb_profile = COALESCE(?, lb_profile), show_photo = COALESCE(?, show_photo) WHERE id = ?")
+      .bind(req.leaderboardProfile === undefined ? null : req.leaderboardProfile ? 1 : 0, req.showPhoto === undefined ? null : req.showPhoto ? 1 : 0, user.id)
       .run();
+    await syncPhoto(c.env.DB, user.id, user.photoUrl ?? null);
   }
   if (sets.length > 0) {
     await c.env.DB.prepare(`UPDATE user_stats SET ${sets.join(", ")} WHERE user_id = ?`).bind(...values, user.id).run();
