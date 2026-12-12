@@ -1,6 +1,6 @@
 // Огонь для карточки «Быстрого круга» при неверном ответе (07.12.2026).
 // Шейдер взят из компонента «Burn Confirm» (Louis Studios, https://studios.lou15.com), присланного владельцем для
-// интеграции: огонь «съедает» страницу кругом от точки нажатия. Единственное изменение: внутри кольца шейдер прозрачный (в оригинале там закрашенная страница).
+// интеграции: огонь «съедает» страницу кругом от точки нажатия. Изменение: внутри кольца шейдер не закрашивает страницу цветом бумаги, а оставляет чёрную выжженную область (12.12.2026; 07.12 там была прозрачность).
 export const BURN_VERT = "attribute vec2 p; void main(){ gl_Position = vec4(p, 0.0, 1.0); }";
 export const BURN_FRAG = `
 precision highp float;
@@ -63,7 +63,7 @@ void main(){
     // stars and embers on the dark side
     float inner = smoothstep(0.0, 0.05, t);
     float up = 1.0 - down;
-    float dens = inner * (0.035 + 0.07 * u_stars) + u_fl * exp(-t / 0.06) * (0.1 + 1.2 * up * up);
+    float dens = inner * (0.008 + 0.02 * u_stars) + u_fl * exp(-t / 0.06) * (0.1 + 1.2 * up * up);
     float r2; float m;
     float sm = 0.0;
     float lit = smoothstep(0.55, 0.9, dot(col, vec3(0.333))); // ash reads dark against the white heat
@@ -71,9 +71,9 @@ void main(){
     m = speck(q, 30.0, 0.22, 1.0, dens * 1.3, r2); sm = max(sm, m); col = mix(col, mix(mix(u_c2, hot, r2), ashc, lit), m * mix(0.55 + 0.45 * sin(u_t * 3.0 + r2 * 40.0), 0.9, lit));
     m = speck(q, 52.0, 0.34, 2.0, dens, r2); sm = max(sm, m); col = mix(col, mix(mix(u_c2, hot, r2 * 0.8), ashc * 0.7, lit), m * 0.9);
     m = speck(q, 88.0, 0.15, 3.0, dens * 0.8, r2); sm = max(sm, m); col = mix(col, mix(hot, u_c2, r2 * 0.6), m * (0.5 + 0.5 * sin(u_t * 2.0 + r2 * 31.0)) * (1.0 - lit));
-    // Изменение для «Быстрого круга»: внутри кольца прозрачно (интерфейс виден), непрозрачны только кромка, пламя и искры.
-    float depth = 1.0 - smoothstep(0.015, 0.16, t);
-    a = clamp(max(max(depth, sm * 0.95), smoothstep(0.02, 0.25, fl) * (1.0 - smoothstep(0.08, 0.4, t))), 0.0, 1.0);
+    // Изменение для «Быстрого круга»: всё, что огонь уже прошёл, становится чёрным и непрозрачным (за кромкой пламени остаётся
+    // уголь с тлеющими искрами), страница под ним не видна.
+    a = 1.0;
     col *= a;
   } else {
     // smoke left on the paper

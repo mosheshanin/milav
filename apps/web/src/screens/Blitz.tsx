@@ -72,6 +72,8 @@ type Calib = { step: "neutral" | "right"; live: number; retry: boolean };
 /** Пауза показа после ответа: верный быстрее, ошибка дольше, чтобы успеть прочитать верный перевод. */
 const SHOW_RIGHT_MS = 800;
 const SHOW_WRONG_MS = 1600;
+/** За сколько до новой карточки гаснет чёрное после огня. */
+const BLACKOUT_FADE_MS = 250;
 
 function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse; onBack: () => void; onAgain: () => void }) {
   const { invalidate } = useApp();
@@ -90,6 +92,9 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
   phaseRef.current = phase;
   const awaiting = useRef(true);
   const timer = useRef<number | undefined>(undefined);
+  const fadeTimer = useRef<number | undefined>(undefined);
+  /** Экран залит чёрным после огня: подсказка с верным ответом поднимается над ним светлым цветом. */
+  const [blackout, setBlackout] = useState(false);
   const pending = useRef<BlitzAnswerRequest["answers"]>([]);
   const sending = useRef(false);
   const calibrator = useRef(createCalibrator());
@@ -158,6 +163,8 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
     awaiting.current = true;
     setFeedback(null);
     // Огонь и свечение прошлого ответа убираем, новая карточка появляется сразу по центру (анимация «blitz-in»).
+    window.clearTimeout(fadeTimer.current);
+    setBlackout(false);
     burn.current?.stop();
     burn.current = null;
     party.current?.stop();
@@ -195,12 +202,21 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
           el.style.webkitMaskImage = el.style.maskImage = mask;
         })
       : null;
-    if (started) burn.current = started;
-    else el.classList.add("blitz-wrong");
+    if (started) {
+      burn.current = started;
+      setBlackout(true);
+      // Огонь оставляет чёрное; перед новой карточкой оно плавно гаснет.
+      window.clearTimeout(fadeTimer.current);
+      fadeTimer.current = window.setTimeout(() => {
+        burn.current?.fadeOut(BLACKOUT_FADE_MS);
+        setBlackout(false);
+      }, SHOW_WRONG_MS - BLACKOUT_FADE_MS);
+    } else el.classList.add("blitz-wrong");
   }, []);
 
   useEffect(
     () => () => {
+      window.clearTimeout(fadeTimer.current);
       burn.current?.stop();
       party.current?.stop();
     },
@@ -431,7 +447,7 @@ function BlitzRun({ session, onBack, onAgain }: { session: BlitzSessionResponse;
           </p>
         )}
 
-        <p className={`min-h-7 text-center text-lg font-semibold ${feedback ? (feedback.correct ? "text-success" : "text-danger") : "text-ink-soft"}`} data-testid="blitz-feedback" role="status">
+        <p className={`min-h-7 text-center text-lg font-semibold ${blackout ? "relative z-[60] text-white" : feedback ? (feedback.correct ? "text-success" : "text-danger") : "text-ink-soft"}`} data-testid="blitz-feedback" role="status">
           {feedback ? (
             <span className="inline-flex items-center gap-1">
               {feedback.correct ? <CheckCircle2 className="size-icon" aria-hidden /> : <XCircle className="size-icon" aria-hidden />}

@@ -2,6 +2,8 @@ import { BURN_FRAG, BURN_VERT } from "./burnShader";
 
 /** Огонь идёт кругом от центра `origin` по всему экрану (холст `canvas` на весь экран, WebGL), `ms` миллисекунд. */
 export interface Burn {
+  /** Плавно погасить чёрное (за `ms` миллисекунд), чтобы под ним показался интерфейс. */
+  fadeOut: (ms: number) => void;
   /** Убрать огонь и очистить холст. */
   stop: () => void;
 }
@@ -14,8 +16,8 @@ const sstep = (a: number, b: number, v: number) => {
   return t * t * (3 - 2 * t);
 };
 
-/** Цвет обугленного края и «белого жара» перед огнём. */
-const CHAR: Rgb = [0.05, 0.03, 0.03];
+/** Цвет выжженной области (почти чёрный) и «белого жара» перед огнём. */
+const CHAR: Rgb = [0.01, 0.01, 0.012];
 const PAPER: Rgb = [1, 0.97, 0.9];
 
 const FIRE: { c0: Rgb; c1: Rgb; c2: Rgb; c3: Rgb; glow: Rgb } = {
@@ -76,6 +78,8 @@ export function startBurn(
   const dpr = clamp(Math.min(window.devicePixelRatio || 1, Math.sqrt(2.2e6 / (w * h))), 0.75, 2);
   canvas.width = Math.round(w * dpr);
   canvas.height = Math.round(h * dpr);
+  canvas.style.transition = "";
+  canvas.style.opacity = "";
   canvas.style.display = "block";
   const ox = origin.x;
   const oy = origin.y;
@@ -121,12 +125,19 @@ export function startBurn(
   raf = requestAnimationFrame(draw);
 
   return {
+    fadeOut(fadeMs) {
+      if (stopped) return;
+      canvas.style.transition = `opacity ${fadeMs}ms ease-out`;
+      canvas.style.opacity = "0";
+    },
     stop() {
       stopped = true;
       if (raf) cancelAnimationFrame(raf);
       g.clearColor(0, 0, 0, 0);
       g.clear(g.COLOR_BUFFER_BIT);
       canvas.style.display = "none";
+      canvas.style.transition = "";
+      canvas.style.opacity = "";
     },
   };
 }
