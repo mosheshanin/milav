@@ -140,14 +140,17 @@ export function App() {
       )}
       {screen.name === "settings" && (
         <Settings
-          onBack={() => setScreen(screen.from === "achievements" ? ACHIEVEMENTS : HOME)}
+          onBack={() => setScreen(screen.from === "achievements" ? ACHIEVEMENTS : screen.from === "leaderboard" ? LEADERBOARD : HOME)}
           onAdmin={() => setScreen(ADMIN)}
           onReview={() => setScreen(REVIEW)}
           onPrivacy={() => setScreen({ name: "privacy", from: screen.from })}
+          focusPrivacy={screen.from === "leaderboard"}
         />
       )}
       {screen.name === "privacy" && <Privacy onBack={() => setScreen({ name: "settings", from: screen.from })} />}
-      {screen.name === "leaderboard" && <Leaderboard onBack={() => setScreen(HOME)} />}
+      {screen.name === "leaderboard" && (
+        <Leaderboard onBack={() => setScreen(HOME)} onSettings={() => setScreen({ name: "settings", from: "leaderboard" })} />
+      )}
       {screen.name === "admin" && (
         <AdminOnly onBack={() => setScreen(HOME)}>
           <Admin onBack={() => setScreen({ name: "settings", from: "home" })} onRecord={() => setScreen({ name: "record", from: "admin" })} />

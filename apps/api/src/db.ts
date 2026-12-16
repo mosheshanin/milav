@@ -31,7 +31,8 @@ function toProgress(wordId: string, row?: ProgressRow | null): WordProgress {
 /** Создаёт пользователя, если его ещё нет (нужно для внешних ключей). */
 export async function ensureUser(db: D1Database, user: AuthUser): Promise<void> {
   await db
-    .prepare("INSERT OR IGNORE INTO users (id, first_name, last_name, username, language_code, source) VALUES (?, ?, ?, ?, ?, ?)")
+    // Новый ученик сразу с «Моё фото из Telegram» (по умолчанию включено с 16.12.2026, миграция 0023).
+    .prepare("INSERT OR IGNORE INTO users (id, first_name, last_name, username, language_code, source, show_photo) VALUES (?, ?, ?, ?, ?, ?, 1)")
     .bind(user.id, user.firstName, user.lastName ?? null, user.username ?? null, user.languageCode ?? null, user.startParam ?? "")
     .run();
 }
@@ -43,7 +44,7 @@ export async function ensureUser(db: D1Database, user: AuthUser): Promise<void> 
 export async function touchUser(db: D1Database, user: AuthUser): Promise<void> {
   await db
     .prepare(
-      `INSERT INTO users (id, first_name, last_name, username, language_code, source) VALUES (?, ?, ?, ?, ?, ?)
+      `INSERT INTO users (id, first_name, last_name, username, language_code, source, show_photo) VALUES (?, ?, ?, ?, ?, ?, 1)
        ON CONFLICT(id) DO UPDATE SET first_name = excluded.first_name, last_name = excluded.last_name,
          username = excluded.username, language_code = excluded.language_code, last_seen_at = datetime('now')`,
     )
@@ -53,12 +54,12 @@ export async function touchUser(db: D1Database, user: AuthUser): Promise<void> {
 }
 
 /**
- * Аватар хранится только у тех, кто разрешил его показ (фото в тройке `lb_profile` или фото везде `show_photo`);
- * у остальных поле пустое. Ссылка приходит из подписанных данных входа.
+ * Аватар хранится только у тех, у кого включено «Моё фото из Telegram» (`show_photo`, по умолчанию включено с 16.12.2026);
+ * у выключивших поле пустое. Ссылка приходит из подписанных данных входа.
  */
 export async function syncPhoto(db: D1Database, userId: number, photoUrl: string | null): Promise<void> {
   await db
-    .prepare("UPDATE users SET photo_url = CASE WHEN lb_profile = 1 OR show_photo = 1 THEN ? ELSE NULL END WHERE id = ?")
+    .prepare("UPDATE users SET photo_url = CASE WHEN show_photo = 1 THEN ? ELSE NULL END WHERE id = ?")
     .bind(photoUrl, userId)
     .run();
 }

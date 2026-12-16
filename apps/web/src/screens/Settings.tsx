@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { BookCheck, Check, Copy, FileText, Shield } from "lucide-react";
 import { DAILY_GOAL_OPTIONS, LEARNER_GENDERS, LEARNER_GENDER_TITLES, STAFF_ROLE_TITLES, type SettingsRequest } from "@milav/shared";
 import { api } from "../api";
@@ -39,14 +39,20 @@ export function Settings({
   onAdmin,
   onReview,
   onPrivacy,
+  focusPrivacy = false,
 }: {
   onBack: () => void;
   onAdmin: () => void;
   onReview: () => void;
   onPrivacy: () => void;
+  /** Открыты из таблицы лидеров: сразу показать раздел «Приватность» (фото и фамилия). */
+  focusPrivacy?: boolean;
 }) {
   const { me, applyPlay } = useApp();
   const { settings, features } = me.play;
+  useEffect(() => {
+    if (focusPrivacy) document.getElementById("privacy")?.scrollIntoView({ block: "start" });
+  }, [focusPrivacy]);
   const [busy, setBusy] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
   const [vibration, setVibration] = useState(hapticsEnabled);
@@ -190,11 +196,11 @@ export function Settings({
           )}
         </Section>
 
-        <Section title="Приватность">
+        <Section title="Приватность" id="privacy">
           {features.leaderboard && (
             <Toggle
               label="Показывать меня в таблице лидеров"
-              hint="Другие увидят ваше имя из Telegram (без фамилии и имени пользователя), статус, число сданных уроков и очки."
+              hint={`Другие увидят ваше имя из Telegram (без фамилии и имени пользователя)${settings.showPhoto ? ", фото из Telegram" : ""}, статус, число сданных уроков и очки.`}
               checked={settings.leaderboard}
               disabled={busy}
               testId="toggle-leaderboard"
@@ -203,7 +209,7 @@ export function Settings({
           )}
           <Toggle
             label="Моё фото из Telegram"
-            hint="Ваш аватар виден в шапке приложения вместо фигуры статуса. Если вы в таблице лидеров, другие тоже увидят его на любом месте (без фамилии). Статус остаётся на экране достижений. По умолчанию выключено."
+            hint="Ваш аватар из Telegram виден в шапке приложения вместо фигуры статуса, а если вы в таблице лидеров, то и другим на любом месте. Статус остаётся на экране достижений. По умолчанию включено; выключите, и вместо фото будет фигура статуса."
             checked={settings.showPhoto}
             disabled={busy}
             testId="toggle-show-photo"
@@ -211,8 +217,8 @@ export function Settings({
           />
           {features.leaderboard && settings.leaderboard && (
             <Toggle
-              label="Показывать моё фото и полное имя в тройке лидеров"
-              hint="Если вы войдёте в тройку, другие увидят вашу фамилию и аватар из Telegram. Выключено: в тройке только имя и фигура статуса."
+              label="Показывать фамилию в тройке лидеров"
+              hint="Если вы войдёте в тройку, другие увидят ваше имя вместе с фамилией из Telegram. По умолчанию выключено: везде видно только имя."
               checked={settings.leaderboardProfile}
               disabled={busy}
               testId="toggle-leaderboard-profile"

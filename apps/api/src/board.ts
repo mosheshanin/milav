@@ -91,7 +91,7 @@ export async function ensureSnapshot(db: D1Database, board: Board, now: number):
 
 interface Participant {
   name: string;
-  /** Полное имя и аватар: только у тех, кто разрешил (users.lb_profile), и только для первых мест. */
+  /** Полное имя: только у тех, кто разрешил (users.lb_profile), и только для первых мест; фото в нём только при «Моё фото» (show_photo). */
   profile?: { fullName: string; photo: string | null };
   /** Аватар у тех, кто включил «Моё фото» (users.show_photo), на любом месте. */
   photo?: string;
@@ -116,8 +116,9 @@ async function participants(db: D1Database, ids: number[]): Promise<Map<number, 
   return new Map(
     results.map((r) => {
       const { key, name, symbol } = statusForPassedLessons(r.passed);
-      const profile = r.profile === 1 ? { fullName: cleanFullName(r.name, r.last), photo: cleanPhotoUrl(r.photo) } : undefined;
+      // Фото только по «Моё фото из Telegram» (16.12.2026); `lb_profile` теперь только про фамилию в тройке.
       const photo = r.show === 1 ? cleanPhotoUrl(r.photo) : null;
+      const profile = r.profile === 1 ? { fullName: cleanFullName(r.name, r.last), photo } : undefined;
       return [r.id, { name: cleanDisplayName(r.name), ...(profile ? { profile } : {}), ...(photo ? { photo } : {}), status: { key, name, symbol }, lessons: r.passed }];
     }),
   );
@@ -144,7 +145,7 @@ export async function buildLeaderboard(db: D1Database, board: Board, viewer: Sta
     const person = people.get(id);
     if (person === undefined) return null;
     const rank = ranks[i]!;
-    // Полное имя и аватар видны только на пьедестале и только тем, кто это разрешил.
+    // Полное имя видно только на пьедестале и только тем, кто это разрешил.
     const profile = rank <= PODIUM_PLACES ? person.profile : undefined;
     return { rank, name: person.name, points, status: person.status, lessons: person.lessons, ...(profile ? { profile } : {}), ...(person.photo ? { photo: person.photo } : {}), ...(id === viewer.userId ? { me: true as const } : {}) };
   };

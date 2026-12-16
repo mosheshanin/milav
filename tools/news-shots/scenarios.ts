@@ -479,4 +479,20 @@ export const SCENARIOS: Record<string, Scenario> = {
       sql(`DELETE FROM user_stats WHERE user_id IN (${ids}); DELETE FROM users WHERE id IN (${ids}); DELETE FROM board_snapshots;`);
     }
   },
+
+  "2026-12-16-photo-default": async (kit) => {
+    someProgress();
+    // Как у всех с 16.12.2026: «Моё фото» включено, фамилия выключена.
+    sql(`UPDATE users SET show_photo = 1, lb_profile = 0 WHERE id = ${DEMO.id};`);
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-leaderboard"]');
+    await kit.page.waitForSelector('[data-testid="board-privacy-settings"]');
+    await kit.scrollTo('[data-testid="board-privacy-settings"]', 0.6);
+    await kit.wait(400);
+    await kit.tap('[data-testid="board-privacy-settings"]');
+    await kit.page.waitForSelector('[data-testid="section-privacy"]');
+    await kit.wait(600);
+    await kit.shot("privacy");
+  },
 };

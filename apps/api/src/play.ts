@@ -87,7 +87,7 @@ export async function countUnseen(db: D1Database, userId: number): Promise<numbe
   return row?.n ?? 0;
 }
 
-/** Согласия на фото: в тройке лидеров с фамилией (`lb_profile`) и везде (`show_photo`), плюс сохранённая ссылка на аватар. */
+/** Согласия: фамилия в тройке лидеров (`lb_profile`) и «Моё фото из Telegram» (`show_photo`, по умолчанию включено с 16.12.2026), плюс сохранённая ссылка на аватар. */
 export interface ProfileInfo {
   leaderboardProfile: boolean;
   showPhoto: boolean;
@@ -237,8 +237,8 @@ playRoutes.put("/api/settings", requireUser, rateLimit("settings"), async (c) =>
     sets.push("news_off = ?");
     values.push(req.news ? 0 : 1);
   }
-  // Согласия на фото (12.12.2026): «фамилия и фото в тройке» и «моё фото везде». Ссылку на аватар берём из подписанных
-  // данных входа и храним, пока включено хотя бы одно согласие.
+  // «Фамилия в тройке» (lb_profile) и «Моё фото из Telegram» (show_photo, по умолчанию включено с 16.12.2026). Ссылку на
+  // аватар берём из подписанных данных входа и храним, пока фото включено.
   if (req.leaderboardProfile !== undefined || req.showPhoto !== undefined) {
     await c.env.DB.prepare("UPDATE users SET lb_profile = COALESCE(?, lb_profile), show_photo = COALESCE(?, show_photo) WHERE id = ?")
       .bind(req.leaderboardProfile === undefined ? null : req.leaderboardProfile ? 1 : 0, req.showPhoto === undefined ? null : req.showPhoto ? 1 : 0, user.id)

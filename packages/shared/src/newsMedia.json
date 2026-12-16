@@ -271,5 +271,14 @@
       "height": 1688,
       "bytes": 176251
     }
+  ],
+  "2026-12-16-photo-default": [
+    {
+      "file": "news/2026-12-16-photo-default/01-privacy.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 197777
+    }
   ]
 }

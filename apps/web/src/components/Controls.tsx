@@ -3,9 +3,9 @@
 import type { ReactNode } from "react";
 import { Card } from "./ui";
 
-export function Section({ title, children }: { title: string; children: ReactNode }) {
+export function Section({ title, children, id }: { title: string; children: ReactNode; id?: string }) {
   return (
-    <section className="flex flex-col gap-2">
+    <section className="flex scroll-mt-4 flex-col gap-2" id={id} data-testid={id ? `section-${id}` : undefined}>
       <h2 className="text-lg font-bold">{title}</h2>
       <Card className="flex flex-col gap-block">{children}</Card>
     </section>

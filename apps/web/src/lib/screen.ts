@@ -3,6 +3,9 @@
 // Экран хранится в sessionStorage, а не в адресе: Telegram передаёт параметры запуска (initData) в хеше адреса,
 // и менять его опасно для входа. sessionStorage живёт, пока открыто окно приложения, и переживает перезагрузку.
 
+/** Откуда открыты «Настройки» (туда ведёт «назад»); из таблицы лидеров они открываются на разделе «Приватность». */
+export type SettingsFrom = "home" | "achievements" | "leaderboard";
+
 export type Screen =
   | { name: "home" }
   | { name: "study"; lessonId: string }
@@ -21,10 +24,10 @@ export type Screen =
   | { name: "numbers" }
   /** «Мои слова»: выученные слова и когда их повторять. */
   | { name: "words" }
-  /** Настройки; `from` это экран, куда ведёт «назад» (главная или достижения). */
-  | { name: "settings"; from: "home" | "achievements" }
+  /** Настройки; `from` это экран, куда ведёт «назад» (главная, достижения или таблица лидеров). */
+  | { name: "settings"; from: SettingsFrom }
   /** Политика конфиденциальности (из «Настроек»; «назад» ведёт в них же с тем же `from`). */
-  | { name: "privacy"; from: "home" | "achievements" }
+  | { name: "privacy"; from: SettingsFrom }
   /** Панель администратора (только команда, docs/ADMIN.md). */
   | { name: "admin" }
   /** Проверка слов для проверяющего (раздел «Контент» без остальной панели, docs/ADMIN.md, этап 3). */
@@ -110,7 +113,7 @@ export function restoreScreen(storage: ScreenStorage | null, lessonExists: (less
   if (name === "repeat" || name === "numbers" || name === "blitz") return HOME;
   if (name === "settings" || name === "privacy") {
     const from = (raw as { from?: unknown }).from;
-    return { name, from: from === "achievements" ? "achievements" : "home" };
+    return { name, from: from === "achievements" || from === "leaderboard" ? from : "home" };
   }
   if ((name === "study" || name === "quiz" || name === "practice") && typeof lessonId === "string" && lessonExists(lessonId)) {
     return { name: "study", lessonId };

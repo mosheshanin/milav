@@ -374,7 +374,7 @@ describe("настройки", () => {
     const res = await put("/api/settings", 1, { dailyGoal: 10, cohortExcluded: true, tz: "Asia/Tokyo" });
     expect(res.status).toBe(200);
     const { play } = (await res.json()) as any;
-    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m", news: true, leaderboardProfile: false, showPhoto: false });
+    expect(play.settings).toEqual({ dailyGoal: 10, leaderboard: true, cohortExcluded: true, gender: "m", news: true, leaderboardProfile: false, showPhoto: true });
     expect(play.tz).toBe("Asia/Tokyo");
     expect((await meOf(1)).play.settings.dailyGoal).toBe(10);
   });
@@ -520,29 +520,32 @@ describe("таблица лидеров", () => {
     expect((await api("/api/leaderboard", { as: 1 }, lb())).status).toBe(200);
   });
 
-  it("фото и фамилия: только у согласившихся, только на пьедестале, ссылка только t.me, выключение стирает фото", async () => {
+  it("фамилия только у согласившихся и только на пьедестале; фото по «Моё фото» (по умолчанию включено), ссылка только t.me", async () => {
     const PHOTO = "https://t.me/i/userpic/320/AbC_123-xyz.jpg";
     const signedIn = (id: number, user: Record<string, unknown>) => ({
       Authorization: `tma ${signInitData(TOKEN, { id, first_name: "Анна", ...user })}`,
     });
-    // Анна входит с фамилией и фото, ничего не включая: ни фамилии, ни фото нет ни в таблице, ни в базе.
+    // Анна входит с фамилией и фото, ничего не включая: фото видно (по умолчанию с 16.12.2026), фамилии нет.
     await api("/api/me", { headers: signedIn(21, { last_name: "Кравец", photo_url: PHOTO }) }, lb());
     await finishWord(21, 0);
     await finishWord(21, 1);
     let top = (await board(21)).top;
-    expect(top[0].name).toBe("Анна");
+    expect(top[0]).toMatchObject({ name: "Анна", photo: PHOTO });
     expect(top[0].profile).toBeUndefined();
-    expect((await ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>())!.p).toBeNull();
+    expect(JSON.stringify(top)).not.toContain("Кравец");
 
-    // Включает согласие (initData с фото в этом же запросе): появляются полное имя и фото.
+    // Включает фамилию: появляется полное имя, фото в нём то же.
     const on = await api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { last_name: "Кравец", photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify({ leaderboardProfile: true }) }, lb());
     expect(on.status).toBe(200);
     expect(((await on.json()) as any).play.settings.leaderboardProfile).toBe(true);
     top = (await board(21)).top;
     expect(top[0].profile).toEqual({ fullName: "Анна Кравец", photo: PHOTO });
-    // Чужая ссылка в данных входа не принимается: вместо фото null.
+    // Чужая ссылка в данных входа не принимается: фото нет нигде.
     await api("/api/me", { headers: signedIn(21, { last_name: "Кравец", photo_url: "https://evil.example/a.jpg" }) }, lb());
-    expect((await board(21)).top[0].profile).toEqual({ fullName: "Анна Кравец", photo: null });
+    top = (await board(21)).top;
+    expect(top[0].profile).toEqual({ fullName: "Анна Кравец", photo: null });
+    expect(top[0].photo).toBeUndefined();
+    await api("/api/me", { headers: signedIn(21, { last_name: "Кравец", photo_url: PHOTO }) }, lb());
 
     // Согласие без попадания в тройку ничего не раскрывает: четвёртое место показывается без фамилии.
     await seedParticipants(4);
@@ -552,52 +555,54 @@ describe("таблица лидеров", () => {
     for (const row of all) if (row.rank > 3) expect(row.profile).toBeUndefined();
     expect(JSON.stringify(all)).not.toContain("Секрет");
 
-    // Выключает: профиль и ссылка стираются.
+    // Выключает «Моё фото» при включённой фамилии: ссылка стирается, в тройке фамилия без фото.
+    expect((await put("/api/settings", 21, { showPhoto: false }, lb())).status).toBe(200);
+    expect((await ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>())!.p).toBeNull();
+    top = (await board(21)).top;
+    expect(top[0].profile).toEqual({ fullName: "Анна Кравец", photo: null });
+    // Выключает фамилию: профиль пропадает.
     expect((await put("/api/settings", 21, { leaderboardProfile: false }, lb())).status).toBe(200);
     expect((await board(21)).top[0].profile).toBeUndefined();
-    expect((await ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>())!.p).toBeNull();
     expect((await put("/api/settings", 21, { leaderboardProfile: "да" }, lb())).status).toBe(400);
   });
 
-  it("«Моё фото»: аватар в шапке и в таблице на любом месте, фамилия по-прежнему только в тройке, выключение стирает фото", async () => {
+  it("«Моё фото»: по умолчанию включено, аватар в шапке и в таблице на любом месте, выключение стирает фото", async () => {
     const PHOTO = "https://t.me/i/userpic/320/AbC_123-xyz.jpg";
     const signedIn = (id: number, user: Record<string, unknown>) => ({
       Authorization: `tma ${signInitData(TOKEN, { id, first_name: "Анна", ...user })}`,
     });
     await seedParticipants(4);
     await ctx.env.DB.prepare("UPDATE users SET show_photo = 1, photo_url = ?, last_name = 'Секрет' WHERE id = 103").bind(PHOTO).run();
-    await ctx.env.DB.prepare("UPDATE users SET lb_profile = 1, photo_url = ? WHERE id = 102").bind(PHOTO).run();
+    await ctx.env.DB.prepare("UPDATE users SET show_photo = 0, lb_profile = 1, photo_url = ? WHERE id = 102").bind(PHOTO).run();
     const all = (await board(21, "all")).top as any[];
-    // Четвёртое место с включённым «Моим фото» показывает аватар, но не фамилию; без него фото не видно, даже при старом согласии.
+    // Четвёртое место с «Моим фото» показывает аватар, но не фамилию; выключившему фото не показывается и в тройке.
     const four = all.find((r) => r.rank === 4);
     expect(four.photo).toBe(PHOTO);
     expect(four.profile).toBeUndefined();
     expect(JSON.stringify(all)).not.toContain("Секрет");
-    expect(all.filter((r) => r.rank !== 4).every((r) => r.photo === undefined)).toBe(true);
+    expect(all.filter((r) => r.rank !== 4).every((r) => r.photo === undefined && (r.profile?.photo ?? null) === null)).toBe(true);
 
-    // Анна: по умолчанию выключено, ссылка не хранится, в шапку фото не идёт.
+    // Анна, новая ученица: «Моё фото» включено сразу, ссылка сохраняется и приходит для шапки.
     const me0 = (await (await api("/api/me", { headers: signedIn(21, { photo_url: PHOTO }) }, lb())).json()) as any;
-    expect(me0.play.photoUrl).toBeNull();
-    expect(me0.play.settings.showPhoto).toBe(false);
-
-    // Включает: ссылка сохраняется и приходит для шапки; чужая ссылка не принимается.
-    const on = await api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify({ showPhoto: true }) }, lb());
-    const onBody = (await on.json()) as any;
-    expect(onBody.play.settings.showPhoto).toBe(true);
-    expect(onBody.play.photoUrl).toBe(PHOTO);
+    expect(me0.play.settings.showPhoto).toBe(true);
+    expect(me0.play.photoUrl).toBe(PHOTO);
     const evil = (await (await api("/api/me", { headers: signedIn(21, { photo_url: "https://evil.example/a.jpg" }) }, lb())).json()) as any;
     expect(evil.play.photoUrl).toBeNull();
-    await api("/api/me", { headers: signedIn(21, { photo_url: PHOTO }) }, lb());
 
-    // Выключает «Моё фото»: фото стирается; если включено старое согласие, ссылка остаётся для тройки.
-    await api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify({ leaderboardProfile: true }) }, lb());
+    // Выключает: ссылка стирается, даже при включённой фамилии; в шапке фигура статуса.
     const putWithPhoto = (body: unknown) =>
       api("/api/settings", { method: "PUT", headers: { ...signedIn(21, { photo_url: PHOTO }), "content-type": "application/json" }, body: JSON.stringify(body) }, lb());
-    expect((await putWithPhoto({ showPhoto: false })).status).toBe(200);
+    await putWithPhoto({ leaderboardProfile: true });
+    const off = (await (await putWithPhoto({ showPhoto: false })).json()) as any;
+    expect(off.play.settings.showPhoto).toBe(false);
+    expect(off.play.photoUrl).toBeNull();
     const q = () => ctx.env.DB.prepare("SELECT photo_url AS p FROM users WHERE id = 21").first<{ p: string | null }>();
-    expect((await q())!.p).toBe(PHOTO);
-    expect((await putWithPhoto({ leaderboardProfile: false })).status).toBe(200);
     expect((await q())!.p).toBeNull();
+    // Повторный вход не возвращает фото, пока ученик сам не включит.
+    await api("/api/me", { headers: signedIn(21, { photo_url: PHOTO }) }, lb());
+    expect((await q())!.p).toBeNull();
+    // Включает снова: ссылка из данных входа сохраняется.
+    expect(((await (await putWithPhoto({ showPhoto: true })).json()) as any).play.photoUrl).toBe(PHOTO);
     expect((await put("/api/settings", 21, { showPhoto: "да" }, lb())).status).toBe(400);
   });
 

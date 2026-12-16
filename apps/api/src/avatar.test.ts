@@ -31,10 +31,11 @@ describe("аватар через сервер", () => {
     expect(fetchMock).toHaveBeenCalledWith(URL_T, { redirect: "follow" });
   });
 
-  it("работает и при согласии на тройку (lb_profile)", async () => {
+  it("согласие только на фамилию (lb_profile) фото не открывает: с 16.12.2026 фото только по «Моё фото»", async () => {
     await consent(URL_T, { lb: 1 });
-    telegram("image/png");
-    expect((await api(PATH)).status).toBe(200);
+    const fetchMock = telegram("image/png");
+    expect((await api(PATH)).status).toBe(404);
+    expect(fetchMock).not.toHaveBeenCalled();
   });
 
   it("без согласия, с чужим адресом и не по шаблону это 404, на Telegram не ходит", async () => {

@@ -5,7 +5,6 @@ import { ApiError, api } from "../api";
 import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { Icon3D, statusIcon } from "../components/Icon3D";
-import { Toggle } from "../components/Controls";
 import { PhotoCircle } from "../components/PhotoCircle";
 import { PointsRulesButton } from "../components/PointsRules";
 import { NearCards, WideRow } from "../components/BoardNear";
@@ -26,7 +25,7 @@ function dayText(iso: string): string {
 }
 
 /** Таблица лидеров: недели и всё время. Участие добровольное, имя берётся из Telegram. */
-export function Leaderboard({ onBack }: { onBack: () => void }) {
+export function Leaderboard({ onBack, onSettings }: { onBack: () => void; onSettings: () => void }) {
   const { me, applyPlay } = useApp();
   const [board, setBoard] = useState<Board>("week");
   const [load, setLoad] = useState<Load>({ state: "loading" });
@@ -160,8 +159,8 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
               <Card className="flex flex-col gap-3" data-testid="board-join">
                 <h2 className="font-semibold">Хотите участвовать?</h2>
                 <p className="text-sm text-ink-soft">
-                  Другие участники увидят ваше имя из Telegram («{myName}», без фамилии и имени пользователя), ваш статус, число сданных уроков и очки.
-                  Выйти можно в любой момент, и вы сразу исчезнете из таблицы.
+                  Другие участники увидят ваше имя из Telegram («{myName}», без фамилии и имени пользователя){me.play.settings.showPhoto ? ", фото из Telegram" : ""}, ваш статус, число
+                  сданных уроков и очки. Выйти можно в любой момент, и вы сразу исчезнете из таблицы.
                 </p>
                 <Button block disabled={busy} onClick={() => void setParticipation(true)} data-testid="board-join-button">
                   Участвовать
@@ -169,26 +168,14 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
               </Card>
             ) : (
               <Card className="flex flex-col gap-3" data-testid="board-in">
-                <p className="text-sm text-ink-soft">
-                  Вы в таблице: другие видят ваше имя из Telegram («{myName}», без фамилии и имени пользователя), статус, число сданных уроков и очки.
-                  Не хотите — выйдите, и вы сразу исчезнете из таблицы. Вернуться можно в любой момент.
+                <p className="text-sm text-ink-soft" data-testid="board-in-text">
+                  Вы в таблице: другие видят ваше имя из Telegram («{myName}»){me.play.settings.leaderboardProfile ? " (в тройке лидеров с фамилией)" : ", без фамилии"}
+                  {me.play.settings.showPhoto ? ", ваше фото из Telegram" : ""}, статус, число сданных уроков и очки. Не хотите — выйдите, и вы сразу исчезнете из
+                  таблицы. Вернуться можно в любой момент.
                 </p>
-                <Toggle
-                  label="Показывать моё фото и полное имя"
-                  hint="Только если вы войдёте в тройку лидеров: тогда другие увидят вашу фамилию и аватар из Telegram. Без этого в тройке только имя. По умолчанию выключено, выключить можно в любой момент."
-                  checked={me.play.settings.leaderboardProfile}
-                  disabled={busy}
-                  testId="toggle-leaderboard-profile"
-                  onChange={(v) => void saveSetting({ leaderboardProfile: v })}
-                />
-                <Toggle
-                  label="Моё фото из Telegram"
-                  hint="Ваш аватар виден в шапке приложения вместо фигуры статуса и другим в таблице на любом месте. Фамилия при этом не показывается. По умолчанию выключено."
-                  checked={me.play.settings.showPhoto}
-                  disabled={busy}
-                  testId="toggle-show-photo"
-                  onChange={(v) => void saveSetting({ showPhoto: v })}
-                />
+                <Button variant="ghost" block onClick={onSettings} data-testid="board-privacy-settings">
+                  Фото и фамилия: настройки
+                </Button>
                 <Button variant="ghost" block disabled={busy} onClick={() => void setParticipation(false)} data-testid="board-leave-button">
                   Выйти из таблицы
                 </Button>
