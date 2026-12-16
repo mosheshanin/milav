@@ -1,6 +1,7 @@
 // Тройка лидеров: пьедестал и карточка человека по нажатию (12.12.2026, решение владельца).
-// Полное имя и фото приходят только у тех, кто сам разрешил (`BoardRow.profile`); у остальных имя без фамилии
-// и фигура статуса вместо фото. Фото отдаёт наш сервер (`avatarSrc`, `/api/avatar/...`); не загрузилось, показываем фигуру статуса.
+// Фото Telegram у всех, у кого включено «Моё фото» (по умолчанию с 16.12.2026, `BoardRow.photo`); фамилия только у
+// тех, кто сам включил «Показывать фамилию в тройке лидеров» (`BoardRow.profile`). Фото отдаёт наш сервер (`avatarSrc`,
+// `/api/avatar/...`); фото нет или оно не загрузилось — фигура статуса.
 import { useState } from "react";
 import { BookOpen, Star } from "lucide-react";
 import { avatarSrc, type BoardRow } from "@milav/shared";
@@ -15,20 +16,7 @@ const PLACE_STYLE = [
   { ring: "border-brand-orange", soft: "bg-danger-soft", ink: "text-brand-orange", bar: "h-8", size: "size-16" },
 ] as const;
 
-function initials(fullName: string): string {
-  return Array.from(
-    fullName
-      .split(" ")
-      .filter(Boolean)
-      .slice(0, 2)
-      .map((w) => Array.from(w)[0] ?? "")
-      .join(""),
-  )
-    .join("")
-    .toUpperCase();
-}
-
-/** Аватар: фото, если человек разрешил и оно загрузилось; иначе инициалы (разрешил без фото) или фигура статуса. */
+/** Аватар: фото, если оно есть («Моё фото» включено) и загрузилось; иначе фигура статуса, как обещано в «Настройках». */
 export function Avatar({ row, className }: { row: BoardRow; className: string }) {
   const [broken, setBroken] = useState(false);
   const photo = row.profile?.photo ?? row.photo;
@@ -48,7 +36,7 @@ export function Avatar({ row, className }: { row: BoardRow; className: string })
   }
   return (
     <span className={`flex shrink-0 items-center justify-center overflow-hidden rounded-full bg-accent-soft font-bold text-accent ${className}`} aria-hidden>
-      {row.profile && !photo ? initials(row.profile.fullName) : <Icon3D name={statusIcon(row.status.key)} className="size-3/4" />}
+      <Icon3D name={statusIcon(row.status.key)} className="size-3/4" />
     </span>
   );
 }
@@ -151,7 +139,12 @@ export function PersonCard({ row, week, onClose }: { row: BoardRow; week: boolea
             </dd>
           </div>
         </dl>
-        {!row.profile && row.rank <= PLACE_STYLE.length && <p className="text-xs text-ink-soft">Фамилия и фото не показываются: человек их не открыл.</p>}
+        {/* Фамилию показывают только в тройке и только по согласию; фото по умолчанию у всех, поэтому про фото не пишем. */}
+        {!row.profile && row.rank <= PLACE_STYLE.length && (
+          <p className="text-xs text-ink-soft" data-testid="person-surname-note">
+            {row.me ? "Фамилию в тройке можно показать: «Настройки» → «Приватность»." : "Фамилия не показывается: человек её не открыл."}
+          </p>
+        )}
       </div>
     </Overlay>
   );

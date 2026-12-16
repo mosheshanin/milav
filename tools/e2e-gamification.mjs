@@ -290,6 +290,10 @@ check((await page.locator('[data-testid="board-row-me"]').textContent()).include
   await myRow.click();
   await page.waitForSelector('[data-testid="person-card"]');
   check((await text(page, "person-name")).includes("Tester"), "по нажатию на место открывается карточка человека с именем");
+  {
+    const note = await text(page, "person-surname-note");
+    check(note.includes("Фамилию в тройке можно показать") && !note.includes("фото"), "в своей карточке подсказка про фамилию без устаревшего «фото не показывается»");
+  }
   await page.click('[aria-label="Закрыть"] >> nth=0');
   await page.waitForSelector('[data-testid="person-card"]', { state: "detached" });
   // «Настройки» из таблицы открываются на «Приватности»: «Моё фото» по умолчанию включено, фамилия выключена.
