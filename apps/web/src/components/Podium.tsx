@@ -29,7 +29,7 @@ function initials(fullName: string): string {
 }
 
 /** Аватар: фото, если человек разрешил и оно загрузилось; иначе инициалы (разрешил без фото) или фигура статуса. */
-function Avatar({ row, className }: { row: BoardRow; className: string }) {
+export function Avatar({ row, className }: { row: BoardRow; className: string }) {
   const [broken, setBroken] = useState(false);
   const photo = row.profile?.photo ?? row.photo;
   if (photo && !broken) {
@@ -114,14 +114,15 @@ export function Podium({ rows, week }: { rows: BoardRow[]; week: boolean }) {
   );
 }
 
-/** Карточка человека из тройки: фото, имя, место, статус, уроки и очки. Только то, что уже видно в таблице. */
-function PersonCard({ row, week, onClose }: { row: BoardRow; week: boolean; onClose: () => void }) {
-  const style = PLACE_STYLE[Math.min(row.rank, 3) - 1] ?? PLACE_STYLE[2]!;
+/** Карточка человека (тройка и места 4–5): фото, имя, место, статус, уроки и очки. Только то, что уже видно в таблице. */
+export function PersonCard({ row, week, onClose }: { row: BoardRow; week: boolean; onClose: () => void }) {
+  // У тройки обводка её медали, дальше нейтральная.
+  const ring = row.rank <= PLACE_STYLE.length ? PLACE_STYLE[row.rank - 1]!.ring : "border-line";
   const name = row.profile?.fullName ?? row.name;
   return (
     <Overlay onClose={onClose} label={name}>
       <div className="flex flex-col items-center gap-3 text-center" data-testid="person-card">
-        <span className={`rounded-full border-4 ${style.ring}`}>
+        <span className={`rounded-full border-4 ${ring}`}>
           <Avatar row={row} className="size-24" />
         </span>
         <h2 className="text-xl font-bold" data-testid="person-name">
@@ -150,7 +151,7 @@ function PersonCard({ row, week, onClose }: { row: BoardRow; week: boolean; onCl
             </dd>
           </div>
         </dl>
-        {!row.profile && <p className="text-xs text-ink-soft">Фамилия и фото не показываются: человек их не открыл.</p>}
+        {!row.profile && row.rank <= PLACE_STYLE.length && <p className="text-xs text-ink-soft">Фамилия и фото не показываются: человек их не открыл.</p>}
       </div>
     </Overlay>
   );

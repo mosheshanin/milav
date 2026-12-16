@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { BookOpen, Star } from "lucide-react";
-import { PODIUM_PLACES, cleanDisplayName, type BoardRow, type LeaderboardResponse, type SettingsRequest } from "@milav/shared";
+import { NEAR_PLACES, PODIUM_PLACES, WIDE_PLACES, cleanDisplayName, type BoardRow, type LeaderboardResponse, type SettingsRequest } from "@milav/shared";
 import { ApiError, api } from "../api";
 import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
@@ -8,6 +8,7 @@ import { Icon3D, statusIcon } from "../components/Icon3D";
 import { Toggle } from "../components/Controls";
 import { PhotoCircle } from "../components/PhotoCircle";
 import { PointsRulesButton } from "../components/PointsRules";
+import { NearCards, WideRow } from "../components/BoardNear";
 import { Podium } from "../components/Podium";
 import { Button, Card, Chip } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
@@ -110,14 +111,22 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
               </Card>
             ) : (
               <>
+                {/* 1–3 пьедестал, 4–5 карточки, 6–10 широкие строки с отрывом, дальше обычные строки (16.12.2026). */}
                 <Podium rows={data.top.slice(0, PODIUM_PLACES)} week={data.board === "week"} />
-                {data.top.length > PODIUM_PLACES && (
+                <NearCards rows={data.top.slice(PODIUM_PLACES, NEAR_PLACES)} week={data.board === "week"} />
+                {data.top.length > NEAR_PLACES && (
                   <>
                     <ColumnTitles week={data.board === "week"} />
                     <ol className="flex flex-col gap-1" data-testid="board-top">
-                      {data.top.slice(PODIUM_PLACES).map((row) => (
-                        <Row key={`${row.rank}-${row.name}-${row.points}`} row={row} week={data.board === "week"} />
-                      ))}
+                      {data.top.slice(NEAR_PLACES).map((row, k) => {
+                        const i = NEAR_PLACES + k;
+                        const key = `${row.rank}-${row.name}-${row.points}`;
+                        return i < WIDE_PLACES ? (
+                          <WideRow key={key} row={row} above={data.top[i - 1]} week={data.board === "week"} />
+                        ) : (
+                          <Row key={key} row={row} week={data.board === "week"} />
+                        );
+                      })}
                     </ol>
                   </>
                 )}

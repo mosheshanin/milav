@@ -435,4 +435,48 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(800);
     await kit.shot("rules-badges");
   },
+
+  "2026-12-16-board-places": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    // К шести соседям демо-мира ещё шесть вымышленных учеников: в таблице 13 человек, видны все виды мест.
+    // Аня на 6 месте недели (широкая строка с отрывом).
+    const week = weekIndex(localEpochDay(LEADERBOARD_TZ, Date.now()));
+    const now = Math.floor(Date.now() / 1000);
+    const extra: [number, string, number, number][] = [
+      [9121, "Алина", 140, 41],
+      [9122, "Борис", 118, 35],
+      [9123, "Вера", 97, 26],
+      [9124, "Гриша", 33, 7],
+      [9125, "Дина", 8, 2],
+      [9126, "Ефим", 5, 1],
+    ];
+    const ids = extra.map((e) => e[0]).join(", ");
+    try {
+      sql(
+        `DELETE FROM user_stats WHERE user_id IN (${ids}); DELETE FROM users WHERE id IN (${ids});` +
+          extra
+            .map(
+              ([id, name, points, lessons]) =>
+                `INSERT INTO users (id, first_name) VALUES (${id}, '${name}');
+                 INSERT INTO user_stats (user_id, passed_lessons, lb_optin, lb_week_idx, lb_week_points, lb_updated_at, created_at) VALUES (${id}, ${lessons}, 1, ${week}, ${points}, ${now - id}, 1);`,
+            )
+            .join(" ") +
+          `UPDATE user_stats SET lb_optin = 1, lb_week_idx = ${week}, lb_week_points = 45, lb_updated_at = ${now} WHERE user_id = ${DEMO.id};
+           DELETE FROM board_snapshots;`,
+      );
+      await kit.tap('[data-testid="open-leaderboard"]');
+      await kit.page.waitForSelector('[data-testid="board-near"]');
+      await kit.wait(500);
+      const cards = await kit.page.locator('[data-testid="board-near"] button').count();
+      const wide = await kit.page.locator('[data-testid="board-row-wide"], [data-testid="board-top"] [data-testid="board-row-me"]').count();
+      if (cards !== 2 || wide !== 5) throw new Error(`карточек ${cards} (нужно 2), широких строк ${wide} (нужно 5)`);
+      await kit.scrollTo('[data-testid="board-near"]', 0.12);
+      await kit.wait(500);
+      await kit.shot("places");
+    } finally {
+      sql(`DELETE FROM user_stats WHERE user_id IN (${ids}); DELETE FROM users WHERE id IN (${ids}); DELETE FROM board_snapshots;`);
+    }
+  },
 };

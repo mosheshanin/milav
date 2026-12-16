@@ -262,5 +262,14 @@
       "height": 1688,
       "bytes": 165325
     }
+  ],
+  "2026-12-16-board-places": [
+    {
+      "file": "news/2026-12-16-board-places/01-places.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 176251
+    }
   ]
 }
