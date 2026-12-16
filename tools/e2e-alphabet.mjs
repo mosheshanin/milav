@@ -111,9 +111,13 @@ async function writeLetter(page, letter, tries = 3) {
 
 const pressKey = (page, letter) => page.locator('[data-testid="keyboard"] button').filter({ hasText: letter }).click();
 
+/** Очки ученика по правилам сервера (packages/shared/src/gamification/points.ts): буквы, слова, повторение, уроки, викторины, бейджи. */
+const pointsOf = (id) =>
+  query(`SELECT (words_done + letters_done) + repeat_credit / 10 + lessons_learned * 10 + passed_lessons * 40 + badge_points AS p FROM user_stats WHERE user_id=${id}`)[0].p;
+
 function resetUser(id) {
   sql(
-    `INSERT OR IGNORE INTO users (id, first_name) VALUES (${id}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${id}; DELETE FROM user_stats WHERE user_id=${id}; DELETE FROM user_badges WHERE user_id=${id}; DELETE FROM quiz_attempts WHERE user_id=${id}; DELETE FROM lesson_passed WHERE user_id=${id}; DELETE FROM quiz_sessions WHERE user_id=${id};`,
+    `INSERT OR IGNORE INTO users (id, first_name) VALUES (${id}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${id}; DELETE FROM user_stats WHERE user_id=${id}; DELETE FROM user_badges WHERE user_id=${id}; DELETE FROM quiz_attempts WHERE user_id=${id}; DELETE FROM lesson_passed WHERE user_id=${id}; DELETE FROM lesson_learned WHERE user_id=${id}; DELETE FROM quiz_sessions WHERE user_id=${id};`,
   );
 }
 const seedAll = (id) => letters.map((l) => `(${id}, '${l.id}', '${lesson.id}', 1, 0, 1, 1, datetime('now'))`).join(",");
@@ -171,7 +175,9 @@ for (let i = 0; i < letters.length; i++) {
   await page.click('[data-testid="type-done"]');
   await page.waitForSelector('[data-testid="word-complete"]');
   if (i === 0) await shot(page, "05-letter-complete");
-  check((await page.textContent('[data-testid="points"]')) === String(i + 1), `${l.he}: пройдена по трём этапам, очков ${i + 1}`);
+  // Буквы, бейдж «Первый ход» (10) и после последней буквы урок целиком (10).
+  const expected = i + 1 + 10 + (i === letters.length - 1 ? 10 : 0);
+  check((await page.textContent('[data-testid="points"]')) === String(expected), `${l.he}: пройдена по трём этапам, очков ${expected}`);
   if (i < letters.length - 1) await page.click('[data-testid="next-word"]');
 }
 console.log(`     лишних проверок письма: ${misses}`);
@@ -228,7 +234,11 @@ check(
   (await page.getAttribute(`[data-testid="lesson-quiz-${lesson.id}"]`, "data-passed")) === "1",
   "на главной у урока алфавита ссылка «Викторина сдана»",
 );
-check((await page.textContent('[data-testid="points"]')) === String(letters.length), `очков по числу букв: ${letters.length}`);
+{
+  // После викторины: буквы, урок целиком, первая сдача (+40) и бейджи; на главной то же, что считает сервер.
+  const shown = Number(await page.textContent('[data-testid="points"]'));
+  check(shown === pointsOf(A) && shown >= letters.length + 10 + 40, `очки на главной совпадают с сервером: ${shown} (буквы, урок, викторина и бейджи)`);
+}
 await page.context().close();
 
 // ---------- Сценарий Б: пятая ошибка прерывает викторину алфавита ----------

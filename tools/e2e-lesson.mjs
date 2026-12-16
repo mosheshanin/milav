@@ -146,7 +146,7 @@ async function typeWord(page, he) {
 
 // ---------- Сценарий А: полный урок и викторина на проходной балл ----------
 const A = 2001;
-sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${A}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${A}; DELETE FROM user_stats WHERE user_id=${A}; DELETE FROM user_badges WHERE user_id=${A}; DELETE FROM quiz_attempts WHERE user_id=${A}; DELETE FROM lesson_passed WHERE user_id=${A};`);
+sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${A}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${A}; DELETE FROM user_stats WHERE user_id=${A}; DELETE FROM user_badges WHERE user_id=${A}; DELETE FROM quiz_attempts WHERE user_id=${A}; DELETE FROM lesson_passed WHERE user_id=${A}; DELETE FROM lesson_learned WHERE user_id=${A};`);
 const seed = lesson.words
   .slice(1)
   .map((w) => `(${A}, '${w.id}', '${lesson.id}', 0, 1, 0, 0, NULL)`)
@@ -265,7 +265,7 @@ sql(`UPDATE word_progress SET stage_speak=1, completed_at=datetime('now') WHERE 
 await page.reload();
 // Экран запоминается: после перезагрузки остаёмся в уроке, а не возвращаемся на главную.
 await page.waitForSelector('[data-testid="word-he"]');
-check((await page.textContent('[data-testid="points"]')) === "1", "после слова 1 одно очко");
+check((await page.textContent('[data-testid="points"]')) === "11", "после слова 1: очко и 10 за бейдж «Первое слово»");
 check((await page.textContent('[data-testid="word-he"]')) === lesson.words[1].he, "после перезагрузки остаёмся в уроке, он продолжается со слова 2");
 
 for (let i = 1; i < lesson.words.length; i++) {
@@ -286,7 +286,7 @@ for (let i = 1; i < lesson.words.length; i++) {
   if (i < lesson.words.length - 1) await page.click('[data-testid="next-word"]');
 }
 console.log(`     всего лишних проверок письма в уроке: ${misses}`);
-check((await page.textContent('[data-testid="points"]')) === "10", "10 слов — 10 очков");
+check((await page.textContent('[data-testid="points"]')) === String(lesson.words.length + 10 + 20), "весь урок: слова, 10 за урок целиком и бейджи «Первое слово» и «Дебют»");
 await shot(page, "11-all-done");
 
 // Викторина.
@@ -357,7 +357,7 @@ await page.context().close();
 
 // ---------- Сценарий Б: урок пройден, викторина с ошибками не сдаётся ----------
 const B = 2002;
-sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${B}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${B}; DELETE FROM user_stats WHERE user_id=${B}; DELETE FROM user_badges WHERE user_id=${B}; DELETE FROM quiz_attempts WHERE user_id=${B}; DELETE FROM lesson_passed WHERE user_id=${B};`);
+sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${B}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${B}; DELETE FROM user_stats WHERE user_id=${B}; DELETE FROM user_badges WHERE user_id=${B}; DELETE FROM quiz_attempts WHERE user_id=${B}; DELETE FROM lesson_passed WHERE user_id=${B}; DELETE FROM lesson_learned WHERE user_id=${B};`);
 const seedB = lesson.words.map((w) => `(${B}, '${w.id}', '${lesson.id}', 1, 1, 1, 1, datetime('now'))`).join(",");
 sql(`INSERT INTO word_progress (user_id, word_id, lesson_id, stage_listen, stage_speak, stage_write, stage_type, completed_at) VALUES ${seedB};`);
 page = await openPage(B);
@@ -369,7 +369,7 @@ await revealLesson(page, lesson.id);
 }
 await page.click(`[data-testid="lesson-${lesson.id}"]`);
 await page.waitForSelector('[data-testid="word-he"]');
-check((await page.textContent('[data-testid="points"]')) === "10", "у готового урока 10 очков");
+check((await page.textContent('[data-testid="points"]')) === String(lesson.words.length + 10 + 20), "у готового урока очки за слова, урок целиком и найденные бейджи");
 await page.click("text=К викторине");
 await page.waitForSelector('[data-testid="quiz-progress"]');
 // Шесть неверных ответов подряд: викторина обрывается и ничего не сохраняется.
@@ -509,7 +509,7 @@ const D = 2004;
 const [w0, w1] = lesson.words;
 const seedAll = (userId) =>
   lesson.words.map((w) => `(${userId}, '${w.id}', '${lesson.id}', 1, 1, 1, 1, datetime('now'))`).join(",");
-sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${D}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${D}; DELETE FROM user_stats WHERE user_id=${D}; DELETE FROM user_badges WHERE user_id=${D}; DELETE FROM quiz_attempts WHERE user_id=${D}; DELETE FROM lesson_passed WHERE user_id=${D};`);
+sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${D}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${D}; DELETE FROM user_stats WHERE user_id=${D}; DELETE FROM user_badges WHERE user_id=${D}; DELETE FROM quiz_attempts WHERE user_id=${D}; DELETE FROM lesson_passed WHERE user_id=${D}; DELETE FROM lesson_learned WHERE user_id=${D};`);
 sql(
   `INSERT INTO word_progress (user_id, word_id, lesson_id, stage_listen, stage_speak, stage_write, stage_type, completed_at) VALUES ` +
     `(${D}, '${w0.id}', '${lesson.id}', 1, 1, 1, 1, datetime('now')), (${D}, '${w1.id}', '${lesson.id}', 1, 1, 0, 0, NULL);`,
@@ -637,7 +637,7 @@ await page.context().close();
 
 // ---------- Сценарий Д: подделать результат запросами без приложения нельзя ----------
 const E = 2005;
-sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${E}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${E}; DELETE FROM user_stats WHERE user_id=${E}; DELETE FROM user_badges WHERE user_id=${E}; DELETE FROM quiz_attempts WHERE user_id=${E}; DELETE FROM lesson_passed WHERE user_id=${E};`);
+sql(`INSERT OR IGNORE INTO users (id, first_name) VALUES (${E}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${E}; DELETE FROM user_stats WHERE user_id=${E}; DELETE FROM user_badges WHERE user_id=${E}; DELETE FROM quiz_attempts WHERE user_id=${E}; DELETE FROM lesson_passed WHERE user_id=${E}; DELETE FROM lesson_learned WHERE user_id=${E};`);
 sql(`INSERT INTO word_progress (user_id, word_id, lesson_id, stage_listen, stage_speak, stage_write, stage_type, completed_at) VALUES ${seedAll(E)};`);
 {
   const context = await browser.newContext();

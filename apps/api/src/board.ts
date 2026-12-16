@@ -10,15 +10,16 @@ import {
   LEADERBOARD_TOP,
   LEADERBOARD_TZ,
   PODIUM_PLACES,
+  POINTS_SQL,
   cleanDisplayName,
   cleanFullName,
   cleanPhotoUrl,
-  creditPoints,
   epochDayToIso,
   localEpochDay,
   ranksOf,
   sortBoard,
   statusForPassedLessons,
+  totalPoints,
   weekIndex,
   weekStartDay,
   type BoardRow,
@@ -52,9 +53,10 @@ async function readSnapshot(db: D1Database, board: Board): Promise<Snapshot | nu
 const WEEK_QUERY =
   "SELECT user_id AS id, lb_week_points AS points, lb_updated_at AS at FROM user_stats " +
   "WHERE lb_optin = 1 AND lb_banned = 0 AND lb_week_idx = ? AND lb_week_points > 0";
+// Очки за всё время по правилам `totalPoints` (слова, повторение, уроки, викторины, бейджи; docs/GAMIFICATION.md, раздел 6).
 const ALL_QUERY =
-  "SELECT user_id AS id, words_done + letters_done + repeat_credit / 10 AS points, lb_updated_at AS at FROM user_stats " +
-  "WHERE lb_optin = 1 AND lb_banned = 0 AND words_done + letters_done + repeat_credit / 10 > 0";
+  `SELECT user_id AS id, ${POINTS_SQL} AS points, lb_updated_at AS at FROM user_stats ` +
+  `WHERE lb_optin = 1 AND lb_banned = 0 AND ${POINTS_SQL} > 0`;
 
 /** Снимок: свежий, пересобранный или (если пересобирает другой запрос) прежний. */
 export async function ensureSnapshot(db: D1Database, board: Board, now: number): Promise<Snapshot> {
@@ -148,7 +150,7 @@ export async function buildLeaderboard(db: D1Database, board: Board, viewer: Sta
   };
   const rows = (indexes: number[]) => indexes.map(rowAt).filter((r): r is BoardRow => r !== null);
 
-  const livePoints = board === "week" ? (viewer.lbWeekIdx === week ? viewer.lbWeekPoints : 0) : viewer.wordsDone + viewer.lettersDone + creditPoints(viewer.repeatCredit);
+  const livePoints = board === "week" ? (viewer.lbWeekIdx === week ? viewer.lbWeekPoints : 0) : totalPoints(viewer);
   return {
     board,
     weekEndsOn: board === "week" ? epochDayToIso(weekStartDay(week) + 6) : null,

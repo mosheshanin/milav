@@ -1,7 +1,11 @@
 // Алфавит на сервере: этапы букв, засчитывание, викторина. Настоящий SQLite (test-utils/d1.ts), как в quiz.test.ts.
 import { beforeEach, describe, expect, it } from "vitest";
+import { badgePointsOf } from "./stats";
 import {
   ALPHABET_QUIZ_RULES,
+  BADGE_POINTS,
+  POINTS_PER_LESSON_LEARNED,
+  POINTS_PER_QUIZ_PASSED,
   POINTS_PER_WORD,
   type MeResponse,
   type QuizAnswerResponse,
@@ -47,16 +51,17 @@ describe("этапы буквы", () => {
     const done = (await last.json()) as { progress: WordProgress; pointsAwarded: number; points: number };
     expect(done.progress.completed).toBe(true);
     expect(done.progress.speak).toBe(false);
-    expect(done.pointsAwarded).toBe(POINTS_PER_WORD);
-    expect(done.points).toBe(POINTS_PER_WORD);
+    // Буква и обычный бейдж «Первый ход».
+    expect(done.pointsAwarded).toBe(POINTS_PER_WORD + BADGE_POINTS.common);
+    expect(done.points).toBe(POINTS_PER_WORD + BADGE_POINTS.common);
   });
 
   it("порядок этапов не важен, повторный этап очков не добавляет", async () => {
     for (const s of ["type", "listen", "write"] as const) expect((await stage(1, await letterStageBody(letter, s))).status).toBe(200);
-    expect((await me(1)).points).toBe(1);
+    expect((await me(1)).points).toBe(11);
     const again = (await (await stage(1, await letterStageBody(letter, "type"))).json()) as { pointsAwarded: number };
     expect(again.pointsAwarded).toBe(0);
-    expect((await me(1)).points).toBe(1);
+    expect((await me(1)).points).toBe(11);
   });
 
   it("этап «говори» для буквы не принимается ни отметкой, ни проверкой речи", async () => {
@@ -115,7 +120,7 @@ describe("этапы буквы", () => {
     }
     expect((await me(1)).points).toBe(0);
     await completeWord(1, word.id);
-    expect((await me(1)).points).toBe(POINTS_PER_WORD);
+    expect((await me(1)).points).toBe(POINTS_PER_WORD + BADGE_POINTS.common); // и «Первое слово»
   });
 });
 
@@ -187,7 +192,10 @@ describe("викторина алфавита", () => {
     expect(await count("SELECT COUNT(*) AS n FROM quiz_attempts WHERE passed = 1")).toBe(1);
     const profile = await me(1);
     expect(profile.passedLessons).toBe(1);
-    expect(profile.points).toBe(alphabetLesson.letters.length * POINTS_PER_WORD);
+    // Буквы, урок целиком, первая сдача викторины и её очки в итоге; бейджи считаются отдельно (badge_points).
+    expect(result.pointsAwarded).toBe(POINTS_PER_QUIZ_PASSED + badgePointsOf(result.play.newBadges));
+    const badges = (await ctx.env.DB.prepare("SELECT badge_points AS p FROM user_stats WHERE user_id = 1").first<{ p: number }>())!.p;
+    expect(profile.points).toBe(alphabetLesson.letters.length * POINTS_PER_WORD + POINTS_PER_LESSON_LEARNED + POINTS_PER_QUIZ_PASSED + badges);
   });
 
   it("4 ошибки допустимы, итог 16 из 20 сдан", async () => {

@@ -3,14 +3,13 @@
 import { catalog, contentInfo, getAnyLesson } from "@milav/content";
 import {
   ALPHABET_ALL_ID,
+  BADGE_POINTS,
   DEFAULT_DAILY_GOAL,
   DEFAULT_LEARNER_GENDER,
   DEFAULT_TZ,
   EMPTY_PLAY,
   LEADERBOARD_DEFAULT_OPTIN,
   LEADERBOARD_TZ,
-  POINTS_PER_WORD,
-  creditPoints,
   REPEAT_LAST_BOX,
   SECTION_BITS,
   applyActivity,
@@ -19,10 +18,12 @@ import {
   eligibleBadges,
   isGender,
   isValidTimeZone,
+  lessonItems,
   localEpochDay,
   parseDbTime,
   popcount,
   statusForPassedLessons,
+  totalPoints,
   utcEpochDay,
   viewPlay,
   weekIndex,
@@ -31,6 +32,7 @@ import {
   type PlayState,
   type StatusInfo,
 } from "@milav/shared";
+import { boardWeekNow } from "./board";
 import { noteStudiedStatement } from "./reminderSends";
 
 /** Сведения о контенте считаются один раз: контент не меняется, пока работает Worker. */
@@ -52,6 +54,10 @@ export interface Stats {
   wordsMastered: number;
   /** Верных ответов в повторении за всё время: за каждые 10 один балл (миграция 0018, `creditPoints`). */
   repeatCredit: number;
+  /** Уроки, выученные целиком (все слова или буквы; миграция 0022, отметки в lesson_learned). */
+  lessonsLearned: number;
+  /** Сумма очков за полученные бейджи (BADGE_POINTS по редкости, миграция 0022). */
+  badgePoints: number;
   tz: string;
   tzChangedDay: number;
   /** Дни, недели ритма, цель дня и возвращения (минимальный конечный автомат из пакета shared). */
@@ -85,6 +91,8 @@ interface StatsRow {
   repeats_done: number;
   words_mastered: number;
   repeat_credit?: number | null;
+  lessons_learned?: number | null;
+  badge_points?: number | null;
   returns: number;
   tz: string;
   tz_changed_day: number;
@@ -129,6 +137,8 @@ function fromRow(r: StatsRow): Stats {
     repeatsDone: r.repeats_done ?? 0,
     wordsMastered: r.words_mastered ?? 0,
     repeatCredit: r.repeat_credit ?? 0,
+    lessonsLearned: r.lessons_learned ?? 0,
+    badgePoints: r.badge_points ?? 0,
     tz: r.tz,
     tzChangedDay: r.tz_changed_day,
     play: {
@@ -188,10 +198,10 @@ export interface Totals {
   status: StatusInfo;
 }
 
-/** Очки и статус из счётчиков (раньше считались двумя COUNT(*) по таблицам прогресса при каждом запросе). */
+/** Очки и статус из счётчиков (правила очков: `totalPoints`, docs/GAMIFICATION.md, раздел 6). */
 export function totalsOf(s: Stats): Totals {
   return {
-    points: (s.wordsDone + s.lettersDone) * POINTS_PER_WORD + creditPoints(s.repeatCredit),
+    points: totalPoints(s),
     passedLessons: s.passedLessons,
     status: statusForPassedLessons(s.passedLessons),
   };
@@ -230,6 +240,8 @@ interface Recount {
   stats: Stats;
   passed: Set<string>;
   timelines: Timelines;
+  /** Уроки, выученные целиком (все слова или буквы пройдены). */
+  learnedLessons: string[];
 }
 
 /**
@@ -237,12 +249,13 @@ interface Recount {
  * так подхватывается прежний прогресс. Цель дня задним числом не засчитывается (цель появилась только сейчас).
  */
 async function recount(db: D1Database, userId: number, tz: string, now: number): Promise<Recount> {
-  const [progress, passedRows, attemptRows, userRows, repeatRows] = await db.batch([
+  const [progress, passedRows, attemptRows, userRows, repeatRows, badgeRows] = await db.batch([
     db.prepare("SELECT lesson_id, completed_at FROM word_progress WHERE user_id = ? AND completed_at IS NOT NULL").bind(userId),
     db.prepare("SELECT lesson_id, first_passed_at FROM lesson_passed WHERE user_id = ?").bind(userId),
     db.prepare("SELECT lesson_id, correct, total, passed, created_at FROM quiz_attempts WHERE user_id = ?").bind(userId),
     db.prepare("SELECT created_at FROM users WHERE id = ?").bind(userId),
     db.prepare(`SELECT COALESCE(SUM(reps), 0) AS reps, COALESCE(SUM(best_box >= ${REPEAT_LAST_BOX}), 0) AS mastered FROM repeat_state WHERE user_id = ?`).bind(userId),
+    db.prepare("SELECT badge_id FROM user_badges WHERE user_id = ?").bind(userId),
   ]);
   const repeat = (repeatRows?.results?.[0] as { reps?: number; mastered?: number } | undefined) ?? {};
 
@@ -255,7 +268,9 @@ async function recount(db: D1Database, userId: number, tz: string, now: number):
 
   let wordsDone = 0;
   let lettersDone = 0;
+  const perLesson = new Map<string, number>();
   for (const r of (progress?.results ?? []) as { lesson_id: string; completed_at: string }[]) {
+    perLesson.set(r.lesson_id, (perLesson.get(r.lesson_id) ?? 0) + 1);
     const at = dbSeconds(r.completed_at, now);
     if (isAlphabetId(r.lesson_id)) {
       lettersDone += 1;
@@ -302,6 +317,11 @@ async function recount(db: D1Database, userId: number, tz: string, now: number):
     play = result.state;
   }
 
+  const learnedLessons = [...perLesson].filter(([id, n]) => {
+    const lesson = getAnyLesson(id);
+    return !!lesson && n >= lessonItems(lesson).length;
+  }).map(([id]) => id);
+
   const created = dbSeconds((userRows?.results?.[0] as { created_at?: string } | undefined)?.created_at, now);
   for (const list of Object.values(timelines)) list.sort((a: number, b: number) => a - b);
 
@@ -318,6 +338,9 @@ async function recount(db: D1Database, userId: number, tz: string, now: number):
     repeatsDone: repeat.reps ?? 0,
     wordsMastered: repeat.mastered ?? 0,
     repeatCredit: 0,
+    lessonsLearned: learnedLessons.length,
+    // Очки уже полученных бейджей; за недостающие очки добавит выдача задним числом (reconcileBadges) после создания строки.
+    badgePoints: badgePointsOf(((badgeRows?.results ?? []) as { badge_id: string }[]).map((r) => r.badge_id)),
     tz,
     tzChangedDay: 0,
     play,
@@ -334,7 +357,7 @@ async function recount(db: D1Database, userId: number, tz: string, now: number):
     badgesVer: 0,
     createdAt: now,
   };
-  return { stats, passed, timelines };
+  return { stats, passed, timelines, learnedLessons };
 }
 
 const INSERT_STATS = `
@@ -343,8 +366,8 @@ INSERT OR IGNORE INTO user_stats (
   topics_closed, sections_mask, returns, tz, tz_changed_day, active_days, last_day, week_idx, week_days, week_words,
   rhythm_weeks, rhythm_hist, prev_week_idx, prev_week_days, prev_week_words, daily_goal, goal_day, goal_words, goal_days,
   lb_optin, lb_banned, lb_week_idx, lb_week_points, lb_updated_at, cohort_week, cohort_excluded, badges_ver, created_at,
-  repeats_done, words_mastered, alphabet_all
-) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`;
+  repeats_done, words_mastered, alphabet_all, lessons_learned, badge_points
+) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`;
 
 function insertStatement(db: D1Database, s: Stats) {
   const p = s.play;
@@ -356,7 +379,7 @@ function insertStatement(db: D1Database, s: Stats) {
       p.rhythmWeeks, p.rhythmHist, p.prevWeekIdx, p.prevWeekDays, p.prevWeekWords, s.dailyGoal, p.goalDay, p.goalWords, p.goalDays,
       s.lbOptin ? 1 : 0, s.lbBanned ? 1 : 0, s.lbWeekIdx, s.lbWeekPoints, s.lbUpdatedAt, s.cohortWeek, s.cohortExcluded ? 1 : 0,
       s.badgesVer, s.createdAt,
-      s.repeatsDone, s.wordsMastered, s.alphabetAll,
+      s.repeatsDone, s.wordsMastered, s.alphabetAll, s.lessonsLearned, s.badgePoints,
     );
 }
 
@@ -377,9 +400,13 @@ export async function ensureStats(db: D1Database, userId: number, opts: EnsureOp
   if (existing) return existing;
 
   const tz = isValidTimeZone(opts.tz) ? opts.tz : DEFAULT_TZ;
-  const { stats, passed, timelines } = await recount(db, userId, tz, opts.now);
+  const { stats, passed, timelines, learnedLessons } = await recount(db, userId, tz, opts.now);
   if (opts.dailyGoal !== undefined) stats.dailyGoal = opts.dailyGoal;
-  await insertStatement(db, stats).run();
+  // Отметки выученных целиком уроков ставятся вместе со строкой: дальше markStage их не повторит (очки за урок один раз).
+  await db.batch([
+    insertStatement(db, stats),
+    ...learnedLessons.map((id) => db.prepare("INSERT OR IGNORE INTO lesson_learned (user_id, lesson_id) VALUES (?, ?)").bind(userId, id)),
+  ]);
   // Параллельный запрос мог создать строку раньше: тогда INSERT OR IGNORE ничего не сделал, берём то, что в базе.
   const stored = (await loadStats(db, userId)) ?? stats;
   if (stored.badgesVer !== catalog.version) await reconcileBadges(db, stored, { now: opts.now, retro: true, passed, timelines });
@@ -415,11 +442,14 @@ export async function reconcileBadges(db: D1Database, stats: Stats, opts: Reconc
   const versionChanged = stats.badgesVer !== catalog.version;
   if (missing.length === 0 && !versionChanged) return [];
 
-  const statements = missing.map((id) =>
+  // Каждый бейдж приносит очки, только если вставлен этим запросом. Найденные задним числом идут в общий зачёт,
+  // а не в неделю: недельная таблица только за то, что сделано на этой неделе.
+  const statements = missing.flatMap((id) => [
     db
       .prepare("INSERT OR IGNORE INTO user_badges (user_id, badge_id, earned_at, retro, seen) VALUES (?, ?, ?, ?, 0)")
       .bind(stats.userId, id, dateOf(id), opts.retro ? 1 : 0),
-  );
+    badgePointsStatement(db, stats.userId, id, opts.retro ? null : opts.now),
+  ]);
   if (versionChanged) {
     statements.push(db.prepare("UPDATE user_stats SET badges_ver = ? WHERE user_id = ?").bind(catalog.version, stats.userId));
   }
@@ -556,11 +586,40 @@ export async function recordRepeatAnswer(
 export async function awardBadges(db: D1Database, userId: number, ids: string[], now: number): Promise<string[]> {
   if (ids.length === 0) return [];
   const results = await db.batch(
-    ids.map((id) =>
+    ids.flatMap((id) => [
       db.prepare("INSERT OR IGNORE INTO user_badges (user_id, badge_id, earned_at, retro, seen) VALUES (?, ?, ?, 0, 0)").bind(userId, id, now),
-    ),
+      badgePointsStatement(db, userId, id, now),
+    ]),
   );
-  return ids.filter((_, i) => (results[i]?.meta?.changes ?? 0) > 0);
+  return ids.filter((_, i) => (results[2 * i]?.meta?.changes ?? 0) > 0);
+}
+
+/** Очки за бейджи по их редкости (BADGE_POINTS); неизвестный id даёт 0. */
+export function badgePointsOf(ids: readonly string[]): number {
+  return ids.reduce((sum, id) => {
+    const badge = catalog.byId.get(id);
+    return sum + (badge ? BADGE_POINTS[badge.rarity] : 0);
+  }, 0);
+}
+
+/**
+ * Очки бейджа в счётчик. Оператор идёт сразу за вставкой бейджа и срабатывает, только если она прошла (changes()
+ * относится к предыдущему оператору): повторная выдача очков не даёт. `now` (секунды) добавляет очки и в неделю
+ * таблицы лидеров; null — только в общий зачёт (бейджи, найденные задним числом).
+ */
+export function badgePointsStatement(db: D1Database, userId: number, badgeId: string, now: number | null): D1PreparedStatement {
+  const points = badgePointsOf([badgeId]);
+  if (now === null) {
+    return db.prepare("UPDATE user_stats SET badge_points = badge_points + ?1 WHERE user_id = ?2 AND changes() > 0").bind(points, userId);
+  }
+  return db
+    .prepare(
+      `UPDATE user_stats SET badge_points = badge_points + ?1,
+         lb_week_points = CASE WHEN lb_week_idx = ?3 THEN lb_week_points ELSE 0 END + ?1,
+         lb_week_idx = ?3, lb_updated_at = ?4
+       WHERE user_id = ?2 AND changes() > 0`,
+    )
+    .bind(points, userId, boardWeekNow(now), now);
 }
 
 /** Новые бейджи слова: счётчики до и после события. */

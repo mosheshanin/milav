@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { CheckCircle2, XCircle } from "lucide-react";
+import { CheckCircle2, Star, XCircle } from "lucide-react";
+import { plural } from "../lib/play";
 import {
   ALPHABET_ALL_ID,
   QUESTION_TITLES,
@@ -747,8 +748,14 @@ function Result({
           ? "Результат сохранён. Общая викторина проверяет все буквы сразу, в статус она не добавляется."
           : result.firstTimePassed
             ? `Новый сданный урок! Всего сдано: ${result.passedLessons}. Статус: ${result.status.symbol} ${result.status.name}`
-            : "Результат сохранён. Этот урок уже был сдан раньше, в статус он не добавляется."}
+            : "Результат сохранён. Этот урок уже был сдан раньше, в статус и очки он не добавляется."}
       </p>
+      {result.pointsAwarded ? (
+        <p className="flex items-center gap-1 text-lg font-bold" data-testid="quiz-points">
+          <Star className="size-5 fill-brand-yellow text-brand-yellow" aria-hidden />+{result.pointsAwarded}{" "}
+          {plural(result.pointsAwarded, "очко", "очка", "очков")}
+        </p>
+      ) : null}
       <Button variant="ghost" block onClick={onHome} data-testid="quiz-home">
         К урокам
       </Button>

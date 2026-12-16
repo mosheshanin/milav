@@ -77,21 +77,25 @@ describe("баллы: счёт верных ответов", () => {
     const tenth = await answer(STUDENT, { wordId: ids[0], type: "he-ru", choice: ids[0] });
     expect(tenth.body).toMatchObject({ correct: true, points: 1, creditProgress: 0 });
     expect((await statsRow(STUDENT)).repeat_credit).toBe(10);
-    expect((await meOf(STUDENT)).points).toBe(before + 1);
+    // 1 балл за повторение и 10 за обычный бейдж «Освежили память» (10 вспомненных слов).
+    expect(tenth.body.play.newBadges).toContain("repeat-10");
+    expect((await meOf(STUDENT)).points).toBe(before + 1 + 10);
   });
 
   it("балл идёт в недельную таблицу и в общий зачёт", async () => {
     await setMode("leaderboard", "all");
     await learned(STUDENT);
+    // Урок на этой неделе: 10 слов, 10 за урок целиком, бейджи «Первое слово» и «Дебют» по 10.
+    expect((await statsRow(STUDENT)).lb_week_points).toBe(40);
     for (const id of ids) await answer(STUDENT, { wordId: id, type: "he-ru", choice: id });
     const row = await statsRow(STUDENT);
     expect(row).toMatchObject({ repeat_credit: 10, repeats_done: 10 });
-    expect(row.lb_week_points).toBe(11); // 10 слов + 1 балл за повторение
+    expect(row.lb_week_points).toBe(40 + 1 + 10); // + 1 балл за повторение и бейдж «Освежили память»
     const week = (await (await api("/api/leaderboard?board=week", { as: STUDENT }, env())).json()) as LeaderboardResponse;
-    expect(week.me?.points).toBe(11);
+    expect(week.me?.points).toBe(51);
     const all = (await (await api("/api/leaderboard?board=all", { as: STUDENT }, env())).json()) as LeaderboardResponse;
-    expect(all.me?.points).toBe(11);
-    expect(all.top[0]).toMatchObject({ points: 11 });
+    expect(all.me?.points).toBe(51);
+    expect(all.top[0]).toMatchObject({ points: 51 });
   });
 });
 
@@ -183,7 +187,8 @@ describe("«Быстрый круг»: ответы и баллы", () => {
 
   it("баллы идут в недельные очки таблицы лидеров", async () => {
     await postBlitz(STUDENT, Array.from({ length: 10 }, () => right(ids[0]!)));
-    expect((await statsRow(STUDENT)).lb_week_points).toBe(11); // 10 слов + 1 балл
+    // Урок: 10 слов + 10 за урок целиком + «Первое слово» и «Дебют» по 10 = 40; плюс 1 балл «Быстрого круга».
+    expect((await statsRow(STUDENT)).lb_week_points).toBe(41);
   });
 
   it("чужие и невыученные слова не принимаются, плохая форма запроса даёт 400", async () => {

@@ -398,6 +398,8 @@ export interface QuizResult {
   status: StatusInfo;
   /** Бейджи, цель дня и смена статуса, полученные этой викториной. */
   play: PlayEvent;
+  /** Очки этой викторины: первая сдача урока и бейджи (нет, если очков не прибавилось). */
+  pointsAwarded?: number;
   /** Статус изменился именно этой сдачей урока. */
   statusChanged?: { from: StatusInfo["key"]; to: StatusInfo["key"] };
 }

@@ -3,6 +3,7 @@
 import { useEffect } from "react";
 import { Flame, Share2, X } from "lucide-react";
 import {
+  BADGE_POINTS,
   RARITY_TITLES,
   shareText as badgeShareText,
   type BadgeDef,
@@ -67,7 +68,9 @@ export function BadgeDetails({ view, tz, onClose }: { view: BadgeView; tz?: stri
         </span>
         <h2 className="text-xl font-bold">{def.title}</h2>
         <p className="text-ink-soft">{def.description}</p>
-        <p className="text-sm text-ink-soft">{RARITY_TITLES[def.rarity]}</p>
+        <p className="text-sm text-ink-soft" data-testid="badge-rarity">
+          {RARITY_TITLES[def.rarity]} · +{BADGE_POINTS[def.rarity]} очков
+        </p>
         {earned && view.earnedAt !== null && (
           <p className="text-sm text-success">
             Получен {formatEarnedDate(view.earnedAt, tz)}

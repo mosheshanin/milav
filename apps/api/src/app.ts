@@ -7,6 +7,7 @@ import {
   DEFAULT_TZ,
   MAX_STAGE_BODY_BYTES,
   PAID_LESSONS_OPEN,
+  POINTS_PER_LESSON_LEARNED,
   POINTS_PER_WORD,
   STAGES,
   TEMPLATE_VARIANTS_PER_LETTER,
@@ -58,7 +59,7 @@ import "./news";
 import { handleNewsCallback } from "./newsBroadcast";
 import { loadBotTexts } from "./botTexts";
 import { isNoSpeech, lessonPrompt, readAudio, rivalsOf, silenceLogFields, speechLogFields, transcribeHebrew } from "./speech";
-import { ensureStats, loadStats, reconcileBadges, recordWordCompleted, totalsOf, type PlayOutcome } from "./stats";
+import { badgePointsOf, ensureStats, loadStats, reconcileBadges, recordWordCompleted, totalsOf, type PlayOutcome } from "./stats";
 import { recognizeLetters, verifyTyped, verifyWritten, type ProofResult } from "./stageProof";
 import { createThrottle, describeError, logClientReport, logError, logEvent, logWarn, parseClientReport } from "./telemetry";
 import {
@@ -125,15 +126,20 @@ async function markStageWithPlay(
   itemId: string,
   stage: Stage,
   required?: readonly Stage[],
-): Promise<{ result: StageResult; points: number; play?: PlayOutcome }> {
+): Promise<{ result: StageResult; points: number; awarded: number; play?: PlayOutcome }> {
   const now = nowSeconds();
   const isLetter = isAlphabetLesson(lesson);
   const db = env.DB;
   const stats = await ensureStats(db, userId, { now, dailyGoal: (await loadConfig(env)).defaultDailyGoal });
-  const result = await markStage(db, userId, lesson.id, itemId, stage, required, { isLetter, boardWeek: boardWeekNow(now), now });
-  const points = totalsOf(stats).points + (result.justCompleted ? POINTS_PER_WORD : 0);
+  const counters = { isLetter, boardWeek: boardWeekNow(now), now, lessonSize: lessonItems(lesson).length };
+  const result = await markStage(db, userId, lesson.id, itemId, stage, required, counters);
   const play = result.justCompleted ? await recordWordCompleted(db, stats, isLetter, now) : undefined;
-  return { result, points, play };
+  // Очки этого запроса: слово, урок целиком (последнее слово урока) и бейджи, выданные этим словом.
+  const awarded =
+    (result.justCompleted ? POINTS_PER_WORD : 0) +
+    (result.lessonLearned ? POINTS_PER_LESSON_LEARNED : 0) +
+    badgePointsOf(play?.newBadges ?? []);
+  return { result, points: totalsOf(stats).points + awarded, awarded, play };
 }
 
 /** Читает небольшой JSON из тела запроса. Слишком большое тело и не-JSON дают null. */
@@ -268,7 +274,10 @@ app.get("/api/me", requireUser, async (c) => {
   let stats = await ensureStats(c.env.DB, user.id, { now, tz: timezone, dailyGoal: config.defaultDailyGoal });
   stats = await applyTimezone(c.env.DB, stats, timezone, now);
   // Каталог бейджей вырос с прошлого входа: недостающие бейджи выдаются один раз задним числом.
-  if (stats.badgesVer !== catalog.version) await reconcileBadges(c.env.DB, stats, { now, retro: true });
+  // Очки за найденные бейджи уже в базе: перечитываем счётчики, чтобы ответ показал их сразу.
+  if (stats.badgesVer !== catalog.version && (await reconcileBadges(c.env.DB, stats, { now, retro: true })).length > 0) {
+    stats = (await loadStats(c.env.DB, user.id)) ?? stats;
+  }
   // Приложение запрашивает профиль при каждом запуске: по этому событию считаем запуски и активных учеников.
   logEvent("app_open", { uid: user.id, tz: timezone, points: totalsOf(stats).points });
   // Владелец открыл приложение: в фоне проверяем вебхук бота и при необходимости регистрируем его (bot.ts).
@@ -376,11 +385,11 @@ app.post("/api/progress/stage", requireUser, rateLimit("stage"), async (c) => {
   }
 
   await ensureUser(c.env.DB, user);
-  const { result, points, play } = await markStageWithPlay(c.env, user.id, found.lesson, found.item.id, stage, required);
-  if (result.justCompleted) logEvent("word_done", { uid: user.id, lesson: found.lesson.id, item: found.item.id, points });
+  const { result, points, awarded, play } = await markStageWithPlay(c.env, user.id, found.lesson, found.item.id, stage, required);
+  if (result.justCompleted) logEvent("word_done", { uid: user.id, lesson: found.lesson.id, item: found.item.id, points, lessonLearned: result.lessonLearned });
   return c.json({
     progress: result.progress,
-    pointsAwarded: result.justCompleted ? POINTS_PER_WORD : 0,
+    pointsAwarded: awarded,
     points,
     ...(play ? { play } : {}),
   });
@@ -418,13 +427,13 @@ app.post("/api/speech/check", requireUser, rateLimit("speech"), async (c) => {
   if (!match) return c.json({ heard, match });
 
   await ensureUser(c.env.DB, user);
-  const { result, points, play } = await markStageWithPlay(c.env, user.id, found.lesson, found.word.id, "speak");
-  if (result.justCompleted) logEvent("word_done", { uid: user.id, lesson: found.lesson.id, item: found.word.id, points });
+  const { result, points, awarded, play } = await markStageWithPlay(c.env, user.id, found.lesson, found.word.id, "speak");
+  if (result.justCompleted) logEvent("word_done", { uid: user.id, lesson: found.lesson.id, item: found.word.id, points, lessonLearned: result.lessonLearned });
   return c.json({
     heard,
     match,
     progress: result.progress,
-    pointsAwarded: result.justCompleted ? POINTS_PER_WORD : 0,
+    pointsAwarded: awarded,
     points,
     ...(play ? { play } : {}),
   });

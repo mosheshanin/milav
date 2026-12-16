@@ -1,4 +1,4 @@
-import { ALPHABET_ALL_ID, STAGES, type LessonProgressResponse, type Stage, type WordProgress } from "@milav/shared";
+import { ALPHABET_ALL_ID, POINTS_PER_LESSON_LEARNED, STAGES, type LessonProgressResponse, type Stage, type WordProgress } from "@milav/shared";
 import type { AuthUser } from "./auth";
 
 const STAGE_COLUMN: Record<Stage, string> = {
@@ -132,12 +132,16 @@ export interface StageCounters {
   boardWeek: number;
   /** Секунды Unix: когда очки обновлены в последний раз (при равенстве очков выше набравший раньше). */
   now: number;
+  /** Сколько слов (или букв) в уроке: когда пройдены все, урок выучен целиком (+POINTS_PER_LESSON_LEARNED, один раз). */
+  lessonSize: number;
 }
 
 export interface StageResult {
   progress: WordProgress;
   /** true, если именно этот этап завершил слово (начислены очки). */
   justCompleted: boolean;
+  /** true, если этим словом урок выучен целиком (начислены очки за урок). */
+  lessonLearned: boolean;
 }
 
 /**
@@ -170,6 +174,23 @@ export async function markStage(
              WHERE user_id = ?5 AND changes() > 0`,
           )
           .bind(counters.isLetter ? 0 : 1, counters.isLetter ? 1 : 0, counters.boardWeek, counters.now, userId),
+        // Урок выучен целиком: отметка в lesson_learned ставится один раз (первичный ключ), и только тогда растут счётчик
+        // уроков и недельные очки (changes() относится к INSERT). Два одновременно завершённых последних слова дадут
+        // одну отметку.
+        db
+          .prepare(
+            `INSERT OR IGNORE INTO lesson_learned (user_id, lesson_id)
+             SELECT ?1, ?2 WHERE (SELECT COUNT(*) FROM word_progress WHERE user_id = ?1 AND lesson_id = ?2 AND completed_at IS NOT NULL) >= ?3`,
+          )
+          .bind(userId, lessonId, counters.lessonSize),
+        db
+          .prepare(
+            `UPDATE user_stats SET lessons_learned = lessons_learned + 1,
+               lb_week_points = CASE WHEN lb_week_idx = ?1 THEN lb_week_points ELSE 0 END + ?2,
+               lb_week_idx = ?1, lb_updated_at = ?3
+             WHERE user_id = ?4 AND changes() > 0`,
+          )
+          .bind(counters.boardWeek, POINTS_PER_LESSON_LEARNED, counters.now, userId),
       ]
     : [];
   const [, completion, ...rest] = await db.batch([
@@ -190,9 +211,12 @@ export async function markStage(
     db.prepare("SELECT * FROM word_progress WHERE user_id = ? AND word_id = ?").bind(userId, wordId),
   ]);
   const row = (rest[rest.length - 1]?.results as ProgressRow[] | undefined)?.[0];
+  // rest: [счётчик слова, отметка урока, счётчик урока, выборка] или только [выборка] без counters.
+  const lessonLearned = counters ? (rest[1]?.meta?.changes ?? 0) > 0 : false;
   return {
     progress: toProgress(wordId, row),
     justCompleted: (completion?.meta?.changes ?? 0) > 0,
+    lessonLearned,
   };
 }
 

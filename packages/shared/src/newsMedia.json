@@ -239,5 +239,28 @@
       "height": 1688,
       "bytes": 174539
     }
+  ],
+  "2026-12-16-points": [
+    {
+      "file": "news/2026-12-16-points/01-board-button.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 205722
+    },
+    {
+      "file": "news/2026-12-16-points/02-rules.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 167621
+    },
+    {
+      "file": "news/2026-12-16-points/03-rules-badges.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 165325
+    }
   ]
 }

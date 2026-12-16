@@ -65,13 +65,14 @@ describe("новичок", () => {
 describe("очки и счётчики", () => {
   it("слово: очко, счётчик, день занятий и первый бейдж приходят в ответе на последний этап", async () => {
     const last = await finishWord(1, 0);
-    expect(last.pointsAwarded).toBe(1);
-    expect(last.points).toBe(1);
+    // 1 очко за слово и 10 за обычный бейдж «Первое слово» (очки за бейджи с 16.12.2026).
+    expect(last.pointsAwarded).toBe(11);
+    expect(last.points).toBe(11);
     expect(last.play.newBadges).toEqual(["first-word"]);
     expect(last.play.goal).toEqual({ target: 5, done: 1, met: false });
     const row = await statsRow(1);
-    expect(row).toMatchObject({ words_done: 1, letters_done: 0, active_days: 1, week_words: 1, goal_words: 1, lb_week_points: 1 });
-    expect((await meOf(1)).points).toBe(1);
+    expect(row).toMatchObject({ words_done: 1, letters_done: 0, active_days: 1, week_words: 1, goal_words: 1, lb_week_points: 11, badge_points: 10 });
+    expect((await meOf(1)).points).toBe(11);
   });
 
   it("повторные и одновременные отметки очков не дают и бейдж не выдаётся дважды", async () => {
@@ -99,7 +100,7 @@ describe("очки и счётчики", () => {
     const row = await statsRow(1);
     expect(row).toMatchObject({ words_done: 0, letters_done: 1, active_days: 1 });
     expect(await badgeIds(1)).toEqual(["first-letter"]);
-    expect((await meOf(1)).points).toBe(1);
+    expect((await meOf(1)).points).toBe(11); // буква и обычный бейдж «Первый ход»
   });
 
   it("слова других пользователей не влияют друг на друга", async () => {
@@ -205,10 +206,13 @@ describe("пересчёт для существующих пользовате�
   it("первый вход после выпуска: счётчики, дни и бейджи восстановлены из таблиц прогресса", async () => {
     await seedOldUser(7);
     const me = await meOf(7);
-    expect(me.points).toBe(10);
+    // 10 слов + 10 за урок целиком + 40 за сданную викторину + бейджи задним числом: «Первое слово», «Дебют»,
+    // «Первая партия», «Неделя занятий», «Ритм найден» по 10 и редкий «Без единой ошибки» 30.
+    expect(me.points).toBe(10 + 10 + 40 + 5 * 10 + 30);
     expect(me.passedLessons).toBe(1);
     const row = await statsRow(7);
-    expect(row).toMatchObject({ words_done: 10, passed_lessons: 1, perfect_quizzes: 1, sections_mask: 2, active_days: 11, goal_days: 0 });
+    expect(row).toMatchObject({ words_done: 10, passed_lessons: 1, perfect_quizzes: 1, sections_mask: 2, active_days: 11, goal_days: 0, lessons_learned: 1, badge_points: 80 });
+    expect(await count("SELECT COUNT(*) AS n FROM lesson_learned WHERE user_id = 7")).toBe(1);
     expect(await badgeIds(7)).toEqual(
       expect.arrayContaining(["first-word", "words-10", "first-lesson", "quiz-perfect", "days-7", "rhythm-1"]),
     );
@@ -233,10 +237,13 @@ describe("пересчёт для существующих пользовате�
     const live = await statsRow(1);
     const liveBadges = await badgeIds(1);
 
+    const livePoints = (await meOf(1)).points;
     await ctx.env.DB.prepare("DELETE FROM user_stats WHERE user_id = 1").run();
-    expect((await meOf(1)).points).toBe(15);
+    // Очки пересчитанной строки те же: слова, буквы, оба урока целиком, обе викторины и уже полученные бейджи.
+    expect((await meOf(1)).points).toBe(livePoints);
     const recounted = await statsRow(1);
-    for (const key of ["words_done", "letters_done", "passed_lessons", "alphabet_lessons", "perfect_quizzes", "topics_closed", "sections_mask", "active_days", "rhythm_weeks", "last_day", "week_words"]) {
+    expect(recounted).toMatchObject({ lessons_learned: 2, passed_lessons: 2 });
+    for (const key of ["words_done", "letters_done", "passed_lessons", "alphabet_lessons", "perfect_quizzes", "topics_closed", "sections_mask", "active_days", "rhythm_weeks", "last_day", "week_words", "lessons_learned", "badge_points"]) {
       expect(recounted[key], key).toBe(live[key]);
     }
     expect(await badgeIds(1)).toEqual(liveBadges);
@@ -248,9 +255,13 @@ describe("пересчёт для существующих пользовате�
     // Имитация: человек был проверен по старой версии каталога и пропустил бейдж.
     await ctx.env.DB.prepare("DELETE FROM user_badges WHERE user_id = 1 AND badge_id = 'words-10'").run();
     await ctx.env.DB.prepare("UPDATE user_stats SET badges_ver = 1 WHERE user_id = 1").run();
+    await ctx.env.DB.prepare("UPDATE user_stats SET badge_points = badge_points - 10 WHERE user_id = 1").run();
+    const pointsBefore = (await statsRow(1)).badge_points;
     await meOf(1);
     expect(await badgeIds(1)).toEqual(before);
     expect((await statsRow(1)).badges_ver).toBe(catalog.version);
+    // Очки найденного бейджа идут в общий зачёт, а не в неделю (он заработан раньше).
+    expect((await statsRow(1)).badge_points).toBe(pointsBefore + 10);
     const retro = await ctx.env.DB.prepare("SELECT retro FROM user_badges WHERE user_id = 1 AND badge_id = 'words-10'").first<{ retro: number }>();
     expect(retro!.retro).toBe(1);
   });
@@ -606,13 +617,14 @@ describe("таблица лидеров", () => {
     const mine = await board(11);
     expect(mine.participating).toBe(true);
     expect(mine.weekEndsOn).toBe("2026-10-17"); // суббота той недели
+    // У каждого ещё 10 очков за бейдж «Первое слово».
     expect(mine.top.map((r: any) => [r.rank, r.name, r.points])).toEqual([
-      [1, "Борис", 3],
-      [1, "Вера", 3],
-      [3, "Анна", 2],
+      [1, "Борис", 13],
+      [1, "Вера", 13],
+      [3, "Анна", 12],
     ]);
     expect(mine.top[2].me).toBe(true);
-    expect(mine.me).toMatchObject({ rank: 3, points: 2, around: [] });
+    expect(mine.me).toMatchObject({ rank: 3, points: 12, around: [] });
     const text = JSON.stringify(mine);
     expect(text).not.toMatch(/username|first_name|"id"|evil|spam|Хулиган|Гена/);
 
@@ -640,7 +652,7 @@ describe("таблица лидеров", () => {
     await ctx.env.DB.prepare("UPDATE user_stats SET passed_lessons = 21 WHERE user_id = 12").run();
     const after = await board(11, "all");
     expect(after.asOf).toBe(before.asOf);
-    expect(after.top[0]).toMatchObject({ name: "Борис", points: 2, lessons: 21, status: { key: "bishop", name: "Слон", symbol: "♝" } });
+    expect(after.top[0]).toMatchObject({ name: "Борис", points: 12, lessons: 21, status: { key: "bishop", name: "Слон", symbol: "♝" } });
     expect(JSON.stringify(after)).not.toMatch(/passed|"id"/);
   });
 
@@ -664,15 +676,15 @@ describe("таблица лидеров", () => {
     await finishWord(11, 0);
     await finishWord(11, 1);
     await join(11);
-    expect((await board(11, "week")).me.points).toBe(2);
-    expect((await board(11, "all")).me.points).toBe(2);
+    expect((await board(11, "week")).me.points).toBe(12); // 2 слова и «Первое слово»
+    expect((await board(11, "all")).me.points).toBe(12);
 
     at("2026-10-18T09:00:00Z"); // следующее воскресенье
     const week = await board(11, "week");
     expect(week.top).toEqual([]);
     expect(week.me).toMatchObject({ rank: null, points: 0 });
     const all = await board(11, "all");
-    expect(all.top.map((r: any) => r.points)).toEqual([2]);
+    expect(all.top.map((r: any) => r.points)).toEqual([12]);
     await finishWord(11, 2);
     expect((await board(11, "week")).me.points).toBe(1);
   });
@@ -681,12 +693,12 @@ describe("таблица лидеров", () => {
     await name(11, "Анна");
     await finishWord(11, 0);
     await join(11);
-    expect((await board(11)).top[0].points).toBe(1);
+    expect((await board(11)).top[0].points).toBe(11);
     await finishWord(11, 1);
-    expect((await board(11)).top[0].points).toBe(1);
-    expect((await board(11)).me.points).toBe(2); // свои очки живые
+    expect((await board(11)).top[0].points).toBe(11);
+    expect((await board(11)).me.points).toBe(12); // свои очки живые
     at("2026-10-14T09:11:00Z");
-    expect((await board(11)).top[0].points).toBe(2);
+    expect((await board(11)).top[0].points).toBe(12);
   });
 
   it("свою строку вне первой двадцатки видно с соседями (по два выше и ниже)", async () => {

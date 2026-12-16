@@ -7,6 +7,7 @@ import { Header } from "../components/Header";
 import { Icon3D, statusIcon } from "../components/Icon3D";
 import { Toggle } from "../components/Controls";
 import { PhotoCircle } from "../components/PhotoCircle";
+import { PointsRulesButton } from "../components/PointsRules";
 import { Podium } from "../components/Podium";
 import { Button, Card, Chip } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
@@ -144,6 +145,7 @@ export function Leaderboard({ onBack }: { onBack: () => void }) {
             <p className="text-sm text-ink-soft">
               Таблица обновляется примерно раз в {board === "week" ? "10" : "30"} минут. Участников с очками: {data.total}.
             </p>
+            <PointsRulesButton features={me.play.features} />
 
             {!data.participating ? (
               <Card className="flex flex-col gap-3" data-testid="board-join">
@@ -239,7 +241,7 @@ function Row({ row, week }: { row: BoardRow; week: boolean }) {
         {row.lessons}
       </span>
       <span
-        className="flex w-14 shrink-0 items-center gap-1 font-semibold"
+        className="flex w-16 shrink-0 items-center gap-1 font-semibold"
         aria-label={week ? `Очки за неделю: ${row.points}` : `Очки: ${row.points}`}
         data-testid="board-points"
       >

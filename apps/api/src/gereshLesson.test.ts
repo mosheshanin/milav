@@ -5,6 +5,9 @@ import { alphabetLessons } from "@milav/content";
 import {
   GERESH_QUESTION_TYPES,
   GERESH_QUIZ_RULES,
+  BADGE_POINTS,
+  POINTS_PER_LESSON_LEARNED,
+  POINTS_PER_QUIZ_PASSED,
   POINTS_PER_WORD,
   isGereshForm,
   type MeResponse,
@@ -49,8 +52,9 @@ describe("этапы формы с гереш", () => {
     const typed = await stage(1, { wordId: first.id, stage: "type", typed: first.he });
     const done = (await typed.json()) as { progress: WordProgress; pointsAwarded: number; points: number };
     expect(done.progress.completed).toBe(true);
-    expect(done.pointsAwarded).toBe(POINTS_PER_WORD);
-    expect(done.points).toBe(POINTS_PER_WORD);
+    // Форма и обычный бейдж «Первый ход».
+    expect(done.pointsAwarded).toBe(POINTS_PER_WORD + BADGE_POINTS.common);
+    expect(done.points).toBe(POINTS_PER_WORD + BADGE_POINTS.common);
   });
 
   it("набор без гереш и с чужой формой не засчитывается; два знака слитно принимаются", async () => {
@@ -80,7 +84,8 @@ describe("викторина формы с гереш", () => {
     expect(last.result!.correct).toBe(7);
     expect(last.result!.passed).toBe(true);
     expect(await count("SELECT COUNT(*) AS n FROM lesson_passed WHERE lesson_id = ?", geresh.id)).toBe(1);
-    expect((await me(1)).points).toBe(geresh.letters.length * POINTS_PER_WORD);
+    const badges = (await ctx.env.DB.prepare("SELECT badge_points AS p FROM user_stats WHERE user_id = 1").first<{ p: number }>())!.p;
+    expect((await me(1)).points).toBe(geresh.letters.length * POINTS_PER_WORD + POINTS_PER_LESSON_LEARNED + POINTS_PER_QUIZ_PASSED + badges);
   });
 
   it("третья ошибка прерывает викторину, ничего не записывается", async () => {

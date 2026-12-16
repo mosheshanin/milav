@@ -72,17 +72,17 @@ describe("этапы изучения слова", () => {
     body = (await res.json()) as any;
     expect(body.match).toBe(true);
     expect(body.progress.completed).toBe(true);
-    expect(body.pointsAwarded).toBe(1);
-    expect(body.points).toBe(1);
+    expect(body.pointsAwarded).toBe(11); // слово и бейдж «Первое слово»
+    expect(body.points).toBe(11);
   });
 
   it("повторная отметка этапов не даёт очки второй раз", async () => {
     await completeWord(1, word.id);
     const again = (await (await post("/api/progress/stage", 1, { wordId: word.id, stage: "listen" })).json()) as any;
     expect(again.pointsAwarded).toBe(0);
-    expect(again.points).toBe(1);
+    expect(again.points).toBe(11);
     const me = (await (await api("/api/me", { as: 1 })).json()) as any;
-    expect(me.points).toBe(1);
+    expect(me.points).toBe(11);
   });
 
   it("этап «говори» нельзя отметить напрямую, только проверкой речи", async () => {

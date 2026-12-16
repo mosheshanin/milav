@@ -413,4 +413,26 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(1800);
     await kit.stopVideo("blitz");
   },
+
+  "2026-12-16-points": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-leaderboard"]');
+    await kit.page.waitForSelector('[data-testid="leaderboard"]');
+    // «Всё время»: очки по новым правилам у всех (у соседей по таблице сданные уроки дают по 40).
+    await kit.tap('[data-testid="board-all"]');
+    await kit.page.waitForSelector('[data-testid="points-rules-button"]');
+    await kit.wait(500);
+    await kit.scrollTo('[data-testid="points-rules-button"]');
+    await kit.wait(400);
+    await kit.shot("board-button");
+    await kit.tap('[data-testid="points-rules-button"]');
+    await kit.page.waitForSelector('[data-testid="points-rules"]');
+    await kit.wait(600);
+    await kit.shot("rules");
+    await kit.page.locator('[data-testid="points-rules"]').evaluate((el) => el.parentElement?.scrollTo({ top: el.parentElement.scrollHeight, behavior: "smooth" }));
+    await kit.wait(800);
+    await kit.shot("rules-badges");
+  },
 };

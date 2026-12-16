@@ -3,6 +3,7 @@
 import { catalog, getAnyLesson, getQuizLesson } from "@milav/content";
 import {
   ALPHABET_ALL_ID,
+  POINTS_PER_QUIZ_PASSED,
   QUIZ_SESSION_TTL_SECONDS,
   SECTION_BITS,
   SPEAK_ATTEMPTS_IN_QUIZ,
@@ -17,7 +18,8 @@ import {
   type QuizQuestion,
   type QuizResult,
 } from "@milav/shared";
-import { INFO, ensureStats, loadPassedIds, metricsOf, playUpdateStatement, type Stats } from "./stats";
+import { boardWeekNow } from "./board";
+import { INFO, badgePointsOf, badgePointsStatement, ensureStats, loadPassedIds, metricsOf, playUpdateStatement, type Stats } from "./stats";
 
 export type SessionStatus = "active" | "done" | "aborted";
 
@@ -179,6 +181,8 @@ async function finishQuiz(
   const newBadges = crossedBadges(catalog, metricsOf(before), metricsOf(after), closedTopics(INFO, passedIds), closedTopics(INFO, passedAfter));
   const statusBefore = statusForPassedLessons(before.passedLessons);
   const statusAfter = statusForPassedLessons(after.passedLessons);
+  // Очки этой викторины: первая сдача урока и бейджи, которые она принесла (повторная сдача урока очков не даёт).
+  const pointsAwarded = (firstTimePassed ? POINTS_PER_QUIZ_PASSED : 0) + badgePointsOf(newBadges);
   const result: QuizResult = {
     passed: done.passed,
     correct: done.correct,
@@ -188,6 +192,7 @@ async function finishQuiz(
     passedLessons: after.passedLessons,
     status: statusAfter,
     play: { newBadges, goal: viewPlay(activity.state, today, before.dailyGoal).goal, goalMet: false },
+    ...(pointsAwarded > 0 ? { pointsAwarded } : {}),
     ...(statusBefore.key !== statusAfter.key ? { statusChanged: { from: statusBefore.key, to: statusAfter.key } } : {}),
   };
   return { result, before, after, perfectNew, firstTimePassed, alphabetAllNew, now };
@@ -216,6 +221,18 @@ function finishStatements(db: D1Database, session: QuizSession, rev: string, f: 
         ),
     );
   }
+  // Первая сдача урока: очки в недельную таблицу (в общий зачёт они идут через passed_lessons, `totalPoints`).
+  if (f.firstTimePassed) {
+    statements.push(
+      db
+        .prepare(
+          `UPDATE user_stats SET lb_week_points = CASE WHEN lb_week_idx = ?3 THEN lb_week_points ELSE 0 END + ?4,
+             lb_week_idx = ?3, lb_updated_at = ?5
+           WHERE user_id = ?1 AND ${ours}`,
+        )
+        .bind(session.userId, rev, boardWeekNow(f.now), POINTS_PER_QUIZ_PASSED, f.now),
+    );
+  }
   if (f.alphabetAllNew) {
     statements.push(db.prepare(`UPDATE user_stats SET alphabet_all = 1 WHERE user_id = ?1 AND ${ours}`).bind(session.userId, rev));
   }
@@ -226,6 +243,8 @@ function finishStatements(db: D1Database, session: QuizSession, rev: string, f: 
       db
         .prepare(`INSERT OR IGNORE INTO user_badges (user_id, badge_id, earned_at, retro, seen) SELECT ?1, ?3, ?4, 0, 0 WHERE ${ours}`)
         .bind(session.userId, rev, id, f.now),
+      // Очки бейджа, только если он вставлен строкой выше (и сессия наша: иначе вставки не было).
+      badgePointsStatement(db, session.userId, id, f.now),
     );
   }
   return statements;

@@ -76,7 +76,7 @@ describe("/progress", () => {
     expect(widget).toMatchObject({ chat_id: OWNER, html: PROGRESS_WIDGET_HTML, allow_queries: true });
     expect(widget!.caption).toContain("Мой прогресс");
     expect(widget!.reply_markup.inline_keyboard).toEqual([[{ text: "📚 Продолжить", web_app: { url: expect.stringMatching(/^https?:\/\//) } }]]);
-    expect(JSON.parse(widget!.chat_data)).toMatchObject({ v: 1, s: "♟", sn: "Пешка", l: 0, p: 1, g: [1, 5], r: 0 });
+    expect(JSON.parse(widget!.chat_data)).toMatchObject({ v: 1, s: "♟", sn: "Пешка", l: 0, p: 11, g: [1, 5], r: 0 }); // слово и «Первое слово»
     expect(sent("pinChatMessage")).toEqual([{ method: "pinChatMessage", chat_id: OWNER, message_id: 100, disable_notification: true }]);
     expect(await cardRow(OWNER)).toMatchObject({ progress_msg_id: 100, progress_kind: "widget" });
   });
@@ -165,7 +165,7 @@ describe("/progress", () => {
     expect(await widgetQuery("p", STUDENT)).toBeNull();
     const [answer] = sent("answerWidgetQuery");
     expect(answer!.widget_query_id).toBe("wq1");
-    expect(JSON.parse(answer!.data)).toMatchObject({ v: 1, sn: "Пешка", p: 1, g: [1, 5], w: "0001000", t: 3 });
+    expect(JSON.parse(answer!.data)).toMatchObject({ v: 1, sn: "Пешка", p: 11, g: [1, 5], w: "0001000", t: 3 });
   });
 });
 

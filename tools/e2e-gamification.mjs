@@ -76,7 +76,7 @@ const pressBack = (p) => p.evaluate(() => window.__tg.back.handlers.forEach((h) 
 
 function resetUser(id, name = "Tester") {
   sql(
-    `INSERT OR IGNORE INTO users (id, first_name) VALUES (${id}, '${name}'); DELETE FROM word_progress WHERE user_id=${id}; DELETE FROM quiz_attempts WHERE user_id=${id}; DELETE FROM lesson_passed WHERE user_id=${id}; DELETE FROM quiz_sessions WHERE user_id=${id}; DELETE FROM user_stats WHERE user_id=${id}; DELETE FROM user_badges WHERE user_id=${id}; DELETE FROM rate_limits WHERE user_id=${id};`,
+    `INSERT OR IGNORE INTO users (id, first_name) VALUES (${id}, '${name}'); DELETE FROM word_progress WHERE user_id=${id}; DELETE FROM quiz_attempts WHERE user_id=${id}; DELETE FROM lesson_passed WHERE user_id=${id}; DELETE FROM lesson_learned WHERE user_id=${id}; DELETE FROM quiz_sessions WHERE user_id=${id}; DELETE FROM user_stats WHERE user_id=${id}; DELETE FROM user_badges WHERE user_id=${id}; DELETE FROM rate_limits WHERE user_id=${id};`,
   );
 }
 
@@ -133,7 +133,7 @@ await shot(page, "02-toast");
 const toast = await text(page, "play-toast");
 check(toast.includes("Новый бейдж"), `в уроке показан тост нового бейджа (${toast})`);
 check((await page.evaluate(() => window.__tg.haptics)).includes("success"), "тост сопровождается откликом устройства (success)");
-check((await text(page, "points")) === "1", "очко начислено");
+check((await text(page, "points")) === "11", "очко и 10 за бейдж «Первый ход» начислены");
 await page.waitForSelector('[data-testid="play-toast"]', { state: "detached", timeout: 8000 });
 check(true, "тост исчезает сам");
 
@@ -281,7 +281,7 @@ check((await page.locator('[data-testid="board-row-me"]').textContent()).include
   const myRow = page.locator('[data-testid="board-row-me"]');
   check((await myRow.locator('[data-testid="board-status"] [data-icon="pawn"]').count()) === 1, "в строке значок статуса (Пешка)");
   check((await myRow.locator('[data-testid="board-status"]').getAttribute("title")) === "Пешка", "у значка подсказка с названием статуса");
-  check((await myRow.locator('[data-testid="board-points"]').textContent()).trim() === "+1", "на «Неделе» очки со звездой и плюсом (+1)");
+  check((await myRow.locator('[data-testid="board-points"]').textContent()).trim() === "+11", "на «Неделе» очки со звездой и плюсом (+11: буква и бейдж «Первый ход»)");
   check((await myRow.locator('[data-testid="board-lessons"]').textContent()).trim() === "0", "в строке число сданных уроков с книжкой (0)");
   check((await page.locator('[data-testid="board-podium"]').count()) === 1, "первые места показаны пьедесталом");
   check((await page.locator('[data-testid="toggle-leaderboard-profile"]').count()) === 1 && !(await page.locator('[data-testid="toggle-leaderboard-profile"]').isChecked()), "выключатель «Показывать моё фото и полное имя» есть и по умолчанию выключен");
@@ -302,8 +302,8 @@ check((await page.locator('[data-testid="board-row-me"]').textContent()).include
   check(queryRow(`SELECT show_photo AS s FROM users WHERE id=${A}`).s === 0, "«Моё фото» выключено и сохранено на сервере");
   check((await myRow.locator('[data-testid="board-points"]').getAttribute("aria-label")).includes("за неделю"), "на пьедестале очки подписаны «за неделю»");
   await page.click('[data-testid="board-all"]');
-  await page.waitForFunction(() => document.querySelector('[data-testid="board-row-me"] [data-testid="board-points"]')?.textContent.trim() === "1");
-  check((await page.locator('[data-testid="board-row-me"] [data-testid="board-points"]').textContent()).trim() === "1", "на «Всё время» очки без плюса");
+  await page.waitForFunction(() => document.querySelector('[data-testid="board-row-me"] [data-testid="board-points"]')?.textContent.trim() === "11");
+  check((await page.locator('[data-testid="board-row-me"] [data-testid="board-points"]').textContent()).trim() === "11", "на «Всё время» очки без плюса");
   await page.click('[data-testid="board-week"]');
   await page.waitForSelector('[data-testid="board-row-me"]');
   await page.setViewportSize({ width: 360, height: 640 });
@@ -313,12 +313,37 @@ check((await page.locator('[data-testid="board-row-me"]').textContent()).include
 }
 check((await text(page, "board-ends")).includes("субботу"), "подпись про конец недели в субботу");
 
+// «Как начисляются очки» (16.12.2026): кнопка под таблицей открывает лист с правилами, числа те же, что у сервера.
+await page.click('[data-testid="points-rules-button"]');
+await page.waitForSelector('[data-testid="points-rules"]');
+await page.waitForTimeout(400); // лист выезжает снизу: снимок после анимации
+{
+  const values = await page.locator('[data-testid="points-rule-value"]').allTextContents();
+  check(JSON.stringify(values) === JSON.stringify(["+1", "+10", "+40", "+1"]), `правила: слово +1, урок +10, викторина +40, повторение +1 (${values.join(" ")})`);
+  const badges = await text(page, "points-rules-badges");
+  check(["Обычныйбейдж+10", "Редкийбейдж+30", "Эпическийбейдж+100", "Легендарныйбейдж+250"].every((t) => badges.replace(/\s/g, "").includes(t)), "бейджи: обычный 10, редкий 30, эпический 100, легендарный 250");
+  check((await text(page, "points-rules-example")).includes("всего 60"), "пример: урок из 10 слов даёт 60 очков");
+  check(await page.evaluate(() => document.documentElement.scrollWidth <= 390), "лист правил без прокрутки вбок");
+  await shot(page, "07c-points-rules");
+  await page.locator('[data-testid="points-rules"]').evaluate((el) => el.parentElement.scrollTo(0, el.parentElement.scrollHeight));
+  await page.waitForTimeout(150);
+  await shot(page, "07e-points-rules-bottom");
+  await page.setViewportSize({ width: 360, height: 640 });
+  await page.waitForTimeout(200);
+  check(await page.evaluate(() => document.documentElement.scrollWidth <= 360), "лист правил на 360 px без прокрутки вбок");
+  await shot(page, "07d-points-rules-360");
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.click('[data-testid="points-rules"] >> text=Понятно');
+  await page.waitForSelector('[data-testid="points-rules"]', { state: "detached" });
+  check(true, "лист правил закрывается кнопкой «Понятно»");
+}
+
 // Приватность: что видит другой человек.
 {
   const view = await apiGet(OTHER, "/api/leaderboard?board=week");
   check(view.status === 200, "таблица отвечает другому пользователю");
   check(view.json.participating === true, "другой тоже участвует по умолчанию и видит топ");
-  check(view.json.top.some((r) => r.name === "Tester" && r.points === 1), "другой видит имя и очки участника");
+  check(view.json.top.some((r) => r.name === "Tester" && r.points === 11), "другой видит имя и очки участника");
   check(!view.body.includes("3101") && !/username|lastName|"id"/.test(view.body), "в ответе таблицы нет id, username и фамилий");
 }
 
@@ -349,7 +374,7 @@ await page.waitForSelector('[data-testid="my-path"]');
 await page.waitForLoadState("networkidle");
 await page.waitForTimeout(300);
 check((await page.locator('[data-testid="celebration"]').count()) === 0, "после просмотра лист больше не показывается");
-check((await text(page, "points")) === "10", "очки найденного урока посчитаны: 10");
+check((await text(page, "points")) === "40", "очки найденного урока посчитаны: 10 слов, 10 за урок, «Первое слово» и «Дебют» = 40");
 await page.context().close();
 
 // ---------- Сценарий В: узкий экран 360×640 ----------

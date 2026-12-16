@@ -75,7 +75,7 @@ async function pressForm(page, he) {
 
 function resetUser(id) {
   sql(
-    `INSERT OR IGNORE INTO users (id, first_name) VALUES (${id}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${id}; DELETE FROM user_stats WHERE user_id=${id}; DELETE FROM user_badges WHERE user_id=${id}; DELETE FROM quiz_attempts WHERE user_id=${id}; DELETE FROM lesson_passed WHERE user_id=${id}; DELETE FROM quiz_sessions WHERE user_id=${id};`,
+    `INSERT OR IGNORE INTO users (id, first_name) VALUES (${id}, 'Тестер'); DELETE FROM word_progress WHERE user_id=${id}; DELETE FROM user_stats WHERE user_id=${id}; DELETE FROM user_badges WHERE user_id=${id}; DELETE FROM quiz_attempts WHERE user_id=${id}; DELETE FROM lesson_passed WHERE user_id=${id}; DELETE FROM lesson_learned WHERE user_id=${id}; DELETE FROM quiz_sessions WHERE user_id=${id};`,
   );
 }
 const seedSql = (id) =>
@@ -122,7 +122,9 @@ for (let i = 0; i < letters.length; i++) {
   check((await page.textContent('[data-testid="typed"]')) === l.he, `${l.he}: набрано "${l.he}"`);
   await page.click('[data-testid="type-done"]');
   await page.waitForSelector('[data-testid="word-complete"]');
-  check((await page.textContent('[data-testid="points"]')) === String(i + 1), `${l.he}: пройдена по двум этапам, очков ${i + 1}`);
+  // Формы, бейдж «Первый ход» (10) и после последней формы урок целиком (10).
+  const expected = i + 1 + 10 + (i === letters.length - 1 ? 10 : 0);
+  check((await page.textContent('[data-testid="points"]')) === String(expected), `${l.he}: пройдена по двум этапам, очков ${expected}`);
   if (i === 0) await shot(page, "04-letter-complete");
   if (i < letters.length - 1) await page.click('[data-testid="next-word"]');
 }

@@ -5,6 +5,7 @@
 import { catalog, getAnyLesson } from "@milav/content";
 import {
   ALPHABET_ALL_ID,
+  POINTS_SQL,
   epochDayToIso,
   statusForPassedLessons,
   type AdminStudentResponse,
@@ -25,7 +26,7 @@ const ATTEMPTS_SHOWN = 15;
 const ROW_SELECT = `
   SELECT u.id AS id, u.first_name AS first, u.last_name AS last, u.username AS username,
          u.created_at AS created, u.last_seen_at AS seen,
-         COALESCE(s.words_done + s.letters_done, 0) AS points, COALESCE(s.passed_lessons, 0) AS passed,
+         COALESCE(${POINTS_SQL}, 0) AS points, COALESCE(s.passed_lessons, 0) AS passed,
          COALESCE(s.lb_optin, 0) AS optin, COALESCE(s.lb_banned, 0) AS banned,
          (SELECT COUNT(*) FROM user_badges b WHERE b.user_id = u.id) AS badges,
          COALESCE((SELECT r.enabled FROM reminders r WHERE r.user_id = u.id), 0) AS reminders
