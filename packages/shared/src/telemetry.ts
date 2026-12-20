@@ -13,7 +13,8 @@ export const CLIENT_LOG_PATH = "/api/client-log";
  */
 /** first_steps: новичок выбрал на главной «Начать с алфавита» (alphabet) или «к словам» (words), вопрос 149. */
 /** contact_author: ученик нажал внизу главной «Написать автору» (03.12.2026). */
-export const CLIENT_EVENTS = ["mic_problem", "app_crash", "first_steps", "contact_author"] as const;
+/** speak_later: на приглашении «Нужен доступ к микрофону» нажали «Не сейчас» (study) или «Пропустить» (quiz), 20.12.2026. */
+export const CLIENT_EVENTS = ["mic_problem", "app_crash", "first_steps", "contact_author", "speak_later"] as const;
 export type ClientEventName = (typeof CLIENT_EVENTS)[number];
 
 /** Откуда пришла ошибка: window.onerror, необработанный промис или падение отрисовки React. */

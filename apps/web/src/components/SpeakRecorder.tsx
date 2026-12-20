@@ -192,7 +192,19 @@ export function SpeakRecorder<R extends SpeakVerdict>({
 
   // Доступ ещё не давали: сначала понятное приглашение, а системный запрос появится после нажатия.
   if (mic === "prompt" && phase === "idle" && !blocked) {
-    return <MicAsk onAllow={() => void begin()} busy={starting} />;
+    return (
+      <MicAsk
+        onAllow={() => void begin()}
+        busy={starting}
+        onSkip={() => {
+          // Сколько учеников откладывает «Говори» прямо с приглашения (сравнить с mic_problem и воронкой новичков).
+          reportEvent("speak_later", mode);
+          onGiveUp();
+        }}
+        skipLabel={mode === "quiz" ? skipLabel : "Не сейчас, к следующему шагу"}
+        skipHint={mode === "quiz" ? undefined : "Слово засчитается, когда вернётесь к «Говори»"}
+      />
+    );
   }
 
   if (blocked) {

@@ -427,6 +427,9 @@ page = await openSpeak(() => {
 await page.waitForSelector('[data-testid="mic-ask"]');
 await shot(page, "19-mic-ask");
 check(true, "до первой записи показано приглашение разрешить микрофон");
+// С приглашения можно уйти дальше без микрофона (20.12.2026): раньше здесь была одна кнопка, и новички бросали слово.
+check((await page.textContent('[data-testid="speak-later"]')).trim() === "Не сейчас, к следующему шагу", "на приглашении есть «Не сейчас, к следующему шагу»");
+check((await page.textContent('[data-testid="mic-ask"]')).includes("Слово засчитается, когда вернётесь к «Говори»"), "и подсказка, что слово засчитается после «Говори»");
 check((await page.evaluate(() => window.__gum)) === 0, "системный запрос не вызван, пока человек не нажал кнопку");
 await page.click('[data-testid="mic-allow"]');
 await page.waitForSelector('[data-testid="recording"]');
@@ -437,6 +440,26 @@ await page.click('[data-testid="speak-start"]');
 await page.waitForSelector('[data-testid="recording"]');
 await untilServerAnswer(page);
 check((await page.evaluate(() => window.__gum)) === 1, "за две записи системный запрос микрофона был один");
+await page.context().close();
+
+// «Не сейчас»: системный запрос не вызывается, открывается следующий этап, «Говори» остаётся непройденным.
+page = await openSpeak(() => {
+  window.__gum = 0;
+  navigator.mediaDevices.getUserMedia = () => {
+    window.__gum++;
+    return Promise.reject(new DOMException("denied", "NotAllowedError"));
+  };
+});
+await page.waitForSelector('[data-testid="mic-ask"]');
+await page.click('[data-testid="speak-later"]');
+await page.waitForSelector('[data-testid="tab-write"][aria-selected="true"]');
+check(true, "«Не сейчас» открывает этап «Пиши»");
+check((await page.evaluate(() => window.__gum)) === 0, "«Не сейчас» не вызывает системный запрос микрофона");
+check((await page.locator('[data-testid="mic-ask"]').count()) === 0, "приглашение ушло");
+await page.click('[data-testid="tab-speak"]');
+await page.waitForSelector('[data-testid="mic-ask"]');
+check(true, "к «Говори» можно вернуться по вкладке: приглашение на месте");
+await shot(page, "19b-speak-later");
 await page.context().close();
 
 page = await openSpeak(() => {

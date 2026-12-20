@@ -1,6 +1,7 @@
 import { Mic, MicOff, ShieldCheck, Timer, Trash2 } from "lucide-react";
-import type { ReactNode } from "react";
+import { useEffect, useRef, type ReactNode } from "react";
 import { micHelp } from "../lib/micHelp";
+import { revealElement } from "../lib/viewport";
 import { getTelegram } from "../telegram";
 import { Button } from "./ui";
 
@@ -26,26 +27,50 @@ function Fact({ icon, children }: { icon: ReactNode; children: ReactNode }) {
 }
 
 /** Приглашение разрешить микрофон: показывается до системного запроса, объясняет, зачем он нужен. */
-export function MicAsk({ onAllow, busy }: { onAllow: () => void; busy: boolean }) {
+export function MicAsk({
+  onAllow,
+  busy,
+  onSkip,
+  skipLabel,
+  skipHint,
+}: {
+  onAllow: () => void;
+  busy: boolean;
+  /** Пойти дальше без микрофона (20.12.2026): раньше с приглашения нельзя было уйти, и новички бросали первое слово. */
+  onSkip: () => void;
+  skipLabel: string;
+  /** Что будет со словом, если отложить (в уроке); в викторине подсказки нет. */
+  skipHint?: string;
+}) {
+  // Главное (зачем нужен микрофон и обе кнопки) должно быть на экране без прокрутки: раньше кнопка «Разрешить микрофон»
+  // оказывалась на целый экран ниже карточки слова, и новички её не находили (20.12.2026). Поэтому кнопки стоят сразу
+  // под заголовком, подробности ниже, а страница сама докручивается к этой части (lib/viewport.ts, revealElement).
+  const main = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (main.current) revealElement(main.current);
+  }, []);
   return (
     <div className="flex w-full flex-col items-center gap-block text-center" data-testid="mic-ask">
-      <Badge tone="accent">
-        <Mic className="size-icon-lg" aria-hidden />
-      </Badge>
-      <div>
-        <h3 className="text-lg font-bold">Нужен доступ к микрофону</h3>
-        <p className="mt-1 text-ink-soft">Приложение слушает, как вы произносите слово, и говорит, правильно ли получилось.</p>
+      <div ref={main} className="flex w-full scroll-mb-inset flex-col items-center gap-3">
+        <div>
+          <h3 className="text-lg font-bold">Нужен доступ к микрофону</h3>
+          <p className="mt-1 text-ink-soft">Приложение слушает, как вы произносите слово, и говорит, правильно ли получилось.</p>
+        </div>
+        <Button block onClick={onAllow} disabled={busy} data-testid="mic-allow">
+          <Mic className="size-icon" aria-hidden />
+          Разрешить микрофон
+        </Button>
+        <Button variant="ghost" block onClick={onSkip} disabled={busy} data-testid="speak-later">
+          {skipLabel}
+        </Button>
+        {skipHint && <p className="text-sm text-ink-soft">{skipHint}</p>}
       </div>
+      <p className="text-sm text-ink-soft">После «Разрешить микрофон» появится системный запрос: нажмите «Разрешить».</p>
       <ul className="flex w-full flex-col gap-2 rounded-control bg-page p-3 text-sm">
         <Fact icon={<Timer className="size-icon" aria-hidden />}>Запись короткая: до 2,5 секунды на слово.</Fact>
         <Fact icon={<Trash2 className="size-icon" aria-hidden />}>Голос не сохраняется: он нужен только для проверки слова.</Fact>
         <Fact icon={<ShieldCheck className="size-icon" aria-hidden />}>Микрофон включается только на время записи.</Fact>
       </ul>
-      <Button block onClick={onAllow} disabled={busy} data-testid="mic-allow">
-        <Mic className="size-icon" aria-hidden />
-        Разрешить микрофон
-      </Button>
-      <p className="text-sm text-ink-soft">Дальше появится системный запрос: нажмите «Разрешить».</p>
     </div>
   );
 }
