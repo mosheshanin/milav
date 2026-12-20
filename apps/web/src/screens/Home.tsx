@@ -29,7 +29,10 @@ import { alphabetAllLessonIds, alphabetMetas, lessonMetas, wordMetas } from "../
 import { dismissRecap, plural, recapDismissed } from "../lib/play";
 import { repeatCardText } from "../lib/repeat";
 import { fillLook, groupFill, lessonFill } from "../lib/progressFill";
+import { Guide } from "../components/Guide";
+import { Hint } from "../components/Hint";
 import { onFirstChoice, takeFirstChoice } from "../lib/firstChoice";
+import { hintSeen, markHintSeen, showHomeHint } from "../lib/hints";
 import { findResume, firstSteps, orderTopics } from "../lib/resume";
 import { reportEvent } from "../lib/telemetry";
 
@@ -157,6 +160,14 @@ export function Home({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [settled, stepAlphabet, stepWords]);
   const alphabetOpen = open.has(sectionKey("alphabet"));
+  // Подсказка «Как тут всё устроено» (lib/hints.ts): тому, кто уже что-то начал, один раз. Справка открывается из неё же.
+  const [homeHintClosed, setHomeHintClosed] = useState(() => hintSeen("home"));
+  const [guideOpen, setGuideOpen] = useState(false);
+  const homeHint = settled && showHomeHint({ newcomer: !!steps, points: me.points, seen: homeHintClosed });
+  const closeHomeHint = () => {
+    markHintSeen("home");
+    setHomeHintClosed(true);
+  };
   const isAdmin = me.staff?.role === "admin";
 
   return (
@@ -192,6 +203,26 @@ export function Home({
             })}
           </Card>
         )}
+        {homeHint && (
+          <Hint
+            id="home"
+            title="Как тут всё устроено"
+            onClose={closeHomeHint}
+            more={{
+              label: "Подробнее",
+              onClick: () => {
+                reportEvent("guide_open", "home");
+                closeHomeHint();
+                setGuideOpen(true);
+              },
+            }}
+          >
+            «Мой путь» — ваш статус и дни занятий на этой неделе. В «Достижениях» — бейджи
+            {me.play.features.leaderboard ? ", в «Таблице лидеров» — ваше место среди учеников" : ""}. Ниже все уроки по разделам; начатый
+            ждёт в «Продолжить».
+          </Hint>
+        )}
+        {guideOpen && <Guide features={me.play.features} onClose={() => setGuideOpen(false)} />}
         {me.play.recap && !recapHidden && !recapDismissed(me.play.recap.weekIdx) && (
           <Card className="flex items-start gap-3" data-testid="recap">
             <div className="flex-1">

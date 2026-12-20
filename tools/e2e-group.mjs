@@ -57,6 +57,7 @@ export const GROUPS = {
     step("камера: найди и назови", "e2e-camera.mjs", "camera"),
     step("тренажёр «Числа на слух»", "e2e-numbers.mjs"),
     step("заставка при запуске", "e2e-splash.mjs"),
+    step("подсказки и справка «Как устроено приложение»", "e2e-guide.mjs"),
     step("iPad: низ окна за краем экрана", "e2e-tablet.mjs"),
   ],
 };

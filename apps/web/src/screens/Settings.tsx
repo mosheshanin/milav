@@ -1,11 +1,13 @@
 import { useEffect, useState } from "react";
-import { BookCheck, Check, Copy, FileText, Shield } from "lucide-react";
+import { BookCheck, Check, CircleHelp, Copy, FileText, Shield } from "lucide-react";
 import { DAILY_GOAL_OPTIONS, LEARNER_GENDERS, LEARNER_GENDER_TITLES, STAFF_ROLE_TITLES, type SettingsRequest } from "@milav/shared";
 import { api } from "../api";
 import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { Choice, Section, Toggle } from "../components/Controls";
 import { DataDeleted, DeleteData } from "../components/DeleteData";
+import { Guide } from "../components/Guide";
+import { reportEvent } from "../lib/telemetry";
 import { RemindersSettings } from "../components/RemindersSettings";
 import { Button } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
@@ -78,6 +80,7 @@ export function Settings({
     }
   }
 
+  const [guideOpen, setGuideOpen] = useState(false);
   // После удаления данных только итог, без шапки и запросов: иначе профиль сразу создался бы заново.
   if (deleted) return <DataDeleted />;
 
@@ -85,6 +88,20 @@ export function Settings({
     <>
       <Header title="Настройки" onBack={onBack} />
       <main className="mx-auto flex max-w-md flex-col gap-section p-block pb-section" data-testid="settings">
+        {/* Справка для новичков и не только (20.12.2026, вопрос 184): та же, что открывает подсказка на главной. */}
+        <Button
+          variant="ghost"
+          block
+          data-testid="open-guide"
+          onClick={() => {
+            reportEvent("guide_open", "settings");
+            setGuideOpen(true);
+          }}
+        >
+          <CircleHelp className="size-icon" aria-hidden />
+          Как устроено приложение
+        </Button>
+        {guideOpen && <Guide features={me.play.features} onClose={() => setGuideOpen(false)} />}
         <Section title="Оформление">
           <Choice
             label="Тема"

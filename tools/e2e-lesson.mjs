@@ -177,6 +177,16 @@ check((await page.textContent('[data-testid="points"]')) === "0", "на стар
 await page.click(`[data-testid="lesson-${lesson.id}"]`);
 await page.waitForSelector('[data-testid="word-he"]');
 await shot(page, "02-study-listen");
+// Подсказки по ходу (20.12.2026, вопрос 184): в первом уроке, пока нет очков, под кнопками этапа «Как устроен урок».
+check(
+  (await page.textContent('[data-testid="hint-stages"]').catch(() => "")).includes("четыре шага: слушай, говори, пиши, печатай"),
+  "новичку в уроке показана подсказка «Как устроен урок»",
+);
+{
+  const hintTop = await page.locator('[data-testid="hint-stages"]').evaluate((el) => el.getBoundingClientRect().top);
+  const nextBottom = await page.locator('[data-testid="listen-next"]').evaluate((el) => el.getBoundingClientRect().bottom);
+  check(hintTop >= nextBottom, "подсказка стоит под кнопками этапа и не сдвигает их");
+}
 
 // Слово 1: слушать → говорить (недоступно, отложить) → писать → печатать.
 const first = lesson.words[0];

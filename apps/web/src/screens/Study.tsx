@@ -19,6 +19,7 @@ import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { LessonGate } from "../components/LessonGate";
 import { FirstStepToast } from "../components/FirstStepToast";
+import { Hint } from "../components/Hint";
 import { PlayToast, eventHasNews } from "../components/play";
 import { ReminderOffer } from "../components/ReminderOffer";
 import { LetterCard } from "../components/LetterCard";
@@ -33,6 +34,8 @@ import { Button, Card, Notice } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
 import { playLetterExample, playLetterName } from "../lib/audio";
 import { firstStepSeen, markFirstStepSeen, shouldCelebrateFirstStep } from "../lib/firstStep";
+import { hintSeen, markHintSeen, showPointsHint, showStagesHint } from "../lib/hints";
+import { POINTS_PER_LESSON_LEARNED, POINTS_PER_QUIZ_PASSED } from "@milav/shared";
 import { practiceWords } from "@milav/shared";
 import { useBackButton } from "../lib/useBackButton";
 
@@ -81,6 +84,20 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
   const [offer, setOffer] = useState<"none" | "pending" | "done">("none");
   /** Похвала за самый первый пройденный этап новичка (lib/firstStep.ts): один раз на устройство. */
   const [firstStep, setFirstStep] = useState(false);
+  /** Подсказки по ходу (lib/hints.ts): «как устроен урок» в первом уроке и «очки и статус» после первого слова. */
+  const [stagesHint, setStagesHint] = useState(() => showStagesHint({ points: me.points, seen: hintSeen("stages") }));
+  const [pointsHint, setPointsHint] = useState(false);
+  /** Первое слово засчитано: подсказка про урок больше не нужна, вместо неё подсказка про очки. */
+  const firstWordDone = useCallback(
+    (pointsBefore: number) => {
+      if (stagesHint) {
+        markHintSeen("stages");
+        setStagesHint(false);
+      }
+      if (showPointsHint({ pointsBefore, awarded: true, seen: hintSeen("points") })) setPointsHint(true);
+    },
+    [stagesHint],
+  );
 
   useEffect(() => {
     api.lessonProgress(lesson.id).then(
@@ -149,6 +166,7 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
           setFirstStep(true);
         }
         if (res.pointsAwarded > 0) setJustEarned(true);
+        if (res.pointsAwarded > 0) firstWordDone(me.points);
         if (res.pointsAwarded > 0 && me.reminders?.offer && offer === "none") setOffer("pending");
         if (eventHasNews(res.play)) setToast(res.play);
         advance(proof.stage, res.progress, skipped.has(word.id));
@@ -158,7 +176,7 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
         setBusy(false);
       }
     },
-    [word, busy, replace, advance, skipped, me.reminders?.offer, me.points, offer, progress, stages],
+    [word, busy, replace, advance, skipped, me.reminders?.offer, me.points, offer, progress, stages, firstWordDone],
   );
 
   const onSpeakPassed = useCallback(
@@ -166,11 +184,12 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
       if (!word || !res.progress) return;
       replace(res.progress, res.points);
       if (res.pointsAwarded) setJustEarned(true);
+      if (res.pointsAwarded) firstWordDone(me.points);
       if (res.pointsAwarded && me.reminders?.offer && offer === "none") setOffer("pending");
       if (eventHasNews(res.play)) setToast(res.play);
       // К следующему этапу переходит кнопка «Дальше» (сама через 2 секунды), прогресс уже обновлён.
     },
-    [word, replace, me.reminders?.offer, offer],
+    [word, replace, me.reminders?.offer, me.points, offer, firstWordDone],
   );
 
   const onSpeakSkipped = useCallback(() => {
@@ -266,6 +285,34 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
             <p role="alert" className="text-center text-danger">
               {saveError}
             </p>
+          )}
+          {/* Подсказки стоят под кнопками этапа, чтобы не сдвигать их вниз (на небольших экранах кнопки и так у края). */}
+          {stagesHint && view !== "end" && (
+            <Hint
+              id="stages"
+              title="Как устроен урок"
+              onClose={() => {
+                markHintSeen("stages");
+                setStagesHint(false);
+              }}
+            >
+              {alphabet
+                ? "У каждой буквы три шага: слушай, пиши, печатай. Пройдёте все — буква выучена."
+                : "У каждого слова четыре шага: слушай, говори, пиши, печатай. Пройдёте все — слово выучено."}
+            </Hint>
+          )}
+          {pointsHint && view === "end" && (
+            <Hint
+              id="points"
+              title="Очки и статус"
+              onClose={() => {
+                markHintSeen("points");
+                setPointsHint(false);
+              }}
+            >
+              Очки и статус — в шапке сверху. За {alphabet ? "букву" : "слово"} 1 очко, за урок целиком +{POINTS_PER_LESSON_LEARNED}, за
+              сданную викторину +{POINTS_PER_QUIZ_PASSED}. Сдаёте уроки — растёт статус: от Пешки до Короля.
+            </Hint>
           )}
         </Card>
 
