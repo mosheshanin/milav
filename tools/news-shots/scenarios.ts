@@ -499,4 +499,19 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(600);
     await kit.shot("privacy");
   },
+
+  "2026-12-20-speak-later": async (kit) => {
+    someProgress();
+    const phrases = lesson("phrases-1");
+    const word = itemsOf(phrases)[0]!;
+    learnWord(phrases.id, word.id, { listen: true });
+    // Без микрофона: приложение показывает своё приглашение с двумя кнопками.
+    await kit.open();
+    await kit.home();
+    await kit.openLesson(phrases.id);
+    await kit.tap('[data-testid="tab-speak"]');
+    await kit.page.waitForSelector('[data-testid="speak-later"]');
+    await kit.wait(700);
+    await kit.shot("mic-ask");
+  },
 };

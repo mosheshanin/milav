@@ -57,14 +57,14 @@
       "kind": "video",
       "width": 780,
       "height": 1688,
-      "bytes": 1080668
+      "bytes": 917354
     },
     {
       "file": "news/2026-11-24-splash/02-splash-first.png",
       "kind": "photo",
       "width": 780,
       "height": 1688,
-      "bytes": 142082
+      "bytes": 142102
     }
   ],
   "2026-11-25-leaderboard-all": [
@@ -279,6 +279,15 @@
       "width": 780,
       "height": 1688,
       "bytes": 197777
+    }
+  ],
+  "2026-12-20-speak-later": [
+    {
+      "file": "news/2026-12-20-speak-later/01-mic-ask.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 166442
     }
   ]
 }
