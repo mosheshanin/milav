@@ -34,10 +34,10 @@
 
 **Interfaces:** `MicAsk({ onAllow, busy, onSkip, skipLabel, skipHint? })`; событие `speak_later` в `CLIENT_EVENTS` (detail `study` | `quiz`).
 
-- [ ] `MicAsk`: под «Разрешить микрофон» кнопка `variant="ghost"`, `data-testid="speak-later"`, подпись `skipLabel`; под ней `skipHint`, если задан.
-- [ ] `SpeakRecorder`: в уроке `skipLabel` для приглашения «Не сейчас, к следующему шагу», `skipHint` «Слово засчитается, когда вернётесь к „Говори“»; в викторине прежняя подпись без подсказки. По нажатию `reportEvent("speak_later", mode)` и `onGiveUp()`.
-- [ ] Сквозная проверка: новичок, первое слово, «Слушай» → на приглашении нажать `speak-later` → открыт этап «Пиши», вкладка «Говори» не отмечена.
-- [ ] `npm run check`, коммит.
+- [x] `MicAsk`: под «Разрешить микрофон» кнопка `variant="ghost"`, `data-testid="speak-later"`, подпись `skipLabel`; под ней `skipHint`, если задан.
+- [x] `SpeakRecorder`: в уроке `skipLabel` для приглашения «Не сейчас, к следующему шагу», `skipHint` «Слово засчитается, когда вернётесь к „Говори“»; в викторине прежняя подпись без подсказки. По нажатию `reportEvent("speak_later", mode)` и `onGiveUp()`.
+- [x] Сквозная проверка: новичок, первое слово, «Слушай» → на приглашении нажать `speak-later` → открыт этап «Пиши», вкладка «Говори» не отмечена.
+- [x] `npm run check`, коммит.
 
 ### Task 2: первый шаг виден
 
@@ -45,9 +45,9 @@
 
 **Interfaces:** `shouldCelebrateFirstStep(input: { points: number; stagesBefore: number; seen: boolean }): boolean`; `firstStepSeen(): boolean` (без хранилища `true`); `markFirstStepSeen(): void`; `firstStepText(letter: boolean): string`.
 
-- [ ] Тесты: показываем только при `points === 0 && stagesBefore === 0 && !seen`; без хранилища `firstStepSeen()` возвращает `true`; тексты «Первый шаг сделан! Ещё три шага, и слово ваше» / «…Ещё два шага, и буква ваша».
-- [ ] `Study.saveStage`: до запроса посчитать пройденные этапы по всему уроку; после успешного первого этапа показать `FirstStepToast` (конфетти `lib/confetti.ts`, вид как у `PlayToast`, `data-testid="first-step"`), отметить на устройстве.
-- [ ] `npm run check`, коммит.
+- [x] Тесты: показываем только при `points === 0 && stagesBefore === 0 && !seen`; без хранилища `firstStepSeen()` возвращает `true`; тексты «Первый шаг сделан! Ещё три шага, и слово ваше» / «…Ещё два шага, и буква ваша».
+- [x] `Study.saveStage`: до запроса посчитать пройденные этапы по всему уроку; после успешного первого этапа показать `FirstStepToast` (конфетти `lib/confetti.ts`, вид как у `PlayToast`, `data-testid="first-step"`), отметить на устройстве.
+- [x] `npm run check`, коммит.
 
 ### Task 3: выбор пути на последнем слайде, заставка 4 слайда
 
@@ -55,11 +55,11 @@
 
 **Interfaces:** `setFirstChoice(kind: "alphabet" | "words"): void`; `takeFirstChoice(): "alphabet" | "words" | null` (читает и стирает); `FULL_DURATIONS = [3000, 3200, 3400]` (времена слайдов до последнего), `FULL_SLIDES = 4`.
 
-- [ ] Убрать слайд «От пешки до короля» и его стили; точек 4.
-- [ ] Последний слайд: кнопки `data-testid="splash-alphabet"` («Начать с алфавита») и `splash-words` («Уже знаю буквы — к словам»); нажатие: `setFirstChoice`, раскрытие приложения; таймера у последнего слайда нет; нажатие мимо и «Пропустить» — как раньше.
-- [ ] `Home`: когда прогресс загружен, `takeFirstChoice()`; если есть `steps` — `reportEvent("first_steps", kind)`, `reveal`, `onOpen(steps[kind])`; иначе ничего.
-- [ ] e2e-splash: 4 слайда, последний не уходит сам 4 с; `splash-words` у новичка открывает урок; у ученика с прогрессом — главную.
-- [ ] `npm run check`, коммит.
+- [x] Убрать слайд «От пешки до короля» и его стили; точек 4.
+- [x] Последний слайд: кнопки `data-testid="splash-alphabet"` («Начать с алфавита») и `splash-words` («Уже знаю буквы — к словам»); нажатие: `setFirstChoice`, раскрытие приложения; таймера у последнего слайда нет; нажатие мимо и «Пропустить» — как раньше.
+- [x] `Home`: когда прогресс загружен, `takeFirstChoice()`; если есть `steps` — `reportEvent("first_steps", kind)`, `reveal`, `onOpen(steps[kind])`; иначе ничего.
+- [x] e2e-splash: 4 слайда, последний не уходит сам 4 с; `splash-words` у новичка открывает урок; у ученика с прогрессом — главную.
+- [x] `npm run check`, коммит.
 
 ### Task 4: «шалом» первым
 
@@ -67,12 +67,12 @@
 
 **Interfaces:** `FIRST_TOPICS: Record<string, readonly string[]> = { basics: ["phrases"] }`; `orderTopics<T extends { topicId: string }>(section: string, topics: readonly T[]): T[]`; `ResumeLesson` получает `topicId`.
 
-- [ ] Тесты: в «Основе» `phrases` перед `adverbs`; `firstSteps(...).words === "phrases-1"` на манифесте; начатый `adverbs-1` остаётся местом «Продолжить».
-- [ ] `orderLessons` и `Home.topicsOf` используют `orderTopics`.
-- [ ] `E2E_LESSON=phrases-1 node tools/e2e-lesson.mjs`, `e2e-alphabet`, `e2e-home`; `npm run check`, коммит.
+- [x] Тесты: в «Основе» `phrases` перед `adverbs`; `firstSteps(...).words === "phrases-1"` на манифесте; начатый `adverbs-1` остаётся местом «Продолжить».
+- [x] `orderLessons` и `Home.topicsOf` используют `orderTopics`.
+- [x] `E2E_LESSON=phrases-1 node tools/e2e-lesson.mjs`, `e2e-alphabet`, `e2e-home`; `npm run check`, коммит.
 
 ### Task 5: документы, новинка, выпуск
 
-- [ ] `docs/SPEC.md` (заставка, новичок на главной, «Говори»), `docs/CHANGELOG.md`, `CLAUDE.md` («Сейчас», сводка вопросов), `docs/QUESTIONS.md` (уточнение к 148; новые: проверка на телефоне, очки за первый шаг, тур), `docs/QA-PHONE.md`.
-- [ ] Новинка в `NEWS` + сценарий съёмки + `npm run news:shots -- <id>`.
-- [ ] Пуш, `node tools/wait-deploy.mjs`, затем `--e2e`.
+- [x] `docs/SPEC.md` (заставка, новичок на главной, «Говори»), `docs/CHANGELOG.md`, `CLAUDE.md` («Сейчас», сводка вопросов), `docs/QUESTIONS.md` (уточнение к 148; новые: проверка на телефоне, очки за первый шаг, тур), `docs/QA-PHONE.md`.
+- [x] Новинка в `NEWS` + сценарий съёмки + `npm run news:shots -- <id>`.
+- [x] Пуш, `node tools/wait-deploy.mjs`, затем `--e2e`.
