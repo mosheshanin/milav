@@ -118,7 +118,11 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.startVideo();
     await kit.page.goto(kit.page.url().replace("splash=off", "splash=full"));
     await kit.page.waitForSelector('[data-testid="splash"]', { timeout: 10000 });
-    await kit.page.waitForSelector('[data-testid="splash"]', { state: "detached", timeout: 40000 });
+    // Последний слайд ждёт нажатия (с 20.12.2026): дожидаемся его и закрываем заставку нажатием мимо кнопок.
+    await kit.page.waitForSelector('[data-testid="splash"][data-s="3"]', { timeout: 40000 });
+    await kit.wait(2600);
+    await kit.page.locator('[data-testid="splash"]').click({ position: { x: 180, y: 60 } });
+    await kit.page.waitForSelector('[data-testid="splash"]', { state: "detached", timeout: 10000 });
     await kit.wait(1500);
     await kit.stopVideo("splash");
     // Обложка: первый слайд заставки.

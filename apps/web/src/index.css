@@ -651,9 +651,6 @@
   --splash-base: var(--color-brand-logo-navy);
 }
 .splash[data-s="3"] {
-  --splash-base: var(--color-brand-logo-sky);
-}
-.splash[data-s="4"] {
   --splash-base: var(--color-brand-logo-yellow);
   --splash-text: var(--color-brand-logo-ink);
 }
@@ -818,30 +815,6 @@
   }
 }
 
-.splash-chess {
-  display: flex;
-  align-items: flex-end;
-  gap: 7px;
-  height: 124px;
-  margin-top: 20px;
-}
-.splash-chess span {
-  display: grid;
-  place-items: center;
-  width: 42px;
-  border-radius: 12px;
-  font-size: 30px;
-  line-height: 1;
-  transform-origin: bottom;
-}
-.splash-chess-1 { background-color: var(--color-brand-logo-yellow); }
-.splash-chess-2 { background-color: var(--color-brand-logo-orange); }
-.splash-chess-3 { background-color: var(--color-brand-logo-red); }
-.splash-chess-4 { background-color: var(--color-brand-logo-green); }
-.splash-chess-5 { background-color: var(--color-brand-logo-navy); color: var(--color-brand-logo-paper); }
-.is-on .splash-chess span { animation: splash-grow 0.7s var(--splash-spring) var(--d) both; }
-@keyframes splash-grow { from { opacity: 0; transform: scaleY(0); } }
-
 .splash-nums {
   display: flex;
   flex-wrap: wrap;
@@ -858,22 +831,30 @@
   font-variant-numeric: tabular-nums;
 }
 .splash-nums b { font-size: 20px; }
-.splash-go {
-  margin: 22px 0 0;
-  padding: 13px 28px;
-  border-radius: 16px;
-  font-size: 18px;
-  font-weight: 700;
+/* Выбор пути на последнем слайде: две кнопки-стикера, главная чёрная («с алфавита»), вторая белая («к словам»). */
+.splash-paths {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: min(100%, 300px);
+  margin-top: 22px;
 }
-.splash[data-s="4"] .splash-go {
+.splash-go {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.splash-go-main {
   border-color: var(--color-brand-logo-ink);
   background-color: var(--color-brand-logo-ink);
   color: var(--color-brand-logo-paper);
   box-shadow: 0 4px 0 var(--color-brand-logo-orange);
 }
-.splash-go i { display: inline-block; font-style: normal; }
-.is-on .splash-go i { animation: splash-nudge 0.8s ease-in-out 1.2s infinite alternate; }
-@keyframes splash-nudge { to { transform: translateX(5px); } }
+.splash-go:focus-visible { outline: 3px solid var(--color-brand-logo-ink); outline-offset: 3px; }
 
 /* Переходы между слайдами. */
 .out-zoom { animation: splash-zoom-out 0.8s cubic-bezier(0.6, 0, 0.4, 1) forwards; }
@@ -958,7 +939,6 @@
 @media (max-height: 600px) {
   .splash-ways { width: min(100%, 220px); gap: 8px; margin-top: 10px; }
   .splash-tile { display: none; }
-  .splash-chess { height: 100px; }
 }
 
 /* «Уменьшить движение»: всё сразу на месте, слайды сменяются затуханием, приложение проявляется. */
@@ -967,8 +947,7 @@
   .is-on .splash-pop,
   .is-on .splash-logo,
   .is-on .splash-tile,
-  .is-on .splash-chess span,
-  .is-on .splash-go i {
+  .is-on .splash-go {
     animation: none;
     opacity: 1;
   }

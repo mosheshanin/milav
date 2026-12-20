@@ -29,7 +29,8 @@ import { alphabetAllLessonIds, alphabetMetas, lessonMetas, wordMetas } from "../
 import { dismissRecap, plural, recapDismissed } from "../lib/play";
 import { repeatCardText } from "../lib/repeat";
 import { fillLook, groupFill, lessonFill } from "../lib/progressFill";
-import { findResume, firstSteps } from "../lib/resume";
+import { onFirstChoice, takeFirstChoice } from "../lib/firstChoice";
+import { findResume, firstSteps, orderTopics } from "../lib/resume";
 import { reportEvent } from "../lib/telemetry";
 
 const SECTIONS: Section[] = ["basics", "numbers", "nouns", "verbs", "adjectives"];
@@ -136,6 +137,25 @@ export function Home({
   useEffect(() => {
     if (resumeId) prefetchLesson(resumeId);
   }, [resumeId]);
+  // Выбор пути на последнем слайде заставки (lib/firstChoice.ts): новичка сразу ведём в выбранный урок. Забираем выбор,
+  // только когда прогресс загружен; у ученика с прогрессом (новое устройство) выбор не применяется, остаётся главная.
+  const stepAlphabet = steps?.alphabet;
+  const stepWords = steps?.words;
+  useEffect(() => {
+    if (!settled) return;
+    const apply = () => {
+      const kind = takeFirstChoice();
+      const lessonId = kind === "alphabet" ? stepAlphabet : kind === "words" ? stepWords : undefined;
+      if (!kind || !lessonId) return;
+      reportEvent("first_steps", kind);
+      const meta = lessonMetas.find((l) => l.id === lessonId);
+      if (meta) reveal(meta);
+      onOpen(lessonId);
+    };
+    apply();
+    return onFirstChoice(apply);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [settled, stepAlphabet, stepWords]);
   const alphabetOpen = open.has(sectionKey("alphabet"));
   const isAdmin = me.staff?.role === "admin";
 
@@ -344,7 +364,7 @@ export function Home({
                   <div className="flex flex-col gap-2 px-3 pb-3">
                     {section === "numbers" && me.play.features.numbersTrainer && <NumbersTrainerRow onOpen={onNumbers} />}
                     {inSection.length === 0 && <p className="text-ink-soft">Скоро здесь появятся уроки.</p>}
-                    {topicsOf(inSection).map(({ topicId, topic, items }) => {
+                    {orderTopics(section, topicsOf(inSection)).map(({ topicId, topic, items }) => {
                       const topicOpen = open.has(topicKey(topicId));
                       return (
                         <div key={topicId} className="rounded-control border border-line" data-testid={`topic-${topicId}`}>

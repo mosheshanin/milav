@@ -23,18 +23,38 @@ export type Resume =
     }
   | { kind: "quiz"; lessonId: string };
 
-/** Урок в манифесте: для выбора места продолжения слова не нужны, хватает числа слов и этапов. */
-type ResumeLesson = Pick<LessonMeta, "id" | "section" | "topic" | "number" | "free" | "stages">;
+/**
+ * Темы, которые идут в разделе первыми (решение владельца 20.12.2026: первое слово курса — «шалом»). Остальные темы
+ * раздела следуют за ними в порядке манифеста (по ключу темы). «Знакомство и вежливость» открывает «Основу»: её первый
+ * урок «Привет и пока» начинается со слова שלום, туда ведут «к словам» и «Начать».
+ */
+export const FIRST_TOPICS: Record<string, readonly string[]> = { basics: ["phrases"] };
 
-/** Уроки в том порядке, в каком они показаны на главной: раздел (алфавит первый), тема (по первому появлению), номер урока. */
+/** Темы раздела в порядке главной: сначала FIRST_TOPICS раздела, потом остальные как пришли. */
+export function orderTopics<T extends { topicId: string }>(section: string, topics: readonly T[]): T[] {
+  const first = FIRST_TOPICS[section] ?? [];
+  const rank = (t: T) => {
+    const i = first.indexOf(t.topicId);
+    return i === -1 ? first.length : i;
+  };
+  // Сортировка устойчивая: темы вне списка сохраняют порядок манифеста.
+  return [...topics].sort((a, b) => rank(a) - rank(b));
+}
+
+/** Урок в манифесте: для выбора места продолжения слова не нужны, хватает числа слов и этапов. */
+type ResumeLesson = Pick<LessonMeta, "id" | "topicId" | "section" | "topic" | "number" | "free" | "stages">;
+
+/** Уроки в том порядке, в каком они показаны на главной: раздел (алфавит первый), тема (orderTopics), номер урока. */
 export function orderLessons<T extends ResumeLesson>(lessons: readonly T[]): T[] {
   const result: T[] = [];
   for (const section of SECTION_ORDER) {
-    const topics = new Map<string, T[]>();
+    const topics = new Map<string, { topicId: string; items: T[] }>();
     for (const lesson of lessons.filter((l) => l.section === section)) {
-      topics.set(lesson.topic, [...(topics.get(lesson.topic) ?? []), lesson]);
+      const entry = topics.get(lesson.topicId) ?? { topicId: lesson.topicId, items: [] };
+      entry.items.push(lesson);
+      topics.set(lesson.topicId, entry);
     }
-    for (const list of topics.values()) result.push(...[...list].sort((a, b) => a.number - b.number));
+    for (const topic of orderTopics(section, [...topics.values()])) result.push(...[...topic.items].sort((a, b) => a.number - b.number));
   }
   return result;
 }

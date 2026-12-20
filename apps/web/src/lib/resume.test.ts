@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { LETTER_STAGES, PAID_LESSONS_OPEN, STAGES, type LessonMeta, type WordProgress } from "@milav/shared";
-import { findResume, firstSteps, orderLessons, type LessonState } from "./resume";
+import { manifest } from "@milav/content/manifest";
+import { findResume, firstSteps, orderLessons, orderTopics, type LessonState } from "./resume";
 
 function lesson(id: string, over: Partial<LessonMeta> = {}): LessonMeta {
   return {
@@ -38,17 +39,30 @@ function state(passedWords: number, current: Partial<WordProgress> = {}, quizPas
 describe("порядок уроков", () => {
   it("как на главной: разделы, темы по первому появлению, номера по возрастанию", () => {
     const ordered = orderLessons([
-      lesson("adj-1", { section: "adjectives", topic: "Цвета" }),
-      lesson("food-2", { topic: "Еда", number: 2 }),
+      lesson("adj-1", { section: "adjectives", topicId: "colors", topic: "Цвета" }),
+      lesson("food-2", { topicId: "food", topic: "Еда", number: 2 }),
       lesson("animals-1", { topic: "Животные" }),
-      lesson("food-1", { topic: "Еда", number: 1 }),
-      lesson("verbs-1", { section: "verbs", topic: "Движение" }),
+      lesson("food-1", { topicId: "food", topic: "Еда", number: 1 }),
+      lesson("verbs-1", { section: "verbs", topicId: "paal", topic: "Движение" }),
       lesson("animals-2", { topic: "Животные", number: 2 }),
-      lesson("num-1", { section: "numbers", topic: "Числа" }),
-      lesson("pron-1", { section: "basics", topic: "Местоимения" }),
+      lesson("num-1", { section: "numbers", topicId: "numbers", topic: "Числа" }),
+      lesson("pron-1", { section: "basics", topicId: "pronouns", topic: "Местоимения" }),
     ]);
     // Сначала основа и числа, потом существительные: тема «Еда» появилась первой, потом «Животные»; глаголы; прилагательные.
     expect(ordered.map((l) => l.id)).toEqual(["pron-1", "num-1", "food-1", "food-2", "animals-1", "animals-2", "verbs-1", "adj-1"]);
+  });
+
+  it("«Знакомство и вежливость» открывает «Основу», остальные темы в прежнем порядке (решение владельца 20.12.2026)", () => {
+    const topics = [{ topicId: "adverbs" }, { topicId: "connectors" }, { topicId: "phrases" }, { topicId: "pronouns" }];
+    expect(orderTopics("basics", topics).map((t) => t.topicId)).toEqual(["phrases", "adverbs", "connectors", "pronouns"]);
+    // В других разделах список первых тем пуст: порядок не меняется.
+    expect(orderTopics("nouns", topics).map((t) => t.topicId)).toEqual(["adverbs", "connectors", "phrases", "pronouns"]);
+  });
+
+  it("на настоящих уроках первый урок слов — «Привет и пока» со словом «шалом»", () => {
+    const words = orderLessons(manifest.lessons).filter((l) => l.section !== "alphabet");
+    expect(words[0]!.id).toBe("phrases-1");
+    expect(words.slice(0, 4).map((l) => l.id)).toEqual(["phrases-1", "phrases-2", "phrases-3", "adverbs-1"]);
   });
 });
 

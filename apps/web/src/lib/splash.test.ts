@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { FULL_DURATIONS, splashMode, splashStats, type SplashInput } from "./splash";
+import { FULL_DURATIONS, FULL_SLIDES, splashMode, splashStats, type SplashInput } from "./splash";
 
 const base: SplashInput = { seen: false, automated: false, forced: null, deepLink: false };
 
@@ -22,12 +22,13 @@ describe("какую заставку показать", () => {
     expect(splashMode({ ...base, seen: true, forced: "что-то" })).toBe("short");
   });
 
-  it("полная заставка — 5 слайдов, около 15 секунд, каждый слайд не короче 2,6 с (анимации успевают)", () => {
-    expect(FULL_DURATIONS).toHaveLength(5);
+  it("полная заставка — 4 слайда: три сменяются сами примерно за 10 секунд, последний ждёт выбора пути", () => {
+    expect(FULL_SLIDES).toBe(4);
+    expect(FULL_DURATIONS).toHaveLength(3);
     const total = FULL_DURATIONS.reduce((a, b) => a + b, 0);
-    expect(total).toBeGreaterThan(13000);
-    expect(total).toBeLessThan(17000);
-    for (const ms of FULL_DURATIONS) expect(ms).toBeGreaterThanOrEqual(2600);
+    expect(total).toBeGreaterThan(8500);
+    expect(total).toBeLessThan(11000);
+    for (const ms of FULL_DURATIONS) expect(ms).toBeGreaterThanOrEqual(3000);
   });
 });
 

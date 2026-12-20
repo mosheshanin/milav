@@ -3,11 +3,12 @@
 // Приложение грузится под заставкой, а в конце открывается кругом из центра. Нажатие на экран — следующий слайд.
 // Заставка не должна ломать приложение: любая ошибка внутри неё просто убирает её (SplashBoundary).
 import { Component, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
-import { statusLegend } from "@milav/shared";
 import { lessonMetas } from "../lib/lessons";
 import { plural } from "../lib/play";
+import { setFirstChoice, type FirstChoice } from "../lib/firstChoice";
 import {
   FULL_DURATIONS,
+  FULL_SLIDES,
   REVEAL_MS,
   SHORT_MS,
   SKIP_REVEAL_MS,
@@ -52,6 +53,12 @@ const WAYS = [
   { img: "type", name: "Печатай" },
 ];
 
+/** Кнопки последнего слайда: те же два пути, что в карточке «С чего начнём?» на главной. */
+const PATHS: { kind: FirstChoice; label: string }[] = [
+  { kind: "alphabet", label: "Начать с алфавита" },
+  { kind: "words", label: "Уже знаю буквы — к словам" },
+];
+
 function Logo({ small = false }: { small?: boolean }) {
   return <img className={`splash-logo${small ? " splash-logo-sm" : ""}`} src="/splash/logo.webp" alt="Milav" width={589} height={151} />;
 }
@@ -72,7 +79,6 @@ function Slides({ mode }: { mode: SplashMode }) {
   if (mode === "short") return first;
 
   const { words, lessons } = splashStats(lessonMetas);
-  const steps = statusLegend();
   return (
     <>
       {first}
@@ -123,25 +129,8 @@ function Slides({ mode }: { mode: SplashMode }) {
         </div>
       </section>
 
-      <section className="splash-slide" data-out="iris" aria-hidden="true">
-        <div className="splash-sc">
-          <p className="splash-title splash-in" style={delay(0.05)}>
-            От пешки до короля
-          </p>
-          <div className="splash-chess">
-            {steps.map((s, i) => (
-              <span key={s.key} className={`splash-stk splash-chess-${i}`} style={{ height: `${46 + i * 14}px`, "--d": `${0.3 + i * 0.12}s` } as CSSProperties}>
-                {s.symbol}
-              </span>
-            ))}
-          </div>
-          <p className="splash-text splash-in" style={delay(1.1)}>
-            Сдаёшь уроки — растёт статус. Плюс бейджи, недельный ритм и таблица лидеров
-          </p>
-        </div>
-      </section>
-
-      <section className="splash-slide" aria-hidden="true">
+      {/* Последний слайд не скрыт от экранных читалок: на нём кнопки выбора пути. */}
+      <section className="splash-slide">
         <div className="splash-sc">
           <Logo small />
           <div className="splash-nums">
@@ -155,9 +144,21 @@ function Slides({ mode }: { mode: SplashMode }) {
               все бесплатно
             </span>
           </div>
-          <p className="splash-go splash-stk splash-in" style={delay(0.8)}>
-            Начать <i>→</i>
-          </p>
+          {/* Выбор пути новичка: главная откроет нужный урок (lib/firstChoice.ts). Само нажатие закрывает заставку. */}
+          <div className="splash-paths">
+            {PATHS.map((p, i) => (
+              <button
+                key={p.kind}
+                type="button"
+                className={`splash-go splash-stk splash-in${i === 0 ? " splash-go-main" : ""}`}
+                style={delay(0.8 + i * 0.12)}
+                data-testid={`splash-${p.kind}`}
+                onClick={() => setFirstChoice(p.kind)}
+              >
+                {p.label}
+              </button>
+            ))}
+          </div>
         </div>
       </section>
     </>
@@ -234,7 +235,9 @@ function SplashScreen() {
       cur++;
       slides[cur]!.classList.add(`in-${out}`);
       show(cur);
-      timer = later(next, durations[cur] ?? 3000);
+      // У последнего слайда полной заставки времени нет: он ждёт нажатия (выбор пути, экран или «Пропустить»).
+      const ms = durations[cur];
+      if (ms !== undefined) timer = later(next, ms);
     };
     const skip = (e: Event) => {
       e.stopPropagation();
@@ -271,7 +274,7 @@ function SplashScreen() {
       <Slides mode={mode} />
       {mode === "full" && (
         <div className="splash-dots" aria-hidden="true">
-          {FULL_DURATIONS.map((_, i) => (
+          {Array.from({ length: FULL_SLIDES }, (_, i) => (
             <i key={i} />
           ))}
         </div>
