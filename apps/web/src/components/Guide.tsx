@@ -21,7 +21,8 @@ function Item({ icon, title, children }: { icon: ReactNode; title: string; child
       <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-accent-soft text-accent">{icon}</span>
       <span className="min-w-0 flex-1">
         <span className="block font-semibold">{title}</span>
-        <span className="block text-sm text-ink-soft">{children}</span>
+        {/* Пояснения основным размером (16 px), не размером подписей: справку читают целиком (решение владельца 20.12). */}
+        <span className="block text-ink-soft">{children}</span>
       </span>
     </li>
   );

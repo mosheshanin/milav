@@ -25,7 +25,8 @@ export function Hint({
         <Lightbulb className="size-icon shrink-0 text-accent" aria-hidden />
         {title}
       </h3>
-      <p className="text-sm">{children}</p>
+      {/* Основной размер текста (16 px), а не размер подписей: подсказку читает новичок, впервые (решение владельца 20.12). */}
+      <p>{children}</p>
       <div className="flex gap-2">
         <Button variant="ghost" className="flex-1" onClick={onClose} data-testid={`hint-${id}-ok`}>
           Понятно
