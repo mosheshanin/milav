@@ -309,6 +309,7 @@ CI сам решает, что запускать (работа «Что изм�
 | `client_error` | error | ошибка в приложении на телефоне: скрипт, промис, падение экрана | `source` (`error` / `rejection` / `render`), `message`, `stack`, `screen`, `platform`, `tgVersion`, `app` (коммит сборки), `uid` |
 | `client_app_crash` | info | экран упал, ученик видит «Что-то пошло не так» и кнопку «Перезапустить» | `screen`, `platform`, … |
 | `client_contact_author` | info | ученик нажал внизу главной «Написать автору» (03.12.2026) | `screen`, `platform`, … |
+| `client_guide_open` | info | открыта справка «Как устроено приложение» (20.12.2026) | `detail` (`settings` / `home`), `screen`, `platform`, … |
 | `client_speak_later` | info | на приглашении «Нужен доступ к микрофону» нажали «Не сейчас, к следующему шагу» или «Пропустить» в викторине (20.12.2026) | `detail` (`study` / `quiz`), `screen`, `platform`, … |
 | `client_mic_problem` | info | не включился микрофон или он отдал мёртвую тишину и приложение включило его заново | `detail` (`denied` / `unsupported` / `dead`, 22.11: так бывает на iPhone), `platform`, … |
 | `whisper_error` | error | Workers AI не распознал запись (лимит, таймаут, формат) | `message` |
