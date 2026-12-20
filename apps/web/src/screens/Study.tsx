@@ -18,6 +18,7 @@ import { ApiError, api, type SpeechResponse } from "../api";
 import { useApp } from "../AppContext";
 import { Header } from "../components/Header";
 import { LessonGate } from "../components/LessonGate";
+import { FirstStepToast } from "../components/FirstStepToast";
 import { PlayToast, eventHasNews } from "../components/play";
 import { ReminderOffer } from "../components/ReminderOffer";
 import { LetterCard } from "../components/LetterCard";
@@ -31,6 +32,7 @@ import { AutoNextButton } from "../components/AutoNextButton";
 import { Button, Card, Notice } from "../components/ui";
 import { saveErrorText } from "../lib/apiErrors";
 import { playLetterExample, playLetterName } from "../lib/audio";
+import { firstStepSeen, markFirstStepSeen, shouldCelebrateFirstStep } from "../lib/firstStep";
 import { practiceWords } from "@milav/shared";
 import { useBackButton } from "../lib/useBackButton";
 
@@ -77,6 +79,8 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
   const [toast, setToast] = useState<PlayEvent | null>(null);
   /** Предложить напоминания: после выученного слова, один раз за открытие урока (сервер решает, можно ли). */
   const [offer, setOffer] = useState<"none" | "pending" | "done">("none");
+  /** Похвала за самый первый пройденный этап новичка (lib/firstStep.ts): один раз на устройство. */
+  const [firstStep, setFirstStep] = useState(false);
 
   useEffect(() => {
     api.lessonProgress(lesson.id).then(
@@ -131,9 +135,19 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
       if (!word || busy) return;
       setBusy(true);
       setSaveError(null);
+      // Самый первый этап ученика без очков: после сохранения похвалим (решается до запроса, по прежнему прогрессу).
+      const celebrate = shouldCelebrateFirstStep({
+        points: me.points,
+        stagesBefore: (progress ?? []).reduce((n, p) => n + stages.filter((s) => p[s]).length, 0),
+        seen: firstStepSeen(),
+      });
       try {
         const res = await api.stage(word.id, proof);
         replace(res.progress, res.points);
+        if (celebrate) {
+          markFirstStepSeen();
+          setFirstStep(true);
+        }
         if (res.pointsAwarded > 0) setJustEarned(true);
         if (res.pointsAwarded > 0 && me.reminders?.offer && offer === "none") setOffer("pending");
         if (eventHasNews(res.play)) setToast(res.play);
@@ -144,7 +158,7 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
         setBusy(false);
       }
     },
-    [word, busy, replace, advance, skipped, me.reminders?.offer, offer],
+    [word, busy, replace, advance, skipped, me.reminders?.offer, me.points, offer, progress, stages],
   );
 
   const onSpeakPassed = useCallback(
@@ -303,9 +317,10 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
           </Button>
         )}
       </main>
-      {toast && <PlayToast event={toast} onDone={() => setToast(null)} />}
+      {firstStep && <FirstStepToast letter={alphabet} onDone={() => setFirstStep(false)} />}
+      {toast && !firstStep && <PlayToast event={toast} onDone={() => setToast(null)} />}
       {/* Предложение напоминаний ждёт, пока уйдёт уведомление о бейдже или цели дня. */}
-      {offer === "pending" && !toast && <ReminderOffer onClose={() => setOffer("done")} />}
+      {offer === "pending" && !toast && !firstStep && <ReminderOffer onClose={() => setOffer("done")} />}
     </>
   );
 }

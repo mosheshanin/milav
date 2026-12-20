@@ -166,6 +166,18 @@ for (let i = 0; i < letters.length; i++) {
   await page.click('[data-testid="listen-next"]');
   // Сразу «пиши», без «говори».
   await page.waitForSelector('[data-testid="draw-canvas"]');
+  if (i === 0) {
+    // Первый шаг новичка (20.12.2026): после самого первого этапа похвала, один раз на устройство.
+    await page.waitForSelector('[data-testid="first-step"]');
+    const praise = await page.textContent('[data-testid="first-step"]');
+    check(praise.includes("Первый шаг сделан!") && praise.includes("Ещё два шага, и буква ваша"), "после первого этапа похвала «Первый шаг сделан!»");
+    check((await page.evaluate(() => localStorage.getItem("milav:first-step"))) === "1", "отметка о похвале сохранена на устройстве");
+    check((await page.textContent('[data-testid="points"]')) === "0", "очков за первый шаг нет");
+  } else {
+    // Похвала держится 4,5 с и могла ещё не уйти после первой буквы: ждём, потом проверяем, что новой нет.
+    if (i === 1) await page.waitForSelector('[data-testid="first-step"]', { state: "detached", timeout: 8000 });
+    check((await page.locator('[data-testid="first-step"]').count()) === 0, `${l.he}: похвала за первый шаг не повторяется`);
+  }
   if (i === 0) await shot(page, "03-write");
   misses += await writeLetter(page, l.he);
   await page.click('[data-testid="write-done"]');
