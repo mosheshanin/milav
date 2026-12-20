@@ -514,4 +514,16 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(700);
     await kit.shot("mic-ask");
   },
+
+  "2026-12-20-guide": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-settings"]');
+    await kit.page.waitForSelector('[data-testid="open-guide"]');
+    await kit.tap('[data-testid="open-guide"]');
+    await kit.page.waitForSelector('[data-testid="guide"]');
+    await kit.wait(700);
+    await kit.shot("guide");
+  },
 };
