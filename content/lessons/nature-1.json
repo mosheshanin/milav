@@ -97,7 +97,7 @@
       "id": "nature-1-storm",
       "he": "סערה",
       "niqqud": "סְעָרָה",
-      "translit": "сеа́ра",
+      "translit": "сеара́",
       "ru": "буря",
       "gender": "f",
       "example": {
@@ -153,7 +153,7 @@
       "gender": "m",
       "example": {
         "he": "אלה שמיים כחולים",
-        "translit": "эле шамаим клулим",
+        "translit": "эле шамаим кхулим",
         "ru": "Это синее небо",
         "audio": "/audio/nature-1-sky-phrase.mp3"
       },

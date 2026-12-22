@@ -122,11 +122,11 @@
       "id": "phrases-2-im-sorry-m",
       "he": "אני מצטער",
       "niqqud": "אֲנִי מִצְטַעֵר",
-      "translit": "ани́ мицтае́р",
+      "translit": "ани́ мицтаэ́р",
       "ru": "мне жаль, простите (м.)",
       "example": {
         "he": "אני מצטער אני מאחר",
-        "translit": "ани мицтаер ани меахер",
+        "translit": "ани мицтаэр ани меахер",
         "ru": "Простите, я опаздываю",
         "speaker": "m",
         "audio": "/audio/phrases-2-im-sorry-m-phrase-m.mp3"
@@ -139,11 +139,11 @@
       "id": "phrases-2-im-sorry-f",
       "he": "אני מצטערת",
       "niqqud": "אֲנִי מִצְטַעֶרֶת",
-      "translit": "ани́ мицтае́рет",
+      "translit": "ани́ мицтаэ́рет",
       "ru": "мне жаль, простите (ж.)",
       "example": {
         "he": "אני מצטערת על זה",
-        "translit": "ани мицтаерет аль зэ",
+        "translit": "ани мицтаэрет аль зэ",
         "ru": "Мне жаль, что так вышло",
         "speaker": "f",
         "audio": "/audio/phrases-2-im-sorry-f-phrase.mp3"

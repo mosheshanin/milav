@@ -64,7 +64,7 @@
       "ru": "четверть",
       "example": {
         "he": "רבע לשמונה",
-        "translit": "рева ле-шмонэ",
+        "translit": "рева ле-шмоне",
         "ru": "Без четверти восемь",
         "audio": "/audio/time-1-quarter-phrase.mp3"
       },
@@ -96,7 +96,7 @@
       "ru": "утро",
       "example": {
         "he": "בשמונה בבוקר",
-        "translit": "бе-шмонэ ба-бокер",
+        "translit": "бе-шмоне ба-бокер",
         "ru": "В восемь утра",
         "audio": "/audio/time-1-morning-phrase.mp3"
       },

@@ -128,7 +128,7 @@
           "2fs": {
             "he": "תפגשי",
             "niqqud": "תִּפְגְּשִׁי",
-            "translit": "тифгши́",
+            "translit": "тифгеши́",
             "audio": "/audio/paal-2-meet-form-future-2fs.mp3"
           },
           "3ms": {
@@ -152,7 +152,7 @@
           "2mp": {
             "he": "תפגשו",
             "niqqud": "תִּפְגְּשׁוּ",
-            "translit": "тифгшу́",
+            "translit": "тифгешу́",
             "audio": "/audio/paal-2-meet-form-future-2mp.mp3"
           },
           "2fp": {
@@ -164,7 +164,7 @@
           "3mp": {
             "he": "יפגשו",
             "niqqud": "יִפְגְּשׁוּ",
-            "translit": "ифгшу́",
+            "translit": "ифгешу́",
             "audio": "/audio/paal-2-meet-form-future-3mp.mp3"
           },
           "3fp": {
@@ -318,7 +318,7 @@
           "2fs": {
             "he": "תתפסי",
             "niqqud": "תִּתְפְּסִי",
-            "translit": "титпси́",
+            "translit": "титпеси́",
             "audio": "/audio/paal-2-catch-form-future-2fs.mp3"
           },
           "3ms": {
@@ -342,7 +342,7 @@
           "2mp": {
             "he": "תתפסו",
             "niqqud": "תִּתְפְּסוּ",
-            "translit": "титпсу́",
+            "translit": "титпесу́",
             "audio": "/audio/paal-2-catch-form-future-2mp.mp3"
           },
           "2fp": {
@@ -354,7 +354,7 @@
           "3mp": {
             "he": "יתפסו",
             "niqqud": "יִתְפְּסוּ",
-            "translit": "итпсу́",
+            "translit": "итпесу́",
             "audio": "/audio/paal-2-catch-form-future-3mp.mp3"
           },
           "3fp": {
@@ -508,7 +508,7 @@
           "2fs": {
             "he": "תקפצי",
             "niqqud": "תִּקְפְּצִי",
-            "translit": "тикпци́",
+            "translit": "тикпеци́",
             "audio": "/audio/paal-2-jump-form-future-2fs.mp3"
           },
           "3ms": {
@@ -532,7 +532,7 @@
           "2mp": {
             "he": "תקפצו",
             "niqqud": "תִּקְפְּצוּ",
-            "translit": "тикпцу́",
+            "translit": "тикпецу́",
             "audio": "/audio/paal-2-jump-form-future-2mp.mp3"
           },
           "2fp": {
@@ -544,7 +544,7 @@
           "3mp": {
             "he": "יקפצו",
             "niqqud": "יִקְפְּצוּ",
-            "translit": "икпцу́",
+            "translit": "икпецу́",
             "audio": "/audio/paal-2-jump-form-future-3mp.mp3"
           },
           "3fp": {
@@ -705,7 +705,7 @@
           "2fs": {
             "he": "תפרסי",
             "niqqud": "תִּפְרְסִי",
-            "translit": "тифрси́",
+            "translit": "тифреси́",
             "audio": "/audio/paal-2-slice-form-future-2fs.mp3"
           },
           "3ms": {
@@ -729,7 +729,7 @@
           "2mp": {
             "he": "תפרסו",
             "niqqud": "תִּפְרְסוּ",
-            "translit": "тифрсу́",
+            "translit": "тифресу́",
             "audio": "/audio/paal-2-slice-form-future-2mp.mp3"
           },
           "2fp": {
@@ -741,7 +741,7 @@
           "3mp": {
             "he": "יפרסו",
             "niqqud": "יִפְרְסוּ",
-            "translit": "ифрсу́",
+            "translit": "ифресу́",
             "audio": "/audio/paal-2-slice-form-future-3mp.mp3"
           },
           "3fp": {
@@ -895,7 +895,7 @@
           "2fs": {
             "he": "תגנבי",
             "niqqud": "תִּגְנְבִי",
-            "translit": "тигнви́",
+            "translit": "тигневи́",
             "audio": "/audio/paal-2-steal-form-future-2fs.mp3"
           },
           "3ms": {
@@ -919,7 +919,7 @@
           "2mp": {
             "he": "תגנבו",
             "niqqud": "תִּגְנְבוּ",
-            "translit": "тигнву́",
+            "translit": "тигневу́",
             "audio": "/audio/paal-2-steal-form-future-2mp.mp3"
           },
           "2fp": {
@@ -931,7 +931,7 @@
           "3mp": {
             "he": "יגנבו",
             "niqqud": "יִגְנְבוּ",
-            "translit": "игнву́",
+            "translit": "игневу́",
             "audio": "/audio/paal-2-steal-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1092,7 +1092,7 @@
           "2fs": {
             "he": "תזרקי",
             "niqqud": "תִּזְרְקִי",
-            "translit": "тизрки́",
+            "translit": "тизреки́",
             "audio": "/audio/paal-2-throw-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1116,7 +1116,7 @@
           "2mp": {
             "he": "תזרקו",
             "niqqud": "תִּזְרְקוּ",
-            "translit": "тизрку́",
+            "translit": "тизреку́",
             "audio": "/audio/paal-2-throw-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1128,7 +1128,7 @@
           "3mp": {
             "he": "יזרקו",
             "niqqud": "יִזְרְקוּ",
-            "translit": "изрку́",
+            "translit": "изреку́",
             "audio": "/audio/paal-2-throw-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1282,7 +1282,7 @@
           "2fs": {
             "he": "תשטפי",
             "niqqud": "תִּשְׁטְפִי",
-            "translit": "тиштфи́",
+            "translit": "тиштефи́",
             "audio": "/audio/paal-2-rinse-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1306,7 +1306,7 @@
           "2mp": {
             "he": "תשטפו",
             "niqqud": "תִּשְׁטְפוּ",
-            "translit": "тиштфу́",
+            "translit": "тиштефу́",
             "audio": "/audio/paal-2-rinse-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1318,7 +1318,7 @@
           "3mp": {
             "he": "ישטפו",
             "niqqud": "יִשְׁטְפוּ",
-            "translit": "иштфу́",
+            "translit": "иштефу́",
             "audio": "/audio/paal-2-rinse-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1472,7 +1472,7 @@
           "2fs": {
             "he": "תתפרי",
             "niqqud": "תִּתְפְּרִי",
-            "translit": "титпри́",
+            "translit": "титпери́",
             "audio": "/audio/paal-2-sew-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1496,7 +1496,7 @@
           "2mp": {
             "he": "תתפרו",
             "niqqud": "תִּתְפְּרוּ",
-            "translit": "титпру́",
+            "translit": "титперу́",
             "audio": "/audio/paal-2-sew-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1508,7 +1508,7 @@
           "3mp": {
             "he": "יתפרו",
             "niqqud": "יִתְפְּרוּ",
-            "translit": "итпру́",
+            "translit": "итперу́",
             "audio": "/audio/paal-2-sew-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1630,13 +1630,13 @@
           "2mp": {
             "he": "רכבתם",
             "niqqud": "רְכַבְתֶּם",
-            "translit": "рхавте́м",
+            "translit": "рехавте́м",
             "audio": "/audio/paal-2-ride-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "רכבתן",
             "niqqud": "רְכַבְתֶּן",
-            "translit": "рхавте́н",
+            "translit": "рехавте́н",
             "audio": "/audio/paal-2-ride-form-past-2fp.mp3"
           },
           "3p": {
@@ -1648,71 +1648,71 @@
         },
         "future": {
           "1s": {
-            "he": "ארכוב",
-            "niqqud": "אֶרְכּוֹב",
-            "translit": "эрко́в",
+            "he": "ארכב",
+            "niqqud": "אֶרְכַּב",
+            "translit": "эрка́в",
             "audio": "/audio/paal-2-ride-form-future-1s.mp3"
           },
           "2ms": {
-            "he": "תרכוב",
-            "niqqud": "תִּרְכּוֹב",
-            "translit": "тирко́в",
+            "he": "תרכב",
+            "niqqud": "תִּרְכַּב",
+            "translit": "тирка́в",
             "audio": "/audio/paal-2-ride-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תרכבי",
             "niqqud": "תִּרְכְּבִי",
-            "translit": "тиркви́",
+            "translit": "тиркеви́",
             "audio": "/audio/paal-2-ride-form-future-2fs.mp3"
           },
           "3ms": {
-            "he": "ירכוב",
-            "niqqud": "יִרְכּוֹב",
-            "translit": "ирко́в",
+            "he": "ירכב",
+            "niqqud": "יִרְכַּב",
+            "translit": "ирка́в",
             "audio": "/audio/paal-2-ride-form-future-3ms.mp3"
           },
           "3fs": {
-            "he": "תרכוב",
-            "niqqud": "תִּרְכּוֹב",
-            "translit": "тирко́в",
+            "he": "תרכב",
+            "niqqud": "תִּרְכַּב",
+            "translit": "тирка́в",
             "audio": "/audio/paal-2-ride-form-future-3fs.mp3"
           },
           "1p": {
-            "he": "נרכוב",
-            "niqqud": "נִרְכּוֹב",
-            "translit": "нирко́в",
+            "he": "נרכב",
+            "niqqud": "נִרְכַּב",
+            "translit": "нирка́в",
             "audio": "/audio/paal-2-ride-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תרכבו",
             "niqqud": "תִּרְכְּבוּ",
-            "translit": "тиркву́",
+            "translit": "тиркеву́",
             "audio": "/audio/paal-2-ride-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תרכבנה",
-            "niqqud": "תִּרְכֹּבְנָה",
-            "translit": "тирко́вна",
+            "niqqud": "תִּרְכַּבְנָה",
+            "translit": "тирка́вна",
             "audio": "/audio/paal-2-ride-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ירכבו",
             "niqqud": "יִרְכְּבוּ",
-            "translit": "иркву́",
+            "translit": "иркеву́",
             "audio": "/audio/paal-2-ride-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ירכבנה",
-            "niqqud": "יִרְכֹּבְנָה",
-            "translit": "ирко́вна",
+            "niqqud": "יִרְכַּבְנָה",
+            "translit": "ирка́вна",
             "audio": "/audio/paal-2-ride-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
-            "he": "רכוב",
-            "niqqud": "רְכוֹב",
-            "translit": "рхов",
+            "he": "רכב",
+            "niqqud": "רְכַב",
+            "translit": "реха́в",
             "audio": "/audio/paal-2-ride-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1729,8 +1729,8 @@
           },
           "fp": {
             "he": "רכבנה",
-            "niqqud": "רְכֹבְנָה",
-            "translit": "рхо́вна",
+            "niqqud": "רְכַבְנָה",
+            "translit": "реха́вна",
             "audio": "/audio/paal-2-ride-form-imperative-fp.mp3"
           }
         }
@@ -1747,12 +1747,12 @@
       "ru": "вырезать",
       "example": {
         "he": "אני גוזר נייר",
-        "translit": "ани гозер нейар",
+        "translit": "ани гозер неяр",
         "ru": "Я вырезаю бумагу",
         "speaker": "m",
         "female": {
           "he": "אני גוזרת נייר",
-          "translit": "ани гозерет нейар",
+          "translit": "ани гозерет неяр",
           "ru": "Я вырезаю бумагу",
           "audio": "/audio/paal-2-cut-phrase-f.mp3"
         },
@@ -1859,7 +1859,7 @@
           "2fs": {
             "he": "תגזרי",
             "niqqud": "תִּגְזְרִי",
-            "translit": "тигзри́",
+            "translit": "тигзери́",
             "audio": "/audio/paal-2-cut-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1883,7 +1883,7 @@
           "2mp": {
             "he": "תגזרו",
             "niqqud": "תִּגְזְרוּ",
-            "translit": "тигзру́",
+            "translit": "тигзеру́",
             "audio": "/audio/paal-2-cut-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1895,7 +1895,7 @@
           "3mp": {
             "he": "יגזרו",
             "niqqud": "יִגְזְרוּ",
-            "translit": "игзру́",
+            "translit": "игзеру́",
             "audio": "/audio/paal-2-cut-form-future-3mp.mp3"
           },
           "3fp": {

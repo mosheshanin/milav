@@ -1191,16 +1191,16 @@
       "id": "hitpael-1-regret",
       "he": "להצטער",
       "niqqud": "לְהִצְטַעֵר",
-      "translit": "лехицтае́р",
+      "translit": "лехицтаэ́р",
       "ru": "сожалеть",
       "example": {
         "he": "אני מצטער מאוד",
-        "translit": "ани мицтаер меод",
+        "translit": "ани мицтаэр меод",
         "ru": "Я очень сожалею",
         "speaker": "m",
         "female": {
           "he": "אני מצטערת מאוד",
-          "translit": "ани мицтаерет меод",
+          "translit": "ани мицтаэрет меод",
           "ru": "Я очень сожалею",
           "audio": "/audio/hitpael-1-regret-phrase-f.mp3"
         },
@@ -1213,13 +1213,13 @@
           "ms": {
             "he": "מצטער",
             "niqqud": "מִצְטַעֵר",
-            "translit": "мицтае́р",
+            "translit": "мицтаэ́р",
             "audio": "/audio/hitpael-1-regret-form-present-ms.mp3"
           },
           "fs": {
             "he": "מצטערת",
             "niqqud": "מִצְטַעֶרֶת",
-            "translit": "мицтае́рет",
+            "translit": "мицтаэ́рет",
             "audio": "/audio/hitpael-1-regret-form-present-fs.mp3"
           },
           "mp": {
@@ -1257,7 +1257,7 @@
           "3ms": {
             "he": "הצטער",
             "niqqud": "הִצְטַעֵר",
-            "translit": "хицтае́р",
+            "translit": "хицтаэ́р",
             "audio": "/audio/hitpael-1-regret-form-past-3ms.mp3"
           },
           "3fs": {
@@ -1295,13 +1295,13 @@
           "1s": {
             "he": "אצטער",
             "niqqud": "אֶצְטַעֵר",
-            "translit": "эцтае́р",
+            "translit": "эцтаэ́р",
             "audio": "/audio/hitpael-1-regret-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תצטער",
             "niqqud": "תִּצְטַעֵר",
-            "translit": "тицтае́р",
+            "translit": "тицтаэ́р",
             "audio": "/audio/hitpael-1-regret-form-future-2ms.mp3"
           },
           "2fs": {
@@ -1313,19 +1313,19 @@
           "3ms": {
             "he": "יצטער",
             "niqqud": "יִצְטַעֵר",
-            "translit": "ицтае́р",
+            "translit": "ицтаэ́р",
             "audio": "/audio/hitpael-1-regret-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תצטער",
             "niqqud": "תִּצְטַעֵר",
-            "translit": "тицтае́р",
+            "translit": "тицтаэ́р",
             "audio": "/audio/hitpael-1-regret-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נצטער",
             "niqqud": "נִצְטַעֵר",
-            "translit": "ництае́р",
+            "translit": "ництаэ́р",
             "audio": "/audio/hitpael-1-regret-form-future-1p.mp3"
           },
           "2mp": {
@@ -1337,7 +1337,7 @@
           "2fp": {
             "he": "תצטערנה",
             "niqqud": "תִּצְטַעֵרְנָה",
-            "translit": "тицтае́рна",
+            "translit": "тицтаэ́рна",
             "audio": "/audio/hitpael-1-regret-form-future-2fp.mp3"
           },
           "3mp": {
@@ -1349,7 +1349,7 @@
           "3fp": {
             "he": "יצטערנה",
             "niqqud": "יִצְטַעֵרְנָה",
-            "translit": "ицтае́рна",
+            "translit": "ицтаэ́рна",
             "audio": "/audio/hitpael-1-regret-form-future-3fp.mp3"
           }
         },
@@ -1357,7 +1357,7 @@
           "ms": {
             "he": "הצטער",
             "niqqud": "הִצְטַעֵר",
-            "translit": "хицтае́р",
+            "translit": "хицтаэ́р",
             "audio": "/audio/hitpael-1-regret-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1375,7 +1375,7 @@
           "fp": {
             "he": "הצטערנה",
             "niqqud": "הִצְטַעֵרְנָה",
-            "translit": "хицтае́рна",
+            "translit": "хицтаэ́рна",
             "audio": "/audio/hitpael-1-regret-form-imperative-fp.mp3"
           }
         }

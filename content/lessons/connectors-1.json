@@ -139,11 +139,11 @@
       "id": "connectors-1-despite",
       "he": "למרות",
       "niqqud": "לַמְרוֹת",
-      "translit": "ламаро́т",
+      "translit": "ламро́т",
       "ru": "несмотря на",
       "example": {
         "he": "למרות זה אני בבית",
-        "translit": "ламарот зэ ани бабайит",
+        "translit": "ламрот зэ ани бабайит",
         "ru": "Несмотря на это, я дома",
         "audio": "/audio/connectors-1-despite-phrase.mp3"
       },
@@ -153,8 +153,8 @@
     {
       "id": "connectors-1-even",
       "he": "אפילו",
-      "niqqud": "אֲפִילוּ",
-      "translit": "афилу́",
+      "niqqud": "אֲפִילּוּ",
+      "translit": "афи́лу",
       "ru": "даже",
       "example": {
         "he": "אפילו אני",

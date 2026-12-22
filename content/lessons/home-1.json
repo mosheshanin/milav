@@ -101,7 +101,7 @@
       "gender": "m",
       "example": {
         "he": "אלה שירותים נקיים",
-        "translit": "эле шерутим нкиим",
+        "translit": "эле шерутим некиим",
         "ru": "Это чистый туалет",
         "audio": "/audio/home-1-toilet-phrase.mp3"
       },
@@ -118,7 +118,7 @@
       "gender": "f",
       "example": {
         "he": "זאת דלת ישנה",
-        "translit": "зот делет яшана",
+        "translit": "зот делет йешана",
         "ru": "Это старая дверь",
         "audio": "/audio/home-1-door-phrase.mp3"
       },

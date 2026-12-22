@@ -60,19 +60,19 @@
         "f": {
           "he": "נמוכה",
           "niqqud": "נְמוּכָה",
-          "translit": "нмуха́",
+          "translit": "немуха́",
           "audio": "/audio/qualities-3-low-form-f.mp3"
         },
         "mp": {
           "he": "נמוכים",
           "niqqud": "נְמוּכִים",
-          "translit": "нмухи́м",
+          "translit": "немухи́м",
           "audio": "/audio/qualities-3-low-form-mp.mp3"
         },
         "fp": {
           "he": "נמוכות",
           "niqqud": "נְמוּכוֹת",
-          "translit": "нмухо́т",
+          "translit": "немухо́т",
           "audio": "/audio/qualities-3-low-form-fp.mp3"
         }
       },
@@ -194,7 +194,7 @@
       "ru": "быстрый",
       "example": {
         "he": "זאת מכונית מהירה",
-        "translit": "зот мехонит мхира",
+        "translit": "зот мехонит мехира",
         "ru": "Это быстрая машина",
         "audio": "/audio/qualities-3-fast-phrase.mp3"
       },
@@ -202,19 +202,19 @@
         "f": {
           "he": "מהירה",
           "niqqud": "מְהִירָה",
-          "translit": "мхира́",
+          "translit": "мехира́",
           "audio": "/audio/qualities-3-fast-form-f.mp3"
         },
         "mp": {
           "he": "מהירים",
           "niqqud": "מְהִירִים",
-          "translit": "мхири́м",
+          "translit": "мехири́м",
           "audio": "/audio/qualities-3-fast-form-mp.mp3"
         },
         "fp": {
           "he": "מהירות",
           "niqqud": "מְהִירוֹת",
-          "translit": "мхиро́т",
+          "translit": "мехиро́т",
           "audio": "/audio/qualities-3-fast-form-fp.mp3"
         }
       },
@@ -225,7 +225,7 @@
     {
       "id": "qualities-3-slow",
       "he": "איטי",
-      "niqqud": "אִיטִי",
+      "niqqud": "אִיטִּי",
       "translit": "ити́",
       "ru": "медленный",
       "example": {
@@ -237,19 +237,19 @@
       "forms": {
         "f": {
           "he": "איטית",
-          "niqqud": "אִיטִית",
+          "niqqud": "אִיטִּית",
           "translit": "ити́т",
           "audio": "/audio/qualities-3-slow-form-f.mp3"
         },
         "mp": {
           "he": "איטיים",
-          "niqqud": "אִיטִיִּים",
+          "niqqud": "אִיטִּיִּים",
           "translit": "итии́м",
           "audio": "/audio/qualities-3-slow-form-mp.mp3"
         },
         "fp": {
           "he": "איטיות",
-          "niqqud": "אִיטִיּוֹת",
+          "niqqud": "אִיטִּיּוֹת",
           "translit": "итийо́т",
           "audio": "/audio/qualities-3-slow-form-fp.mp3"
         }
@@ -274,19 +274,19 @@
         "f": {
           "he": "נקייה",
           "niqqud": "נְקִייָּה",
-          "translit": "нкия́",
+          "translit": "некия́",
           "audio": "/audio/qualities-3-clean-form-f.mp3"
         },
         "mp": {
           "he": "נקיים",
           "niqqud": "נְקִיִּים",
-          "translit": "нкии́м",
+          "translit": "некии́м",
           "audio": "/audio/qualities-3-clean-form-mp.mp3"
         },
         "fp": {
           "he": "נקיות",
           "niqqud": "נְקִיּוֹת",
-          "translit": "нкийо́т",
+          "translit": "некийо́т",
           "audio": "/audio/qualities-3-clean-form-fp.mp3"
         }
       },
@@ -298,11 +298,11 @@
       "id": "qualities-3-dirty",
       "he": "מלוכלך",
       "niqqud": "מְלוּכְלָךְ",
-      "translit": "млухла́х",
+      "translit": "мелухла́х",
       "ru": "грязный",
       "example": {
         "he": "זאת חולצה מלוכלכת",
-        "translit": "зот хульца млухлехет",
+        "translit": "зот хульца мелухлехет",
         "ru": "Это грязная рубашка",
         "audio": "/audio/qualities-3-dirty-phrase.mp3"
       },
@@ -310,19 +310,19 @@
         "f": {
           "he": "מלוכלכת",
           "niqqud": "מְלוּכְלֶכֶת",
-          "translit": "млухле́хет",
+          "translit": "мелухле́хет",
           "audio": "/audio/qualities-3-dirty-form-f.mp3"
         },
         "mp": {
           "he": "מלוכלכים",
           "niqqud": "מְלוּכְלָכִים",
-          "translit": "млухлахи́м",
+          "translit": "мелухлахи́м",
           "audio": "/audio/qualities-3-dirty-form-mp.mp3"
         },
         "fp": {
           "he": "מלוכלכות",
           "niqqud": "מְלוּכְלָכוֹת",
-          "translit": "млухлахо́т",
+          "translit": "мелухлахо́т",
           "audio": "/audio/qualities-3-dirty-form-fp.mp3"
         }
       },

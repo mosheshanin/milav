@@ -133,7 +133,7 @@
       "ru": "жёлтый",
       "example": {
         "he": "זאת שמש צהובה",
-        "translit": "зот шемеш цхува",
+        "translit": "зот шемеш цехуба",
         "ru": "Это жёлтое солнце",
         "audio": "/audio/colors-1-yellow-phrase.mp3"
       },
@@ -141,19 +141,19 @@
         "f": {
           "he": "צהובה",
           "niqqud": "צְהוּבָּה",
-          "translit": "цхува́",
+          "translit": "цехуба́",
           "audio": "/audio/colors-1-yellow-form-f.mp3"
         },
         "mp": {
           "he": "צהובים",
           "niqqud": "צְהוּבִּים",
-          "translit": "цхуви́м",
+          "translit": "цехуби́м",
           "audio": "/audio/colors-1-yellow-form-mp.mp3"
         },
         "fp": {
           "he": "צהובות",
           "niqqud": "צְהוּבּוֹת",
-          "translit": "цхуво́т",
+          "translit": "цехубо́т",
           "audio": "/audio/colors-1-yellow-form-fp.mp3"
         }
       },
@@ -177,19 +177,19 @@
         "f": {
           "he": "לבנה",
           "niqqud": "לְבָנָה",
-          "translit": "лвана́",
+          "translit": "левана́",
           "audio": "/audio/colors-1-white-form-f.mp3"
         },
         "mp": {
           "he": "לבנים",
           "niqqud": "לְבָנִים",
-          "translit": "лвани́м",
+          "translit": "левани́м",
           "audio": "/audio/colors-1-white-form-mp.mp3"
         },
         "fp": {
           "he": "לבנות",
           "niqqud": "לְבָנוֹת",
-          "translit": "лвано́т",
+          "translit": "левано́т",
           "audio": "/audio/colors-1-white-form-fp.mp3"
         }
       },

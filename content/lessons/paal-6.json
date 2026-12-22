@@ -16,12 +16,12 @@
       "ru": "спрашивать",
       "example": {
         "he": "אני שואל שאלה",
-        "translit": "ани шоел шеэла",
+        "translit": "ани шоэл шеэла",
         "ru": "Я задаю вопрос",
         "speaker": "m",
         "female": {
           "he": "אני שואלת שאלה",
-          "translit": "ани шоелет шеэла",
+          "translit": "ани шоэлет шеэла",
           "ru": "Я задаю вопрос",
           "audio": "/audio/paal-6-ask-phrase-f.mp3"
         },
@@ -34,13 +34,13 @@
           "ms": {
             "he": "שואל",
             "niqqud": "שׁוֹאֵל",
-            "translit": "шое́л",
+            "translit": "шоэ́л",
             "audio": "/audio/paal-6-ask-form-present-ms.mp3"
           },
           "fs": {
             "he": "שואלת",
             "niqqud": "שׁוֹאֶלֶת",
-            "translit": "шое́лет",
+            "translit": "шоэ́лет",
             "audio": "/audio/paal-6-ask-form-present-fs.mp3"
           },
           "mp": {
@@ -96,13 +96,13 @@
           "2mp": {
             "he": "שאלתם",
             "niqqud": "שְׁאַלְתֶּם",
-            "translit": "шалте́м",
+            "translit": "шеалте́м",
             "audio": "/audio/paal-6-ask-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "שאלתן",
             "niqqud": "שְׁאַלְתֶּן",
-            "translit": "шалте́н",
+            "translit": "шеалте́н",
             "audio": "/audio/paal-6-ask-form-past-2fp.mp3"
           },
           "3p": {
@@ -178,7 +178,7 @@
           "ms": {
             "he": "שאל",
             "niqqud": "שְׁאַל",
-            "translit": "шал",
+            "translit": "шеа́л",
             "audio": "/audio/paal-6-ask-form-imperative-ms.mp3"
           },
           "fs": {
@@ -196,7 +196,7 @@
           "fp": {
             "he": "שאלנה",
             "niqqud": "שְׁאַלְנָה",
-            "translit": "ша́лна",
+            "translit": "шеа́лна",
             "audio": "/audio/paal-6-ask-form-imperative-fp.mp3"
           }
         }
@@ -213,12 +213,12 @@
       "ru": "волноваться, заботиться",
       "example": {
         "he": "אני דואג לך",
-        "translit": "ани доег леха",
+        "translit": "ани доэг леха",
         "ru": "Я волнуюсь за тебя",
         "speaker": "m",
         "female": {
           "he": "אני דואגת לך",
-          "translit": "ани доегет леха",
+          "translit": "ани доэгет леха",
           "ru": "Я волнуюсь за тебя",
           "audio": "/audio/paal-6-worry-phrase-f.mp3"
         },
@@ -231,13 +231,13 @@
           "ms": {
             "he": "דואג",
             "niqqud": "דּוֹאֵג",
-            "translit": "дое́г",
+            "translit": "доэ́г",
             "audio": "/audio/paal-6-worry-form-present-ms.mp3"
           },
           "fs": {
             "he": "דואגת",
             "niqqud": "דּוֹאֶגֶת",
-            "translit": "дое́гет",
+            "translit": "доэ́гет",
             "audio": "/audio/paal-6-worry-form-present-fs.mp3"
           },
           "mp": {
@@ -293,13 +293,13 @@
           "2mp": {
             "he": "דאגתם",
             "niqqud": "דְּאַגְתֶּם",
-            "translit": "дагте́м",
+            "translit": "деагте́м",
             "audio": "/audio/paal-6-worry-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "דאגתן",
             "niqqud": "דְּאַגְתֶּן",
-            "translit": "дагте́н",
+            "translit": "деагте́н",
             "audio": "/audio/paal-6-worry-form-past-2fp.mp3"
           },
           "3p": {
@@ -375,7 +375,7 @@
           "ms": {
             "he": "דאג",
             "niqqud": "דְּאַג",
-            "translit": "даг",
+            "translit": "деа́г",
             "audio": "/audio/paal-6-worry-form-imperative-ms.mp3"
           },
           "fs": {
@@ -393,7 +393,7 @@
           "fp": {
             "he": "דאגנה",
             "niqqud": "דְּאַגְנָה",
-            "translit": "да́гна",
+            "translit": "деа́гна",
             "audio": "/audio/paal-6-worry-form-imperative-fp.mp3"
           }
         }
@@ -483,13 +483,13 @@
           "2mp": {
             "he": "מכרתם",
             "niqqud": "מְכַרְתֶּם",
-            "translit": "мхарте́м",
+            "translit": "мехарте́м",
             "audio": "/audio/paal-6-sell-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "מכרתן",
             "niqqud": "מְכַרְתֶּן",
-            "translit": "мхарте́н",
+            "translit": "мехарте́н",
             "audio": "/audio/paal-6-sell-form-past-2fp.mp3"
           },
           "3p": {
@@ -515,7 +515,7 @@
           "2fs": {
             "he": "תמכרי",
             "niqqud": "תִּמְכְּרִי",
-            "translit": "тимкри́",
+            "translit": "тимкери́",
             "audio": "/audio/paal-6-sell-form-future-2fs.mp3"
           },
           "3ms": {
@@ -539,7 +539,7 @@
           "2mp": {
             "he": "תמכרו",
             "niqqud": "תִּמְכְּרוּ",
-            "translit": "тимкру́",
+            "translit": "тимкеру́",
             "audio": "/audio/paal-6-sell-form-future-2mp.mp3"
           },
           "2fp": {
@@ -551,7 +551,7 @@
           "3mp": {
             "he": "ימכרו",
             "niqqud": "יִמְכְּרוּ",
-            "translit": "имкру́",
+            "translit": "имкеру́",
             "audio": "/audio/paal-6-sell-form-future-3mp.mp3"
           },
           "3fp": {
@@ -565,7 +565,7 @@
           "ms": {
             "he": "מכור",
             "niqqud": "מְכוֹר",
-            "translit": "мхор",
+            "translit": "мехо́р",
             "audio": "/audio/paal-6-sell-form-imperative-ms.mp3"
           },
           "fs": {
@@ -583,7 +583,7 @@
           "fp": {
             "he": "מכרנה",
             "niqqud": "מְכֹרְנָה",
-            "translit": "мхо́рна",
+            "translit": "мехо́рна",
             "audio": "/audio/paal-6-sell-form-imperative-fp.mp3"
           }
         }
@@ -600,7 +600,7 @@
       "ru": "сердиться",
       "example": {
         "he": "היא כועסת עליו",
-        "translit": "хи коесет алав",
+        "translit": "хи коэсет алав",
         "ru": "Она сердится на него",
         "audio": "/audio/paal-6-angry-phrase.mp3"
       },
@@ -611,13 +611,13 @@
           "ms": {
             "he": "כועס",
             "niqqud": "כּוֹעֵס",
-            "translit": "кое́с",
+            "translit": "коэ́с",
             "audio": "/audio/paal-6-angry-form-present-ms.mp3"
           },
           "fs": {
             "he": "כועסת",
             "niqqud": "כּוֹעֶסֶת",
-            "translit": "кое́сет",
+            "translit": "коэ́сет",
             "audio": "/audio/paal-6-angry-form-present-fs.mp3"
           },
           "mp": {
@@ -673,13 +673,13 @@
           "2mp": {
             "he": "כעסתם",
             "niqqud": "כְּעַסְתֶּם",
-            "translit": "касте́м",
+            "translit": "кеасте́м",
             "audio": "/audio/paal-6-angry-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "כעסתן",
             "niqqud": "כְּעַסְתֶּן",
-            "translit": "касте́н",
+            "translit": "кеасте́н",
             "audio": "/audio/paal-6-angry-form-past-2fp.mp3"
           },
           "3p": {
@@ -755,7 +755,7 @@
           "ms": {
             "he": "כעס",
             "niqqud": "כְּעַס",
-            "translit": "кас",
+            "translit": "кеа́с",
             "audio": "/audio/paal-6-angry-form-imperative-ms.mp3"
           },
           "fs": {
@@ -773,7 +773,7 @@
           "fp": {
             "he": "כעסנה",
             "niqqud": "כְּעַסְנָה",
-            "translit": "ка́сна",
+            "translit": "кеа́сна",
             "audio": "/audio/paal-6-angry-form-imperative-fp.mp3"
           }
         }
@@ -790,12 +790,12 @@
       "ru": "пробовать (на вкус)",
       "example": {
         "he": "אני טועם מרק",
-        "translit": "ани тоем марак",
+        "translit": "ани тоэм марак",
         "ru": "Я пробую суп",
         "speaker": "m",
         "female": {
           "he": "אני טועמת מרק",
-          "translit": "ани тоемет марак",
+          "translit": "ани тоэмет марак",
           "ru": "Я пробую суп",
           "audio": "/audio/paal-6-taste-phrase-f.mp3"
         },
@@ -808,13 +808,13 @@
           "ms": {
             "he": "טועם",
             "niqqud": "טוֹעֵם",
-            "translit": "тое́м",
+            "translit": "тоэ́м",
             "audio": "/audio/paal-6-taste-form-present-ms.mp3"
           },
           "fs": {
             "he": "טועמת",
             "niqqud": "טוֹעֶמֶת",
-            "translit": "тое́мет",
+            "translit": "тоэ́мет",
             "audio": "/audio/paal-6-taste-form-present-fs.mp3"
           },
           "mp": {
@@ -870,13 +870,13 @@
           "2mp": {
             "he": "טעמתם",
             "niqqud": "טְעַמְתֶּם",
-            "translit": "тамте́м",
+            "translit": "теамте́м",
             "audio": "/audio/paal-6-taste-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "טעמתן",
             "niqqud": "טְעַמְתֶּן",
-            "translit": "тамте́н",
+            "translit": "теамте́н",
             "audio": "/audio/paal-6-taste-form-past-2fp.mp3"
           },
           "3p": {
@@ -952,7 +952,7 @@
           "ms": {
             "he": "טעם",
             "niqqud": "טְעַם",
-            "translit": "там",
+            "translit": "теа́м",
             "audio": "/audio/paal-6-taste-form-imperative-ms.mp3"
           },
           "fs": {
@@ -970,7 +970,7 @@
           "fp": {
             "he": "טעמנה",
             "niqqud": "טְעַמְנָה",
-            "translit": "та́мна",
+            "translit": "теа́мна",
             "audio": "/audio/paal-6-taste-form-imperative-fp.mp3"
           }
         }
@@ -1289,7 +1289,7 @@
           "2fs": {
             "he": "תחתכי",
             "niqqud": "תַּחְתְּכִי",
-            "translit": "тахтхи́",
+            "translit": "тахтехи́",
             "audio": "/audio/paal-6-cut-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1313,7 +1313,7 @@
           "2mp": {
             "he": "תחתכו",
             "niqqud": "תַּחְתְּכוּ",
-            "translit": "тахтху́",
+            "translit": "тахтеху́",
             "audio": "/audio/paal-6-cut-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1325,7 +1325,7 @@
           "3mp": {
             "he": "יחתכו",
             "niqqud": "יַחְתְּכוּ",
-            "translit": "яхтху́",
+            "translit": "яхтеху́",
             "audio": "/audio/paal-6-cut-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1486,7 +1486,7 @@
           "2fs": {
             "he": "תקבעי",
             "niqqud": "תִּקְבְּעִי",
-            "translit": "тикби́",
+            "translit": "тикбеи́",
             "audio": "/audio/paal-6-set-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1510,7 +1510,7 @@
           "2mp": {
             "he": "תקבעו",
             "niqqud": "תִּקְבְּעוּ",
-            "translit": "тикбу́",
+            "translit": "тикбеу́",
             "audio": "/audio/paal-6-set-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1522,7 +1522,7 @@
           "3mp": {
             "he": "יקבעו",
             "niqqud": "יִקְבְּעוּ",
-            "translit": "икбу́",
+            "translit": "икбеу́",
             "audio": "/audio/paal-6-set-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1676,7 +1676,7 @@
           "2fs": {
             "he": "תפגעי",
             "niqqud": "תִּפְגְּעִי",
-            "translit": "тифги́",
+            "translit": "тифгеи́",
             "audio": "/audio/paal-6-hurt-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1700,7 +1700,7 @@
           "2mp": {
             "he": "תפגעו",
             "niqqud": "תִּפְגְּעוּ",
-            "translit": "тифгу́",
+            "translit": "тифгеу́",
             "audio": "/audio/paal-6-hurt-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1712,7 +1712,7 @@
           "3mp": {
             "he": "יפגעו",
             "niqqud": "יִפְגְּעוּ",
-            "translit": "ифгу́",
+            "translit": "ифгеу́",
             "audio": "/audio/paal-6-hurt-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1866,7 +1866,7 @@
           "2fs": {
             "he": "תסלחי",
             "niqqud": "תִּסְלְחִי",
-            "translit": "тислхи́",
+            "translit": "тислехи́",
             "audio": "/audio/paal-6-forgive-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1890,7 +1890,7 @@
           "2mp": {
             "he": "תסלחו",
             "niqqud": "תִּסְלְחוּ",
-            "translit": "тислху́",
+            "translit": "тислеху́",
             "audio": "/audio/paal-6-forgive-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1902,7 +1902,7 @@
           "3mp": {
             "he": "יסלחו",
             "niqqud": "יִסְלְחוּ",
-            "translit": "ислху́",
+            "translit": "ислеху́",
             "audio": "/audio/paal-6-forgive-form-future-3mp.mp3"
           },
           "3fp": {

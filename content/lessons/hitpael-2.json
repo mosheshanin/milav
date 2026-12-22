@@ -1187,16 +1187,16 @@
       "id": "hitpael-2-admire",
       "he": "להתפעל",
       "niqqud": "לְהִתְפַּעֵל",
-      "translit": "лехитпае́л",
+      "translit": "лехитпаэ́л",
       "ru": "восхищаться",
       "example": {
         "he": "אני מתפעל ממנו",
-        "translit": "ани митпаел мимено",
+        "translit": "ани митпаэл мимено",
         "ru": "Я восхищаюсь им",
         "speaker": "m",
         "female": {
           "he": "אני מתפעלת ממנו",
-          "translit": "ани митпаелет мимено",
+          "translit": "ани митпаэлет мимено",
           "ru": "Я восхищаюсь им",
           "audio": "/audio/hitpael-2-admire-phrase-f.mp3"
         },
@@ -1209,13 +1209,13 @@
           "ms": {
             "he": "מתפעל",
             "niqqud": "מִתְפַּעֵל",
-            "translit": "митпае́л",
+            "translit": "митпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתפעלת",
             "niqqud": "מִתְפַּעֶלֶת",
-            "translit": "митпае́лет",
+            "translit": "митпаэ́лет",
             "audio": "/audio/hitpael-2-admire-form-present-fs.mp3"
           },
           "mp": {
@@ -1253,7 +1253,7 @@
           "3ms": {
             "he": "התפעל",
             "niqqud": "הִתְפַּעֵל",
-            "translit": "хитпае́л",
+            "translit": "хитпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-past-3ms.mp3"
           },
           "3fs": {
@@ -1291,13 +1291,13 @@
           "1s": {
             "he": "אתפעל",
             "niqqud": "אֶתְפַּעֵל",
-            "translit": "этпае́л",
+            "translit": "этпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתפעל",
             "niqqud": "תִּתְפַּעֵל",
-            "translit": "титпае́л",
+            "translit": "титпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-future-2ms.mp3"
           },
           "2fs": {
@@ -1309,19 +1309,19 @@
           "3ms": {
             "he": "יתפעל",
             "niqqud": "יִתְפַּעֵל",
-            "translit": "итпае́л",
+            "translit": "итпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתפעל",
             "niqqud": "תִּתְפַּעֵל",
-            "translit": "титпае́л",
+            "translit": "титпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתפעל",
             "niqqud": "נִתְפַּעֵל",
-            "translit": "нитпае́л",
+            "translit": "нитпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-future-1p.mp3"
           },
           "2mp": {
@@ -1333,7 +1333,7 @@
           "2fp": {
             "he": "תתפעלנה",
             "niqqud": "תִּתְפַּעֵלְנָה",
-            "translit": "титпае́лна",
+            "translit": "титпаэ́лна",
             "audio": "/audio/hitpael-2-admire-form-future-2fp.mp3"
           },
           "3mp": {
@@ -1345,7 +1345,7 @@
           "3fp": {
             "he": "יתפעלנה",
             "niqqud": "יִתְפַּעֵלְנָה",
-            "translit": "итпае́лна",
+            "translit": "итпаэ́лна",
             "audio": "/audio/hitpael-2-admire-form-future-3fp.mp3"
           }
         },
@@ -1353,7 +1353,7 @@
           "ms": {
             "he": "התפעל",
             "niqqud": "הִתְפַּעֵל",
-            "translit": "хитпае́л",
+            "translit": "хитпаэ́л",
             "audio": "/audio/hitpael-2-admire-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1371,7 +1371,7 @@
           "fp": {
             "he": "התפעלנה",
             "niqqud": "הִתְפַּעֵלְנָה",
-            "translit": "хитпае́лна",
+            "translit": "хитпаэ́лна",
             "audio": "/audio/hitpael-2-admire-form-imperative-fp.mp3"
           }
         }

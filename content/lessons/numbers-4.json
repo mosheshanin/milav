@@ -51,7 +51,7 @@
       "value": 13,
       "example": {
         "he": "שלוש עשרה בנות",
-        "translit": "шлош эсре бнот",
+        "translit": "шлош эсре банот",
         "ru": "Тринадцать девочек",
         "audio": "/audio/numbers-4-thirteen-phrase.mp3"
       },
@@ -63,7 +63,7 @@
       "id": "numbers-4-fourteen",
       "he": "ארבע עשרה",
       "niqqud": "אַרְבַּע עֶשְׂרֵה",
-      "translit": "арба́ эсре́",
+      "translit": "а́рба эсре́",
       "ru": "четырнадцать",
       "value": 14,
       "example": {
@@ -131,12 +131,12 @@
       "id": "numbers-4-eighteen",
       "he": "שמונה עשרה",
       "niqqud": "שְׁמוֹנֶה עֶשְׂרֵה",
-      "translit": "шмонэ́ эсре́",
+      "translit": "шмо́не эсре́",
       "ru": "восемнадцать",
       "value": 18,
       "example": {
         "he": "שמונה עשרה שאלות",
-        "translit": "шмонэ эсре шеэлот",
+        "translit": "шмоне эсре шеэлот",
         "ru": "Восемнадцать вопросов",
         "audio": "/audio/numbers-4-eighteen-phrase.mp3"
       },

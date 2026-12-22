@@ -16,7 +16,7 @@
       "ru": "под",
       "example": {
         "he": "אני מתחת לעץ",
-        "translit": "ани митахат леэц",
+        "translit": "ани митахат лаэц",
         "ru": "Я под деревом",
         "audio": "/audio/connectors-3-under-phrase.mp3"
       },
@@ -46,7 +46,7 @@
       "ru": "внутри",
       "example": {
         "he": "אני בתוך בית",
-        "translit": "ани бетох байт",
+        "translit": "ани бетох байит",
         "ru": "Я внутри дома",
         "audio": "/audio/connectors-3-inside-phrase.mp3"
       },

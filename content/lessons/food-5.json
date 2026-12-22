@@ -84,7 +84,7 @@
       "gender": "m",
       "example": {
         "he": "זה אבוקדו טרי",
-        "translit": "зэ авокадо три",
+        "translit": "зэ авокадо тари",
         "ru": "Это свежее авокадо",
         "audio": "/audio/food-5-avocado-phrase.mp3"
       },
@@ -152,7 +152,7 @@
       "gender": "m",
       "example": {
         "he": "זה שום טרי",
-        "translit": "зэ шум три",
+        "translit": "зэ шум тари",
         "ru": "Это свежий чеснок",
         "audio": "/audio/food-5-garlic-phrase.mp3"
       },

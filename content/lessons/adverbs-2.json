@@ -44,7 +44,7 @@
       "id": "adverbs-2-up",
       "he": "למעלה",
       "niqqud": "לְמַעְלָה",
-      "translit": "лемала́",
+      "translit": "лема́ла",
       "ru": "вверху",
       "example": {
         "he": "הוא למעלה",
@@ -60,7 +60,7 @@
       "id": "adverbs-2-down",
       "he": "למטה",
       "niqqud": "לְמַטָּה",
-      "translit": "лемата́",
+      "translit": "лема́та",
       "ru": "внизу",
       "example": {
         "he": "הוא למטה",
@@ -168,7 +168,7 @@
       "id": "adverbs-2-thus",
       "he": "ככה",
       "niqqud": "כָּכָה",
-      "translit": "каха́",
+      "translit": "ка́ха",
       "ru": "так",
       "example": {
         "he": "עושים ככה",

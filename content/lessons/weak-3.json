@@ -16,12 +16,12 @@
       "ru": "спускаться",
       "example": {
         "he": "אני יורד במעלית",
-        "translit": "ани йоред бемаалит",
+        "translit": "ани йоред бамаалит",
         "ru": "Я спускаюсь на лифте",
         "speaker": "m",
         "female": {
           "he": "אני יורדת במעלית",
-          "translit": "ани йоредет бемаалит",
+          "translit": "ани йоредет бамаалит",
           "ru": "Я спускаюсь на лифте",
           "audio": "/audio/weak-3-descend-phrase-f.mp3"
         },
@@ -187,13 +187,13 @@
           "fs": {
             "he": "רדי",
             "niqqud": "רְדִי",
-            "translit": "рди",
+            "translit": "реди́",
             "audio": "/audio/weak-3-descend-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "רדו",
             "niqqud": "רְדוּ",
-            "translit": "рду",
+            "translit": "реду́",
             "audio": "/audio/weak-3-descend-form-imperative-mp.mp3"
           },
           "fp": {
@@ -216,13 +216,13 @@
       "ru": "подниматься",
       "example": {
         "he": "אני עולה במדרגות",
-        "translit": "ани оле бемадрегот",
+        "translit": "ани оле бамадрегот",
         "ru": "Я поднимаюсь по лестнице",
         "speaker": "m",
         "female": {
           "he": "אני עולה במדרגות",
           "niqqud": "אני עוֹלָה במדרגות",
-          "translit": "ани ола бемадрегот",
+          "translit": "ани ола бамадрегот",
           "ru": "Я поднимаюсь по лестнице",
           "audio": "/audio/weak-3-ascend-phrase-f.mp3"
         },
@@ -488,7 +488,7 @@
           "3fs": {
             "he": "גרה",
             "niqqud": "גָּרָה",
-            "translit": "гара́",
+            "translit": "га́ра",
             "audio": "/audio/weak-3-reside-form-past-3fs.mp3"
           },
           "1p": {
@@ -512,7 +512,7 @@
           "3p": {
             "he": "גרו",
             "niqqud": "גָּרוּ",
-            "translit": "гару́",
+            "translit": "га́ру",
             "audio": "/audio/weak-3-reside-form-past-3p.mp3"
           }
         },
@@ -532,7 +532,7 @@
           "2fs": {
             "he": "תגורי",
             "niqqud": "תָּגוּרִי",
-            "translit": "тагури́",
+            "translit": "тагу́ри",
             "audio": "/audio/weak-3-reside-form-future-2fs.mp3"
           },
           "3ms": {
@@ -556,7 +556,7 @@
           "2mp": {
             "he": "תגורו",
             "niqqud": "תָּגוּרוּ",
-            "translit": "тагуру́",
+            "translit": "тагу́ру",
             "audio": "/audio/weak-3-reside-form-future-2mp.mp3"
           },
           "2fp": {
@@ -568,7 +568,7 @@
           "3mp": {
             "he": "יגורו",
             "niqqud": "יָגוּרוּ",
-            "translit": "ягуру́",
+            "translit": "ягу́ру",
             "audio": "/audio/weak-3-reside-form-future-3mp.mp3"
           },
           "3fp": {
@@ -588,13 +588,13 @@
           "fs": {
             "he": "גורי",
             "niqqud": "גּוּרִי",
-            "translit": "гури́",
+            "translit": "гу́ри",
             "audio": "/audio/weak-3-reside-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "גורו",
             "niqqud": "גּוּרוּ",
-            "translit": "гуру́",
+            "translit": "гу́ру",
             "audio": "/audio/weak-3-reside-form-imperative-mp.mp3"
           },
           "fp": {
@@ -622,7 +622,7 @@
         "speaker": "m",
         "female": {
           "he": "אני חיה חיים טובים",
-          "translit": "ани хайя хаим товим",
+          "translit": "ани хая хаим товим",
           "ru": "Я живу хорошей жизнью",
           "audio": "/audio/weak-3-live-phrase-f.mp3"
         },
@@ -644,7 +644,7 @@
           "fs": {
             "he": "חיה",
             "niqqud": "חַיָּה",
-            "translit": "хайя́",
+            "translit": "хая́",
             "audio": "/audio/weak-3-live-form-present-fs.mp3"
           },
           "mp": {
@@ -682,7 +682,7 @@
           "3ms": {
             "he": "חיה",
             "niqqud": "חָיָה",
-            "translit": "хайа́",
+            "translit": "хая́",
             "audio": "/audio/weak-3-live-form-past-3ms.mp3"
           },
           "3fs": {
@@ -712,7 +712,7 @@
           "3p": {
             "he": "חיו",
             "niqqud": "חָיוּ",
-            "translit": "хайу́",
+            "translit": "хаю́",
             "audio": "/audio/weak-3-live-form-past-3p.mp3"
           }
         },
@@ -790,12 +790,12 @@
       "ru": "бежать",
       "example": {
         "he": "אני רץ בפארק",
-        "translit": "ани рац бепарк",
+        "translit": "ани рац бапарк",
         "ru": "Я бегу в парке",
         "speaker": "m",
         "female": {
           "he": "אני רצה בפארק",
-          "translit": "ани раца бепарк",
+          "translit": "ани раца бапарк",
           "ru": "Я бегу в парке",
           "audio": "/audio/weak-3-run-phrase-f.mp3"
         },
@@ -861,7 +861,7 @@
           "3fs": {
             "he": "רצה",
             "niqqud": "רָצָה",
-            "translit": "раца́",
+            "translit": "ра́ца",
             "audio": "/audio/weak-3-run-form-past-3fs.mp3"
           },
           "1p": {
@@ -885,7 +885,7 @@
           "3p": {
             "he": "רצו",
             "niqqud": "רָצוּ",
-            "translit": "рацу́",
+            "translit": "ра́цу",
             "audio": "/audio/weak-3-run-form-past-3p.mp3"
           }
         },
@@ -905,7 +905,7 @@
           "2fs": {
             "he": "תרוצי",
             "niqqud": "תָּרוּצִי",
-            "translit": "таруци́",
+            "translit": "тару́ци",
             "audio": "/audio/weak-3-run-form-future-2fs.mp3"
           },
           "3ms": {
@@ -929,7 +929,7 @@
           "2mp": {
             "he": "תרוצו",
             "niqqud": "תָּרוּצוּ",
-            "translit": "таруцу́",
+            "translit": "тару́цу",
             "audio": "/audio/weak-3-run-form-future-2mp.mp3"
           },
           "2fp": {
@@ -941,7 +941,7 @@
           "3mp": {
             "he": "ירוצו",
             "niqqud": "יָרוּצוּ",
-            "translit": "яруцу́",
+            "translit": "яру́цу",
             "audio": "/audio/weak-3-run-form-future-3mp.mp3"
           },
           "3fp": {
@@ -961,13 +961,13 @@
           "fs": {
             "he": "רוצי",
             "niqqud": "רוּצִי",
-            "translit": "руци́",
+            "translit": "ру́ци",
             "audio": "/audio/weak-3-run-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "רוצו",
             "niqqud": "רוּצוּ",
-            "translit": "руцу́",
+            "translit": "ру́цу",
             "audio": "/audio/weak-3-run-form-imperative-mp.mp3"
           },
           "fp": {
@@ -1161,13 +1161,13 @@
           "fs": {
             "he": "סעי",
             "niqqud": "סְעִי",
-            "translit": "сьи",
+            "translit": "сеи́",
             "audio": "/audio/weak-3-travel-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "סעו",
             "niqqud": "סְעוּ",
-            "translit": "сьу",
+            "translit": "сеу́",
             "audio": "/audio/weak-3-travel-form-imperative-mp.mp3"
           },
           "fp": {
@@ -1190,12 +1190,12 @@
       "ru": "падать",
       "example": {
         "he": "אני נופל בשלג",
-        "translit": "ани нофел бешелег",
+        "translit": "ани нофел башелег",
         "ru": "Я падаю на снегу",
         "speaker": "m",
         "female": {
           "he": "אני נופלת בשלג",
-          "translit": "ани нофелет бешелег",
+          "translit": "ани нофелет башелег",
           "ru": "Я падаю на снегу",
           "audio": "/audio/weak-3-fall-phrase-f.mp3"
         },
@@ -1359,17 +1359,17 @@
       "id": "weak-3-build",
       "he": "לבנות",
       "niqqud": "לִבְנוֹת",
-      "translit": "либно́т",
+      "translit": "ливно́т",
       "ru": "строить",
       "example": {
         "he": "אני בונה בית",
-        "translit": "ани боне байт",
+        "translit": "ани боне байит",
         "ru": "Я строю дом",
         "speaker": "m",
         "female": {
           "he": "אני בונה בית",
           "niqqud": "אני בּוֹנָה בית",
-          "translit": "ани бона байт",
+          "translit": "ани бона байит",
           "ru": "Я строю дом",
           "audio": "/audio/weak-3-build-phrase-f.mp3"
         },
@@ -1635,7 +1635,7 @@
           "3fs": {
             "he": "שרה",
             "niqqud": "שָׁרָה",
-            "translit": "шара́",
+            "translit": "ша́ра",
             "audio": "/audio/weak-3-sing-form-past-3fs.mp3"
           },
           "1p": {
@@ -1659,7 +1659,7 @@
           "3p": {
             "he": "שרו",
             "niqqud": "שָׁרוּ",
-            "translit": "шару́",
+            "translit": "ша́ру",
             "audio": "/audio/weak-3-sing-form-past-3p.mp3"
           }
         },
@@ -1679,7 +1679,7 @@
           "2fs": {
             "he": "תשירי",
             "niqqud": "תָּשִׁירִי",
-            "translit": "ташири́",
+            "translit": "таши́ри",
             "audio": "/audio/weak-3-sing-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1703,7 +1703,7 @@
           "2mp": {
             "he": "תשירו",
             "niqqud": "תָּשִׁירוּ",
-            "translit": "таширу́",
+            "translit": "таши́ру",
             "audio": "/audio/weak-3-sing-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1715,7 +1715,7 @@
           "3mp": {
             "he": "ישירו",
             "niqqud": "יָשִׁירוּ",
-            "translit": "яширу́",
+            "translit": "яши́ру",
             "audio": "/audio/weak-3-sing-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1735,13 +1735,13 @@
           "fs": {
             "he": "שירי",
             "niqqud": "שִׁירִי",
-            "translit": "шири́",
+            "translit": "ши́ри",
             "audio": "/audio/weak-3-sing-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "שירו",
             "niqqud": "שִׁירוּ",
-            "translit": "ширу́",
+            "translit": "ши́ру",
             "audio": "/audio/weak-3-sing-form-imperative-mp.mp3"
           },
           "fp": {
@@ -1835,7 +1835,7 @@
           "3fs": {
             "he": "נחה",
             "niqqud": "נָחָה",
-            "translit": "наха́",
+            "translit": "на́ха",
             "audio": "/audio/weak-3-rest-form-past-3fs.mp3"
           },
           "1p": {
@@ -1859,7 +1859,7 @@
           "3p": {
             "he": "נחו",
             "niqqud": "נָחוּ",
-            "translit": "наху́",
+            "translit": "на́ху",
             "audio": "/audio/weak-3-rest-form-past-3p.mp3"
           }
         },
@@ -1879,7 +1879,7 @@
           "2fs": {
             "he": "תנוחי",
             "niqqud": "תָּנוּחִי",
-            "translit": "танухи́",
+            "translit": "тану́хи",
             "audio": "/audio/weak-3-rest-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1903,7 +1903,7 @@
           "2mp": {
             "he": "תנוחו",
             "niqqud": "תָּנוּחוּ",
-            "translit": "тануху́",
+            "translit": "тану́ху",
             "audio": "/audio/weak-3-rest-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1915,7 +1915,7 @@
           "3mp": {
             "he": "ינוחו",
             "niqqud": "יָנוּחוּ",
-            "translit": "януху́",
+            "translit": "яну́ху",
             "audio": "/audio/weak-3-rest-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1935,13 +1935,13 @@
           "fs": {
             "he": "נוחי",
             "niqqud": "נוּחִי",
-            "translit": "нухи́",
+            "translit": "ну́хи",
             "audio": "/audio/weak-3-rest-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "נוחו",
             "niqqud": "נוּחוּ",
-            "translit": "нуху́",
+            "translit": "ну́ху",
             "audio": "/audio/weak-3-rest-form-imperative-mp.mp3"
           },
           "fp": {

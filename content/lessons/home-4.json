@@ -49,7 +49,7 @@
       "gender": "f",
       "example": {
         "he": "אלה מדרגות ישנות",
-        "translit": "эле мадрегот яшанот",
+        "translit": "эле мадрегот йешанот",
         "ru": "Это старая лестница",
         "audio": "/audio/home-4-stairs-phrase.mp3"
       },
@@ -82,7 +82,7 @@
       "gender": "f",
       "example": {
         "he": "זאת רצפה נקייה",
-        "translit": "зот рицпа нкия",
+        "translit": "зот рицпа некия",
         "ru": "Это чистый пол",
         "audio": "/audio/home-4-floor-phrase.mp3"
       },
@@ -98,7 +98,7 @@
       "gender": "f",
       "example": {
         "he": "זאת תקרה לבנה",
-        "translit": "зот тикра лвана",
+        "translit": "зот тикра левана",
         "ru": "Это белый потолок",
         "audio": "/audio/home-4-ceiling-phrase.mp3"
       },

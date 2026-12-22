@@ -96,13 +96,13 @@
           "2mp": {
             "he": "למדתם",
             "niqqud": "לְמַדְתֶּם",
-            "translit": "лмадте́м",
+            "translit": "лемадте́м",
             "audio": "/audio/paal-5-learn-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "למדתן",
             "niqqud": "לְמַדְתֶּן",
-            "translit": "лмадте́н",
+            "translit": "лемадте́н",
             "audio": "/audio/paal-5-learn-form-past-2fp.mp3"
           },
           "3p": {
@@ -128,7 +128,7 @@
           "2fs": {
             "he": "תלמדי",
             "niqqud": "תִּלְמְדִי",
-            "translit": "тилмди́",
+            "translit": "тилмеди́",
             "audio": "/audio/paal-5-learn-form-future-2fs.mp3"
           },
           "3ms": {
@@ -152,7 +152,7 @@
           "2mp": {
             "he": "תלמדו",
             "niqqud": "תִּלְמְדוּ",
-            "translit": "тилмду́",
+            "translit": "тилмеду́",
             "audio": "/audio/paal-5-learn-form-future-2mp.mp3"
           },
           "2fp": {
@@ -164,7 +164,7 @@
           "3mp": {
             "he": "ילמדו",
             "niqqud": "יִלְמְדוּ",
-            "translit": "илмду́",
+            "translit": "илмеду́",
             "audio": "/audio/paal-5-learn-form-future-3mp.mp3"
           },
           "3fp": {
@@ -178,7 +178,7 @@
           "ms": {
             "he": "למד",
             "niqqud": "לְמַד",
-            "translit": "лмад",
+            "translit": "лема́д",
             "audio": "/audio/paal-5-learn-form-imperative-ms.mp3"
           },
           "fs": {
@@ -196,7 +196,7 @@
           "fp": {
             "he": "למדנה",
             "niqqud": "לְמַדְנָה",
-            "translit": "лма́дна",
+            "translit": "лема́дна",
             "audio": "/audio/paal-5-learn-form-imperative-fp.mp3"
           }
         }
@@ -483,13 +483,13 @@
           "2mp": {
             "he": "לבשתם",
             "niqqud": "לְבַשְׁתֶּם",
-            "translit": "лваште́м",
+            "translit": "леваште́м",
             "audio": "/audio/paal-5-wear-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "לבשתן",
             "niqqud": "לְבַשְׁתֶּן",
-            "translit": "лваште́н",
+            "translit": "леваште́н",
             "audio": "/audio/paal-5-wear-form-past-2fp.mp3"
           },
           "3p": {
@@ -515,7 +515,7 @@
           "2fs": {
             "he": "תלבשי",
             "niqqud": "תִּלְבְּשִׁי",
-            "translit": "тилбши́",
+            "translit": "тилбеши́",
             "audio": "/audio/paal-5-wear-form-future-2fs.mp3"
           },
           "3ms": {
@@ -539,7 +539,7 @@
           "2mp": {
             "he": "תלבשו",
             "niqqud": "תִּלְבְּשׁוּ",
-            "translit": "тилбшу́",
+            "translit": "тилбешу́",
             "audio": "/audio/paal-5-wear-form-future-2mp.mp3"
           },
           "2fp": {
@@ -551,7 +551,7 @@
           "3mp": {
             "he": "ילבשו",
             "niqqud": "יִלְבְּשׁוּ",
-            "translit": "илбшу́",
+            "translit": "илбешу́",
             "audio": "/audio/paal-5-wear-form-future-3mp.mp3"
           },
           "3fp": {
@@ -565,7 +565,7 @@
           "ms": {
             "he": "לבש",
             "niqqud": "לְבַשׁ",
-            "translit": "лваш",
+            "translit": "лева́ш",
             "audio": "/audio/paal-5-wear-form-imperative-ms.mp3"
           },
           "fs": {
@@ -583,7 +583,7 @@
           "fp": {
             "he": "לבשנה",
             "niqqud": "לְבַשְׁנָה",
-            "translit": "лва́шна",
+            "translit": "лева́шна",
             "audio": "/audio/paal-5-wear-form-imperative-fp.mp3"
           }
         }
@@ -1092,7 +1092,7 @@
           "2fs": {
             "he": "תשכבי",
             "niqqud": "תִּשְׁכְּבִי",
-            "translit": "тишкви́",
+            "translit": "тишкеви́",
             "audio": "/audio/paal-5-lie-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1116,7 +1116,7 @@
           "2mp": {
             "he": "תשכבו",
             "niqqud": "תִּשְׁכְּבוּ",
-            "translit": "тишкву́",
+            "translit": "тишкеву́",
             "audio": "/audio/paal-5-lie-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1128,7 +1128,7 @@
           "3mp": {
             "he": "ישכבו",
             "niqqud": "יִשְׁכְּבוּ",
-            "translit": "ишкву́",
+            "translit": "ишкеву́",
             "audio": "/audio/paal-5-lie-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1257,13 +1257,13 @@
           "2mp": {
             "he": "מחקתם",
             "niqqud": "מְחַקְתֶּם",
-            "translit": "мхакте́м",
+            "translit": "мехакте́м",
             "audio": "/audio/paal-5-erase-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "מחקתן",
             "niqqud": "מְחַקְתֶּן",
-            "translit": "мхакте́н",
+            "translit": "мехакте́н",
             "audio": "/audio/paal-5-erase-form-past-2fp.mp3"
           },
           "3p": {
@@ -1339,7 +1339,7 @@
           "ms": {
             "he": "מחוק",
             "niqqud": "מְחוֹק",
-            "translit": "мхок",
+            "translit": "мехо́к",
             "audio": "/audio/paal-5-erase-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1357,7 +1357,7 @@
           "fp": {
             "he": "מחקנה",
             "niqqud": "מְחֹקְנָה",
-            "translit": "мхо́кна",
+            "translit": "мехо́кна",
             "audio": "/audio/paal-5-erase-form-imperative-fp.mp3"
           }
         }
@@ -1454,13 +1454,13 @@
           "2mp": {
             "he": "רחצתם",
             "niqqud": "רְחַצְתֶּם",
-            "translit": "рхацте́м",
+            "translit": "рехацте́м",
             "audio": "/audio/paal-5-wash-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "רחצתן",
             "niqqud": "רְחַצְתֶּן",
-            "translit": "рхацте́н",
+            "translit": "рехацте́н",
             "audio": "/audio/paal-5-wash-form-past-2fp.mp3"
           },
           "3p": {
@@ -1536,7 +1536,7 @@
           "ms": {
             "he": "רחץ",
             "niqqud": "רְחַץ",
-            "translit": "рхац",
+            "translit": "реха́ц",
             "audio": "/audio/paal-5-wash-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1554,7 +1554,7 @@
           "fp": {
             "he": "רחצנה",
             "niqqud": "רְחַצְנָה",
-            "translit": "рха́цна",
+            "translit": "реха́цна",
             "audio": "/audio/paal-5-wash-form-imperative-fp.mp3"
           }
         }
@@ -1571,7 +1571,7 @@
       "ru": "кричать",
       "example": {
         "he": "היא צועקת בקול רם",
-        "translit": "хи цоекет беколь рам",
+        "translit": "хи цоэкет беколь рам",
         "ru": "Она громко кричит",
         "audio": "/audio/paal-5-shout-phrase.mp3"
       },
@@ -1582,13 +1582,13 @@
           "ms": {
             "he": "צועק",
             "niqqud": "צוֹעֵק",
-            "translit": "цое́к",
+            "translit": "цоэ́к",
             "audio": "/audio/paal-5-shout-form-present-ms.mp3"
           },
           "fs": {
             "he": "צועקת",
             "niqqud": "צוֹעֶקֶת",
-            "translit": "цое́кет",
+            "translit": "цоэ́кет",
             "audio": "/audio/paal-5-shout-form-present-fs.mp3"
           },
           "mp": {
@@ -1644,13 +1644,13 @@
           "2mp": {
             "he": "צעקתם",
             "niqqud": "צְעַקְתֶּם",
-            "translit": "цакте́м",
+            "translit": "цеакте́м",
             "audio": "/audio/paal-5-shout-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "צעקתן",
             "niqqud": "צְעַקְתֶּן",
-            "translit": "цакте́н",
+            "translit": "цеакте́н",
             "audio": "/audio/paal-5-shout-form-past-2fp.mp3"
           },
           "3p": {
@@ -1726,7 +1726,7 @@
           "ms": {
             "he": "צעק",
             "niqqud": "צְעַק",
-            "translit": "цак",
+            "translit": "цеа́к",
             "audio": "/audio/paal-5-shout-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1744,7 +1744,7 @@
           "fp": {
             "he": "צעקנה",
             "niqqud": "צְעַקְנָה",
-            "translit": "ца́кна",
+            "translit": "цеа́кна",
             "audio": "/audio/paal-5-shout-form-imperative-fp.mp3"
           }
         }
@@ -1761,7 +1761,7 @@
       "ru": "пинать",
       "example": {
         "he": "הוא בועט בכדור",
-        "translit": "ху боет бекадур",
+        "translit": "ху боэт бакадур",
         "ru": "Он пинает мяч",
         "audio": "/audio/paal-5-kick-phrase.mp3"
       },
@@ -1772,13 +1772,13 @@
           "ms": {
             "he": "בועט",
             "niqqud": "בּוֹעֵט",
-            "translit": "бое́т",
+            "translit": "боэ́т",
             "audio": "/audio/paal-5-kick-form-present-ms.mp3"
           },
           "fs": {
             "he": "בועטת",
             "niqqud": "בּוֹעֶטֶת",
-            "translit": "бое́тет",
+            "translit": "боэ́тет",
             "audio": "/audio/paal-5-kick-form-present-fs.mp3"
           },
           "mp": {
@@ -1834,13 +1834,13 @@
           "2mp": {
             "he": "בעטתם",
             "niqqud": "בְּעַטְתֶּם",
-            "translit": "бате́м",
+            "translit": "беате́м",
             "audio": "/audio/paal-5-kick-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "בעטתן",
             "niqqud": "בְּעַטְתֶּן",
-            "translit": "бате́н",
+            "translit": "беате́н",
             "audio": "/audio/paal-5-kick-form-past-2fp.mp3"
           },
           "3p": {
@@ -1916,7 +1916,7 @@
           "ms": {
             "he": "בעט",
             "niqqud": "בְּעַט",
-            "translit": "бат",
+            "translit": "беа́т",
             "audio": "/audio/paal-5-kick-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1934,7 +1934,7 @@
           "fp": {
             "he": "בעטנה",
             "niqqud": "בְּעַטְנָה",
-            "translit": "ба́тна",
+            "translit": "беа́тна",
             "audio": "/audio/paal-5-kick-form-imperative-fp.mp3"
           }
         }

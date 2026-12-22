@@ -260,7 +260,7 @@ describe("генератор форм пааль: гортанные корни 
     expect(conjugatePaal("חשב").infinitive.translit).toBe("лахшо́в");
     // 2fs и 2mp будущего: ע и хатаф-ח дают патах под первой буквой, ח с немой шва нет
     expect(conjugatePaal("עבד").verb.future["2fs"].translit).toBe("таавди́");
-    expect(conjugatePaal("חשב").verb.future["2fs"].translit).toBe("тахшви́");
+    expect(conjugatePaal("חשב").verb.future["2fs"].translit).toBe("тахшеви́");
     // хатаф-патах в прошедшем 2mp и 2fp и в повелительном ms у любой первой гортанной
     expect(conjugatePaal("חשב").verb.past["2mp"].niqqud.normalize("NFD")).toBe("חֲשַׁבְתֶּם".normalize("NFD"));
     expect(conjugatePaal("עבד").verb.imperative!.ms.translit).toBe("аво́д");
@@ -333,9 +333,9 @@ describe("генератор форм пааль: патах в будущем �
     same(form("לבש", "future", "1s").niqqud, "אֶלְבַּשׁ");
     same(form("לבש", "imperative", "ms").niqqud, "לְבַשׁ");
     expect(form("למד", "future", "3ms").translit).toBe("илма́д");
-    expect(form("למד", "future", "2fs").translit).toBe("тилмди́");
+    expect(form("למד", "future", "2fs").translit).toBe("тилмеди́");
     expect(form("למד", "future", "2fp").translit).toBe("тилма́дна");
-    expect(form("למד", "imperative", "fp").translit).toBe("лма́дна");
+    expect(form("למד", "imperative", "fp").translit).toBe("лема́дна");
     expect(conjugatePaal("למד").infinitive.translit).toBe("лилмо́д");
   });
 
@@ -383,7 +383,7 @@ describe("генератор форм пааль: патах в будущем �
     expect(form("בעט", "past", "1s").translit).toBe("баа́ти");
     expect(form("בעט", "past", "2ms").translit).toBe("баа́та");
     expect(form("בעט", "past", "2fs").translit).toBe("баа́т");
-    expect(form("בעט", "past", "2mp").translit).toBe("бате́м");
+    expect(form("בעט", "past", "2mp").translit).toBe("беате́м");
     expect(form("בעט", "past", "1p").translit).toBe("баа́тну");
     expect(form("בעט", "past", "1s").he).toBe("בעטתי");
     // у корня без такого стыка ничего не меняется
@@ -805,7 +805,7 @@ describe("генератор форм нифъаль: правила", () => {
     same(form("לחמ", "past", "3fs").niqqud, "נִלְחֲמָה");
     same(form("לחמ", "future", "3ms").niqqud, "יִילָּחֵם");
     same(form("לחמ", "imperative", "mp").niqqud, "הִילָּחֲמוּ");
-    expect(conjugateNifal("שאר").infinitive.translit).toBe("лехишае́р");
+    expect(conjugateNifal("שאר").infinitive.translit).toBe("лехишаэ́р");
   });
 
   it("третья буква ח или ע: патах вместо цере и сеголя (יִפָּתַח, נִפְתַּחַת), перед окончанием как у остальных", () => {

@@ -196,7 +196,7 @@
       "ru": "полный",
       "example": {
         "he": "זאת כוס מלאה",
-        "translit": "зот кос млеа",
+        "translit": "зот кос мелеа",
         "ru": "Это полный стакан",
         "audio": "/audio/qualities-2-full-phrase.mp3"
       },
@@ -204,19 +204,19 @@
         "f": {
           "he": "מלאה",
           "niqqud": "מְלֵאָה",
-          "translit": "млеа́",
+          "translit": "мелеа́",
           "audio": "/audio/qualities-2-full-form-f.mp3"
         },
         "mp": {
           "he": "מלאים",
           "niqqud": "מְלֵאִים",
-          "translit": "млеи́м",
+          "translit": "мелеи́м",
           "audio": "/audio/qualities-2-full-form-mp.mp3"
         },
         "fp": {
           "he": "מלאות",
           "niqqud": "מְלֵאוֹת",
-          "translit": "млео́т",
+          "translit": "мелео́т",
           "audio": "/audio/qualities-2-full-form-fp.mp3"
         }
       },
@@ -301,7 +301,7 @@
       "ru": "далёкий",
       "example": {
         "he": "זאת עיר רחוקה",
-        "translit": "зот ир рхока",
+        "translit": "зот ир рехока",
         "ru": "Это далёкий город",
         "audio": "/audio/qualities-2-far-phrase.mp3"
       },
@@ -309,19 +309,19 @@
         "f": {
           "he": "רחוקה",
           "niqqud": "רְחוֹקָה",
-          "translit": "рхока́",
+          "translit": "рехока́",
           "audio": "/audio/qualities-2-far-form-f.mp3"
         },
         "mp": {
           "he": "רחוקים",
           "niqqud": "רְחוֹקִים",
-          "translit": "рхоки́м",
+          "translit": "рехоки́м",
           "audio": "/audio/qualities-2-far-form-mp.mp3"
         },
         "fp": {
           "he": "רחוקות",
           "niqqud": "רְחוֹקוֹת",
-          "translit": "рхоко́т",
+          "translit": "рехоко́т",
           "audio": "/audio/qualities-2-far-form-fp.mp3"
         }
       },

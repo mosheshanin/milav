@@ -217,7 +217,7 @@
       "ru": "видеть",
       "example": {
         "he": "אני רואה ים",
-        "translit": "ани рое ям",
+        "translit": "ани роэ ям",
         "ru": "Я вижу море",
         "speaker": "m",
         "female": {
@@ -239,7 +239,7 @@
           "ms": {
             "he": "רואה",
             "niqqud": "רוֹאֶה",
-            "translit": "рое́",
+            "translit": "роэ́",
             "audio": "/audio/weak-2-see-form-present-ms.mp3"
           },
           "fs": {
@@ -383,7 +383,7 @@
           "ms": {
             "he": "ראה",
             "niqqud": "רְאֵה",
-            "translit": "рее́",
+            "translit": "реэ́",
             "audio": "/audio/weak-2-see-form-imperative-ms.mp3"
           },
           "fs": {
@@ -401,7 +401,7 @@
           "fp": {
             "he": "ראינה",
             "niqqud": "רְאֶינָה",
-            "translit": "рее́на",
+            "translit": "реэ́на",
             "audio": "/audio/weak-2-see-form-imperative-fp.mp3"
           }
         }
@@ -691,7 +691,7 @@
           "3fs": {
             "he": "שתתה",
             "niqqud": "שָׁתְתָה",
-            "translit": "шата́",
+            "translit": "шатета́",
             "audio": "/audio/weak-2-drink-form-past-3fs.mp3"
           },
           "1p": {
@@ -992,13 +992,13 @@
           "fs": {
             "he": "צאי",
             "niqqud": "צְאִי",
-            "translit": "цьи",
+            "translit": "цеи́",
             "audio": "/audio/weak-2-goout-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "צאו",
             "niqqud": "צְאוּ",
-            "translit": "цьу",
+            "translit": "цеу́",
             "audio": "/audio/weak-2-goout-form-imperative-mp.mp3"
           },
           "fp": {
@@ -1136,7 +1136,7 @@
           "2fs": {
             "he": "תקראי",
             "niqqud": "תִּקְרְאִי",
-            "translit": "тикрьи́",
+            "translit": "тикреи́",
             "audio": "/audio/weak-2-read-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1160,7 +1160,7 @@
           "2mp": {
             "he": "תקראו",
             "niqqud": "תִּקְרְאוּ",
-            "translit": "тикрьу́",
+            "translit": "тикреу́",
             "audio": "/audio/weak-2-read-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1172,7 +1172,7 @@
           "3mp": {
             "he": "יקראו",
             "niqqud": "יִקְרְאוּ",
-            "translit": "икрьу́",
+            "translit": "икреу́",
             "audio": "/audio/weak-2-read-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1336,7 +1336,7 @@
           "2fs": {
             "he": "תמצאי",
             "niqqud": "תִּמְצְאִי",
-            "translit": "тимцьи́",
+            "translit": "тимцеи́",
             "audio": "/audio/weak-2-find-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1360,7 +1360,7 @@
           "2mp": {
             "he": "תמצאו",
             "niqqud": "תִּמְצְאוּ",
-            "translit": "тимцьу́",
+            "translit": "тимцеу́",
             "audio": "/audio/weak-2-find-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1372,7 +1372,7 @@
           "3mp": {
             "he": "ימצאו",
             "niqqud": "יִמְצְאוּ",
-            "translit": "имцьу́",
+            "translit": "имцеу́",
             "audio": "/audio/weak-2-find-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1386,7 +1386,7 @@
           "ms": {
             "he": "מצא",
             "niqqud": "מְצָא",
-            "translit": "мца",
+            "translit": "меца́",
             "audio": "/audio/weak-2-find-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1404,7 +1404,7 @@
           "fp": {
             "he": "מצאנה",
             "niqqud": "מְצֶאנָה",
-            "translit": "мце́на",
+            "translit": "меце́на",
             "audio": "/audio/weak-2-find-form-imperative-fp.mp3"
           }
         }

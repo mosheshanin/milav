@@ -62,7 +62,7 @@
     {
       "id": "shops-1-mall",
       "he": "קניון",
-      "niqqud": "קָנְיוֹן",
+      "niqqud": "קַנְיוֹן",
       "translit": "каньо́н",
       "ru": "торговый центр",
       "gender": "m",
@@ -85,7 +85,7 @@
       "gender": "f",
       "example": {
         "he": "זו מכולת קטנה",
-        "translit": "зо маколет катана",
+        "translit": "зо маколет ктана",
         "ru": "Это маленькая лавка",
         "audio": "/audio/shops-1-grocery-phrase.mp3"
       },

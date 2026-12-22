@@ -209,7 +209,7 @@
       "id": "nifal-1-stay",
       "he": "להישאר",
       "niqqud": "לְהִישָּׁאֵר",
-      "translit": "лехишае́р",
+      "translit": "лехишаэ́р",
       "ru": "оставаться",
       "example": {
         "he": "אני נשאר כאן",
@@ -313,13 +313,13 @@
           "1s": {
             "he": "אשאר",
             "niqqud": "אֶשָּׁאֵר",
-            "translit": "эшае́р",
+            "translit": "эшаэ́р",
             "audio": "/audio/nifal-1-stay-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תישאר",
             "niqqud": "תִּישָּׁאֵר",
-            "translit": "тишае́р",
+            "translit": "тишаэ́р",
             "audio": "/audio/nifal-1-stay-form-future-2ms.mp3"
           },
           "2fs": {
@@ -331,19 +331,19 @@
           "3ms": {
             "he": "יישאר",
             "niqqud": "יִישָּׁאֵר",
-            "translit": "ишае́р",
+            "translit": "ишаэ́р",
             "audio": "/audio/nifal-1-stay-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תישאר",
             "niqqud": "תִּישָּׁאֵר",
-            "translit": "тишае́р",
+            "translit": "тишаэ́р",
             "audio": "/audio/nifal-1-stay-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נישאר",
             "niqqud": "נִישָּׁאֵר",
-            "translit": "нишае́р",
+            "translit": "нишаэ́р",
             "audio": "/audio/nifal-1-stay-form-future-1p.mp3"
           },
           "2mp": {
@@ -375,7 +375,7 @@
           "ms": {
             "he": "הישאר",
             "niqqud": "הִישָּׁאֵר",
-            "translit": "хишае́р",
+            "translit": "хишаэ́р",
             "audio": "/audio/nifal-1-stay-form-imperative-ms.mp3"
           },
           "fs": {

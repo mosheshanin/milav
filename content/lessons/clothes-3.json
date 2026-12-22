@@ -17,7 +17,7 @@
       "gender": "f",
       "example": {
         "he": "זו מידה קטנה",
-        "translit": "зо мида катана",
+        "translit": "зо мида ктана",
         "ru": "Это маленький размер",
         "audio": "/audio/clothes-3-size-phrase.mp3"
       },
@@ -159,13 +159,13 @@
     {
       "id": "clothes-3-collar",
       "he": "צווארון",
-      "niqqud": "צַוְוָארוֹן",
-      "translit": "цавваро́н",
+      "niqqud": "צַווָּארוֹן",
+      "translit": "цаваро́н",
       "ru": "воротник",
       "gender": "m",
       "example": {
         "he": "זה צווארון לבן",
-        "translit": "зэ цавварон лаван",
+        "translit": "зэ цаварон лаван",
         "ru": "Это белый воротник",
         "audio": "/audio/clothes-3-collar-phrase.mp3"
       },

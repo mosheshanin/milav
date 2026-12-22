@@ -34,7 +34,7 @@
       "gender": "f",
       "example": {
         "he": "זאת בננה מתוקה",
-        "translit": "зот банана мтука",
+        "translit": "зот банана метука",
         "ru": "Это сладкий банан",
         "audio": "/audio/food-2-banana-phrase.mp3"
       },
@@ -165,12 +165,12 @@
       "id": "food-2-pepper",
       "he": "פלפל",
       "niqqud": "פִּלְפֵּל",
-      "translit": "пилпе́ль",
+      "translit": "пильпе́ль",
       "ru": "перец",
       "gender": "m",
       "example": {
         "he": "זה פלפל חריף",
-        "translit": "зэ пилпель хариф",
+        "translit": "зэ пильпель хариф",
         "ru": "Это острый перец",
         "audio": "/audio/food-2-pepper-phrase.mp3"
       },

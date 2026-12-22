@@ -187,7 +187,7 @@ function render(units: Unit[], stress: Stress): Rendered {
     niqqud += letter + marks + (unit.mater ? unit.mater.letter + unit.mater.mark : "") + (unit.tail ?? "");
 
     let sound = consonantSound(letter, dagesh);
-    // Немая шва и следом буква с тем же звуком (ט и ת в בָּעַטְתִּי): в речи один «т», а не два (баа́ти), как в שָׁתְתָה «шата́».
+    // Немая шва и следом буква с тем же звуком (ט и ת в בָּעַטְתִּי): в речи один «т», а не два.
     const prevChunk = chunks[chunks.length - 1];
     if (prevChunk?.bare && sound !== "" && prevChunk.text === sound && !unit.forte) prevChunk.text = "";
     let syllable = false;
@@ -200,7 +200,9 @@ function render(units: Unit[], stress: Stress): Rendered {
     } else if (unit.v && unit.v !== "S" && unit.v !== "V") {
       // Сеголь в начале слова под א читается «э» (эхтов), в остальных местах «е».
       // Приставка יַ в хифъиле читается «я» (ясби́р).
-      sound += i === 0 && letter === "א" && unit.v === "E" ? "э" : i === 0 && letter === "י" && unit.v === "a" ? "я" : SOUND[unit.v];
+      // Тихие א и ע после гласной: «э», а не «е» (коэ́с, шоэ́л), иначе по-русски слышно «йе».
+      const eAfterVowel = (letter === "א" || letter === "ע") && (unit.v === "e" || unit.v === "E") && /[аеиоуэя]$/.test(prevChunk?.text ?? "");
+      sound += eAfterVowel || (i === 0 && letter === "א" && unit.v === "E") ? "э" : i === 0 && letter === "י" && unit.v === "a" ? "я" : SOUND[unit.v];
       syllable = true;
     }
     chunks.push({ text: sound, syllable, bare: unit.v === "S" && !unit.mater && !unit.tail });
@@ -269,7 +271,13 @@ export const KHET_SILENT_SHVA: readonly string[] = ["חשב", "חתכ"];
  * правилом оно не выводится (pealim.com). Настоящее и прошедшее у них как у сильных корней. У корней с гортанной на конце
  * (שלח, שמע) патах в будущем всегда, их в список не вносят.
  */
-export const PATAH_FUTURE: readonly string[] = ["למד", "לבש", "שכב"];
+export const PATAH_FUTURE: readonly string[] = ["למד", "לבש", "שכב", "רכב"];
+
+/**
+ * Шва под первой буквой корня слышна как «е» (22.12.2026, двойная проверка уроков): после ל מ נ ר (рекадте́м, лемадте́м)
+ * и перед א ע (шеалте́м, цеа́к). У остальных сочетание согласных произносится слитно (ктавте́м, ктов).
+ */
+const audibleShva = (c1: string, c2: string): boolean => "למנר".includes(c1) || "אע".includes(c2);
 
 /**
  * Корни пааль, у которых инфинитив с патахом, а не с холамом: לִשְׁכַּב (а не לִשְׁכֹּב). Остальные корни из `PATAH_FUTURE`
@@ -395,22 +403,26 @@ function paalSpecs(root: string): Specs {
     ...ending,
   ];
   /** Прошедшее 2mp и 2fp: у первой гортанной хатаф-патах (עֲבַדְתֶּם), у остальных подвижная шва (כְּתַבְתֶּם). */
-  const pluralFirst: Vowel = guttural1 ? "H" : "V";
+  const pluralFirst: Vowel = guttural1 ? "H" : audibleShva(c1, c2) ? "W" : "V";
+  /** Подвижная шва под первой буквой в повелительном: «е» слышна там же (реко́д, шеа́л), иначе без звука (ктов). */
+  const firstShva: Vowel = audibleShva(c1, c2) ? "W" : "V";
 
   /** Будущее: приставка + корень. */
   const future = (prefix: string, tail: "o" | "V-i" | "V-u" | "on"): FormSpec => {
     const pre = u(prefix, prefix === "א" ? "E" : guttural1 ? "a" : "i");
     // Основа с шва: первая гортанная с хатаф-патахом даёт תַּעַבְדִי (патах под ע, подвижная шва под второй), с немой шва תַּחְשְׁבִי.
     const open: Vowel = hataf1 ? "a" : "S";
+    // После немой шва подвижная шва слышна как «е» (тихтеви́, тилмеди́); после гласной (таавди́) без звука.
+    const mid: Vowel = v2 === "V" && open === "S" ? "W" : v2;
     switch (tail) {
       case "o":
         return patahFuture
           ? [[pre, u(c1, firstVowel(prefix)), u(c2, "a"), u(c3)], "last"]
           : [[pre, u(c1, firstVowel(prefix)), u(c2, undefined, { mater: VAV_HOLAM }), u(c3)], "last"];
       case "V-i":
-        return [[pre, u(c1, open), u(c2, v2), u(c3, "i", { tail: "י" })], "last"];
+        return [[pre, u(c1, open), u(c2, mid), u(c3, "i", { tail: "י" })], "last"];
       case "V-u":
-        return [[pre, u(c1, open), u(c2, v2), u(c3, undefined, { mater: VAV_SHURUK })], "last"];
+        return [[pre, u(c1, open), u(c2, mid), u(c3, undefined, { mater: VAV_SHURUK })], "last"];
       case "on":
         return patahFuture
           ? [[pre, u(c1, firstVowel(prefix)), u(c2, "a"), u(c3, "S"), u("נ", "A", { tail: "ה" })], "penult"]
@@ -459,8 +471,8 @@ function paalSpecs(root: string): Specs {
     imperative: {
       ms: [
         patahFuture
-          ? [u(c1, "V"), u(c2, "a"), u(c3)]
-          : [u(c1, guttural1 ? "H" : "V"), u(c2, undefined, { mater: VAV_HOLAM }), u(c3)],
+          ? [u(c1, firstShva), u(c2, "a"), u(c3)]
+          : [u(c1, guttural1 ? "H" : firstShva), u(c2, undefined, { mater: VAV_HOLAM }), u(c3)],
         "last",
       ],
       // fs и mp: хирик под первой буквой (עִבְדִי, לִמְדִי), а при второй гортанной патах и хатаф-патах (בַּחֲרִי, מַחֲקוּ).
@@ -468,8 +480,8 @@ function paalSpecs(root: string): Specs {
       mp: [[u(c1, guttural2 ? "a" : "i"), u(c2, v2), u(c3, undefined, { mater: VAV_SHURUK })], "last"],
       fp: [
         patahFuture
-          ? [u(c1, "V"), u(c2, "a"), u(c3, "S"), u("נ", "A", { tail: "ה" })]
-          : [u(c1, guttural1 ? "H" : "V"), u(c2, "o"), u(c3, "S"), u("נ", "A", { tail: "ה" })],
+          ? [u(c1, firstShva), u(c2, "a"), u(c3, "S"), u("נ", "A", { tail: "ה" })]
+          : [u(c1, guttural1 ? "H" : firstShva), u(c2, "o"), u(c3, "S"), u("נ", "A", { tail: "ה" })],
         "penult",
       ],
     },

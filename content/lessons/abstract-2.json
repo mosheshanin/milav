@@ -61,7 +61,7 @@
       "id": "abstract-2-truth",
       "he": "אמת",
       "niqqud": "אֱמֶת",
-      "translit": "э́мет",
+      "translit": "эме́т",
       "ru": "правда",
       "gender": "f",
       "example": {
@@ -116,7 +116,7 @@
       "gender": "f",
       "example": {
         "he": "זו טעות קטנה",
-        "translit": "зо таут катана",
+        "translit": "зо таут ктана",
         "ru": "Это маленькая ошибка",
         "audio": "/audio/abstract-2-mistake-phrase.mp3"
       },

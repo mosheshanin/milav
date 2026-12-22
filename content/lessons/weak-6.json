@@ -16,12 +16,12 @@
       "ru": "находиться",
       "example": {
         "he": "אני נמצא בבית",
-        "translit": "ани нимца бабайт",
+        "translit": "ани нимца бабайит",
         "ru": "Я нахожусь дома",
         "speaker": "m",
         "female": {
           "he": "אני נמצאת בבית",
-          "translit": "ани нимцет бабайт",
+          "translit": "ани нимцет бабайит",
           "ru": "Я нахожусь дома",
           "audio": "/audio/weak-6-befound-phrase-f.mp3"
         },
@@ -87,7 +87,7 @@
           "3fs": {
             "he": "נמצאה",
             "niqqud": "נִמְצְאָה",
-            "translit": "нимцьа́",
+            "translit": "нимцеа́",
             "audio": "/audio/weak-6-befound-form-past-3fs.mp3"
           },
           "1p": {
@@ -111,7 +111,7 @@
           "3p": {
             "he": "נמצאו",
             "niqqud": "נִמְצְאוּ",
-            "translit": "нимцьу́",
+            "translit": "нимцеу́",
             "audio": "/audio/weak-6-befound-form-past-3p.mp3"
           }
         },
@@ -254,7 +254,7 @@
           "3fs": {
             "he": "נקראה",
             "niqqud": "נִקְרְאָה",
-            "translit": "никрьа́",
+            "translit": "никреа́",
             "audio": "/audio/weak-6-becalled-form-past-3fs.mp3"
           },
           "1p": {
@@ -278,7 +278,7 @@
           "3p": {
             "he": "נקראו",
             "niqqud": "נִקְרְאוּ",
-            "translit": "никрьу́",
+            "translit": "никреу́",
             "audio": "/audio/weak-6-becalled-form-past-3p.mp3"
           }
         },
@@ -618,13 +618,13 @@
           "1s": {
             "he": "איראה",
             "niqqud": "אֵירָאֶה",
-            "translit": "эрае́",
+            "translit": "эраэ́",
             "audio": "/audio/weak-6-seem-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיראה",
             "niqqud": "תֵּירָאֶה",
-            "translit": "терае́",
+            "translit": "тераэ́",
             "audio": "/audio/weak-6-seem-form-future-2ms.mp3"
           },
           "2fs": {
@@ -636,19 +636,19 @@
           "3ms": {
             "he": "ייראה",
             "niqqud": "יֵירָאֶה",
-            "translit": "ерае́",
+            "translit": "ераэ́",
             "audio": "/audio/weak-6-seem-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיראה",
             "niqqud": "תֵּירָאֶה",
-            "translit": "терае́",
+            "translit": "тераэ́",
             "audio": "/audio/weak-6-seem-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניראה",
             "niqqud": "נֵירָאֶה",
-            "translit": "нерае́",
+            "translit": "нераэ́",
             "audio": "/audio/weak-6-seem-form-future-1p.mp3"
           },
           "2mp": {
@@ -660,7 +660,7 @@
           "2fp": {
             "he": "תיראינה",
             "niqqud": "תֵּירָאֶינָה",
-            "translit": "терае́на",
+            "translit": "тераэ́на",
             "audio": "/audio/weak-6-seem-form-future-2fp.mp3"
           },
           "3mp": {
@@ -672,7 +672,7 @@
           "3fp": {
             "he": "תיראינה",
             "niqqud": "תֵּירָאֶינָה",
-            "translit": "терае́на",
+            "translit": "тераэ́на",
             "audio": "/audio/weak-6-seem-form-future-3fp.mp3"
           }
         }
@@ -688,7 +688,7 @@
       "ru": "рождаться",
       "example": {
         "he": "הוא נולד בחיפה",
-        "translit": "ху нолад бехайфа",
+        "translit": "ху нолад бехейфа",
         "ru": "Он родился в Хайфе",
         "audio": "/audio/weak-6-beborn-phrase.mp3"
       },
@@ -855,7 +855,7 @@
       "ru": "строиться",
       "example": {
         "he": "הבית נבנה מהר",
-        "translit": "абайт нивне махер",
+        "translit": "хабайит нивне махер",
         "ru": "Дом строится быстро",
         "audio": "/audio/weak-6-bebuilt-phrase.mp3"
       },

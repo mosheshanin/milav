@@ -161,7 +161,7 @@
           },
           "2fp": {
             "he": "תבאנה",
-            "niqqud": "תָּבֵאנָה",
+            "niqqud": "תָּבֶאנָה",
             "translit": "таве́на",
             "audio": "/audio/weak-4-bring-form-future-2fp.mp3"
           },
@@ -173,7 +173,7 @@
           },
           "3fp": {
             "he": "תבאנה",
-            "niqqud": "תָּבֵאנָה",
+            "niqqud": "תָּבֶאנָה",
             "translit": "таве́на",
             "audio": "/audio/weak-4-bring-form-future-3fp.mp3"
           }
@@ -774,8 +774,8 @@
         "imperative": {
           "ms": {
             "he": "הצע",
-            "niqqud": "הַצֵּעַ",
-            "translit": "хаце́а",
+            "niqqud": "הַצַּע",
+            "translit": "хаца́",
             "audio": "/audio/weak-4-offer-form-imperative-ms.mp3"
           },
           "fs": {
@@ -811,12 +811,12 @@
       "example": {
         "he": "אני מכין ארוחה",
         "translit": "ани мехин аруха",
-        "ru": "Я готовлю обед",
+        "ru": "Я готовлю еду",
         "speaker": "m",
         "female": {
           "he": "אני מכינה ארוחה",
           "translit": "ани мехина аруха",
-          "ru": "Я готовлю обед",
+          "ru": "Я готовлю еду",
           "audio": "/audio/weak-4-prepare-phrase-f.mp3"
         },
         "audio": "/audio/weak-4-prepare-phrase-m.mp3"
@@ -1010,12 +1010,12 @@
       "ru": "выводить, вынимать",
       "example": {
         "he": "אני מוציא כסף מהארנק",
-        "translit": "ани моци ксеф меарнак",
+        "translit": "ани моци кесеф мехаарнак",
         "ru": "Я достаю деньги из кошелька",
         "speaker": "m",
         "female": {
           "he": "אני מוציאה כסף מהארנק",
-          "translit": "ани моциа ксеф меарнак",
+          "translit": "ани моциа кесеф мехаарнак",
           "ru": "Я достаю деньги из кошелька",
           "audio": "/audio/weak-4-takeout-phrase-f.mp3"
         },
@@ -1155,7 +1155,7 @@
           },
           "2fp": {
             "he": "תוצאנה",
-            "niqqud": "תּוֹצֵאנָה",
+            "niqqud": "תּוֹצֶאנָה",
             "translit": "тоце́на",
             "audio": "/audio/weak-4-takeout-form-future-2fp.mp3"
           },
@@ -1167,7 +1167,7 @@
           },
           "3fp": {
             "he": "תוצאנה",
-            "niqqud": "תּוֹצֵאנָה",
+            "niqqud": "תּוֹצֶאנָה",
             "translit": "тоце́на",
             "audio": "/audio/weak-4-takeout-form-future-3fp.mp3"
           }
@@ -1574,8 +1574,8 @@
         "imperative": {
           "ms": {
             "he": "הנח",
-            "niqqud": "הַנֵּחַ",
-            "translit": "хане́ах",
+            "niqqud": "הַנַּח",
+            "translit": "хана́х",
             "audio": "/audio/weak-4-place-form-imperative-ms.mp3"
           },
           "fs": {
@@ -1648,56 +1648,56 @@
         "past": {
           "1s": {
             "he": "הראיתי",
-            "niqqud": "הִרְאֵיתִי",
-            "translit": "хирье́ти",
+            "niqqud": "הֶרְאֵיתִי",
+            "translit": "херье́ти",
             "audio": "/audio/weak-4-show-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הראית",
-            "niqqud": "הִרְאֵיתָ",
-            "translit": "хирье́та",
+            "niqqud": "הֶרְאֵיתָ",
+            "translit": "херье́та",
             "audio": "/audio/weak-4-show-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הראית",
-            "niqqud": "הִרְאֵית",
-            "translit": "хирье́т",
+            "niqqud": "הֶרְאֵית",
+            "translit": "херье́т",
             "audio": "/audio/weak-4-show-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הראה",
-            "niqqud": "הִרְאָה",
-            "translit": "хирьа́",
+            "niqqud": "הֶרְאָה",
+            "translit": "херьа́",
             "audio": "/audio/weak-4-show-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הראתה",
-            "niqqud": "הִרְאֲתָה",
-            "translit": "хирьата́",
+            "niqqud": "הֶרְאֲתָה",
+            "translit": "херьата́",
             "audio": "/audio/weak-4-show-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הראינו",
-            "niqqud": "הִרְאֵינוּ",
-            "translit": "хирье́ну",
+            "niqqud": "הֶרְאֵינוּ",
+            "translit": "херье́ну",
             "audio": "/audio/weak-4-show-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הראיתם",
-            "niqqud": "הִרְאֵיתֶם",
-            "translit": "хирьете́м",
+            "niqqud": "הֶרְאֵיתֶם",
+            "translit": "херьете́м",
             "audio": "/audio/weak-4-show-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הראיתן",
-            "niqqud": "הִרְאֵיתֶן",
-            "translit": "хирьете́н",
+            "niqqud": "הֶרְאֵיתֶן",
+            "translit": "херьете́н",
             "audio": "/audio/weak-4-show-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הראו",
-            "niqqud": "הִרְאוּ",
-            "translit": "хирьу́",
+            "niqqud": "הֶרְאוּ",
+            "translit": "херьу́",
             "audio": "/audio/weak-4-show-form-past-3p.mp3"
           }
         },
@@ -1966,8 +1966,8 @@
         "imperative": {
           "ms": {
             "he": "הגע",
-            "niqqud": "הַגֵּעַ",
-            "translit": "хаге́а",
+            "niqqud": "הַגַּע",
+            "translit": "хага́",
             "audio": "/audio/weak-4-arrive-form-imperative-ms.mp3"
           },
           "fs": {

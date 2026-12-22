@@ -318,7 +318,7 @@
           "2fs": {
             "he": "תחשבי",
             "niqqud": "תַּחְשְׁבִי",
-            "translit": "тахшви́",
+            "translit": "тахшеви́",
             "audio": "/audio/paal-4-think-form-future-2fs.mp3"
           },
           "3ms": {
@@ -342,7 +342,7 @@
           "2mp": {
             "he": "תחשבו",
             "niqqud": "תַּחְשְׁבוּ",
-            "translit": "тахшву́",
+            "translit": "тахшеву́",
             "audio": "/audio/paal-4-think-form-future-2mp.mp3"
           },
           "2fp": {
@@ -354,7 +354,7 @@
           "3mp": {
             "he": "יחשבו",
             "niqqud": "יַחְשְׁבוּ",
-            "translit": "яхшву́",
+            "translit": "яхшеву́",
             "audio": "/audio/paal-4-think-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1282,7 +1282,7 @@
           "2fs": {
             "he": "תשמעי",
             "niqqud": "תִּשְׁמְעִי",
-            "translit": "тишми́",
+            "translit": "тишмеи́",
             "audio": "/audio/paal-4-hear-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1306,7 +1306,7 @@
           "2mp": {
             "he": "תשמעו",
             "niqqud": "תִּשְׁמְעוּ",
-            "translit": "тишму́",
+            "translit": "тишмеу́",
             "audio": "/audio/paal-4-hear-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1318,7 +1318,7 @@
           "3mp": {
             "he": "ישמעו",
             "niqqud": "יִשְׁמְעוּ",
-            "translit": "ишму́",
+            "translit": "ишмеу́",
             "audio": "/audio/paal-4-hear-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1472,7 +1472,7 @@
           "2fs": {
             "he": "תשלחי",
             "niqqud": "תִּשְׁלְחִי",
-            "translit": "тишлхи́",
+            "translit": "тишлехи́",
             "audio": "/audio/paal-4-send-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1496,7 +1496,7 @@
           "2mp": {
             "he": "תשלחו",
             "niqqud": "תִּשְׁלְחוּ",
-            "translit": "тишлху́",
+            "translit": "тишлеху́",
             "audio": "/audio/paal-4-send-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1508,7 +1508,7 @@
           "3mp": {
             "he": "ישלחו",
             "niqqud": "יִשְׁלְחוּ",
-            "translit": "ишлху́",
+            "translit": "ишлеху́",
             "audio": "/audio/paal-4-send-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1669,7 +1669,7 @@
           "2fs": {
             "he": "תפתחי",
             "niqqud": "תִּפְתְּחִי",
-            "translit": "тифтхи́",
+            "translit": "тифтехи́",
             "audio": "/audio/paal-4-open-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1693,7 +1693,7 @@
           "2mp": {
             "he": "תפתחו",
             "niqqud": "תִּפְתְּחוּ",
-            "translit": "тифтху́",
+            "translit": "тифтеху́",
             "audio": "/audio/paal-4-open-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1705,7 +1705,7 @@
           "3mp": {
             "he": "יפתחו",
             "niqqud": "יִפְתְּחוּ",
-            "translit": "ифтху́",
+            "translit": "ифтеху́",
             "audio": "/audio/paal-4-open-form-future-3mp.mp3"
           },
           "3fp": {
@@ -1859,7 +1859,7 @@
           "2fs": {
             "he": "תשכחי",
             "niqqud": "תִּשְׁכְּחִי",
-            "translit": "тишкхи́",
+            "translit": "тишкехи́",
             "audio": "/audio/paal-4-forget-form-future-2fs.mp3"
           },
           "3ms": {
@@ -1883,7 +1883,7 @@
           "2mp": {
             "he": "תשכחו",
             "niqqud": "תִּשְׁכְּחוּ",
-            "translit": "тишкху́",
+            "translit": "тишкеху́",
             "audio": "/audio/paal-4-forget-form-future-2mp.mp3"
           },
           "2fp": {
@@ -1895,7 +1895,7 @@
           "3mp": {
             "he": "ישכחו",
             "niqqud": "יִשְׁכְּחוּ",
-            "translit": "ишкху́",
+            "translit": "ишкеху́",
             "audio": "/audio/paal-4-forget-form-future-3mp.mp3"
           },
           "3fp": {

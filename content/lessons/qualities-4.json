@@ -24,19 +24,19 @@
         "f": {
           "he": "רחבה",
           "niqqud": "רְחָבָה",
-          "translit": "рхава́",
+          "translit": "рехава́",
           "audio": "/audio/qualities-4-wide-form-f.mp3"
         },
         "mp": {
           "he": "רחבים",
           "niqqud": "רְחָבִים",
-          "translit": "рхави́м",
+          "translit": "рехави́м",
           "audio": "/audio/qualities-4-wide-form-mp.mp3"
         },
         "fp": {
           "he": "רחבות",
           "niqqud": "רְחָבוֹת",
-          "translit": "рхаво́т",
+          "translit": "рехаво́т",
           "audio": "/audio/qualities-4-wide-form-fp.mp3"
         }
       },
@@ -88,7 +88,7 @@
       "ru": "мокрый",
       "example": {
         "he": "מגבת רטובה",
-        "translit": "магевет ртува",
+        "translit": "магевет ретува",
         "ru": "Мокрое полотенце",
         "audio": "/audio/qualities-4-wet-phrase.mp3"
       },
@@ -96,19 +96,19 @@
         "f": {
           "he": "רטובה",
           "niqqud": "רְטוּבָה",
-          "translit": "ртува́",
+          "translit": "ретува́",
           "audio": "/audio/qualities-4-wet-form-f.mp3"
         },
         "mp": {
           "he": "רטובים",
           "niqqud": "רְטוּבִים",
-          "translit": "ртуви́м",
+          "translit": "ретуви́м",
           "audio": "/audio/qualities-4-wet-form-mp.mp3"
         },
         "fp": {
           "he": "רטובות",
           "niqqud": "רְטוּבוֹת",
-          "translit": "ртуво́т",
+          "translit": "ретуво́т",
           "audio": "/audio/qualities-4-wet-form-fp.mp3"
         }
       },

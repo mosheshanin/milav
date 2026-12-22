@@ -83,7 +83,7 @@
       "gender": "m",
       "example": {
         "he": "זה דבש מתוק",
-        "translit": "зэ дваш матук",
+        "translit": "зэ дваш маток",
         "ru": "Это сладкий мёд",
         "audio": "/audio/food-4-honey-phrase.mp3"
       },
@@ -117,7 +117,7 @@
       "gender": "m",
       "example": {
         "he": "זה שוקולד מתוק",
-        "translit": "зэ шоколад матук",
+        "translit": "зэ шоколад маток",
         "ru": "Это сладкий шоколад",
         "audio": "/audio/food-4-chocolate-phrase.mp3"
       },

@@ -211,19 +211,19 @@
         "f": {
           "he": "רגועה",
           "niqqud": "רְגוּעָה",
-          "translit": "ргуа́",
+          "translit": "регуа́",
           "audio": "/audio/mood-2-calm-form-f.mp3"
         },
         "mp": {
           "he": "רגועים",
           "niqqud": "רְגוּעִים",
-          "translit": "ргуи́м",
+          "translit": "регуи́м",
           "audio": "/audio/mood-2-calm-form-mp.mp3"
         },
         "fp": {
           "he": "רגועות",
           "niqqud": "רְגוּעוֹת",
-          "translit": "ргуо́т",
+          "translit": "регуо́т",
           "audio": "/audio/mood-2-calm-form-fp.mp3"
         }
       },

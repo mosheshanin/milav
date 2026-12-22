@@ -85,7 +85,7 @@
       "gender": "f",
       "example": {
         "he": "זו שקית קטנה",
-        "translit": "зо сакит катана",
+        "translit": "зо сакит ктана",
         "ru": "Это маленький пакет",
         "audio": "/audio/shops-2-bag-phrase.mp3"
       },
@@ -131,12 +131,12 @@
       "id": "shops-2-list",
       "he": "רשימה",
       "niqqud": "רְשִׁימָה",
-      "translit": "реши́ма",
+      "translit": "решима́",
       "ru": "список",
       "gender": "f",
       "example": {
         "he": "זו רשימה ארוכה",
-        "translit": "зо решима аруха",
+        "translit": "зо решима арука",
         "ru": "Это длинный список",
         "audio": "/audio/shops-2-list-phrase.mp3"
       },

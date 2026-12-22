@@ -127,11 +127,11 @@
       "id": "mood-1-hungry",
       "he": "רעב",
       "niqqud": "רָעֵב",
-      "translit": "рае́в",
+      "translit": "раэ́в",
       "ru": "голодный",
       "example": {
         "he": "הוא רעב",
-        "translit": "ху раев",
+        "translit": "ху раэв",
         "ru": "Он голодный",
         "audio": "/audio/mood-1-hungry-phrase.mp3"
       },
@@ -139,19 +139,19 @@
         "f": {
           "he": "רעבה",
           "niqqud": "רְעֵבָה",
-          "translit": "реева́",
+          "translit": "реэва́",
           "audio": "/audio/mood-1-hungry-form-f.mp3"
         },
         "mp": {
           "he": "רעבים",
           "niqqud": "רְעֵבִים",
-          "translit": "реиви́м",
+          "translit": "реэви́м",
           "audio": "/audio/mood-1-hungry-form-mp.mp3"
         },
         "fp": {
           "he": "רעבות",
           "niqqud": "רְעֵבוֹת",
-          "translit": "реево́т",
+          "translit": "реэво́т",
           "audio": "/audio/mood-1-hungry-form-fp.mp3"
         }
       },
@@ -199,7 +199,7 @@
       "id": "mood-1-angry",
       "he": "כועס",
       "niqqud": "כּוֹעֵס",
-      "translit": "ко́эс",
+      "translit": "коэ́с",
       "ru": "сердитый",
       "example": {
         "he": "הוא כועס",
@@ -211,7 +211,7 @@
         "f": {
           "he": "כועסת",
           "niqqud": "כּוֹעֶסֶת",
-          "translit": "ко́эсет",
+          "translit": "коэ́сет",
           "audio": "/audio/mood-1-angry-form-f.mp3"
         },
         "mp": {
@@ -259,7 +259,7 @@
         "fp": {
           "he": "עצבניות",
           "niqqud": "עַצְבָּנִיּוֹת",
-          "translit": "ацбанио́т",
+          "translit": "ацбанийо́т",
           "audio": "/audio/mood-1-nervous-form-fp.mp3"
         }
       },
@@ -354,7 +354,7 @@
       "forms": {
         "f": {
           "he": "משועממת",
-          "niqqud": "מְשׁוּעֶמֶמֶת",
+          "niqqud": "מְשׁוּעֲמֶמֶת",
           "translit": "мешуаме́мет",
           "audio": "/audio/mood-1-bored-form-f.mp3"
         },

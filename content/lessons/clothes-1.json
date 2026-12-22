@@ -96,7 +96,7 @@
       "id": "clothes-1-suit",
       "he": "חליפה",
       "niqqud": "חֲלִיפָה",
-      "translit": "хали́фа",
+      "translit": "халифа́",
       "ru": "костюм",
       "gender": "f",
       "example": {
@@ -118,7 +118,7 @@
       "gender": "f",
       "example": {
         "he": "זו גופיה לבנה",
-        "translit": "зо гуфия лавана",
+        "translit": "зо гуфия левана",
         "ru": "Это белая майка",
         "audio": "/audio/clothes-1-tank-phrase.mp3"
       },
