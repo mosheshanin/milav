@@ -183,10 +183,10 @@ await page.click('header button[aria-label="Назад"]');
 // «Сообщения бота» (22.11): все тексты бота и настройки отправки.
 await page.click('[data-testid="admin-open-bot"]');
 await page.waitForSelector('[data-testid="bot-settings"]');
-for (const group of ["replies", "remindersCommand", "reminderButtons", "popups", "confirm", "profile"]) {
+for (const group of ["replies", "remindersCommand", "reminderButtons", "popups", "confirm", "letters", "profile"]) {
   check((await page.locator(`[data-testid="bot-group-${group}"]`).count()) === 1, `группа текстов «${group}» на месте`);
 }
-check((await page.locator('[data-testid^="bot-text-"][data-testid$="-edit"]').count()) === 32, "все 32 текста бота можно изменить");
+check((await page.locator('[data-testid^="bot-text-"][data-testid$="-edit"]').count()) === 37, "все 37 текстов бота можно изменить");
 check((await page.locator('[data-testid="config-shabbatFrom-900"]').getAttribute("aria-checked")) === "true", "пауза на шаббат по умолчанию с 15:00");
 await page.click('[data-testid="config-reminderMinute-540"]');
 await page.waitForFunction(() => document.querySelector('[data-testid="config-reminderMinute-540"]')?.getAttribute("aria-checked") === "true");

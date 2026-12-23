@@ -40,9 +40,9 @@ INSERT INTO reminder_sends_new (id, user_id, text_id, grp, sent_at, clicked_at, 
   SELECT s.id, s.user_id, s.text_id,
          CASE
            WHEN s.grp <> 'joke' OR t.text IS NULL THEN s.grp
-           WHEN t.text LIKE '%{к_повторению}%' THEN 'repeat'
-           WHEN t.text LIKE '%{осталось_слов}%' OR t.text LIKE '%{дней_на_неделе}%' OR t.text LIKE '%{слов_за_неделю}%'
-             OR t.text LIKE '%{статус}%' OR t.text LIKE '%{до_статуса}%' THEN 'progress'
+           WHEN instr(t.text, '{к_повторению}') > 0 THEN 'repeat'
+           WHEN instr(t.text, '{осталось_слов}') > 0 OR instr(t.text, '{дней_на_неделе}') > 0 OR instr(t.text, '{слов_за_неделю}') > 0
+             OR instr(t.text, '{статус}') > 0 OR instr(t.text, '{до_статуса}') > 0 THEN 'progress'
            ELSE 'joke'
          END,
          s.sent_at, s.clicked_at, s.opened_at, s.studied_at
@@ -52,12 +52,13 @@ ALTER TABLE reminder_sends_new RENAME TO reminder_sends;
 CREATE INDEX idx_reminder_sends_user ON reminder_sends (user_id, sent_at);
 CREATE INDEX idx_reminder_sends_sent ON reminder_sends (sent_at);
 
+-- instr, а не LIKE: D1 не принимает шаблоны LIKE длиннее 50 байт (кириллица по 2 байта на букву).
 -- Новые тексты с картинками (решение владельца 23.12.2026). Прежние выключаются, а не меняются: у них своя статистика,
 -- вернуть их можно в панели.
 UPDATE reminder_texts SET enabled = 0 WHERE kind = 'daily' AND (
-  text LIKE '%заскучал и смотрит в окно%' OR text LIKE 'Кофе ✔%' OR text LIKE '%(од кцат)%'
-  OR text LIKE '%{статус} уже собирает чемодан%' OR text LIKE '%начинают собирать чемоданы%');
-UPDATE reminder_texts SET enabled = 0 WHERE kind = 'enabled' AND text LIKE 'Готово, {имя}! Буду напоминать%';
+  instr(text, 'заскучал и смотрит в окно') > 0 OR instr(text, 'Кофе ✔') = 1 OR instr(text, '(од кцат)') > 0
+  OR instr(text, '{статус} уже собирает чемодан') > 0 OR instr(text, 'начинают собирать чемоданы') > 0);
+UPDATE reminder_texts SET enabled = 0 WHERE kind = 'enabled' AND instr(text, 'Готово, {имя}! Буду напоминать') = 1;
 INSERT INTO reminder_texts (kind, text, picture, updated_at) VALUES
   ('enabled', 'Договорились, {имя}! 🤝 Позову в {время}, если в этот день вы ещё не занимались.
 
