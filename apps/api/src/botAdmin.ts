@@ -3,6 +3,7 @@
 // уходят в Telegram сразу. Настройки отправки этого раздела живут в app_config (`/api/admin/config`, группа «bot»).
 import {
   progressVars,
+  BOT_SAMPLE_VARS,
   BOT_TEXTS,
   BOT_TEXT_KEYS,
   checkBotText,
@@ -19,7 +20,8 @@ import { adminRoutes, loadConfig, logStatement } from "./admin";
 import { appOrigin } from "./appUrl";
 import { parseJson, readBodyLimited } from "./body";
 import { nameVar, syncBotProfile, type BotProfilePart } from "./bot";
-import { botMessage, botTextRows, dropBotTextsCache, loadBotTexts, type BotTextRow } from "./botTexts";
+import { pictureFor } from "./botLetters";
+import { botMessage, botTextRows, dropBotTextsCache, loadBotTexts, pictureOfText, type BotTextRow } from "./botTexts";
 import { progressData } from "./botWidgets";
 import type { Bindings } from "./env";
 import { loadReminderRow, reminderSettings, sendToUser, telegramFetchFn } from "./reminders";
@@ -133,10 +135,14 @@ adminRoutes.post("/api/admin/bot/:key/send", async (c) => {
   const minute = reminder?.minute ?? reminderSettings(await loadConfig(c.env)).defaultMinute;
   // «Мой прогресс» текстом: подстановки из прогресса самого администратора.
   const progress = key === "progress.text" ? progressVars(await progressData(c.env, user.id, Math.floor(Date.now() / 1000))) : {};
-  const vars = { имя: nameVar(user.firstName), время: minuteText(minute), ...progress };
-  const message = botMessage(await loadBotTexts(c.env.DB), key, vars, `${appOrigin(c.env, c.req.url)}/`);
+  // Итоги недели: числа для примера.
+  const week = { слов_за_неделю: BOT_SAMPLE_VARS.слов_за_неделю, дней_на_неделе: BOT_SAMPLE_VARS.дней_на_неделе };
+  const vars = { имя: nameVar(user.firstName), время: minuteText(minute), ...week, ...progress };
+  const appUrl = `${appOrigin(c.env, c.req.url)}/`;
+  const message = botMessage(await loadBotTexts(c.env.DB), key, vars, appUrl);
   if (!message) return c.json({ error: "not_a_message" }, 400);
-  const sent = await sendToUser(c.env, user.id, message.text, message.reply_markup);
+  const picture = await pictureFor(c.env, await loadConfig(c.env), user.id, pictureOfText(key), appUrl);
+  const sent = await sendToUser(c.env, user.id, message.text, message.reply_markup, picture);
   if (sent === "blocked") return c.json({ error: "bot_blocked", text: message.text }, 409);
   if (sent === "retry") return c.json({ error: "telegram_error", text: message.text }, 502);
   return c.json({ ok: true, text: message.text, sent: sent === "sent" });

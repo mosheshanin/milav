@@ -11,6 +11,11 @@
 import { Hono } from "hono";
 import {
   KIND_PLACEHOLDERS,
+  PHOTO_CAPTION_MAX,
+  isBotPicture,
+  returnPlan,
+  returnStep,
+  weekLetterFor,
   MAX_REMINDER_TEXTS,
   REMINDER_KINDS,
   checkReminderText,
@@ -33,6 +38,7 @@ import {
   weekIndex,
   DEFAULT_TZ,
   type AdminRemindersResponse,
+  type BotPicture,
   type ReminderInfo,
   type ReminderKind,
   type ReminderSettingsRequest,
@@ -41,7 +47,8 @@ import {
   type ReminderVars,
 } from "@milav/shared";
 import { adminRoutes, loadConfig, staffOf } from "./admin";
-import { botText, loadBotTexts, disableKeyboard, enableKeyboard, reminderKeyboard } from "./botTexts";
+import { modeOn, pictureFor, weekLetterText } from "./botLetters";
+import { botText, letterKeyboard, loadBotTexts, disableKeyboard, enableKeyboard, reminderKeyboard, type LetterKey } from "./botTexts";
 import { requireUser } from "./auth";
 import { parseJson, readBodyLimited } from "./body";
 import { appOrigin } from "./appUrl";
@@ -106,15 +113,23 @@ export function telegramFetchFn(): FetchLike {
   return telegramFetch;
 }
 
+/** Telegram: чата нет, писать некуда. */
+const CHAT_GONE = /chat not found|user is deactivated|peer_id_invalid/;
+
 export type SendResult = "sent" | "blocked" | "retry" | "no-token";
 
 /**
  * Отправляет сообщение ученику. «blocked»: бот не может писать (заблокирован, не нажат «Старт», аккаунт удалён).
+ * `picture`: адрес картинки, текст станет подписью под ней.
  * «retry»: временная ошибка (сеть, 429, 5xx), попробуем в следующий запуск.
  */
-export async function sendToUser(env: Bindings, chatId: number, text: string, replyMarkup: unknown): Promise<SendResult> {
+export async function sendToUser(env: Bindings, chatId: number, text: string, replyMarkup: unknown, picture?: string): Promise<SendResult> {
   const token = env.BOT_TOKEN;
   if (!token) return "no-token";
+  if (picture && [...text].length <= PHOTO_CAPTION_MAX) {
+    const result = await sendPhoto(token, chatId, picture, text, replyMarkup);
+    if (result !== "no-photo") return result;
+  }
   try {
     const res = await telegramFetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: "POST",
@@ -125,11 +140,35 @@ export async function sendToUser(env: Bindings, chatId: number, text: string, re
     if (data?.ok) return "sent";
     const code = data?.error_code ?? res.status;
     const description = (data?.description ?? "").toLowerCase();
-    if (code === 403 || (code === 400 && /chat not found|user is deactivated|peer_id_invalid/.test(description))) return "blocked";
+    if (code === 403 || (code === 400 && CHAT_GONE.test(description))) return "blocked";
     logWarn("reminder_send_error", { code, description: description.slice(0, 120) });
     return "retry";
   } catch (err) {
     logWarn("reminder_send_error", describeError(err));
+    return "retry";
+  }
+}
+
+/**
+ * Картинка с текстом под ней. «no-photo»: Telegram не принял именно картинку (не скачал, неверный файл), тогда
+ * сообщение уходит обычным текстом. Ошибка сети сюда не входит: сообщение могло дойти, повтор дал бы два.
+ */
+async function sendPhoto(token: string, chatId: number, photo: string, caption: string, replyMarkup: unknown): Promise<SendResult | "no-photo"> {
+  try {
+    const res = await telegramFetch(`https://api.telegram.org/bot${token}/sendPhoto`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ chat_id: chatId, photo, caption, reply_markup: replyMarkup }),
+    });
+    const data = (await res.json().catch(() => null)) as { ok?: boolean; error_code?: number; description?: string } | null;
+    if (data?.ok) return "sent";
+    const code = data?.error_code ?? res.status;
+    const description = (data?.description ?? "").toLowerCase();
+    if (code === 403 || (code === 400 && CHAT_GONE.test(description))) return "blocked";
+    logWarn("bot_photo_error", { code, description: description.slice(0, 120) });
+    return code === 400 ? "no-photo" : "retry";
+  } catch (err) {
+    logWarn("bot_photo_error", describeError(err));
     return "retry";
   }
 }
@@ -261,10 +300,23 @@ interface TextRow {
   opened: number;
   updated_by: number | null;
   updated_at: number;
+  picture: string | null;
 }
 
-async function enabledTexts(db: D1Database, kind: ReminderKind): Promise<{ id: number; text: string }[]> {
-  const { results } = await db.prepare("SELECT id, text FROM reminder_texts WHERE kind = ? AND enabled = 1 ORDER BY id").bind(kind).all<{ id: number; text: string }>();
+interface EnabledText {
+  id: number;
+  text: string;
+  picture: string | null;
+}
+
+/** Картинка выбранного текста; незнакомый ключ (картинку убрали из кода) как «без картинки». */
+function pictureOf(texts: readonly EnabledText[], id: number | undefined): BotPicture | null {
+  const key = texts.find((t) => t.id === id)?.picture;
+  return isBotPicture(key) ? key : null;
+}
+
+async function enabledTexts(db: D1Database, kind: ReminderKind): Promise<EnabledText[]> {
+  const { results } = await db.prepare("SELECT id, text, picture FROM reminder_texts WHERE kind = ? AND enabled = 1 ORDER BY id").bind(kind).all<EnabledText>();
   return results;
 }
 
@@ -303,7 +355,8 @@ export async function enableReminders(
   const chosen = pickReminder(texts, vars, null, Math.random());
   // Все тексты «Напоминания включены» выключены: запасной из «Сообщений бота».
   const text = chosen?.text ?? botText(bot, "confirm.fallback", { имя: vars.имя ?? "", время: vars.время });
-  const sent = await sendToUser(env, user.id, text, reminderKeyboard(bot, appUrl, false));
+  const picture = await pictureFor(env, await loadConfig(env), user.id, pictureOf(texts, chosen?.id), appUrl);
+  const sent = await sendToUser(env, user.id, text, reminderKeyboard(bot, appUrl, false), picture);
   if (sent === "blocked") {
     await upsert(env.DB, user.id, { enabled: 0, blocked: 1, next_at: null, minute }, now).run();
     logEvent("reminder_blocked", { uid: user.id, where: "enable" });
@@ -349,6 +402,9 @@ interface DueRow extends StatsColumns {
   skip_day: number;
   last_text_id: number | null;
   first_name: string | null;
+  return_step: number;
+  return_day: number;
+  letter_day: number;
 }
 
 export interface RunSummary {
@@ -370,7 +426,7 @@ export async function runDueReminders(env: Bindings, nowMs: number, appUrl: stri
   const summary: RunSummary = { due: 0, sent: 0, skipped: 0, blocked: 0, retry: 0, held: 0 };
   const { results: due } = await env.DB
     .prepare(
-      `SELECT r.user_id, r.minute, r.next_at, r.skip_day, r.last_text_id, u.first_name,
+      `SELECT r.user_id, r.minute, r.next_at, r.skip_day, r.last_text_id, r.return_step, r.return_day, r.letter_day, u.first_name,
               s.tz, s.last_day, s.daily_goal, s.goal_day, s.goal_words, s.week_idx, s.week_days, s.week_words, s.passed_lessons
        FROM reminders r LEFT JOIN users u ON u.id = r.user_id LEFT JOIN user_stats s ON s.user_id = r.user_id
        WHERE r.enabled = 1 AND r.next_at <= ? ORDER BY r.next_at LIMIT ?`,
@@ -411,11 +467,60 @@ export async function runDueReminders(env: Bindings, nowMs: number, appUrl: stri
             ? "studied"
             : row.skip_day === local.day
               ? "skip_day"
-              : null;
+              : row.letter_day === local.day
+                ? "letter" // утром уже ушло письмо недели: второго сообщения в день нет
+                : null;
     if (reason) {
       summary.skipped++;
       reschedule();
       continue;
+    }
+
+    // Письма вместо ежедневного напоминания (botLetters.ts): письмо недели, если утреннее не успело уйти (время
+    // напоминаний раньше 10:00), и «возвращение» через 3 и 7 дней без занятий.
+    if (await modeOn(env, config.botLetters, row.user_id)) {
+      const state = { lastDay: row.last_day, step: row.return_step, stepDay: row.return_day };
+      const week = returnStep(state) === 0 ? weekLetterFor({ lastDay: row.last_day, weekIdx: row.week_idx, weekDays: row.week_days }, local.day) : null;
+      const plan = week ?? returnPlan(state, local.day);
+      if (plan === "silent") {
+        summary.skipped++;
+        reschedule();
+        continue;
+      }
+      if (plan !== "daily") {
+        if (inReminderControl(row.user_id, local.day, config.reminderControl) && !(await staffOf(env, row.user_id))) {
+          summary.held++;
+          reschedule();
+          updates.push(sendLogStatement(env.DB, row.user_id, null, "control", now), sendMarkStatement(env.DB, row.user_id, now));
+          continue;
+        }
+        const text = week ? weekLetterText(bot, week, row) : botText(bot, `letter.${plan}`, { имя: nameVarOf(row.first_name ?? undefined) });
+        const picture = await pictureFor(env, config, row.user_id, week ?? "return", appUrl);
+        const result = await sendToUser(env, row.user_id, text, letterKeyboard(bot, appUrl, plan as LetterKey), picture);
+        if (result === "sent") {
+          summary.sent++;
+          reschedule();
+          updates.push(
+            sendLogStatement(env.DB, row.user_id, null, week ?? "return", now),
+            sendMarkStatement(env.DB, row.user_id, now),
+            week
+              ? env.DB.prepare("UPDATE reminders SET letter_day = ? WHERE user_id = ?").bind(local.day, row.user_id)
+              : env.DB.prepare("UPDATE reminders SET return_step = ?, return_day = ? WHERE user_id = ?").bind(plan === "return3" ? 1 : 2, local.day, row.user_id),
+          );
+          logEvent("letter_sent", { uid: row.user_id, kind: plan });
+        } else if (result === "blocked") {
+          summary.blocked++;
+          updates.push(env.DB.prepare("UPDATE reminders SET enabled = 0, blocked = 1, next_at = NULL WHERE user_id = ?").bind(row.user_id));
+          logEvent("reminder_blocked", { uid: row.user_id, where: "letter" });
+        } else if (result === "no-token") {
+          summary.skipped++;
+          reschedule();
+        } else {
+          summary.retry++;
+          stop = true;
+        }
+        continue;
+      }
     }
 
     const vars = varsFor(row.first_name ?? "", row.minute, row, local.day);
@@ -443,11 +548,12 @@ export async function runDueReminders(env: Bindings, nowMs: number, appUrl: stri
       continue;
     }
 
-    const result = await sendToUser(env, row.user_id, chosen.text, reminderKeyboard(bot, appUrl, true));
+    const picture = await pictureFor(env, config, row.user_id, pictureOf(texts, chosen.id), appUrl);
+    const result = await sendToUser(env, row.user_id, chosen.text, reminderKeyboard(bot, appUrl, true), picture);
     if (result === "sent") {
       summary.sent++;
       updates.push(
-        sendLogStatement(env.DB, row.user_id, chosen.id, reminderTextGroup(chosen.text), now),
+        sendLogStatement(env.DB, row.user_id, chosen.id, reminderTextGroup(texts.find((t) => t.id === chosen.id)!.text), now),
         sendMarkStatement(env.DB, row.user_id, now),
         env.DB
           .prepare("UPDATE reminders SET next_at = ?, last_sent_at = ?, last_text_id = ?, opened_counted = 0 WHERE user_id = ?")
@@ -606,11 +712,11 @@ reminderRoutes.put("/api/reminders", requireUser, rateLimit("settings"), async (
 // ---- Раздел панели «Напоминания» (только администраторы: проверка роли в adminRoutes) ----
 
 function toItem(r: TextRow): ReminderTextItem {
-  return { id: r.id, kind: r.kind, text: r.text, enabled: !!r.enabled, sent: r.sent, opened: r.opened, updatedAt: r.updated_at, updatedBy: r.updated_by };
+  return { id: r.id, kind: r.kind, text: r.text, enabled: !!r.enabled, picture: isBotPicture(r.picture) ? r.picture : null, sent: r.sent, opened: r.opened, updatedAt: r.updated_at, updatedBy: r.updated_by };
 }
 
 async function textById(db: D1Database, id: number): Promise<TextRow | null> {
-  return db.prepare("SELECT id, kind, text, enabled, sent, opened, updated_by, updated_at FROM reminder_texts WHERE id = ?").bind(id).first<TextRow>();
+  return db.prepare("SELECT id, kind, text, enabled, sent, opened, updated_by, updated_at, picture FROM reminder_texts WHERE id = ?").bind(id).first<TextRow>();
 }
 
 const logStatement = (db: D1Database, actor: number, action: string, target: string, oldValue: unknown, newValue: unknown, at: number) =>
@@ -624,7 +730,7 @@ const parseId = (value: string | undefined) => (value && /^\d{1,9}$/.test(value)
 
 adminRoutes.get("/api/admin/reminders", async (c) => {
   const [texts, counts] = await c.env.DB.batch([
-    c.env.DB.prepare("SELECT id, kind, text, enabled, sent, opened, updated_by, updated_at FROM reminder_texts ORDER BY kind, id"),
+    c.env.DB.prepare("SELECT id, kind, text, enabled, sent, opened, updated_by, updated_at, picture FROM reminder_texts ORDER BY kind, id"),
     c.env.DB.prepare("SELECT COALESCE(SUM(enabled), 0) AS subscribers, COALESCE(SUM(blocked), 0) AS blocked FROM reminders"),
   ]);
   const count = (counts?.results?.[0] ?? {}) as { subscribers?: number; blocked?: number };
@@ -655,7 +761,7 @@ adminRoutes.post("/api/admin/reminders", async (c) => {
   const actor = c.get("user").id;
   const now = nowSeconds();
   const row = await c.env.DB
-    .prepare("INSERT INTO reminder_texts (kind, text, updated_by, updated_at) VALUES (?, ?, ?, ?) RETURNING id, kind, text, enabled, sent, opened, updated_by, updated_at")
+    .prepare("INSERT INTO reminder_texts (kind, text, updated_by, updated_at) VALUES (?, ?, ?, ?) RETURNING id, kind, text, enabled, sent, opened, updated_by, updated_at, picture")
     .bind(kind, check.text, actor, now)
     .first<TextRow>();
   await logStatement(c.env.DB, actor, "reminder.add", String(row!.id), undefined, check.text, now).run();
@@ -667,9 +773,11 @@ adminRoutes.put("/api/admin/reminders/:id", async (c) => {
   const id = parseId(c.req.param("id"));
   const old = id === null ? null : await textById(c.env.DB, id);
   if (!old) return c.json({ error: "not_found" }, 404);
-  const body = await readJson<{ text?: unknown; enabled?: unknown }>(c.req.raw, 8 * 1024);
-  if (typeof body !== "object" || body === null || (body.text === undefined && body.enabled === undefined)) return c.json({ error: "bad_request" }, 400);
+  const body = await readJson<{ text?: unknown; enabled?: unknown; picture?: unknown }>(c.req.raw, 8 * 1024);
+  if (typeof body !== "object" || body === null || (body.text === undefined && body.enabled === undefined && body.picture === undefined)) return c.json({ error: "bad_request" }, 400);
   if (body.enabled !== undefined && typeof body.enabled !== "boolean") return c.json({ error: "bad_request" }, 400);
+  if (body.picture !== undefined && body.picture !== null && !isBotPicture(body.picture)) return c.json({ error: "bad_picture" }, 400);
+  const picture = body.picture === undefined ? old.picture : (body.picture as string | null);
   let text = old.text;
   if (body.text !== undefined) {
     const check = checkReminderText(old.kind, body.text);
@@ -677,15 +785,16 @@ adminRoutes.put("/api/admin/reminders/:id", async (c) => {
     text = check.text;
   }
   const enabled = body.enabled === undefined ? !!old.enabled : body.enabled;
-  if (text === old.text && enabled === !!old.enabled) return c.json({ item: toItem(old), changed: false });
+  if (text === old.text && enabled === !!old.enabled && picture === old.picture) return c.json({ item: toItem(old), changed: false });
 
   const actor = c.get("user").id;
   const now = nowSeconds();
   const statements = [
-    c.env.DB.prepare("UPDATE reminder_texts SET text = ?, enabled = ?, updated_by = ?, updated_at = ? WHERE id = ?").bind(text, enabled ? 1 : 0, actor, now, id),
+    c.env.DB.prepare("UPDATE reminder_texts SET text = ?, enabled = ?, picture = ?, updated_by = ?, updated_at = ? WHERE id = ?").bind(text, enabled ? 1 : 0, picture, actor, now, id),
   ];
   if (text !== old.text) statements.push(logStatement(c.env.DB, actor, "reminder.edit", String(id), old.text, text, now));
   if (enabled !== !!old.enabled) statements.push(logStatement(c.env.DB, actor, "reminder.toggle", String(id), !!old.enabled, enabled, now));
+  if (picture !== old.picture) statements.push(logStatement(c.env.DB, actor, "reminder.picture", String(id), old.picture ?? "", picture ?? "", now));
   await c.env.DB.batch(statements);
   return c.json({ item: toItem((await textById(c.env.DB, id!))!), changed: true });
 });
@@ -722,7 +831,8 @@ adminRoutes.post("/api/admin/reminders/:id/send", async (c) => {
   for (const name of allowed) (vars as Record<string, string | undefined>)[name] = (own as Record<string, string | undefined>)[name] ?? (SAMPLE_VARS as Record<string, string | undefined>)[name];
   const text = renderReminder(row.text, vars) ?? row.text;
   const origin = appOrigin(c.env, c.req.url);
-  const sent = await sendToUser(c.env, user.id, text, reminderKeyboard(await loadBotTexts(c.env.DB), `${origin}/`, row.kind === "daily"));
+  const picture = await pictureFor(c.env, await loadConfig(c.env), user.id, isBotPicture(row.picture) ? row.picture : null, `${origin}/`);
+  const sent = await sendToUser(c.env, user.id, text, reminderKeyboard(await loadBotTexts(c.env.DB), `${origin}/`, row.kind === "daily"), picture);
   if (sent === "blocked") return c.json({ error: "bot_blocked", text }, 409);
   if (sent === "retry") return c.json({ error: "telegram_error", text }, 502);
   return c.json({ ok: true, text, sent: sent === "sent" });

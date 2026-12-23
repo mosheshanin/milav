@@ -20,6 +20,7 @@ export const USER_TABLES = [
   "reminder_sends",
   "news_deliveries",
   "bot_cards",
+  "bot_starts",
   "activity_days",
   "user_stats",
 ] as const;

@@ -8,6 +8,7 @@ import {
   defaultBotTexts,
   isBotTextKey,
   renderBotText,
+  type BotPicture,
   type BotTextKey,
   type BotTexts,
   type BotVars,
@@ -67,6 +68,8 @@ export function cleanName(name: string | undefined): string {
 
 // ---- Кнопки ----
 
+export type LetterKey = "welcome" | "friday" | "sunday" | "return3" | "return7";
+
 type InlineButton = { text: string; web_app: { url: string } } | { text: string; callback_data: string };
 export interface InlineKeyboard {
   inline_keyboard: InlineButton[][];
@@ -87,6 +90,32 @@ export function reminderKeyboard(texts: BotTexts, appUrl: string, withControls: 
     ]);
   }
   return { inline_keyboard: rows };
+}
+
+/** Кнопки под письмом. Новичок напоминаний не включал, отключать ему нечего; у остальных писем есть «Отключить». */
+export function letterKeyboard(texts: BotTexts, appUrl: string, letter: LetterKey): InlineKeyboard {
+  const open: InlineButton = { text: botText(texts, letter === "welcome" ? "button.open" : "button.continue"), web_app: { url: `${appUrl}?from=reminder` } };
+  return { inline_keyboard: letter === "welcome" ? [[open]] : [[open], [{ text: botText(texts, "button.disable"), callback_data: "rem:off" }]] };
+}
+
+/** Картинка к тексту бота (только у сообщений, где она есть). */
+export function pictureOfText(key: BotTextKey): BotPicture | null {
+  switch (key) {
+    case "start":
+    case "help":
+      return key;
+    case "letter.welcome":
+      return "welcome";
+    case "letter.friday":
+      return "friday";
+    case "letter.sunday":
+      return "sunday";
+    case "letter.return3":
+    case "letter.return7":
+      return "return";
+    default:
+      return null;
+  }
 }
 
 /** Кнопка «Отключить» под ответом «Напоминания включены» на /reminders. */
@@ -124,6 +153,12 @@ export function botMessage(texts: BotTexts, key: BotTextKey, vars: BotVars, appU
       return { text };
     case "confirm.fallback":
       return { text, reply_markup: reminderKeyboard(texts, appUrl, false) };
+    case "letter.welcome":
+    case "letter.friday":
+    case "letter.sunday":
+    case "letter.return3":
+    case "letter.return7":
+      return { text, reply_markup: letterKeyboard(texts, appUrl, key.slice("letter.".length) as LetterKey) };
     case "progress.text":
       return { text, reply_markup: progressKeyboard(texts, appUrl, true) };
     default:

@@ -15,7 +15,7 @@ import { LoadView, useLoad } from "./load";
 const PERIODS = [7, 30, 90] as const;
 
 /** Короткие подписи групп для узкой таблицы (полные: REMINDER_GROUP_TITLES, в пояснении под таблицей). */
-const SHORT_TITLES = { joke: "шутки", progress: "прогресс", repeat: "повторение", control: "контроль" } as const;
+const SHORT_TITLES = { joke: "шутки", progress: "прогресс", repeat: "повторение", friday: "письмо в пятницу", sunday: "итоги недели", return: "возвращение (3 и 7 дней)", welcome: "письмо новичку (не в сумме)", control: "контроль" } as const;
 
 export function ReminderReportSection({ texts }: { texts: ReminderTextItem[] }) {
   const [days, setDays] = useState<number>(30);

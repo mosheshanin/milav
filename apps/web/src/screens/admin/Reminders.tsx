@@ -3,6 +3,8 @@
 // и «Учёт рассылок» сверху (ReminderReport.tsx).
 import { useState } from "react";
 import {
+  BOT_PICTURES,
+  BOT_PICTURE_KEYS,
   KIND_PLACEHOLDERS,
   REMINDER_KINDS,
   REMINDER_KIND_HINTS,
@@ -11,6 +13,7 @@ import {
   REMINDER_TEXT_MAX,
   checkReminderText,
   type AdminRemindersResponse,
+  type BotPicture,
   type ReminderKind,
   type ReminderTextItem,
 } from "@milav/shared";
@@ -169,7 +172,28 @@ function TextCard({
   const rate = item.sent > 0 ? Math.round((item.opened / item.sent) * 100) : null;
   return (
     <Card className={`flex flex-col gap-2 ${item.enabled ? "" : "opacity-60"}`} data-testid={`reminder-${item.id}`}>
+      {item.picture && <img src={`/bot/${item.picture}.jpg`} alt="" loading="lazy" className="w-full max-w-xs rounded-control" />}
       <p className="whitespace-pre-wrap">{item.text}</p>
+      <label className="flex flex-wrap items-center gap-2 text-sm text-ink-soft">
+        Картинка
+        <select
+          className="min-h-10 rounded-control border border-line bg-page px-2 text-ink"
+          value={item.picture ?? ""}
+          disabled={busy}
+          data-testid={`reminder-${item.id}-picture`}
+          onChange={(e) => {
+            const picture = (e.target.value || null) as BotPicture | null;
+            void run(async () => onChanged((await api.admin.editReminder(item.id, { picture })).item));
+          }}
+        >
+          <option value="">Без картинки</option>
+          {BOT_PICTURE_KEYS.map((key) => (
+            <option key={key} value={key}>
+              {BOT_PICTURES[key]}
+            </option>
+          ))}
+        </select>
+      </label>
       <div className="flex flex-wrap items-center gap-2 text-sm text-ink-soft">
         {!item.enabled && <Chip>Выключен</Chip>}
         <span>

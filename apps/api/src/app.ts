@@ -70,6 +70,7 @@ import {
   parseTemplateTarget,
   saveTemplate,
 } from "./templateRecorder";
+import { noteBotStart, pictureFor } from "./botLetters";
 import { adminRoutes, loadConfig, ownerIds, requireAdmin, staffOf } from "./admin";
 import { recordActivity } from "./adminStats";
 import { reviewRoutes } from "./review";
@@ -83,6 +84,7 @@ import {
   reminderSettings,
   reminderRoutes,
   remindersOn,
+  sendToUser,
 } from "./reminders";
 import {
   BOT_MAX_UPDATE_BYTES,
@@ -242,6 +244,20 @@ app.post(BOT_WEBHOOK_PATH, async (c) => {
   const reply = replyTo(update, appUrl, await loadBotTexts(c.env.DB));
   if (!reply) return c.body(null, 200);
   logEvent("bot_message", { uid: update.message?.from?.id, cmd: commandOf(update.message?.text) ?? "text" });
+  if (command === "start" || command === "help") {
+    try {
+      if (command === "start") await noteBotStart(c.env.DB, reply.chat_id, message?.from?.first_name, Math.floor(Date.now() / 1000));
+      // С картинкой бот отправляет сам: только так видно, что Telegram её не принял, и можно прислать текст.
+      const picture = await pictureFor(c.env, await loadConfig(c.env), reply.chat_id, command, appUrl);
+      if (picture) {
+        const sent = await sendToUser(c.env, reply.chat_id, reply.text, reply.reply_markup, picture);
+        if (sent === "sent" || sent === "blocked") return c.body(null, 200);
+      }
+    } catch (err) {
+      // База недоступна: приветствие всё равно уйдёт текстом в ответе на вебхук.
+      logWarn("bot_start_error", describeError(err));
+    }
+  }
   return c.json(reply);
 });
 

@@ -1,5 +1,6 @@
 // Напоминания от бота (docs/REMINDERS.md): время, шаббат, тексты с подстановками. Чистые функции: часы передаются
 // аргументами, поэтому одинаково работают на сервере, в приложении и в тестах.
+import type { BotPicture } from "./botLetters";
 import { dayInWeek, localDayStartMs, localEpochDay } from "./gamification/time";
 
 /** Время напоминания по умолчанию: 20:00 по часам ученика (минуты от полуночи). */
@@ -222,6 +223,8 @@ export interface ReminderTextItem {
   kind: ReminderKind;
   text: string;
   enabled: boolean;
+  /** Картинка к сообщению (ключ BOT_PICTURES) или null: только текст. */
+  picture: BotPicture | null;
   sent: number;
   /** Сколько раз после этого текста приложение открыли в течение суток. */
   opened: number;
@@ -243,19 +246,23 @@ export interface AdminRemindersResponse {
  * Группа напоминания в отчёте: шутка, прогресс ученика (его числа), повторение. «Контроль»: напоминание нарочно
  * не отправлено, чтобы сравнить, сколько людей занимаются и без него.
  */
-export type ReminderGroup = "joke" | "progress" | "repeat" | "control";
-export const REMINDER_GROUPS: readonly ReminderGroup[] = ["joke", "progress", "repeat", "control"];
+export type ReminderGroup = "joke" | "progress" | "repeat" | "friday" | "sunday" | "return" | "welcome" | "control";
+export const REMINDER_GROUPS: readonly ReminderGroup[] = ["joke", "progress", "repeat", "friday", "sunday", "return", "welcome", "control"];
 export const REMINDER_GROUP_TITLES: Record<ReminderGroup, string> = {
   joke: "Шутки",
   progress: "Прогресс ученика",
   repeat: "Повторение",
+  friday: "Письмо в пятницу",
+  sunday: "Итоги недели",
+  return: "Возвращение (3 и 7 дней)",
+  welcome: "Письмо новичку",
   control: "Контроль (не отправлено)",
 };
 
 const PROGRESS_PLACEHOLDERS: readonly string[] = ["осталось_слов", "дней_на_неделе", "слов_за_неделю", "статус", "до_статуса"];
 
-/** Группа текста по его подстановкам: {к_повторению} — повторение, числа ученика — прогресс, иначе шутка. */
-export function reminderTextGroup(text: string): Exclude<ReminderGroup, "control"> {
+/** Группа текста по его подстановкам (исходный текст из базы, не заполненный): {к_повторению} — повторение, числа ученика — прогресс, иначе шутка. */
+export function reminderTextGroup(text: string): "joke" | "progress" | "repeat" {
   const names = placeholdersIn(text);
   if (names.includes("к_повторению")) return "repeat";
   if (names.some((name) => PROGRESS_PLACEHOLDERS.includes(name))) return "progress";

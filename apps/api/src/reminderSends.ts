@@ -144,7 +144,8 @@ export async function reminderReport(db: D1Database, now: number, days: number):
       add(r.grp === "news" ? newsSent : newsControl, row);
       continue;
     }
-    add(r.grp === "control" ? control : sent, row);
+    // Письмо новичку уходит не подписчикам: в сравнение с контролем не входит, у него только своя строка.
+    if (r.grp !== "welcome") add(r.grp === "control" ? control : sent, row);
     if (!groups.has(r.grp)) groups.set(r.grp, emptyRow());
     add(groups.get(r.grp)!, row);
     if (r.text_id !== null && r.grp !== "control") {

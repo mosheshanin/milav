@@ -209,9 +209,9 @@ describe("отправка по расписанию", () => {
 
   it("подстановки из прогресса: цель дня и путь к статусу", async () => {
     await subscribed(STUDENT);
-    await ctx.env.DB.prepare("UPDATE reminder_texts SET enabled = 0 WHERE kind = 'daily' AND text NOT LIKE '%{осталось_слов} сл. до цели%'").run();
+    await ctx.env.DB.prepare("UPDATE reminder_texts SET enabled = 0 WHERE kind = 'daily' AND text NOT LIKE '%Всего в ней слов: {осталось_слов}%'").run();
     await run("2026-10-14T17:00:00Z");
-    expect(outbox[0]!.text).toMatch(/^Осталось 5 сл\. до цели дня/);
+    expect(outbox[0]!.text).toMatch(/Всего в ней слов: 5\.$/);
   });
 
   it("есть 5 слов к повторению: текст о повторении через раз; при выключенном повторении обычный", async () => {
@@ -321,10 +321,11 @@ describe("раздел панели «Напоминания»", () => {
     await setMode("all");
     await subscribed(STUDENT);
     const data = await list();
-    // 8 текстов этапа 1 и 3 о повторении слов (миграция 0009).
-    expect(data.texts.filter((t) => t.kind === "daily")).toHaveLength(11);
-    expect(data.texts.filter((t) => t.text.includes("{к_повторению}"))).toHaveLength(3);
-    expect(data.texts.filter((t) => t.kind === "enabled")).toHaveLength(1);
+    // 8 текстов этапа 1, 3 о повторении слов (миграция 0009) и 5 с картинками (0024, вместо пяти выключенных).
+    expect(data.texts.filter((t) => t.kind === "daily")).toHaveLength(16);
+    expect(data.texts.filter((t) => t.kind === "daily" && t.enabled)).toHaveLength(11);
+    expect(data.texts.filter((t) => t.text.includes("{к_повторению}") && t.enabled)).toHaveLength(3);
+    expect(data.texts.filter((t) => t.kind === "enabled" && t.enabled)).toHaveLength(1);
     expect(data.subscribers).toBe(1);
   });
 

@@ -23,7 +23,7 @@ import { ConfigList } from "./AppSettings";
 import { LoadView, useLoad } from "./load";
 
 /** Настройки отправки в этом разделе: выключатели напоминаний и карточек в чате, настройки группы «bot». */
-const SETTINGS_KEYS: readonly ConfigKey[] = ["reminders", "botWidgets", ...BOT_CONFIG_KEYS];
+const SETTINGS_KEYS: readonly ConfigKey[] = ["reminders", "botWidgets", "botPictures", "botLetters", ...BOT_CONFIG_KEYS];
 
 const KIND_LABELS: Record<BotTextDef["kind"], string> = {
   message: "Сообщение",

@@ -86,6 +86,16 @@ export const APP_CONFIG = {
     title: "Карточки в чате с ботом",
     hint: "Команды /progress и /reminders отвечают интерактивной карточкой прямо в сообщении (виджеты Telegram). Выключено, или Telegram карточку не принял: бот отвечает обычным текстом с кнопками. «Команда»: карточки только администраторам и проверяющим.",
   },
+  botPictures: {
+    kind: "feature",
+    title: "Картинки в сообщениях бота",
+    hint: "Картинка над текстом у /start, /help, напоминаний и писем. Выключено, или Telegram картинку не принял: приходит только текст. «Команда»: картинки видят только администраторы и проверяющие.",
+  },
+  botLetters: {
+    kind: "feature",
+    title: "Письма бота",
+    hint: "Новичку через день после первого входа или «Старт», в пятницу и воскресенье утром, после 3 и 7 дней без занятий. Письма о возвращении заменяют ежедневные напоминания: после второго бот молчит, пока человек снова не позанимается. Выключено: только ежедневные напоминания, как раньше.",
+  },
   defaultDailyGoal: {
     kind: "choice",
     title: "Цель дня для новых учеников",
@@ -147,6 +157,8 @@ export interface AppConfig {
   repeatBlitz: FeatureMode;
   arCamera: FeatureMode;
   botWidgets: FeatureMode;
+  botPictures: FeatureMode;
+  botLetters: FeatureMode;
   defaultDailyGoal: number;
   reminderMinute: number;
   shabbatFrom: number;

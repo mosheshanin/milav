@@ -1,5 +1,7 @@
 // Тексты панели администратора: строки журнала, сравнение недель, ошибки. Чистые функции (с тестами).
 import {
+  BOT_PICTURES,
+  isBotPicture,
   APP_CONFIG,
   BOT_TEXTS,
   CONFIG_KEYS,
@@ -20,6 +22,7 @@ const short = (value: unknown) => {
   return text.length > 60 ? `${text.slice(0, 57)}…` : text;
 };
 
+const pictureTitle = (value: unknown) => (isBotPicture(value) ? `«${BOT_PICTURES[value]}»` : "без картинки");
 const roleTitle = (value: unknown) => (STAFF_ROLE_TITLES[value as StaffRole] ?? String(value)).toLowerCase();
 
 /** Что произошло, одной строкой: «Таблица лидеров: Все → Команда», «Добавлен проверяющий 123». */
@@ -43,6 +46,8 @@ export function logEntryText(entry: AdminLogEntry): string {
       return `Текст напоминания №${target}: «${short(entry.oldValue)}» → «${short(entry.newValue)}»`;
     case "reminder.toggle":
       return `Текст напоминания №${target} ${entry.newValue ? "включён" : "выключен"}`;
+    case "reminder.picture":
+      return `Картинка напоминания №${target}: ${pictureTitle(entry.oldValue)} → ${pictureTitle(entry.newValue)}`;
     case "reminder.remove":
       return `Удалён текст напоминания №${target}: «${short(entry.oldValue)}»`;
     case "review.set": {

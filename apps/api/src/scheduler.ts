@@ -6,6 +6,7 @@
 // Он же рассылает статью «Что нового» частями (newsBroadcast.ts): пока очередь не пуста, срабатывает раз в минуту;
 // kick() будит его сразу после запуска рассылки в панели.
 import { DurableObject } from "cloudflare:workers";
+import { runWeekLetters, runWelcomeLetters } from "./botLetters";
 import type { Bindings } from "./env";
 import { FETCH_BUDGET, runNewsBroadcast } from "./newsBroadcast";
 import { runDueReminders } from "./reminders";
@@ -40,6 +41,15 @@ export class ReminderScheduler extends DurableObject<Bindings> {
       const summary = await runDueReminders(this.env, Date.now(), `${origin}/`);
       if (summary.due > 0) logEvent("reminder_run", { ...summary });
       fetches = summary.sent + summary.blocked + summary.retry;
+      // Telegram попросил подождать: письма уйдут следующим запуском.
+      if (summary.retry === 0) {
+        for (const run of [runWeekLetters, runWelcomeLetters]) {
+          const letters = await run(this.env, Date.now(), `${origin}/`);
+          if (letters.sent + letters.held + letters.blocked + letters.skipped > 0 || letters.retry) logEvent("letters_run", { kind: run === runWeekLetters ? "week" : "welcome", ...letters });
+          fetches += letters.fetches;
+          if (letters.retry) break;
+        }
+      }
     } catch (err) {
       logError("reminder_run_error", describeError(err));
       fetches = FETCH_BUDGET; // неизвестно, сколько запросов ушло: статьи подождут следующего запуска

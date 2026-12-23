@@ -34,6 +34,7 @@ export {
   type PracticeQuestion,
 } from "./formsPractice";
 export * from "./botWidgets";
+export * from "./botLetters";
 export * from "./botWidgetHtml";
 export * from "./news";
 export * from "./newsDigest";

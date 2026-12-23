@@ -142,6 +142,9 @@ export function configDefaults(env: Bindings): AppConfig {
     arCamera: "team",
     // Карточки в чате с ботом (26.11.2026): сначала команда проверяет на своих телефонах, потом владелец включает «Все».
     botWidgets: "team",
+    // Картинки и письма бота (23.12.2026): сначала команда проверяет в своём чате, потом владелец включает «Все».
+    botPictures: "team",
+    botLetters: "team",
     defaultDailyGoal: DEFAULT_DAILY_GOAL,
     // Сообщения бота (раздел «Сообщения бота», 22.11.2026): как было до панели.
     ...BOT_CONFIG_DEFAULTS,

@@ -143,6 +143,8 @@ describe("настройки приложения", () => {
       { key: "arCamera", value: "team", isDefault: true, updatedAt: null, updatedBy: null },
       { key: "numbersTrainer", value: "team", isDefault: true, updatedAt: null, updatedBy: null },
       { key: "botWidgets", value: "team", isDefault: true, updatedAt: null, updatedBy: null },
+      { key: "botPictures", value: "team", isDefault: true, updatedAt: null, updatedBy: null },
+      { key: "botLetters", value: "team", isDefault: true, updatedAt: null, updatedBy: null },
       { key: "defaultDailyGoal", value: 5, isDefault: true, updatedAt: null, updatedBy: null },
       { key: "reminderMinute", value: 1200, isDefault: true, updatedAt: null, updatedBy: null },
       { key: "shabbatFrom", value: 900, isDefault: true, updatedAt: null, updatedBy: null },

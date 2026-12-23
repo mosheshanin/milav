@@ -6,6 +6,7 @@ import type {
   AdminNewsDigestResponse,
   AdminNewsResponse,
   AdminNewsSaveResponse,
+  BotPicture,
   BotTextKey,
   NewsBroadcastRequest,
   NewsDigestRequest,
@@ -234,7 +235,7 @@ export const api = {
     /** Учёт рассылок: отчёт за 7, 30 или 90 дней. */
     remindersReport: (days: number) => request<ReminderReport>(`/api/admin/reminders/report?days=${days}`),
     addReminder: (kind: ReminderKind, text: string) => request<{ item: ReminderTextItem }>("/api/admin/reminders", json({ kind, text })),
-    editReminder: (id: number, body: { text?: string; enabled?: boolean }) =>
+    editReminder: (id: number, body: { text?: string; enabled?: boolean; picture?: BotPicture | null }) =>
       request<{ item: ReminderTextItem; changed: boolean }>(`/api/admin/reminders/${id}`, jsonPut(body)),
     deleteReminder: (id: number) => request<{ ok: true }>(`/api/admin/reminders/${id}`, { method: "DELETE" }),
     sendReminderToMe: (id: number) => request<{ ok: true; text: string; sent: boolean }>(`/api/admin/reminders/${id}/send`, json({})),
