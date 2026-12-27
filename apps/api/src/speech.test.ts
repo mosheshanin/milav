@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { NO_SPEECH_PROB, isNoSpeech, isPromptEcho, isSilencePhrase, lessonPrompt, readTranscript } from "./speech";
+import { NO_SPEECH_PROB, isNoSpeech, isPromptEcho, isSilencePhrase, lessonPrompt, readTranscript, withoutInventedThanks } from "./speech";
 
 describe("ответ Whisper: есть ли голос", () => {
   it("пусто, только знаки, тишина после VAD: голоса нет", () => {
@@ -36,6 +36,32 @@ describe("ответ Whisper: есть ли голос", () => {
     expect(isNoSpeech(t, true)).toBe(false);
     expect(isNoSpeech(t, false)).toBe(true);
     expect(isNoSpeech(readTranscript({ text: "" }), true)).toBe(true);
+  });
+});
+
+describe("выдуманное «תודה רבה» рядом со словом (вопрос 189, 27.12.2026)", () => {
+  const clean = (text: string, he?: string) => withoutInventedThanks({ text, noSpeech: false }, he);
+
+  it("хвост вырезан, сказанное слово осталось (ответы из журнала)", () => {
+    expect(clean("מה נשמע, תודה רבה, תודה רבה.", "מה נשמע")).toMatchObject({ text: "מה נשמע", noSpeech: false, thanks: true });
+    expect(clean("שלום, תודה רבה, תודה רבה, תודה רבה, תודה רבה", "שלום").text).toBe("שלום");
+    expect(clean("תודה רבה, שלום.", "שלום").text).toBe("שלום.");
+    expect(clean("אתם. תודה.", "אתה").text).toBe("אתם.");
+  });
+
+  it("кроме «спасибо» ничего нет: голоса не слышно", () => {
+    for (const text of ["תודה רבה, תודה רבה.", "תודה רבה. תודה רבה.", "תודה. תודה."]) expect(clean(text, "היא").noSpeech).toBe(true);
+    expect(clean("תודה רבה, תודה רבה.").noSpeech).toBe(true); // тренажёр чисел: слова нет
+  });
+
+  it("слово со «спасибо» и ответы без него не трогаем", () => {
+    for (const he of ["תודה", "תודה רבה"]) expect(clean("תודה רבה, תודה רבה.", he)).toEqual({ text: "תודה רבה, תודה רבה.", noSpeech: false });
+    expect(clean("לילה רבה", "לילה")).toEqual({ text: "לילה רבה", noSpeech: false });
+    expect(clean("היא,", "היא")).toEqual({ text: "היא,", noSpeech: false });
+  });
+
+  it("другие фразы из титров по-прежнему узнаются целиком", () => {
+    expect(isNoSpeech(clean("תודה על הצפייה", "היא"), false)).toBe(true);
   });
 });
 

@@ -92,6 +92,8 @@ export interface Transcript {
   noSpeech: boolean;
   /** Whisper повторил подсказку (несколько слов урока подряд), а не распознал речь: это не ответ ученика. */
   echo?: boolean;
+  /** Из ответа вырезано выдуманное «תודה רבה» (`withoutInventedThanks`), для журнала. */
+  thanks?: true;
   /** Наибольшая вероятность «не речи» среди сегментов, для журнала (подбор порога). */
   noSpeechProb?: number;
 }
@@ -131,6 +133,23 @@ export function isSilencePhrase(text: string): boolean {
 }
 
 /**
+ * Убирает выдуманное «תודה רבה» рядом со словом (вопрос 189, решение владельца 27.12.2026). Whisper дописывает его после короткой
+ * записи («מה נשמע, תודה רבה, תודה רבה.»): верный ответ отклонялся, потому что «תודה רבה» соседнее слово темы, а если кроме
+ * «спасибо» ничего нет, ученик видел чужую фразу. Теперь это «голоса не слышно». Слова, где «спасибо» и есть ответ (`he`), и целые
+ * фразы из титров (их узнаёт `isSilencePhrase`) не трогаем.
+ */
+export function withoutInventedThanks(transcript: Transcript, he = ""): Transcript {
+  const THANKS = "תודה";
+  if (normalizeWords(he).split(" ").includes(THANKS) || isSilencePhrase(transcript.text)) return transcript;
+  const tokens = transcript.text.split(/\s+/);
+  const words = tokens.map(normalizeWords);
+  const kept = tokens.filter((_, i) => words[i] !== THANKS && !(words[i] === "רבה" && words[i - 1] === THANKS));
+  if (kept.length === tokens.length) return transcript;
+  const text = kept.join(" ").replace(/^[\s,.]+|[\s,]+$/g, "");
+  return { ...transcript, text, thanks: true, noSpeech: transcript.noSpeech || !/[\p{L}\p{N}]/u.test(text) };
+}
+
+/**
  * Голоса не слышно: по ответу Whisper или потому что он выдал фразу-галлюцинацию, не совпавшую со словом.
  * Совпавшую не трогаем: «תודה רבה» это ещё и слово урока, и сказанное верно должно засчитываться.
  */
@@ -143,6 +162,7 @@ export function silenceLogFields(transcript: Transcript): LogFields {
   return {
     ...(transcript.noSpeechProb !== undefined ? { nsp: Math.round(transcript.noSpeechProb * 100) / 100 } : {}),
     ...(transcript.echo ? { echo: true } : {}),
+    ...(transcript.thanks ? { thanks: true } : {}),
   };
 }
 

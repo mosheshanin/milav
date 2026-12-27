@@ -353,6 +353,18 @@ describe("проверка речи", () => {
   });
 });
 
+describe("выдуманное «תודה רבה» рядом со словом (27.12.2026)", () => {
+  it("«מה נשמע, תודה רבה, תודה רבה.» засчитывается, хотя תודה רבה соседнее слово темы", async () => {
+    ctx.heard = "מה נשמע, תודה רבה, תודה רבה.";
+    expect(((await (await speak(1, "phrases-1-whats-up")).json()) as any).match).toBe(true);
+  });
+
+  it("вместо היא одно «спасибо»: голоса не слышно, чужая фраза не показана", async () => {
+    ctx.heard = "תודה רבה, תודה רבה.";
+    expect(await (await speak(1, "pronouns-1-she")).json()).toEqual({ heard: "", match: false, noSpeech: true });
+  });
+});
+
 describe("«Засчитать самому» после неудач в «Говори» (27.12.2026)", () => {
   const fail = async (as: number, wordId = word.id) => {
     ctx.heard = "ספרייה";
