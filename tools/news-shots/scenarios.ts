@@ -526,4 +526,25 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(700);
     await kit.shot("guide");
   },
+
+  "2026-12-27-speak-accept": async (kit) => {
+    someProgress();
+    const pronouns = lesson("pronouns-1");
+    const she = pronouns.words.find((w) => w.id === "pronouns-1-she")!;
+    // Все слова урока пройдены, осталось «Говори» у היא.
+    for (const w of pronouns.words) learnWord(pronouns.id, w.id, { listen: true, speak: w.id !== she.id, write: true, type: true });
+    sql(`UPDATE word_progress SET completed_at = datetime('now') WHERE user_id = ${DEMO.id} AND lesson_id = '${pronouns.id}' AND stage_speak = 1;`);
+    await kit.open({ mic: true });
+    await kit.page.route("**/api/speech/check**", (route) =>
+      route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify({ heard: "חי", match: false, canAccept: true }) }),
+    );
+    await kit.home();
+    await kit.openLesson(pronouns.id);
+    if (await kit.page.locator('[data-testid="mic-allow"]').count()) await kit.tap('[data-testid="mic-allow"]');
+    else await kit.tap('[data-testid="speak-start"]');
+    await kit.page.waitForSelector('[data-testid="speak-accept"]', { timeout: 15000 });
+    await kit.scrollTo('[data-testid="speak-accept"]', 0.8);
+    await kit.wait(700);
+    await kit.shot("accept");
+  },
 };

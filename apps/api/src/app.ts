@@ -59,6 +59,7 @@ import "./news";
 import { handleNewsCallback } from "./newsBroadcast";
 import { loadBotTexts } from "./botTexts";
 import { isNoSpeech, lessonPrompt, readAudio, rivalsOf, silenceLogFields, speechLogFields, transcribeHebrew } from "./speech";
+import { acceptSpeech, recordSpeechFail } from "./speechFails";
 import { badgePointsOf, ensureStats, loadStats, reconcileBadges, recordWordCompleted, totalsOf, type PlayOutcome } from "./stats";
 import { recognizeLetters, verifyTyped, verifyWritten, type ProofResult } from "./stageProof";
 import { createThrottle, describeError, logClientReport, logError, logEvent, logWarn, parseClientReport } from "./telemetry";
@@ -435,12 +436,16 @@ app.post("/api/speech/check", requireUser, rateLimit("speech"), async (c) => {
   // Тишина или фраза, которую Whisper выдумывает на тишине («תודה רבה»): просим сказать ещё раз и выдуманное не показываем.
   if (isNoSpeech(transcript, detail.match)) {
     logEvent("speech_silence", { uid: user.id, word: found.word.id, where: "study", heard, bytes: recording.audio.byteLength, ...silenceLogFields(transcript) });
-    return c.json({ heard: "", match: false, noSpeech: true });
+    const canAccept = await recordSpeechFail(c.env.DB, user.id, found.word.id);
+    return c.json({ heard: "", match: false, noSpeech: true, ...(canAccept ? { canAccept } : {}) });
   }
   const match = detail.match;
   // Что услышал распознаватель: по несовпадениям видно, какие слова Whisper слышит плохо (и не слишком ли строг допуск).
   logEvent("speech", { uid: user.id, word: found.word.id, where: "study", match, heard, ...speechLogFields(found.word.he, detail), ...silenceLogFields(transcript) });
-  if (!match) return c.json({ heard, match });
+  if (!match) {
+    const canAccept = await recordSpeechFail(c.env.DB, user.id, found.word.id);
+    return c.json({ heard, match, ...(canAccept ? { canAccept } : {}) });
+  }
 
   await ensureUser(c.env.DB, user);
   const { result, points, awarded, play } = await markStageWithPlay(c.env, user.id, found.lesson, found.word.id, "speak");
@@ -453,6 +458,25 @@ app.post("/api/speech/check", requireUser, rateLimit("speech"), async (c) => {
     points,
     ...(play ? { play } : {}),
   });
+});
+
+// «Я произношу верно» (27.12.2026): после SPEAK_FAILS_BEFORE_ACCEPT неудач ученик засчитывает «говори» сам, иначе из-за одного
+// слова, которое Whisper не узнаёт, не закрыть урок. Неудачи считает сервер, раньше времени отвечаем 409.
+app.post("/api/speech/accept", requireUser, rateLimit("stage"), async (c) => {
+  const user = c.get("user");
+  const body = await readJson<{ wordId?: unknown }>(c.req.raw);
+  const found = typeof body?.wordId === "string" ? findWord(body.wordId) : undefined;
+  if (!found) return c.json({ error: "word_not_found" }, 404);
+  if (!canAccessLesson(found.lesson)) return c.json({ error: "subscription_required" }, 403);
+
+  const fails = await acceptSpeech(c.env.DB, user.id, found.word.id);
+  if (fails === null) return c.json({ error: "accept_too_early" }, 409);
+
+  await ensureUser(c.env.DB, user);
+  const { result, points, awarded, play } = await markStageWithPlay(c.env, user.id, found.lesson, found.word.id, "speak");
+  logEvent("speech_accepted", { uid: user.id, word: found.word.id, fails });
+  if (result.justCompleted) logEvent("word_done", { uid: user.id, lesson: found.lesson.id, item: found.word.id, points, lessonLearned: result.lessonLearned });
+  return c.json({ heard: "", match: true, progress: result.progress, pointsAwarded: awarded, points, ...(play ? { play } : {}) });
 });
 
 // ---- Викторина. Вопросы выдаёт сервер, каждый ответ проверяется здесь, итог считается здесь (quizSession.ts). ----

@@ -537,6 +537,37 @@ check((await page.evaluate(() => window.__gum)) === 2, "после мёртво�
 check(speechPosts === 1, "живая запись после перезапуска микрофона ушла на распознавание");
 await page.context().close();
 
+// «Я произношу верно, засчитать» (27.12.2026): кнопка появляется, только когда сервер ответил canAccept. Whisper локально нет,
+// поэтому ответ проверки речи подменён, а засчитывает этап настоящий сервер по неудачам из базы.
+{
+  const target = lesson.words[0];
+  sql(`DELETE FROM speech_fails WHERE user_id=${C}; INSERT INTO speech_fails (user_id, word_id, fails) VALUES (${C}, '${target.id}', 5);`);
+  page = await openFakeMic(0.3);
+  let answers = 0;
+  await page.route("**/api/speech/check**", (route) => {
+    answers += 1;
+    return route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({ heard: "ספרייה", match: false, ...(answers > 1 ? { canAccept: true } : {}) }),
+    });
+  });
+  await page.waitForSelector('[data-testid="mic-ask"]');
+  await page.click('[data-testid="mic-allow"]');
+  await page.waitForSelector("text=Услышано", { timeout: 8000 });
+  check((await page.locator('[data-testid="speak-accept"]').count()) === 0, "пока неудач мало, засчитать самому нельзя");
+  await page.click('[data-testid="speak-start"]');
+  await page.waitForSelector('[data-testid="speak-accept"]', { timeout: 8000 });
+  await shot(page, "20d-speak-accept");
+  await page.click('[data-testid="speak-accept"]');
+  await page.waitForSelector('[data-testid="speak-passed"]');
+  check((await page.textContent('[data-testid="speak-passed"]')).includes("Засчитано"), "после «засчитать» показано «Засчитано, идём дальше»");
+  await page.waitForSelector('[data-testid="tab-write"][aria-selected="true"]', { timeout: 8000 });
+  const saved = query(`SELECT stage_speak FROM word_progress WHERE user_id=${C} AND word_id='${target.id}'`);
+  check(saved[0].stage_speak === 1, "этап «Говори» отмечен в базе");
+  await page.context().close();
+}
+
 // ---------- Сценарий Г: навигация (кнопка «назад» Telegram, «Продолжить», перезагрузка, выход из викторины) ----------
 const D = 2004;
 const [w0, w1] = lesson.words;

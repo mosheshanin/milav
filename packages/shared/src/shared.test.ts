@@ -162,6 +162,18 @@ describe("сравнение по звучанию", () => {
     expect(speechMatchDetail("חלב", "כלב", [], undefined, "חָלָב").match).toBe(false);
   });
 
+  it("непроизносимая א в конце слова: Whisper пишет הי вместо היא (27.12.2026)", () => {
+    const pronouns = ["אני", "אתה", "את", "הוא", "אנחנו", "הם", "הן", "מי", "מה"];
+    expect(isSpeechMatch("הי", "היא", pronouns)).toBe(true);
+    expect(isSpeechMatch("היי!", "היא", pronouns)).toBe(true);
+    expect(isSpeechMatch("רופ", "רופא")).toBe(true);
+    // Другие местоимения по-прежнему не засчитываются.
+    for (const other of ["הוא", "מי", "אני", "הם", "הן", "חי"]) expect(isSpeechMatch(other, "היא", pronouns)).toBe(false);
+    // Лишняя א в услышанном и ע на конце остаются настоящими.
+    expect(isSpeechMatch("כיסא", "כיס")).toBe(false);
+    expect(isSpeechMatch("רג", "רגע")).toBe(false);
+  });
+
   it("не принимает другое слово из-за тихих букв", () => {
     expect(isSpeechMatch("אמא", "מה")).toBe(false);
     expect(isSpeechMatch("מה", "אמא")).toBe(false);

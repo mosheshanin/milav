@@ -123,6 +123,8 @@ export interface SpeechResponse {
   match: boolean;
   /** Голоса не слышно (тишина или выдумка распознавателя): этап не отмечен, просим сказать ещё раз. */
   noSpeech?: boolean;
+  /** Неудач уже достаточно: можно засчитать этап самому (`speechAccept`). */
+  canAccept?: boolean;
   progress?: WordProgress;
   pointsAwarded?: number;
   points?: number;
@@ -177,6 +179,8 @@ export const api = {
       headers: { "Content-Type": audio.type || "audio/webm" },
       body: audio,
     }),
+  /** «Я произношу верно»: засчитать «говори» самому после нескольких неудач (их считает сервер). */
+  speechAccept: (wordId: string) => request<SpeechResponse>("/api/speech/accept", json({ wordId })),
   /** Начало викторины: вопросы и id сессии выдаёт сервер. */
   quizStart: (lessonId: string) => request<QuizStartResponse>("/api/quiz/start", json({ lessonId })),
   /** Ответ на вопрос с выбором или письмом, либо отказ от вопроса. */

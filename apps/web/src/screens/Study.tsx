@@ -253,6 +253,7 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
                 mode="study"
                 phrase={isPhrase(word.he)}
                 check={(audio) => api.speech(word.id, audio)}
+                accept={() => api.speechAccept(word.id)}
                 onPassed={onSpeakPassed}
                 onGiveUp={onSpeakSkipped}
                 onContinue={() => advance("speak", current, isSkipped)}

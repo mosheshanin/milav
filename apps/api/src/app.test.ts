@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
-import { wordLetters, type Stroke } from "@milav/shared";
+import { SPEAK_FAILS_BEFORE_ACCEPT, wordLetters, type Stroke } from "@milav/shared";
 import { app } from "./app";
 import { MAX_AUDIO_BYTES } from "./speech";
 import {
@@ -9,6 +9,7 @@ import {
   completeWord,
   ctx,
   lesson,
+  letter,
   playQuiz,
   post,
   resetHarness,
@@ -289,9 +290,10 @@ describe("проверка речи", () => {
   });
 
   it("тишина и выдуманное Whisper «תודה רבה»: этап не отмечен, выдуманное не показано (22.11)", async () => {
-    for (const heard of ["", "...", "תודה רבה", "תודה רבה!", "תודה", "תורגם על ידי", "Thank you."]) {
+    // Разные ученики: после SPEAK_FAILS_BEFORE_ACCEPT неудач подряд в ответе появляется ещё и `canAccept`.
+    for (const [i, heard] of ["", "...", "תודה רבה", "תודה רבה!", "תודה", "תורגם על ידי", "Thank you."].entries()) {
       ctx.heard = heard;
-      const body = (await (await speak(1, word.id)).json()) as any;
+      const body = (await (await speak(1 + i, word.id)).json()) as any;
       expect(body).toEqual({ heard: "", match: false, noSpeech: true });
     }
     const progress = (await (await api(`/api/lessons/${lesson.id}/progress`, { as: 1 })).json()) as any;
@@ -348,6 +350,55 @@ describe("проверка речи", () => {
     const broken = { ...ctx.env, AI: { run: async () => { throw new Error("boom"); } } };
     const res = await api(`/api/speech/check?wordId=${word.id}`, { method: "POST", as: 1, body: new Uint8Array(10) }, broken);
     expect(res.status).toBe(502);
+  });
+});
+
+describe("«Засчитать самому» после неудач в «Говори» (27.12.2026)", () => {
+  const fail = async (as: number, wordId = word.id) => {
+    ctx.heard = "ספרייה";
+    return (await (await speak(as, wordId)).json()) as any;
+  };
+  const accept = (as: number, wordId: unknown = word.id) => post("/api/speech/accept", as, { wordId });
+
+  it("сервер предлагает засчитать только с пятой неудачи, тишина тоже неудача", async () => {
+    for (let i = 1; i < SPEAK_FAILS_BEFORE_ACCEPT - 1; i++) expect(await fail(1)).toEqual({ heard: "ספרייה", match: false });
+    ctx.heard = "";
+    expect(await (await speak(1, word.id)).json()).toEqual({ heard: "", match: false, noSpeech: true });
+    expect(await fail(1)).toMatchObject({ match: false, canAccept: true });
+    expect(await fail(1)).toMatchObject({ match: false, canAccept: true });
+  });
+
+  it("раньше пяти неудач сервер не засчитывает, даже если попросить напрямую", async () => {
+    expect((await accept(1)).status).toBe(409);
+    for (let i = 1; i < SPEAK_FAILS_BEFORE_ACCEPT; i++) await fail(1);
+    const res = await accept(1);
+    expect(res.status).toBe(409);
+    expect(await res.json()).toEqual({ error: "accept_too_early" });
+  });
+
+  it("после пяти неудач этап засчитан, слово пройдено и даёт очко; повтор очков не добавляет", async () => {
+    for (const stage of ["listen", "write", "type"] as const) await post("/api/progress/stage", 1, await stageBody(word, stage));
+    for (let i = 0; i < SPEAK_FAILS_BEFORE_ACCEPT; i++) await fail(1);
+    const body = (await (await accept(1)).json()) as any;
+    expect(body).toMatchObject({ match: true, progress: { speak: true, completed: true } });
+    expect(body.pointsAwarded).toBeGreaterThanOrEqual(1); // слово и, возможно, бейдж за первое слово
+    expect(((await (await accept(1)).json()) as any).pointsAwarded).toBe(0);
+    const row = await ctx.env.DB.prepare("SELECT fails, accepted_at FROM speech_fails WHERE user_id = 1").first<any>();
+    expect(row.fails).toBe(SPEAK_FAILS_BEFORE_ACCEPT);
+    expect(row.accepted_at).toBeTruthy();
+  });
+
+  it("неудачи считаются по каждому слову и ученику отдельно", async () => {
+    for (let i = 0; i < SPEAK_FAILS_BEFORE_ACCEPT; i++) await fail(1);
+    expect((await accept(1, lesson.words[1]!.id)).status).toBe(409);
+    expect((await accept(2)).status).toBe(409);
+  });
+
+  it("плохие запросы: нет слова, неизвестное слово, буква алфавита, без входа", async () => {
+    expect((await accept(1, null)).status).toBe(404);
+    expect((await accept(1, "нет-такого")).status).toBe(404);
+    expect((await accept(1, letter.id)).status).toBe(404);
+    expect((await api("/api/speech/accept", { method: "POST", body: "{}" })).status).toBe(401);
   });
 });
 

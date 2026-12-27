@@ -33,6 +33,9 @@ export const WRITE_ATTEMPTS_PER_LETTER = 2;
 /** Попыток на вопрос «произнеси слово» (предложение, не утверждено владельцем: распознавание речи неидеально). */
 export const SPEAK_ATTEMPTS_IN_QUIZ = 2;
 
+/** После скольких неудач в «Говори» ученик может засчитать слово сам (решение владельца 27.12.2026). Считает сервер. */
+export const SPEAK_FAILS_BEFORE_ACCEPT = 5;
+
 /** Сколько ошибок допустимо в викторине, чтобы урок считался сданным. */
 export const MAX_MISTAKES = QUIZ_SIZE - PASS_SCORE;
 

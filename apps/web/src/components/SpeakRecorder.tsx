@@ -25,6 +25,8 @@ export interface SpeakVerdict {
   attemptsLeft?: number;
   /** Голоса на записи не слышно (тишина или выдумка распознавателя): попытка не потрачена, просим сказать ещё раз. */
   noSpeech?: boolean;
+  /** Обучение: неудач уже достаточно, ученик может засчитать этап сам (`accept`). */
+  canAccept?: boolean;
 }
 
 const BLOCKED_TEXT: Record<string, { title: string; hint: string }> = {
@@ -54,12 +56,14 @@ const BLOCKED_TEXT: Record<string, { title: string; hint: string }> = {
  * Запись голоса и проверка на сервере (`check` отправляет запись и возвращает ответ сервера).
  * study: сервер сам отмечает этап, `onPassed` получает ответ; после нескольких неудач можно отложить (`onGiveUp`).
  *        Если передан `onContinue`, после успеха остаётся «Верно!» с кнопкой «Дальше», которая сама срабатывает через 2 секунды.
+ *        Когда сервер ответил `canAccept`, появляется «Я произношу верно, засчитать» (`accept`, 27.12.2026).
  * quiz: попытки считает сервер; когда они кончились, вызывается `onFailed` с ответом сервера,
  *       а `onGiveUp` вызывается, если ученик сам отказался от вопроса (нет микрофона, «Пропустить»).
  */
 export function SpeakRecorder<R extends SpeakVerdict>({
   mode,
   check,
+  accept,
   onPassed,
   onFailed,
   onGiveUp,
@@ -70,6 +74,8 @@ export function SpeakRecorder<R extends SpeakVerdict>({
   /** Фраза из нескольких слов: запись дольше и ждёт паузу подольше (SPEAK_PHRASE_MAX_MS, SPEAK_PHRASE_SILENCE_MS). */
   phrase?: boolean;
   check: (audio: Blob) => Promise<R>;
+  /** Обучение: засчитать этап самому после нескольких неудач. */
+  accept?: () => Promise<R>;
   onPassed: (response: R) => void;
   onFailed?: (response: R) => void;
   onGiveUp: () => void;
@@ -88,6 +94,10 @@ export function SpeakRecorder<R extends SpeakVerdict>({
   const skippedSilent = useRef(false);
   /** Квиз: сколько попыток осталось по словам сервера (null, пока не было неудачных). */
   const [attemptsLeft, setAttemptsLeft] = useState<number | null>(null);
+  /** Сервер разрешил засчитать этап самому. */
+  const [canAccept, setCanAccept] = useState(false);
+  /** Этап засчитан самим учеником: вместо «Верно!» нейтральный текст. */
+  const [accepted, setAccepted] = useState(false);
   const [blocked, setBlocked] = useState<string | null>(null);
   const [bars, setBars] = useState<number[]>(() => new Array<number>(EQUALIZER_BARS).fill(0));
   const active = useRef<ActiveRecording | null>(null);
@@ -167,6 +177,7 @@ export function SpeakRecorder<R extends SpeakVerdict>({
         onPassed(result);
         return;
       }
+      if (result.canAccept) setCanAccept(true);
       if (result.noSpeech) {
         setSilent(true);
         setPhase("idle");
@@ -178,6 +189,23 @@ export function SpeakRecorder<R extends SpeakVerdict>({
       setAttemptsLeft(result.attemptsLeft ?? null);
       setPhase("idle");
       if (mode === "quiz" && result.final) onFailed?.(result);
+    } catch (e) {
+      setPhase("idle");
+      setBlocked(e instanceof ApiError ? e.code : "network");
+    }
+  }
+
+  async function acceptMyself() {
+    if (!accept || phase !== "idle" || starting) return;
+    setPhase("checking");
+    try {
+      const result = await accept();
+      if (!alive.current) return;
+      setAccepted(true);
+      setHeard(null);
+      setSilent(false);
+      setPhase(onContinue ? "passed" : "idle");
+      onPassed(result);
     } catch (e) {
       setPhase("idle");
       setBlocked(e instanceof ApiError ? e.code : "network");
@@ -228,7 +256,7 @@ export function SpeakRecorder<R extends SpeakVerdict>({
       <div className="flex flex-col items-stretch gap-block text-center" data-testid="speak-passed">
         <p className="flex items-center justify-center gap-2 font-semibold text-success" role="status">
           <CircleCheck className="size-icon" aria-hidden />
-          Верно! Произношение засчитано.
+          {accepted ? "Засчитано, идём дальше." : "Верно! Произношение засчитано."}
         </p>
         <AutoNextButton tone="success" running onNext={onContinue} testId="speak-next">
           Дальше
@@ -273,6 +301,14 @@ export function SpeakRecorder<R extends SpeakVerdict>({
       )}
       {mode === "quiz" && attemptsLeft !== null && attemptsLeft > 0 && (
         <p className="text-sm text-ink-soft">Осталась попытка: {attemptsLeft}</p>
+      )}
+      {accept && canAccept && phase !== "recording" && (
+        <div className="flex w-full flex-col items-center gap-2">
+          <p className="text-ink-soft">Короткие слова приложение иногда не узнаёт, даже если сказать их верно.</p>
+          <Button variant="secondary" onClick={() => void acceptMyself()} disabled={phase === "checking" || starting} data-testid="speak-accept">
+            Я произношу верно, засчитать
+          </Button>
+        </div>
       )}
       {/* Голоса не слышно: попытки не тратятся, поэтому с неработающим микрофоном без этой кнопки из вопроса не выйти. */}
       {(silent || micRestarted || (mode === "study" && fails >= STUDY_FAILS_BEFORE_SKIP)) && (
