@@ -136,7 +136,7 @@ async function markStageWithPlay(
   const stats = await ensureStats(db, userId, { now, dailyGoal: (await loadConfig(env)).defaultDailyGoal });
   const counters = { isLetter, boardWeek: boardWeekNow(now), now, lessonSize: lessonItems(lesson).length };
   const result = await markStage(db, userId, lesson.id, itemId, stage, required, counters);
-  const play = result.justCompleted ? await recordWordCompleted(db, stats, isLetter, now) : undefined;
+  const play = result.justCompleted ? await recordWordCompleted(db, stats, now) : undefined;
   // Очки этого запроса: слово, урок целиком (последнее слово урока) и бейджи, выданные этим словом.
   const awarded =
     (result.justCompleted ? POINTS_PER_WORD : 0) +

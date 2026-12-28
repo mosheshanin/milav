@@ -366,7 +366,7 @@ repeatRoutes.post("/api/repeat/answer", rateLimit("repeat"), async (c) => {
   const [written] = await db.batch([write, creditStatement(db, user.id, { ...delta, credit: delta.repeats }, now, true)]);
   if ((written?.meta?.changes ?? 0) === 0) return c.json({ error: "answer_conflict" }, 409);
 
-  const play = await recordRepeatAnswer(db, stats, delta, now);
+  const play = await recordRepeatAnswer(db, stats, now);
   logEvent("repeat_answer", { uid: user.id, word: item.wordId, type, correct, box: state.box });
   const credit = stats.repeatCredit + delta.repeats;
   const response: RepeatAnswerResponse = {

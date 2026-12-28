@@ -5,6 +5,8 @@ import { Flame, Share2, X } from "lucide-react";
 import {
   BADGE_POINTS,
   RARITY_TITLES,
+  isBigBadge,
+  rarestFirst,
   shareText as badgeShareText,
   type BadgeDef,
   type PlayEvent,
@@ -16,7 +18,7 @@ import { api } from "../api";
 import { BADGE_ICON_MODEL } from "../lib/icons3d";
 import { haptic } from "../lib/haptic";
 import { catalog } from "../lib/lessons";
-import { RARITY_CLASSES, formatEarnedDate, statusPathText, statusRangeText, weekdayLabels, type BadgeView } from "../lib/play";
+import { RARITY_CLASSES, badgeTitle, formatEarnedDate, statusPathText, statusRangeText, weekdayLabels, type BadgeView } from "../lib/play";
 import { shareText } from "../lib/share";
 import { Icon3D, statusIcon } from "./Icon3D";
 import { Button, Card } from "./ui";
@@ -34,7 +36,7 @@ export function BadgeTile({ view, onOpen }: { view: BadgeView; onOpen: (badge: B
       onClick={() => onOpen(def)}
       data-testid={`badge-${def.id}`}
       data-earned={earned ? "1" : "0"}
-      aria-label={`${def.title}${earned ? ", получен" : ", не получен"}`}
+      aria-label={`${badgeTitle(view)}${earned ? ", получен" : ", не получен"}`}
       className={`relative flex min-h-24 flex-col items-center justify-start gap-1 rounded-card border p-2 text-center active:opacity-80 ${
         earned ? `${RARITY_CLASSES[def.rarity].soft} border-transparent` : "border-line bg-surface"
       }`}
@@ -42,7 +44,7 @@ export function BadgeTile({ view, onOpen }: { view: BadgeView; onOpen: (badge: B
       <span className={earned ? "" : "opacity-30 grayscale"}>
         <BadgeIconView badge={def} />
       </span>
-      <span className={`w-full text-xs font-semibold break-words ${earned ? "text-ink" : "text-ink-soft"}`}>{def.title}</span>
+      <span className={`w-full text-xs font-semibold break-words ${earned ? "text-ink" : "text-ink-soft"}`}>{badgeTitle(view)}</span>
       {!earned && view.progress && (
         <span className="text-xs text-ink-soft">
           {view.progress.value} из {view.progress.target}
@@ -55,21 +57,54 @@ export function BadgeTile({ view, onOpen }: { view: BadgeView; onOpen: (badge: B
   );
 }
 
+/** Редкость и очки бейджа одной строкой: «Редкий · +30 очков». */
+export function badgeWorth(badge: BadgeDef): string {
+  return `${RARITY_TITLES[badge.rarity]} · +${BADGE_POINTS[badge.rarity]} очков`;
+}
+
+/** Строка ближайшего бейджа: что сделать, сколько уже сделано и полоса. */
+export function NearestBadge({ view, onOpen }: { view: BadgeView; onOpen: () => void }) {
+  const { def, progress } = view;
+  if (!progress) return null;
+  const count = `${progress.value} из ${progress.target}`;
+  return (
+    <button
+      type="button"
+      onClick={onOpen}
+      data-testid={`nearest-${def.id}`}
+      className="flex w-full items-center gap-3 rounded-card border border-line bg-surface p-3 text-left active:opacity-80"
+    >
+      <BadgeIconView badge={def} className="size-12 shrink-0" />
+      <span className="flex min-w-0 flex-1 flex-col gap-1">
+        <span className="flex items-baseline justify-between gap-2">
+          <span className="min-w-0 font-semibold break-words">{badgeTitle(view)}</span>
+          <span className="shrink-0 text-sm text-ink-soft">{count}</span>
+        </span>
+        <span className="text-sm text-ink-soft">{def.description}</span>
+        <svg viewBox="0 0 100 4" preserveAspectRatio="none" className="h-2 w-full" aria-hidden>
+          <rect width="100" height="4" rx="2" className="fill-line" />
+          <rect width={(progress.value / progress.target) * 100} height="4" rx="2" className="fill-accent" />
+        </svg>
+      </span>
+    </button>
+  );
+}
+
 /** Подробности бейджа: что за что дают, редкость, дата, «Поделиться». */
 export function BadgeDetails({ view, tz, onClose }: { view: BadgeView; tz?: string; onClose: () => void }) {
   const { def, earned } = view;
   return (
-    <Overlay onClose={onClose} label={def.title}>
+    <Overlay onClose={onClose} label={badgeTitle(view)}>
       <div className="flex flex-col items-center gap-3 text-center">
         <span className={`flex size-20 items-center justify-center rounded-full ${earned ? RARITY_CLASSES[def.rarity].soft : "bg-page"}`}>
           <span className={earned ? "" : "opacity-30 grayscale"}>
             <BadgeIconView badge={def} className="size-14" />
           </span>
         </span>
-        <h2 className="text-xl font-bold">{def.title}</h2>
+        <h2 className="text-xl font-bold">{badgeTitle(view)}</h2>
         <p className="text-ink-soft">{def.description}</p>
         <p className="text-sm text-ink-soft" data-testid="badge-rarity">
-          {RARITY_TITLES[def.rarity]} · +{BADGE_POINTS[def.rarity]} очков
+          {badgeWorth(def)}
         </p>
         {earned && view.earnedAt !== null && (
           <p className="text-sm text-success">
@@ -224,9 +259,19 @@ function badgeById(id: string): BadgeDef | undefined {
   return catalog.byId.get(id);
 }
 
+/** Бейджи события, самые редкие первыми. */
+function knownBadges(ids: readonly string[]): BadgeDef[] {
+  return rarestFirst(ids.map(badgeById).filter((b): b is BadgeDef => !!b));
+}
+
+/** Среди новых бейджей есть эпический или легендарный: в уроке вместо уведомления показываем лист поздравления. */
+export function hasBigBadge(event: PlayEvent): boolean {
+  return knownBadges(event.newBadges).some(isBigBadge);
+}
+
 /** Тост в уроке: не мешает занятию, исчезает сам. */
 export function PlayToast({ event, onDone }: { event: PlayEvent; onDone: () => void }) {
-  const badges = event.newBadges.map(badgeById).filter((b): b is BadgeDef => !!b);
+  const badges = knownBadges(event.newBadges);
   useEffect(() => {
     haptic("success");
     if (event.newBadges.length > 0) void api.seen(event.newBadges).catch(() => undefined);
@@ -243,8 +288,9 @@ export function PlayToast({ event, onDone }: { event: PlayEvent; onDone: () => v
       {badges[0] ? <BadgeIconView badge={badges[0]} /> : <Icon3D name="target" className="size-12" />}
       <div className="min-w-0 flex-1 text-sm">
         {badges.map((b) => (
-          <div key={b.id} className="font-semibold">
-            Новый бейдж: {b.title}
+          <div key={b.id}>
+            <div className="font-semibold">Новый бейдж: {b.title}</div>
+            <div className="text-ink-soft">{badgeWorth(b)}</div>
           </div>
         ))}
         {event.goalMet && <div className="font-semibold text-success">Цель дня выполнена!</div>}
@@ -281,7 +327,7 @@ export function CelebrationSheet({
   title?: string;
   onClose: () => void;
 }) {
-  const badges = badgeIds.map(badgeById).filter((b): b is BadgeDef => !!b);
+  const badges = knownBadges(badgeIds);
   const shown = badges.slice(0, SHEET_BADGES);
 
   useEffect(() => {
@@ -315,6 +361,7 @@ export function CelebrationSheet({
             <span>
               <span className="block font-semibold">{b.title}</span>
               <span className="block text-sm text-ink-soft">{b.description}</span>
+              <span className={`block text-sm font-semibold ${RARITY_CLASSES[b.rarity].icon}`}>{badgeWorth(b)}</span>
             </span>
           </div>
         ))}

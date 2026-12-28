@@ -75,6 +75,8 @@ export interface PlayEvent {
 export interface AchievementsResponse {
   earned: { id: string; earnedAt: number; seen: boolean; retro: boolean }[];
   counters: Metrics;
+  /** Сданных уроков по темам (id темы → сколько); тем без сданных уроков нет. Старый ответ сервера мог прийти без поля. */
+  topics?: Record<string, number>;
   catalogVersion: number;
 }
 

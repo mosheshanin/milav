@@ -102,7 +102,7 @@ export interface ContentInfo {
 
 export interface Catalog {
   badges: BadgeDef[];
-  /** Версия для ленивой проверки старых пользователей: растёт, когда в каталоге появляются бейджи. */
+  /** Версия для ленивой проверки старых пользователей: меняется, когда меняются бейджи, пороги или уроки тем (`catalogVersion`). */
   version: number;
   byId: Map<string, BadgeDef>;
 }
@@ -198,7 +198,34 @@ export function buildCatalog(info: ContentInfo): Catalog {
     });
   }
 
-  return { badges, version: CATALOG_VERSION * 1000 + badges.length, byId: new Map(badges.map((b) => [b.id, b])) };
+  return { badges, version: catalogVersion(badges, info), byId: new Map(badges.map((b) => [b.id, b])) };
+}
+
+/**
+ * Версия каталога: отпечаток правил выдачи (id, счётчик, порог, уроки темы), положительное целое до 2^32. Раньше это было
+ * число бейджей, и замена одной темы другой или новый порог версию не меняли: заслуженный бейдж задним числом не выдавался.
+ * Названия, описания, значки и редкость на выдачу не влияют и версию не меняют.
+ */
+function catalogVersion(badges: readonly BadgeDef[], info: ContentInfo): number {
+  const lessonsOf = new Map(info.topics.map((t) => [t.id, [...t.lessonIds].sort().join(",")]));
+  const rules = badges.map((b) => `${b.id}:${b.metric ?? ""}:${b.threshold}:${b.topicId ? (lessonsOf.get(b.topicId) ?? "") : ""}`).sort();
+  // FNV-1a, 32 бита: одинаково в Worker и в браузере, без асинхронного crypto.
+  let hash = 0x811c9dc5;
+  for (const char of [CATALOG_VERSION, ...rules].join("|")) {
+    hash ^= char.codePointAt(0)!;
+    hash = Math.imul(hash, 0x01000193) >>> 0;
+  }
+  return hash || 1;
+}
+
+/** Сколько уроков каждой темы сдано: для «3 из 4» на плитках незакрытых тем. Темы без сданных уроков не входят. */
+export function topicProgress(info: ContentInfo, passedLessonIds: ReadonlySet<string>): Record<string, number> {
+  const progress: Record<string, number> = {};
+  for (const topic of info.topics) {
+    const passed = topic.lessonIds.filter((id) => passedLessonIds.has(id)).length;
+    if (passed > 0) progress[topic.id] = passed;
+  }
+  return progress;
 }
 
 /** Какие темы закрыты (сданы все уроки темы) при данном множестве сданных уроков. */
@@ -239,6 +266,18 @@ export function countByRarity(badges: BadgeDef[]): Record<Rarity, number> {
   const result: Record<Rarity, number> = { common: 0, rare: 0, epic: 0, legendary: 0 };
   for (const b of badges) result[b.rarity] += 1;
   return result;
+}
+
+const RARITY_ORDER: Record<Rarity, number> = { common: 0, rare: 1, epic: 2, legendary: 3 };
+
+/** Самые редкие первыми (при равной редкости порядок прежний): в поздравлении главный бейдж должен быть виден. */
+export function rarestFirst(badges: readonly BadgeDef[]): BadgeDef[] {
+  return [...badges].sort((a, b) => RARITY_ORDER[b.rarity] - RARITY_ORDER[a.rarity]);
+}
+
+/** Большая награда: эпический или легендарный бейдж. В уроке он показывается листом, а не коротким уведомлением. */
+export function isBigBadge(badge: BadgeDef): boolean {
+  return RARITY_ORDER[badge.rarity] >= RARITY_ORDER.epic;
 }
 
 /** Текст для кнопки «Поделиться»: только название бейджа, без имени и id. */

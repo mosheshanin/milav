@@ -4,6 +4,7 @@ import { alphabetLesson, auth, api, completeLetter, completeLesson, completeWord
 import { signInitData } from "./test-utils/telegram";
 import { allLessons, catalog } from "@milav/content";
 import { MAX_SEEN_IDS } from "@milav/shared";
+import { loadStats, recordRepeatAnswer, recordWordCompleted } from "./stats";
 
 const at = (iso: string) => vi.setSystemTime(new Date(iso));
 const put = (path: string, as: number, body: unknown, env = ctx.env) =>
@@ -463,6 +464,33 @@ describe("достижения", () => {
     expect((await meOf(1)).play.unseenBadges).toBe(1);
     const again = await post("/api/achievements/seen", 1, { ids: ["first-word"] });
     expect(((await again.json()) as any).marked).toBe(0);
+  });
+
+  it("уроки тем: сколько сдано в каждой", async () => {
+    await completeLesson(1);
+    await playQuiz(1, await startQuiz(1));
+    const body = (await (await api("/api/achievements", { as: 1 })).json()) as any;
+    expect(body.topics).toEqual({ [lesson.topicId]: 1 });
+  });
+
+  it("бейдж, которого больше нет в каталоге, не зажигает точку «непросмотренные»", async () => {
+    await meOf(1);
+    await ctx.env.DB.prepare("INSERT INTO user_badges (user_id, badge_id, earned_at, retro, seen) VALUES (1, 'topic-removed', 1, 0, 0)").run();
+    expect((await meOf(1)).play.unseenBadges).toBe(0);
+  });
+
+  it("два события одновременно доводят счётчик до порога: бейдж выдаётся сразу и ровно один раз", async () => {
+    await meOf(1);
+    const db = ctx.env.DB;
+    const now = Math.floor(Date.now() / 1000);
+    // Оба запроса прочитали счётчики до записи (по 8), потом оба записали: в базе 10.
+    await db.prepare("UPDATE user_stats SET words_done = 8, repeats_done = 8 WHERE user_id = 1").run();
+    const [a, b] = [(await loadStats(db, 1))!, (await loadStats(db, 1))!];
+    await db.prepare("UPDATE user_stats SET words_done = 10, repeats_done = 10 WHERE user_id = 1").run();
+    const results = [await recordWordCompleted(db, a, now), await recordRepeatAnswer(db, b, now)].flatMap((r) => r.newBadges);
+    expect(results.sort()).toEqual(["repeat-10", "words-10"]);
+    expect(await badgeIds(1)).toEqual(["repeat-10", "words-10"]);
+    expect((await statsRow(1)).badge_points).toBe(20);
   });
 
   it("плохие тела «просмотрено» отклоняются", async () => {

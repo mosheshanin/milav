@@ -61,8 +61,8 @@ describe("каталог на настоящем контенте", () => {
     if (!info.sections.includes("verbs")) expect(ids).not.toContain("variety-4");
   });
 
-  it("версия каталога положительная и зависит от числа бейджей", () => {
-    expect(catalog.version).toBeGreaterThan(1000);
-    expect(catalog.version % 1000).toBe(catalog.badges.length);
+  it("версия каталога: положительное целое", () => {
+    expect(Number.isSafeInteger(catalog.version)).toBe(true);
+    expect(catalog.version).toBeGreaterThan(0);
   });
 });

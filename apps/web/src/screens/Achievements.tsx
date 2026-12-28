@@ -8,11 +8,11 @@ import {
 } from "@milav/shared";
 import { api } from "../api";
 import { useApp } from "../AppContext";
-import { BadgeDetails, BadgeTile, GoalRing, StatusLegend, StatusPathBar, WeekCard } from "../components/play";
+import { BadgeDetails, BadgeTile, GoalRing, NearestBadge, StatusLegend, StatusPathBar, WeekCard } from "../components/play";
 import { Header } from "../components/Header";
 import { Button, Card, Chip } from "../components/ui";
 import { catalog } from "../lib/lessons";
-import { cohortText, groupBadges, type BadgeView } from "../lib/play";
+import { cohortText, groupBadges, nearestBadges, type BadgeView } from "../lib/play";
 import { useBackButton } from "../lib/useBackButton";
 
 /** Достижения: путь к следующему статусу, ритм недели, цель дня и бейджи. Настройки на отдельном экране. */
@@ -52,6 +52,7 @@ export function Achievements({
   }, []);
 
   const groups = useMemo(() => groupBadges(catalog, data), [data]);
+  const nearest = useMemo(() => nearestBadges(groups), [groups]);
   const earnedCount = data?.earned.length ?? 0;
   const byRarity = useMemo(() => {
     const ids = new Set((data?.earned ?? []).map((e) => e.id));
@@ -96,6 +97,15 @@ export function Achievements({
             <h2 className="mb-1 font-semibold">Среди тех, кто пришёл в одно время</h2>
             <p className="text-sm text-ink-soft">{cohortText(cohort)}</p>
           </Card>
+        )}
+
+        {nearest.length > 0 && (
+          <section className="flex flex-col gap-2" data-testid="nearest-badges">
+            <h2 className="text-lg font-bold">{nearest.length > 1 ? "Ближайшие бейджи" : "Ближайший бейдж"}</h2>
+            {nearest.map((b) => (
+              <NearestBadge key={b.def.id} view={b} onOpen={() => setOpen(b)} />
+            ))}
+          </section>
         )}
 
         <section className="flex flex-col gap-block">

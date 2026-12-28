@@ -18,7 +18,7 @@ export interface BadgeView {
   /** Поздравление ещё не показано. */
   fresh: boolean;
   earnedAt: number | null;
-  /** Прогресс к порогу (у бейджей по счётчикам); null у бейджей тем и у полученных. */
+  /** Прогресс к порогу: счётчик или сданные уроки темы; null у полученных и пока данные не загружены. */
   progress: { value: number; target: number } | null;
 }
 
@@ -38,17 +38,46 @@ export function groupBadges(catalog: Catalog, data: AchievementsResponse | null)
       .filter((b) => b.category === key)
       .map((def): BadgeView => {
         const got = earned.get(def.id);
-        const value = def.metric && data ? data.counters[def.metric] : 0;
+        const value = !data ? 0 : def.metric ? data.counters[def.metric] : (data.topics?.[def.topicId ?? ""] ?? 0);
         return {
           def,
           earned: !!got,
           retro: got?.retro ?? false,
           fresh: !!got && !got.seen,
           earnedAt: got?.earnedAt ?? null,
-          progress: !got && def.metric && data ? { value: Math.min(value, def.threshold), target: def.threshold } : null,
+          progress: !got && data && (def.metric || data.topics) ? { value: Math.min(value, def.threshold), target: def.threshold } : null,
         };
       }),
   })).filter((g) => g.badges.length > 0);
+}
+
+/** Название на экране: у ещё не закрытой темы «Тема «Еда»», а не «Тема закрыта: «Еда»» рядом с «3 из 4». */
+export function badgeTitle(view: BadgeView): string {
+  return !view.earned && view.def.topicId ? view.def.title.replace("Тема закрыта: ", "Тема ") : view.def.title;
+}
+
+/** Сколько ближайших бейджей показывать на экране «Достижения». */
+export const NEAREST_BADGES = 3;
+
+/**
+ * Ближайшие бейджи: начатые, но не полученные, по доле пройденного (при равной доле тот, где осталось меньше). От одного
+ * счётчика берётся только ближайший порог: «50 слов» и «100 слов» рядом повторяли бы друг друга.
+ */
+export function nearestBadges(groups: readonly BadgeGroup[], limit = NEAREST_BADGES): BadgeView[] {
+  const share = (b: BadgeView) => b.progress!.value / b.progress!.target;
+  const left = (b: BadgeView) => b.progress!.target - b.progress!.value;
+  const used = new Set<string>();
+  return groups
+    .flatMap((g) => g.badges)
+    .filter((b) => b.progress && b.progress.value > 0 && left(b) > 0)
+    .sort((a, b) => share(b) - share(a) || left(a) - left(b))
+    .filter((b) => {
+      const key = b.def.metric ?? b.def.id;
+      if (used.has(key)) return false;
+      used.add(key);
+      return true;
+    })
+    .slice(0, limit);
 }
 
 /** Классы цвета значка и фона плитки по редкости. Полные строки, чтобы Tailwind их нашёл при сборке. */

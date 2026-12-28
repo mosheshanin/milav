@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ZERO_METRICS, type AchievementsResponse } from "@milav/shared";
 import { catalog } from "@milav/content";
-import { cohortText, groupBadges, plural, statusPathText, statusRangeText, weekdayLabels } from "./play";
+import { badgeTitle, cohortText, groupBadges, nearestBadges, plural, statusPathText, statusRangeText, weekdayLabels } from "./play";
 
 const first = catalog.badges[0]!;
 
@@ -29,6 +29,43 @@ describe("groupBadges", () => {
     const data: AchievementsResponse = { earned: [], counters: { ...ZERO_METRICS, words: 99 }, catalogVersion: catalog.version };
     const b = groupBadges(catalog, data).flatMap((g) => g.badges).find((x) => x.def.id === "words-10");
     expect(b?.progress).toEqual({ value: 10, target: 10 });
+  });
+});
+
+describe("прогресс тем и ближайшие бейджи", () => {
+  const data = (patch: Partial<AchievementsResponse>): AchievementsResponse => ({
+    earned: [], counters: ZERO_METRICS, topics: {}, catalogVersion: catalog.version, ...patch,
+  });
+  const nearestIds = (d: AchievementsResponse | null) => nearestBadges(groupBadges(catalog, d)).map((b) => b.def.id);
+  const adverbs = catalog.byId.get("topic-adverbs")!;
+
+  it("у незакрытой темы видно, сколько уроков сдано; старый ответ сервера без тем её прогресс не показывает", () => {
+    const tile = (d: AchievementsResponse) => groupBadges(catalog, d).flatMap((g) => g.badges).find((b) => b.def.id === adverbs.id)!;
+    expect(tile(data({ topics: { adverbs: 1 } })).progress).toEqual({ value: 1, target: adverbs.threshold });
+    expect(badgeTitle(tile(data({})))).toBe("Тема «Время, место, количество»");
+    expect(badgeTitle(tile(data({ earned: [{ id: adverbs.id, earnedAt: 1, seen: true, retro: false }] })))).toBe(adverbs.title);
+    expect(tile(data({})).progress).toEqual({ value: 0, target: adverbs.threshold });
+    expect(tile(data({ topics: undefined })).progress).toBeNull();
+  });
+
+  it("у новичка и без данных ближайших нет", () => {
+    expect(nearestIds(null)).toEqual([]);
+    expect(nearestIds(data({}))).toEqual([]);
+  });
+
+  it("сначала самые близкие, не больше трёх, от одного счётчика один порог, полученные не входят", () => {
+    const got = nearestIds(
+      data({
+        earned: [{ id: "first-word", earnedAt: 1, seen: true, retro: false }, { id: "words-10", earnedAt: 1, seen: true, retro: false }],
+        counters: { ...ZERO_METRICS, words: 45, lessons: 5, activeDays: 6, goalDays: 1 },
+        topics: { adverbs: adverbs.threshold - 1 },
+      }),
+    );
+    expect(got[0]).toBe("words-50");
+    expect(got).toHaveLength(3);
+    expect(got).toContain("topic-adverbs");
+    expect(got).toContain("days-7");
+    expect(got).not.toContain("words-100");
   });
 });
 

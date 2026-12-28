@@ -7,7 +7,10 @@ import {
   countByRarity,
   crossedBadges,
   eligibleBadges,
+  isBigBadge,
+  rarestFirst,
   shareText,
+  topicProgress,
   ZERO_METRICS,
   type ContentInfo,
   type Metrics,
@@ -79,9 +82,31 @@ describe("каталог бейджей", () => {
     expect(buildCatalog({ ...info, alphabetLetters: 0, alphabetLessons: 0 }).byId.has("alphabet-letters")).toBe(false);
   });
 
-  it("версия растёт, когда в каталоге появляются бейджи", () => {
-    const grown = buildCatalog({ ...info, totalWords: 300 });
-    expect(grown.version).toBeGreaterThan(catalog.version);
+  it("версия меняется вместе с правилами выдачи: новый бейдж, замена темы, другой порог, другой состав темы", () => {
+    const versions = [
+      catalog.version,
+      buildCatalog({ ...info, totalWords: 300 }).version,
+      // Число бейджей то же, а правила другие: раньше версия не менялась.
+      buildCatalog({ ...info, topics: [info.topics[0]!, { id: "colors", title: "Цвета", lessonIds: ["colors-1"] }] }).version,
+      buildCatalog({ ...info, alphabetLetters: 30 }).version,
+      buildCatalog({ ...info, topics: [info.topics[0]!, { ...info.topics[1]!, lessonIds: ["food-2"] }] }).version,
+    ];
+    expect(new Set(versions).size).toBe(versions.length);
+    for (const v of versions) expect(Number.isSafeInteger(v) && v > 0).toBe(true);
+  });
+
+  it("версия не зависит от названий и порядка тем и уроков", () => {
+    const [animals, food] = info.topics as [ContentInfo["topics"][number], ContentInfo["topics"][number]];
+    const same = buildCatalog({ ...info, topics: [{ ...food, title: "Кухня" }, { ...animals, lessonIds: [...animals.lessonIds].reverse() }] });
+    expect(same.version).toBe(catalog.version);
+  });
+
+  it("самые редкие первыми, порядок равных сохраняется; лист в уроке только для эпических и легендарных", () => {
+    const pick = (...list: string[]) => list.map((id) => catalog.byId.get(id)!);
+    expect(rarestFirst(pick("first-word", "days-7", "words-100", "quiz-perfect-5")).map((b) => b.id)).toEqual([
+      "quiz-perfect-5", "words-100", "first-word", "days-7",
+    ]);
+    expect(pick("first-word", "words-100", "quiz-perfect-5", "rhythm-52").map(isBigBadge)).toEqual([false, false, true, true]);
   });
 
   it("распределение по редкости: есть все четыре", () => {
@@ -121,6 +146,11 @@ describe("выдача по счётчикам", () => {
     expect([...before]).toEqual(["food"]);
     expect([...after].sort()).toEqual(["animals", "food"]);
     expect(crossedBadges(catalog, m({}), m({}), before, after)).toEqual(["topic-animals"]);
+  });
+
+  it("прогресс тем: сколько уроков сдано, темы без сданных уроков не входят", () => {
+    expect(topicProgress(info, new Set(["animals-1", "animals-3", "alphabet-1"]))).toEqual({ animals: 2 });
+    expect(topicProgress(info, new Set())).toEqual({});
   });
 
   it("полный пересчёт: eligibleBadges даёт всё заслуженное", () => {

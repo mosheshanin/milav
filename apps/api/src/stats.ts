@@ -548,10 +548,9 @@ async function applyWordsToPlay(db: D1Database, initial: Stats, words: number, n
  * Счётчики слов и очки таблицы уже увеличены в том же пакете, что и сама отметка (см. markStage в db.ts).
  * `initial` — счётчики, прочитанные до отметки.
  */
-export async function recordWordCompleted(db: D1Database, initial: Stats, isLetter: boolean, now: number): Promise<PlayOutcome> {
-  const { current, after, today, goalMet, applied } = await applyWordsToPlay(db, initial, 1, now);
-  const before: Stats = { ...initial, play: current.play };
-  const newBadges = await awardBadges(db, initial.userId, badgesForWord(before, applied ? after : before.play, isLetter), now);
+export async function recordWordCompleted(db: D1Database, initial: Stats, now: number): Promise<PlayOutcome> {
+  const { current, after, today, goalMet } = await applyWordsToPlay(db, initial, 1, now);
+  const newBadges = await awardCrossed(db, initial, now);
   return { newBadges, goal: viewPlay(after, today, current.dailyGoal).goal, goalMet };
 }
 
@@ -560,23 +559,22 @@ export async function recordWordCompleted(db: D1Database, initial: Stats, isLett
  * (с 07.12.2026: 1 балл за 10 верных ответов) считает `creditStatement` в repeat.ts. Счётчики repeats_done,
  * words_mastered и repeat_credit уже увеличены в одном пакете с ответом.
  */
-export async function recordRepeatAnswer(
-  db: D1Database,
-  initial: Stats,
-  delta: { repeats: number; mastered: number },
-  now: number,
-): Promise<PlayOutcome> {
-  const { current, after, today, goalMet, applied } = await applyWordsToPlay(db, initial, 1, now);
-  const before: Stats = { ...initial, play: current.play };
-  const afterStats: Stats = {
-    ...before,
-    repeatsDone: before.repeatsDone + delta.repeats,
-    wordsMastered: before.wordsMastered + delta.mastered,
-    play: applied ? after : before.play,
-  };
-  const crossed = crossedBadges(catalog, metricsOf(before), metricsOf(afterStats), new Set(), new Set());
-  const newBadges = await awardBadges(db, initial.userId, crossed, now);
+export async function recordRepeatAnswer(db: D1Database, initial: Stats, now: number): Promise<PlayOutcome> {
+  const { current, after, today, goalMet } = await applyWordsToPlay(db, initial, 1, now);
+  const newBadges = await awardCrossed(db, initial, now);
   return { newBadges, goal: viewPlay(after, today, current.dailyGoal).goal, goalMet };
+}
+
+/**
+ * Бейджи, порог которых пройден между `initial` (прочитано до события) и счётчиками в базе сейчас. Итог читаем из базы, а
+ * не прибавляем к `initial`: при двух словах одновременно оба запроса видели 8 слов, оба считали «стало 9», и бейдж за
+ * 10 слов не выдавал никто. Запрос, чья запись довела счётчик до порога, всегда видит «до» ниже порога и «сейчас» не
+ * ниже, поэтому бейдж не теряется; если порог увидели оба, выдаёт один (awardBadges).
+ */
+async function awardCrossed(db: D1Database, initial: Stats, now: number): Promise<string[]> {
+  const fresh = await loadStats(db, initial.userId);
+  if (!fresh) return [];
+  return awardBadges(db, initial.userId, crossedBadges(catalog, metricsOf(initial), metricsOf(fresh), new Set(), new Set()), now);
 }
 
 /**
@@ -620,18 +618,6 @@ export function badgePointsStatement(db: D1Database, userId: number, badgeId: st
        WHERE user_id = ?2 AND changes() > 0`,
     )
     .bind(points, userId, boardWeekNow(now), now);
-}
-
-/** Новые бейджи слова: счётчики до и после события. */
-export function badgesForWord(before: Stats, afterPlay: PlayState, isLetter: boolean): string[] {
-  const beforeMetrics = metricsOf(before);
-  const afterMetrics = metricsOf({
-    ...before,
-    wordsDone: before.wordsDone + (isLetter ? 0 : 1),
-    lettersDone: before.lettersDone + (isLetter ? 1 : 0),
-    play: afterPlay,
-  });
-  return crossedBadges(catalog, beforeMetrics, afterMetrics, new Set(), new Set());
 }
 
 /** Можно ли сменить часовой пояс (не чаще раза в сутки по UTC) и какой пояс запомнить. */

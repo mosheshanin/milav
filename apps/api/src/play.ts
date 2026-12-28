@@ -11,6 +11,7 @@ import {
   isValidTimeZone,
   localEpochDay,
   statusPath,
+  topicProgress,
   viewPlay,
   type AchievementsResponse,
   type PlayInfo,
@@ -27,7 +28,7 @@ import { ensureUser, syncPhoto } from "./db";
 import type { AppEnv, Bindings } from "./env";
 import { rateLimit } from "./rateLimit";
 import { logEvent } from "./telemetry";
-import { ensureStats, loadStats, metricsOf, nextTimezone, reconcileBadges, type Stats } from "./stats";
+import { INFO, ensureStats, loadPassedIds, loadStats, metricsOf, nextTimezone, reconcileBadges, type Stats } from "./stats";
 
 export const nowSeconds = () => Math.floor(Date.now() / 1000);
 
@@ -78,13 +79,16 @@ export async function featuresFor(env: Bindings, userId: number): Promise<PlayIn
   return { leaderboard, repeat, numbersTrainer, repeatBlitz: repeat && repeatBlitz, arCamera };
 }
 
-/** Сколько бейджей человек ещё не видел (поздравление не показано или ответ потерялся). */
+/**
+ * Сколько бейджей человек ещё не видел (поздравление не показано или ответ потерялся). Бейджи, которых в каталоге больше
+ * нет, не считаются: на экране их нет, отметить их нечем, и точка у статуса горела бы всегда.
+ */
 export async function countUnseen(db: D1Database, userId: number): Promise<number> {
-  const row = await db
-    .prepare("SELECT COUNT(*) AS n FROM user_badges WHERE user_id = ? AND seen = 0")
+  const { results } = await db
+    .prepare("SELECT badge_id FROM user_badges WHERE user_id = ? AND seen = 0")
     .bind(userId)
-    .first<{ n: number }>();
-  return row?.n ?? 0;
+    .all<{ badge_id: string }>();
+  return results.filter((r) => catalog.byId.has(r.badge_id)).length;
 }
 
 /** Согласия: фамилия в тройке лидеров (`lb_profile`) и «Моё фото из Telegram» (`show_photo`, по умолчанию включено с 16.12.2026), плюс сохранённая ссылка на аватар. */
@@ -156,7 +160,8 @@ playRoutes.get("/api/achievements", requireUser, async (c) => {
   const user = c.get("user");
   const now = nowSeconds();
   const stats = await statsFor(c.env, user, now);
-  await reconcileBadges(c.env.DB, stats, { now, retro: false });
+  const passed = await loadPassedIds(c.env.DB, user.id);
+  await reconcileBadges(c.env.DB, stats, { now, retro: false, passed });
   const { results } = await c.env.DB
     .prepare("SELECT badge_id, earned_at, retro, seen FROM user_badges WHERE user_id = ?")
     .bind(user.id)
@@ -166,6 +171,7 @@ playRoutes.get("/api/achievements", requireUser, async (c) => {
       .filter((r) => catalog.byId.has(r.badge_id))
       .map((r) => ({ id: r.badge_id, earnedAt: r.earned_at, seen: !!r.seen, retro: !!r.retro })),
     counters: metricsOf(stats),
+    topics: topicProgress(INFO, passed),
     catalogVersion: catalog.version,
   };
   return c.json(body);

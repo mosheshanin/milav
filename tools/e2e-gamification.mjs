@@ -132,6 +132,7 @@ await page.waitForSelector('[data-testid="play-toast"]');
 await shot(page, "02-toast");
 const toast = await text(page, "play-toast");
 check(toast.includes("Новый бейдж"), `в уроке показан тост нового бейджа (${toast})`);
+check(toast.includes("Обычный · +10 очков"), "в тосте видны редкость и очки бейджа");
 check((await page.evaluate(() => window.__tg.haptics)).includes("success"), "тост сопровождается откликом устройства (success)");
 check((await text(page, "points")) === "11", "очко и 10 за бейдж «Первый ход» начислены");
 await page.waitForSelector('[data-testid="play-toast"]', { state: "detached", timeout: 8000 });
@@ -162,6 +163,9 @@ check((await page.locator('[data-testid="status-legend"] [aria-current]').count(
 check((await page.locator('[data-testid="badge-first-letter"]').getAttribute("data-earned")) === "1", "бейдж «первая буква» получен");
 check((await page.locator('[data-testid="badge-words-10"]').getAttribute("data-earned")) === "0", "бейдж «10 слов» ещё не получен");
 check((await text(page, "badge-words-10")).includes("0 из 10"), "у неполученного бейджа виден прогресс");
+check((await text(page, "nearest-days-7")).includes("1 из 7"), "«Ближайшие бейджи»: начатый бейдж с прогрессом");
+check((await page.locator('[data-testid="nearest-first-letter"]').count()) === 0, "полученного бейджа среди ближайших нет");
+check((await text(page, "badge-topic-adverbs")).includes("0 из 4"), "у темы виден прогресс по урокам");
 check((await text(page, "goal-text")).includes("1 из 5"), "цель дня на экране достижений: 1 из 5");
 check((await text(page, "rhythm-text")).includes("Ритмичных недель: 0"), "ритм: 0 ритмичных недель");
 
@@ -402,6 +406,33 @@ await page.waitForTimeout(300);
 check((await page.locator('[data-testid="celebration"]').count()) === 0, "после просмотра лист больше не показывается");
 check((await text(page, "points")) === "40", "очки найденного урока посчитаны: 10 слов, 10 за урок, «Первое слово» и «Дебют» = 40");
 await page.context().close();
+
+// ---------- Сценарий Б2: эпический бейдж в уроке показывается листом, а не уведомлением ----------
+{
+  const E = 3105;
+  resetUser(E);
+  let p = await openPage(E); // строка счётчиков создаётся при входе
+  await p.context().close();
+  sql(
+    `INSERT INTO word_progress (user_id, word_id, lesson_id, stage_listen, stage_speak, stage_write, stage_type) VALUES (${E}, '${alef.id}', '${alphabet.id}', 1, 0, 1, 0); UPDATE user_stats SET active_days=99, last_day=20000 WHERE user_id=${E};`,
+  );
+  p = await openPage(E, { width: 360, height: 640 });
+  await revealLesson(p, alphabet.id);
+  await p.click(`[data-testid="lesson-${alphabet.id}"]`);
+  await p.waitForSelector('[data-testid="keyboard"]');
+  await p.locator('[data-testid="keyboard"] button').filter({ hasText: alef.he }).click();
+  await p.click('[data-testid="type-done"]');
+  await p.waitForSelector('[data-testid="celebration"]');
+  await p.waitForTimeout(600);
+  await shot(p, "08b-epic-sheet-360");
+  const sheet = await text(p, "celebration");
+  check(sheet.includes("Сто дней") && sheet.includes("Эпический · +100 очков"), "эпический бейдж в уроке: лист с редкостью и очками");
+  check((await p.locator('[data-testid^="celebrate-"]').first().getAttribute("data-testid")) === "celebrate-days-100", "самый редкий бейдж в листе первый");
+  check((await p.locator('[data-testid="play-toast"]').count()) === 0, "уведомления вместе с листом нет");
+  await p.click('[data-testid="celebration-close"]');
+  await p.waitForSelector('[data-testid="celebration"]', { state: "detached" });
+  await p.context().close();
+}
 
 // ---------- Сценарий В: узкий экран 360×640 ----------
 page = await openPage(A, { width: 360, height: 640 });

@@ -20,7 +20,7 @@ import { Header } from "../components/Header";
 import { LessonGate } from "../components/LessonGate";
 import { FirstStepToast } from "../components/FirstStepToast";
 import { Hint } from "../components/Hint";
-import { PlayToast, eventHasNews } from "../components/play";
+import { CelebrationSheet, PlayToast, eventHasNews, hasBigBadge } from "../components/play";
 import { ReminderOffer } from "../components/ReminderOffer";
 import { LetterCard } from "../components/LetterCard";
 import { ListenButton } from "../components/ListenButton";
@@ -366,7 +366,13 @@ function StudyLesson({ lesson, onBack, onQuiz, onPractice }: StudyProps & { less
         )}
       </main>
       {firstStep && <FirstStepToast letter={alphabet} onDone={() => setFirstStep(false)} />}
-      {toast && !firstStep && <PlayToast event={toast} onDone={() => setToast(null)} />}
+      {toast &&
+        !firstStep &&
+        (hasBigBadge(toast) ? (
+          <CelebrationSheet badgeIds={toast.newBadges} goalMet={toast.goalMet} onClose={() => setToast(null)} />
+        ) : (
+          <PlayToast event={toast} onDone={() => setToast(null)} />
+        ))}
       {/* Предложение напоминаний ждёт, пока уйдёт уведомление о бейдже или цели дня. */}
       {offer === "pending" && !toast && !firstStep && <ReminderOffer onClose={() => setOffer("done")} />}
     </>
