@@ -58,7 +58,9 @@ const browser = await chromium.launch({
 });
 
 async function openPage(path, { denyCamera = false, fillColor = null, fakeLabel = null, fakeClass = null } = {}) {
-  const context = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, hasTouch: true });
+  // Пояс браузера как у нового ученика на сервере: иначе приложение присылает свой пояс (в CI это UTC), сервер меняет
+  // «сегодня», и задания «Охоты» становятся другими, чем получил тест (падало между полуночью в Израиле и по Гринвичу).
+  const context = await browser.newContext({ viewport: { width: 360, height: 780 }, deviceScaleFactor: 2, hasTouch: true, timezoneId: "Asia/Jerusalem" });
   const page = await context.newPage();
   await page.route("https://telegram.org/js/telegram-web-app.js", (route) => route.fulfill({ contentType: "text/javascript", body: fakeTelegram }));
   if (denyCamera) {
