@@ -339,5 +339,21 @@
       "height": 1688,
       "bytes": 154930
     }
+  ],
+  "2026-12-28-five-lessons": [
+    {
+      "file": "news/2026-12-28-five-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 164965
+    },
+    {
+      "file": "news/2026-12-28-five-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 118699
+    }
   ]
 }

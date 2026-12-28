@@ -22,7 +22,8 @@
         "audio": "/audio/work-1-work-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-work.mp3"
+      "audio": "/audio/work-1-work.mp3",
+      "image": "/words/work-1-work.webp"
     },
     {
       "id": "work-1-worker",
@@ -38,7 +39,8 @@
         "audio": "/audio/work-1-worker-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-worker.mp3"
+      "audio": "/audio/work-1-worker.mp3",
+      "image": "/words/work-1-worker.webp"
     },
     {
       "id": "work-1-manager",
@@ -54,7 +56,8 @@
         "audio": "/audio/work-1-manager-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-manager.mp3"
+      "audio": "/audio/work-1-manager.mp3",
+      "image": "/words/work-1-manager.webp"
     },
     {
       "id": "work-1-salary",
@@ -70,7 +73,8 @@
         "audio": "/audio/work-1-salary-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-salary.mp3"
+      "audio": "/audio/work-1-salary.mp3",
+      "image": "/words/work-1-salary.webp"
     },
     {
       "id": "work-1-shift",
@@ -86,7 +90,8 @@
         "audio": "/audio/work-1-shift-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-shift.mp3"
+      "audio": "/audio/work-1-shift.mp3",
+      "image": "/words/work-1-shift.webp"
     },
     {
       "id": "work-1-vacation",
@@ -102,7 +107,8 @@
         "audio": "/audio/work-1-vacation-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-vacation.mp3"
+      "audio": "/audio/work-1-vacation.mp3",
+      "image": "/words/work-1-vacation.webp"
     },
     {
       "id": "work-1-meeting",
@@ -118,7 +124,8 @@
         "audio": "/audio/work-1-meeting-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-meeting.mp3"
+      "audio": "/audio/work-1-meeting.mp3",
+      "image": "/words/work-1-meeting.webp"
     },
     {
       "id": "work-1-profession",
@@ -134,7 +141,8 @@
         "audio": "/audio/work-1-profession-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-profession.mp3"
+      "audio": "/audio/work-1-profession.mp3",
+      "image": "/words/work-1-profession.webp"
     },
     {
       "id": "work-1-team",
@@ -150,7 +158,8 @@
         "audio": "/audio/work-1-team-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-team.mp3"
+      "audio": "/audio/work-1-team.mp3",
+      "image": "/words/work-1-team.webp"
     },
     {
       "id": "work-1-interview",
@@ -166,7 +175,8 @@
         "audio": "/audio/work-1-interview-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/work-1-interview.mp3"
+      "audio": "/audio/work-1-interview.mp3",
+      "image": "/words/work-1-interview.webp"
     }
   ]
 }

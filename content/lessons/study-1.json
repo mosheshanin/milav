@@ -22,7 +22,8 @@
         "audio": "/audio/study-1-book-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-book.mp3"
+      "audio": "/audio/study-1-book.mp3",
+      "image": "/words/study-1-book.webp"
     },
     {
       "id": "study-1-notebook",
@@ -38,7 +39,8 @@
         "audio": "/audio/study-1-notebook-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-notebook.mp3"
+      "audio": "/audio/study-1-notebook.mp3",
+      "image": "/words/study-1-notebook.webp"
     },
     {
       "id": "study-1-pen",
@@ -54,7 +56,8 @@
         "audio": "/audio/study-1-pen-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-pen.mp3"
+      "audio": "/audio/study-1-pen.mp3",
+      "image": "/words/study-1-pen.webp"
     },
     {
       "id": "study-1-pencil",
@@ -70,7 +73,8 @@
         "audio": "/audio/study-1-pencil-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-pencil.mp3"
+      "audio": "/audio/study-1-pencil.mp3",
+      "image": "/words/study-1-pencil.webp"
     },
     {
       "id": "study-1-lesson",
@@ -86,7 +90,8 @@
         "audio": "/audio/study-1-lesson-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-lesson.mp3"
+      "audio": "/audio/study-1-lesson.mp3",
+      "image": "/words/study-1-lesson.webp"
     },
     {
       "id": "study-1-class",
@@ -102,7 +107,8 @@
         "audio": "/audio/study-1-class-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-class.mp3"
+      "audio": "/audio/study-1-class.mp3",
+      "image": "/words/study-1-class.webp"
     },
     {
       "id": "study-1-teacher",
@@ -118,7 +124,8 @@
         "audio": "/audio/study-1-teacher-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-teacher.mp3"
+      "audio": "/audio/study-1-teacher.mp3",
+      "image": "/words/study-1-teacher.webp"
     },
     {
       "id": "study-1-pupil",
@@ -134,7 +141,8 @@
         "audio": "/audio/study-1-pupil-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-pupil.mp3"
+      "audio": "/audio/study-1-pupil.mp3",
+      "image": "/words/study-1-pupil.webp"
     },
     {
       "id": "study-1-ulpan",
@@ -150,7 +158,8 @@
         "audio": "/audio/study-1-ulpan-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-ulpan.mp3"
+      "audio": "/audio/study-1-ulpan.mp3",
+      "image": "/words/study-1-ulpan.webp"
     },
     {
       "id": "study-1-exam",
@@ -166,7 +175,8 @@
         "audio": "/audio/study-1-exam-phrase.mp3"
       },
       "reviewed": false,
-      "audio": "/audio/study-1-exam.mp3"
+      "audio": "/audio/study-1-exam.mp3",
+      "image": "/words/study-1-exam.webp"
     }
   ]
 }
