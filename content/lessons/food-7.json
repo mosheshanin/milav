@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "food-7",
+  "topicId": "food",
+  "section": "nouns",
+  "topic": "Еда",
+  "number": 7,
+  "free": false,
+  "title": "Мясо и рыба",
+  "words": [
+    {
+      "id": "food-7-turkey",
+      "he": "הודו",
+      "niqqud": "הוֹדוּ",
+      "translit": "хо́ду",
+      "ru": "индейка",
+      "gender": "m",
+      "example": {
+        "he": "זה הודו בתנור",
+        "translit": "зэ ходу батанур",
+        "ru": "Это индейка в духовке"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-turkey.webp"
+    },
+    {
+      "id": "food-7-sausage",
+      "he": "נקניק",
+      "niqqud": "נַקְנִיק",
+      "translit": "накни́к",
+      "ru": "колбаса",
+      "gender": "m",
+      "example": {
+        "he": "זה נקניק טעים",
+        "translit": "зэ накник таим",
+        "ru": "Это вкусная колбаса"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-sausage.webp"
+    },
+    {
+      "id": "food-7-frank",
+      "he": "נקניקייה",
+      "niqqud": "נַקְנִיקִיָּיה",
+      "translit": "накникия́",
+      "ru": "сосиска",
+      "gender": "f",
+      "example": {
+        "he": "זאת נקניקייה חמה",
+        "translit": "зот накникия хама",
+        "ru": "Это горячая сосиска"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-frank.webp"
+    },
+    {
+      "id": "food-7-schnitzel",
+      "he": "שניצל",
+      "niqqud": "שְׁנִיצֶל",
+      "translit": "шни́цель",
+      "ru": "шницель",
+      "gender": "m",
+      "example": {
+        "he": "זה שניצל עם אורז",
+        "translit": "зэ шницель им орез",
+        "ru": "Это шницель с рисом"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-schnitzel.webp"
+    },
+    {
+      "id": "food-7-patty",
+      "he": "קציצה",
+      "niqqud": "קְצִיצָה",
+      "translit": "кцица́",
+      "ru": "котлета",
+      "gender": "f",
+      "example": {
+        "he": "זאת קציצה טעימה",
+        "translit": "зот кцица теима",
+        "ru": "Это вкусная котлета"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-patty.webp"
+    },
+    {
+      "id": "food-7-burger",
+      "he": "המבורגר",
+      "niqqud": "הַמְבּוּרְגֶּר",
+      "translit": "ха́мбургер",
+      "ru": "гамбургер",
+      "gender": "m",
+      "example": {
+        "he": "זה המבורגר גדול",
+        "translit": "зэ хамбургер гадоль",
+        "ru": "Это большой гамбургер"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-burger.webp"
+    },
+    {
+      "id": "food-7-tuna",
+      "he": "טונה",
+      "niqqud": "טוּנָה",
+      "translit": "ту́на",
+      "ru": "тунец",
+      "gender": "f",
+      "example": {
+        "he": "זאת טונה בשמן",
+        "translit": "зот туна бешемен",
+        "ru": "Это тунец в масле"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-tuna.webp"
+    },
+    {
+      "id": "food-7-salmon",
+      "he": "סלמון",
+      "niqqud": "סַלְמוֹן",
+      "translit": "салмо́н",
+      "ru": "лосось",
+      "gender": "m",
+      "example": {
+        "he": "זה סלמון טרי",
+        "translit": "зэ салмон тари",
+        "ru": "Это свежий лосось"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-salmon.webp"
+    },
+    {
+      "id": "food-7-breast",
+      "he": "חזה עוף",
+      "niqqud": "חֲזֵה עוֹף",
+      "translit": "хазэ́ оф",
+      "ru": "куриная грудка",
+      "gender": "m",
+      "example": {
+        "he": "קילו חזה עוף בבקשה",
+        "translit": "кило хазэ оф бевакаша",
+        "ru": "Килограмм куриной грудки пожалуйста"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-breast.webp"
+    },
+    {
+      "id": "food-7-kebab",
+      "he": "קבב",
+      "niqqud": "קַבָּבּ",
+      "translit": "каба́б",
+      "ru": "кебаб",
+      "gender": "m",
+      "example": {
+        "he": "זה קבב חריף",
+        "translit": "зэ кабаб хариф",
+        "ru": "Это острый кебаб"
+      },
+      "reviewed": false,
+      "image": "/words/food-7-kebab.webp"
+    }
+  ]
+}

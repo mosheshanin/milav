@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "shops-3",
+  "topicId": "shops",
+  "section": "nouns",
+  "topic": "Магазины и деньги",
+  "number": 3,
+  "free": false,
+  "title": "Оплата и доставка",
+  "words": [
+    {
+      "id": "shops-3-cashier",
+      "he": "קופאי",
+      "niqqud": "קוּפַּאי",
+      "translit": "купа́й",
+      "ru": "кассир",
+      "gender": "m",
+      "example": {
+        "he": "הקופאי נחמד מאוד",
+        "translit": "хакупай нехмад меод",
+        "ru": "Кассир очень милый"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-cashier.webp"
+    },
+    {
+      "id": "shops-3-credit",
+      "he": "אשראי",
+      "niqqud": "אַשְׁרַאי",
+      "translit": "ашра́й",
+      "ru": "кредит, оплата картой",
+      "gender": "m",
+      "example": {
+        "he": "אפשר לשלם באשראי",
+        "translit": "эфшар лешалем беашрай",
+        "ru": "Можно платить картой"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-credit.webp"
+    },
+    {
+      "id": "shops-3-payment",
+      "he": "תשלום",
+      "niqqud": "תַּשְׁלוּם",
+      "translit": "ташлу́м",
+      "ru": "платёж",
+      "gender": "m",
+      "example": {
+        "he": "זה תשלום ראשון",
+        "translit": "зэ ташлум ришон",
+        "ru": "Это первый платёж"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-payment.webp"
+    },
+    {
+      "id": "shops-3-voucher",
+      "he": "זיכוי",
+      "niqqud": "זִיכּוּי",
+      "translit": "зику́й",
+      "ru": "кредит на покупки при возврате",
+      "gender": "m",
+      "example": {
+        "he": "קיבלתי זיכוי בחנות",
+        "translit": "кибальти зикуй баханут",
+        "ru": "Мне дали кредит в магазине"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-voucher.webp"
+    },
+    {
+      "id": "shops-3-expiry",
+      "he": "תוקף",
+      "niqqud": "תּוֹקֶף",
+      "translit": "то́кеф",
+      "ru": "срок действия",
+      "gender": "m",
+      "example": {
+        "he": "מה תוקף הכרטיס",
+        "translit": "ма токеф хакартис",
+        "ru": "Какой срок действия карты"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-expiry.webp"
+    },
+    {
+      "id": "shops-3-weight",
+      "he": "משקל",
+      "niqqud": "מִשְׁקָל",
+      "translit": "мишка́ль",
+      "ru": "вес, весы",
+      "gender": "m",
+      "example": {
+        "he": "מה המשקל של זה",
+        "translit": "ма хамишкаль шель зэ",
+        "ru": "Сколько это весит"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-weight.webp"
+    },
+    {
+      "id": "shops-3-kilo",
+      "he": "קילו",
+      "niqqud": "קִילוֹ",
+      "translit": "ки́ло",
+      "ru": "килограмм",
+      "gender": "m",
+      "example": {
+        "he": "קילו עגבניות בבקשה",
+        "translit": "кило агваниот бевакаша",
+        "ru": "Килограмм помидоров пожалуйста"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-kilo.webp"
+    },
+    {
+      "id": "shops-3-gram",
+      "he": "גרם",
+      "niqqud": "גְּרָם",
+      "translit": "грам",
+      "ru": "грамм",
+      "gender": "m",
+      "example": {
+        "he": "מאה גרם גבינה",
+        "translit": "меа грам гвина",
+        "ru": "Сто граммов сыра"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-gram.webp"
+    },
+    {
+      "id": "shops-3-package",
+      "he": "אריזה",
+      "niqqud": "אֲרִיזָה",
+      "translit": "ариза́",
+      "ru": "упаковка",
+      "gender": "f",
+      "example": {
+        "he": "האריזה פתוחה",
+        "translit": "хаариза птуха",
+        "ru": "Упаковка открыта"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-package.webp"
+    },
+    {
+      "id": "shops-3-delivery",
+      "he": "משלוח",
+      "niqqud": "מִשְׁלוֹחַ",
+      "translit": "мишло́ах",
+      "ru": "доставка",
+      "gender": "m",
+      "example": {
+        "he": "יש משלוח חינם",
+        "translit": "йеш мишлоах хинам",
+        "ru": "Есть бесплатная доставка"
+      },
+      "reviewed": false,
+      "image": "/words/shops-3-delivery.webp"
+    }
+  ]
+}

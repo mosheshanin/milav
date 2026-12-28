@@ -60,6 +60,8 @@ export const TOPIC_EMOJI: Record<string, string> = {
   around: "🧭",
   holidays: "🎁",
   money: "💰",
+  kitchen: "🍽️",
+  clinic: "🏥",
 };
 
 /** По id урока. */
@@ -177,6 +179,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "around-1": "📍",
   "holidays-1": "🎁",
   "money-1": "💰",
+  "food-7": "🍽️",
+  "shops-3": "💰",
+  "kitchen-1": "🍯",
+  "clinic-1": "🤒",
+  "holidays-2": "✨",
 };
 
 export function sectionEmoji(section: Section): string {

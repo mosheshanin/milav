@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema.json",
+  "id": "clinic-1",
+  "topicId": "clinic",
+  "section": "basics",
+  "topic": "У врача",
+  "number": 1,
+  "free": true,
+  "title": "Жалобы и просьбы",
+  "words": [
+    {
+      "id": "clinic-1-unwell",
+      "he": "לא מרגיש טוב",
+      "niqqud": "לֹא מַרְגִּישׁ טוֹב",
+      "translit": "ло марги́ш тов",
+      "ru": "плохо себя чувствую (м.)",
+      "example": {
+        "he": "הוא לא מרגיש טוב",
+        "translit": "ху ло маргиш тов",
+        "ru": "Он плохо себя чувствует"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-unwell.webp"
+    },
+    {
+      "id": "clinic-1-headache",
+      "he": "כואב לי הראש",
+      "niqqud": "כּוֹאֵב לִי הָרֹאשׁ",
+      "translit": "коэ́в ли харо́ш",
+      "ru": "у меня болит голова",
+      "example": {
+        "he": "כואב לי הראש מהבוקר",
+        "translit": "коэв ли харош мехабокер",
+        "ru": "У меня болит голова с утра"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-headache.webp"
+    },
+    {
+      "id": "clinic-1-throat",
+      "he": "כואב לי הגרון",
+      "niqqud": "כּוֹאֵב לִי הַגָּרוֹן",
+      "translit": "коэ́в ли хагаро́н",
+      "ru": "у меня болит горло",
+      "example": {
+        "he": "כואב לי הגרון מאוד",
+        "translit": "коэв ли хагарон меод",
+        "ru": "У меня сильно болит горло"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-throat.webp"
+    },
+    {
+      "id": "clinic-1-fever",
+      "he": "יש לי חום",
+      "niqqud": "יֵשׁ לִי חוֹם",
+      "translit": "йеш ли хом",
+      "ru": "у меня температура",
+      "example": {
+        "he": "יש לי חום גבוה",
+        "translit": "йеш ли хом гавоа",
+        "ru": "У меня высокая температура"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-fever.webp"
+    },
+    {
+      "id": "clinic-1-allergy",
+      "he": "יש לי אלרגיה",
+      "niqqud": "יֵשׁ לִי אָלֶרְגְּיָה",
+      "translit": "йеш ли але́ргия",
+      "ru": "у меня аллергия",
+      "example": {
+        "he": "יש לי אלרגיה לאגוזים",
+        "translit": "йеш ли алергия леэгозим",
+        "ru": "У меня аллергия на орехи"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-allergy.webp"
+    },
+    {
+      "id": "clinic-1-need-doctor",
+      "he": "אני צריך רופא",
+      "niqqud": "אֲנִי צָרִיךְ רוֹפֵא",
+      "translit": "ани́ цари́х рофэ́",
+      "ru": "мне нужен врач (м.)",
+      "example": {
+        "he": "אני צריך רופא דחוף",
+        "translit": "ани царих рофэ дахуф",
+        "ru": "Мне срочно нужен врач",
+        "speaker": "m"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-need-doctor.webp"
+    },
+    {
+      "id": "clinic-1-pharmacy",
+      "he": "איפה בית מרקחת",
+      "niqqud": "אֵיפֹה בֵּית מִרְקַחַת",
+      "translit": "эйфо́ бейт мирка́хат",
+      "ru": "где аптека",
+      "example": {
+        "he": "סליחה איפה בית מרקחת",
+        "translit": "слиха эйфо бейт миркахат",
+        "ru": "Извините где аптека"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-pharmacy.webp"
+    },
+    {
+      "id": "clinic-1-appointment",
+      "he": "אפשר לקבוע תור",
+      "niqqud": "אֶפְשָׁר לִקְבּוֹעַ תּוֹר",
+      "translit": "эфша́р ликбо́а тор",
+      "ru": "можно записаться на приём",
+      "example": {
+        "he": "שלום אפשר לקבוע תור",
+        "translit": "шалом эфшар ликбоа тор",
+        "ru": "Здравствуйте можно записаться на приём"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-appointment.webp"
+    },
+    {
+      "id": "clinic-1-how-often",
+      "he": "כמה פעמים ביום",
+      "niqqud": "כַּמָּה פְּעָמִים בְּיוֹם",
+      "translit": "ка́ма пеами́м бейо́м",
+      "ru": "сколько раз в день",
+      "example": {
+        "he": "כמה פעמים ביום לקחת",
+        "translit": "кама пеамим бейом лакахат",
+        "ru": "Сколько раз в день принимать"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-how-often.webp"
+    },
+    {
+      "id": "clinic-1-get-well",
+      "he": "תרגיש טוב",
+      "niqqud": "תַּרְגִּישׁ טוֹב",
+      "translit": "тарги́ш тов",
+      "ru": "выздоравливайте (мужчине)",
+      "example": {
+        "he": "תרגיש טוב ותנוח",
+        "translit": "таргиш тов ветануах",
+        "ru": "Поправляйся и отдыхай"
+      },
+      "reviewed": false,
+      "image": "/words/clinic-1-get-well.webp"
+    }
+  ]
+}

@@ -461,6 +461,23 @@
       "v": "278b9c6da2"
     },
     {
+      "id": "clinic-1",
+      "topicId": "clinic",
+      "section": "basics",
+      "topic": "У врача",
+      "number": 1,
+      "free": true,
+      "title": "Жалобы и просьбы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "f252d1ead9"
+    },
+    {
       "id": "clothes-1",
       "topicId": "clothes",
       "section": "nouns",
@@ -767,6 +784,23 @@
       "v": "5cf246566c"
     },
     {
+      "id": "food-7",
+      "topicId": "food",
+      "section": "nouns",
+      "topic": "Еда",
+      "number": 7,
+      "free": false,
+      "title": "Мясо и рыба",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "b8d7c8f4ff"
+    },
+    {
       "id": "gov-1",
       "topicId": "gov",
       "section": "nouns",
@@ -920,6 +954,23 @@
       "v": "71bcfeec55"
     },
     {
+      "id": "holidays-2",
+      "topicId": "holidays",
+      "section": "nouns",
+      "topic": "Праздники",
+      "number": 2,
+      "free": false,
+      "title": "Праздничный стол и обычаи",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "332cd0d16b"
+    },
+    {
       "id": "home-1",
       "topicId": "home",
       "section": "nouns",
@@ -1003,6 +1054,23 @@
         "type"
       ],
       "v": "6cd8a4e37b"
+    },
+    {
+      "id": "kitchen-1",
+      "topicId": "kitchen",
+      "section": "verbs",
+      "topic": "На кухне",
+      "number": 1,
+      "free": true,
+      "title": "Готовим",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "b1734ec181"
     },
     {
       "id": "money-1",
@@ -1685,6 +1753,23 @@
       "v": "8e16b6dc42"
     },
     {
+      "id": "shops-3",
+      "topicId": "shops",
+      "section": "nouns",
+      "topic": "Магазины и деньги",
+      "number": 3,
+      "free": false,
+      "title": "Оплата и доставка",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "3ff289aaa9"
+    },
+    {
       "id": "study-1",
       "topicId": "study",
       "section": "nouns",
@@ -1958,8 +2043,8 @@
     }
   ],
   "info": {
-    "totalWords": 1070,
-    "totalLessons": 113,
+    "totalWords": 1120,
+    "totalLessons": 118,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2027,6 +2112,13 @@
         ]
       },
       {
+        "id": "clinic",
+        "title": "У врача",
+        "lessonIds": [
+          "clinic-1"
+        ]
+      },
+      {
         "id": "clothes",
         "title": "Одежда",
         "lessonIds": [
@@ -2071,7 +2163,8 @@
           "food-3",
           "food-4",
           "food-5",
-          "food-6"
+          "food-6",
+          "food-7"
         ]
       },
       {
@@ -2104,7 +2197,8 @@
         "id": "holidays",
         "title": "Праздники",
         "lessonIds": [
-          "holidays-1"
+          "holidays-1",
+          "holidays-2"
         ]
       },
       {
@@ -2116,6 +2210,13 @@
           "home-3",
           "home-4",
           "home-5"
+        ]
+      },
+      {
+        "id": "kitchen",
+        "title": "На кухне",
+        "lessonIds": [
+          "kitchen-1"
         ]
       },
       {
@@ -2227,7 +2328,8 @@
         "title": "Магазины и деньги",
         "lessonIds": [
           "shops-1",
-          "shops-2"
+          "shops-2",
+          "shops-3"
         ]
       },
       {

@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "holidays-2",
+  "topicId": "holidays",
+  "section": "nouns",
+  "topic": "Праздники",
+  "number": 2,
+  "free": false,
+  "title": "Праздничный стол и обычаи",
+  "words": [
+    {
+      "id": "holidays-2-candles",
+      "he": "נרות",
+      "niqqud": "נֵרוֹת",
+      "translit": "неро́т",
+      "ru": "свечи",
+      "gender": "m",
+      "example": {
+        "he": "מדליקים נרות בשבת",
+        "translit": "мадликим нерот бешабат",
+        "ru": "В субботу зажигают свечи"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-candles.webp"
+    },
+    {
+      "id": "holidays-2-kiddush",
+      "he": "קידוש",
+      "niqqud": "קִידּוּשׁ",
+      "translit": "киду́ш",
+      "ru": "кидуш, благословение над вином",
+      "gender": "m",
+      "example": {
+        "he": "עושים קידוש לפני האוכל",
+        "translit": "осим кидуш лифней хаохель",
+        "ru": "Перед едой делают кидуш"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-kiddush.webp"
+    },
+    {
+      "id": "holidays-2-challah",
+      "he": "חלה",
+      "niqqud": "חַלָּה",
+      "translit": "хала́",
+      "ru": "хала",
+      "gender": "f",
+      "example": {
+        "he": "זאת חלה טרייה",
+        "translit": "зот хала трия",
+        "ru": "Это свежая хала"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-challah.webp"
+    },
+    {
+      "id": "holidays-2-dreidel",
+      "he": "סביבון",
+      "niqqud": "סְבִיבוֹן",
+      "translit": "свиво́н",
+      "ru": "волчок (дрейдл)",
+      "gender": "m",
+      "example": {
+        "he": "הילד משחק בסביבון",
+        "translit": "хайелед месахек басвивон",
+        "ru": "Мальчик играет с волчком"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-dreidel.webp"
+    },
+    {
+      "id": "holidays-2-donut",
+      "he": "סופגנייה",
+      "niqqud": "סוּפְגָּנִיָּיה",
+      "translit": "суфгания́",
+      "ru": "ханукальный пончик",
+      "gender": "f",
+      "example": {
+        "he": "זאת סופגנייה מתוקה",
+        "translit": "зот суфгания метука",
+        "ru": "Это сладкий пончик"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-donut.webp"
+    },
+    {
+      "id": "holidays-2-costume",
+      "he": "תחפושת",
+      "niqqud": "תַּחְפּוֹשֶׂת",
+      "translit": "тахпо́сет",
+      "ru": "карнавальный костюм",
+      "gender": "f",
+      "example": {
+        "he": "יש לי תחפושת לפורים",
+        "translit": "йеш ли тахпосет лепурим",
+        "ru": "У меня есть костюм на Пурим"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-costume.webp"
+    },
+    {
+      "id": "holidays-2-gifts",
+      "he": "משלוח מנות",
+      "niqqud": "מִשְׁלוֹחַ מָנוֹת",
+      "translit": "мишло́ах мано́т",
+      "ru": "пуримские гостинцы",
+      "gender": "m",
+      "example": {
+        "he": "הכנו משלוח מנות",
+        "translit": "хехану мишлоах манот",
+        "ru": "Мы приготовили пуримские гостинцы"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-gifts.webp"
+    },
+    {
+      "id": "holidays-2-haggadah",
+      "he": "הגדה",
+      "niqqud": "הַגָּדָה",
+      "translit": "хагада́",
+      "ru": "пасхальная Агада",
+      "gender": "f",
+      "example": {
+        "he": "קוראים את ההגדה",
+        "translit": "корим эт хахагада",
+        "ru": "Читают пасхальную Агаду"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-haggadah.webp"
+    },
+    {
+      "id": "holidays-2-sukkah",
+      "he": "סוכה",
+      "niqqud": "סוּכָּה",
+      "translit": "сука́",
+      "ru": "шалаш на Суккот",
+      "gender": "f",
+      "example": {
+        "he": "בנינו סוכה בחצר",
+        "translit": "банину сука бахацер",
+        "ru": "Мы построили шалаш во дворе"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-sukkah.webp"
+    },
+    {
+      "id": "holidays-2-shofar",
+      "he": "שופר",
+      "niqqud": "שׁוֹפָר",
+      "translit": "шофа́р",
+      "ru": "шофар, бараний рог",
+      "gender": "m",
+      "example": {
+        "he": "שומעים שופר בראש השנה",
+        "translit": "шомим шофар берош хашана",
+        "ru": "В Рош ха-Шана слушают шофар"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-2-shofar.webp"
+    }
+  ]
+}

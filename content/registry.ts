@@ -25,6 +25,7 @@ import lesson_city_1 from "./lessons/city-1.json";
 import lesson_city_2 from "./lessons/city-2.json";
 import lesson_city_3 from "./lessons/city-3.json";
 import lesson_city_4 from "./lessons/city-4.json";
+import lesson_clinic_1 from "./lessons/clinic-1.json";
 import lesson_clothes_1 from "./lessons/clothes-1.json";
 import lesson_clothes_2 from "./lessons/clothes-2.json";
 import lesson_clothes_3 from "./lessons/clothes-3.json";
@@ -43,6 +44,7 @@ import lesson_food_3 from "./lessons/food-3.json";
 import lesson_food_4 from "./lessons/food-4.json";
 import lesson_food_5 from "./lessons/food-5.json";
 import lesson_food_6 from "./lessons/food-6.json";
+import lesson_food_7 from "./lessons/food-7.json";
 import lesson_gov_1 from "./lessons/gov-1.json";
 import lesson_gov_2 from "./lessons/gov-2.json";
 import lesson_hifil_1 from "./lessons/hifil-1.json";
@@ -52,11 +54,13 @@ import lesson_hitpael_1 from "./lessons/hitpael-1.json";
 import lesson_hitpael_2 from "./lessons/hitpael-2.json";
 import lesson_hitpael_3 from "./lessons/hitpael-3.json";
 import lesson_holidays_1 from "./lessons/holidays-1.json";
+import lesson_holidays_2 from "./lessons/holidays-2.json";
 import lesson_home_1 from "./lessons/home-1.json";
 import lesson_home_2 from "./lessons/home-2.json";
 import lesson_home_3 from "./lessons/home-3.json";
 import lesson_home_4 from "./lessons/home-4.json";
 import lesson_home_5 from "./lessons/home-5.json";
+import lesson_kitchen_1 from "./lessons/kitchen-1.json";
 import lesson_money_1 from "./lessons/money-1.json";
 import lesson_mood_1 from "./lessons/mood-1.json";
 import lesson_mood_2 from "./lessons/mood-2.json";
@@ -97,6 +101,7 @@ import lesson_qualities_4 from "./lessons/qualities-4.json";
 import lesson_qualities_5 from "./lessons/qualities-5.json";
 import lesson_shops_1 from "./lessons/shops-1.json";
 import lesson_shops_2 from "./lessons/shops-2.json";
+import lesson_shops_3 from "./lessons/shops-3.json";
 import lesson_study_1 from "./lessons/study-1.json";
 import lesson_taste_1 from "./lessons/taste-1.json";
 import lesson_time_1 from "./lessons/time-1.json";
@@ -140,6 +145,7 @@ export const lessonFiles: unknown[] = [
   lesson_city_2,
   lesson_city_3,
   lesson_city_4,
+  lesson_clinic_1,
   lesson_clothes_1,
   lesson_clothes_2,
   lesson_clothes_3,
@@ -158,6 +164,7 @@ export const lessonFiles: unknown[] = [
   lesson_food_4,
   lesson_food_5,
   lesson_food_6,
+  lesson_food_7,
   lesson_gov_1,
   lesson_gov_2,
   lesson_hifil_1,
@@ -167,11 +174,13 @@ export const lessonFiles: unknown[] = [
   lesson_hitpael_2,
   lesson_hitpael_3,
   lesson_holidays_1,
+  lesson_holidays_2,
   lesson_home_1,
   lesson_home_2,
   lesson_home_3,
   lesson_home_4,
   lesson_home_5,
+  lesson_kitchen_1,
   lesson_money_1,
   lesson_mood_1,
   lesson_mood_2,
@@ -212,6 +221,7 @@ export const lessonFiles: unknown[] = [
   lesson_qualities_5,
   lesson_shops_1,
   lesson_shops_2,
+  lesson_shops_3,
   lesson_study_1,
   lesson_taste_1,
   lesson_time_1,
