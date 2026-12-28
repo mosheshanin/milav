@@ -35,12 +35,14 @@ export function WordCard({
 }) {
   // Фраза из нескольких слов («תעודת זהות») крупным шрифтом не помещается рядом с картинкой на 360 px: шрифт меньше, перенос по словам.
   const manyWords = isPhrase(word.he);
+  // Длинной фразе рядом с картинкой тесно (на 320 px выходило по слову в строке): картинка встаёт над текстом.
+  const stacked = manyWords && word.he.replaceAll(" ", "").length >= 9;
   if (compact) {
     // На этапах письма и набора остаётся главное, чтобы холст и клавиатура помещались на экране.
     return (
       <Card className="flex items-center gap-3 py-3">
         <WordImage key={word.id} image={word.image} fallback={word.he} className="size-16" />
-        <div className="flex min-w-0 flex-1 items-center justify-between gap-3 text-right">
+        <div className={`flex min-w-0 flex-1 gap-3 text-right ${stacked ? "flex-col-reverse items-end gap-1" : "items-center justify-between"}`}>
           <div className="min-w-0">
             <div className="text-xl font-semibold">{word.ru}</div>
             <div className="text-accent">[{word.translit}]</div>
@@ -107,7 +109,7 @@ export function WordCard({
   const head = (
     <>
       <WordImage key={word.id} image={word.image} fallback={word.he} className="size-28" />
-      <div className="flex min-w-0 flex-1 flex-col items-end gap-1 text-right">
+      <div className={`flex min-w-0 flex-1 flex-col items-end gap-1 text-right ${stacked ? "w-full" : ""}`}>
         <div dir="rtl" lang="he" className={`font-hebrew font-bold leading-tight ${manyWords ? "text-4xl" : "text-5xl"}`} data-testid="word-he">
           {word.he}
         </div>
@@ -139,5 +141,5 @@ export function WordCard({
       </Card>
     );
   }
-  return <Card className="flex items-start gap-3">{head}</Card>;
+  return <Card className={stacked ? "flex flex-col items-center gap-3" : "flex items-start gap-3"}>{head}</Card>;
 }

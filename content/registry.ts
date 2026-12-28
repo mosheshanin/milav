@@ -15,6 +15,7 @@ import lesson_alphabet_4 from "./lessons/alphabet-4.json";
 import lesson_alphabet_5 from "./lessons/alphabet-5.json";
 import lesson_alphabet_6 from "./lessons/alphabet-6.json";
 import lesson_animals_1 from "./lessons/animals-1.json";
+import lesson_around_1 from "./lessons/around-1.json";
 import lesson_body_1 from "./lessons/body-1.json";
 import lesson_body_2 from "./lessons/body-2.json";
 import lesson_body_3 from "./lessons/body-3.json";
@@ -41,6 +42,7 @@ import lesson_food_2 from "./lessons/food-2.json";
 import lesson_food_3 from "./lessons/food-3.json";
 import lesson_food_4 from "./lessons/food-4.json";
 import lesson_food_5 from "./lessons/food-5.json";
+import lesson_food_6 from "./lessons/food-6.json";
 import lesson_gov_1 from "./lessons/gov-1.json";
 import lesson_gov_2 from "./lessons/gov-2.json";
 import lesson_hifil_1 from "./lessons/hifil-1.json";
@@ -49,10 +51,13 @@ import lesson_hifil_3 from "./lessons/hifil-3.json";
 import lesson_hitpael_1 from "./lessons/hitpael-1.json";
 import lesson_hitpael_2 from "./lessons/hitpael-2.json";
 import lesson_hitpael_3 from "./lessons/hitpael-3.json";
+import lesson_holidays_1 from "./lessons/holidays-1.json";
 import lesson_home_1 from "./lessons/home-1.json";
 import lesson_home_2 from "./lessons/home-2.json";
 import lesson_home_3 from "./lessons/home-3.json";
 import lesson_home_4 from "./lessons/home-4.json";
+import lesson_home_5 from "./lessons/home-5.json";
+import lesson_money_1 from "./lessons/money-1.json";
 import lesson_mood_1 from "./lessons/mood-1.json";
 import lesson_mood_2 from "./lessons/mood-2.json";
 import lesson_morning_1 from "./lessons/morning-1.json";
@@ -125,6 +130,7 @@ export const lessonFiles: unknown[] = [
   lesson_alphabet_5,
   lesson_alphabet_6,
   lesson_animals_1,
+  lesson_around_1,
   lesson_body_1,
   lesson_body_2,
   lesson_body_3,
@@ -151,6 +157,7 @@ export const lessonFiles: unknown[] = [
   lesson_food_3,
   lesson_food_4,
   lesson_food_5,
+  lesson_food_6,
   lesson_gov_1,
   lesson_gov_2,
   lesson_hifil_1,
@@ -159,10 +166,13 @@ export const lessonFiles: unknown[] = [
   lesson_hitpael_1,
   lesson_hitpael_2,
   lesson_hitpael_3,
+  lesson_holidays_1,
   lesson_home_1,
   lesson_home_2,
   lesson_home_3,
   lesson_home_4,
+  lesson_home_5,
+  lesson_money_1,
   lesson_mood_1,
   lesson_mood_2,
   lesson_morning_1,

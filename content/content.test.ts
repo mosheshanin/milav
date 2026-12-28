@@ -9,6 +9,9 @@ const CYRILLIC_TRANSLIT = /^[а-яё\- ]+$/i;
 const FINAL_LETTERS = "ךםןףץ";
 const REGULAR_FORMS_OF_FINALS = "כמנפצ";
 
+/** Заимствования, которые на иврите пишут с обычной буквой в конце: звук «п», а не «ф». */
+const PLAIN_ENDING_LOANS = new Set(["טיפ"]);
+
 describe("уроки", () => {
   it("есть хотя бы один урок", () => {
     expect(lessons.length).toBeGreaterThan(0);
@@ -61,7 +64,7 @@ describe("уроки", () => {
             letters.forEach((ch, i) => {
               const isLast = i === letters.length - 1;
               if (FINAL_LETTERS.includes(ch)) expect(isLast, `${word.he}: конечная буква не в конце слова`).toBe(true);
-              if (isLast) expect(REGULAR_FORMS_OF_FINALS.includes(ch), `${word.he}: в конце слова нужна конечная форма`).toBe(false);
+              if (isLast && !PLAIN_ENDING_LOANS.has(part)) expect(REGULAR_FORMS_OF_FINALS.includes(ch), `${word.he}: в конце слова нужна конечная форма`).toBe(false);
             });
           }
 

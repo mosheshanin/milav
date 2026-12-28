@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "home-5",
+  "topicId": "home",
+  "section": "nouns",
+  "topic": "Дом и мебель",
+  "number": 5,
+  "free": false,
+  "title": "Посуда и кухня",
+  "words": [
+    {
+      "id": "home-5-pot",
+      "he": "סיר",
+      "niqqud": "סִיר",
+      "translit": "сир",
+      "ru": "кастрюля",
+      "gender": "m",
+      "example": {
+        "he": "זה סיר גדול",
+        "translit": "зэ сир гадоль",
+        "ru": "Это большая кастрюля"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-pot.webp"
+    },
+    {
+      "id": "home-5-pan",
+      "he": "מחבת",
+      "niqqud": "מַחֲבַת",
+      "translit": "махава́т",
+      "ru": "сковорода",
+      "gender": "f",
+      "example": {
+        "he": "זאת מחבת חדשה",
+        "translit": "зот махават хадаша",
+        "ru": "Это новая сковорода"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-pan.webp"
+    },
+    {
+      "id": "home-5-oven",
+      "he": "תנור",
+      "niqqud": "תַּנּוּר",
+      "translit": "тану́р",
+      "ru": "духовка",
+      "gender": "m",
+      "example": {
+        "he": "זה תנור חם",
+        "translit": "зэ танур хам",
+        "ru": "Это горячая духовка"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-oven.webp"
+    },
+    {
+      "id": "home-5-stove",
+      "he": "כיריים",
+      "niqqud": "כִּירַיִים",
+      "translit": "кира́им",
+      "ru": "плита",
+      "gender": "f",
+      "example": {
+        "he": "אלה כיריים חדשות",
+        "translit": "эле кираим хадашот",
+        "ru": "Это новая плита"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-stove.webp"
+    },
+    {
+      "id": "home-5-kettle",
+      "he": "קומקום",
+      "niqqud": "קוּמְקוּם",
+      "translit": "кумку́м",
+      "ru": "чайник",
+      "gender": "m",
+      "example": {
+        "he": "זה קומקום חשמלי",
+        "translit": "зэ кумкум хашмали",
+        "ru": "Это электрический чайник"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-kettle.webp"
+    },
+    {
+      "id": "home-5-bowl",
+      "he": "קערה",
+      "niqqud": "קְעָרָה",
+      "translit": "кеара́",
+      "ru": "миска",
+      "gender": "f",
+      "example": {
+        "he": "זאת קערה גדולה",
+        "translit": "зот кеара гдола",
+        "ru": "Это большая миска"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-bowl.webp"
+    },
+    {
+      "id": "home-5-jar",
+      "he": "צנצנת",
+      "niqqud": "צִנְצֶנֶת",
+      "translit": "цинце́нет",
+      "ru": "банка",
+      "gender": "f",
+      "example": {
+        "he": "זאת צנצנת ריקה",
+        "translit": "зот цинценет река",
+        "ru": "Это пустая банка"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-jar.webp"
+    },
+    {
+      "id": "home-5-bottle",
+      "he": "בקבוק",
+      "niqqud": "בַּקְבּוּק",
+      "translit": "бакбу́к",
+      "ru": "бутылка",
+      "gender": "m",
+      "example": {
+        "he": "זה בקבוק מים",
+        "translit": "зэ бакбук маим",
+        "ru": "Это бутылка воды"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-bottle.webp"
+    },
+    {
+      "id": "home-5-napkin",
+      "he": "מפית",
+      "niqqud": "מַפִּית",
+      "translit": "мапи́т",
+      "ru": "салфетка",
+      "gender": "f",
+      "example": {
+        "he": "זאת מפית לבנה",
+        "translit": "зот мапит левана",
+        "ru": "Это белая салфетка"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-napkin.webp"
+    },
+    {
+      "id": "home-5-tray",
+      "he": "מגש",
+      "niqqud": "מַגָּשׁ",
+      "translit": "мага́ш",
+      "ru": "поднос",
+      "gender": "m",
+      "example": {
+        "he": "זה מגש קטן",
+        "translit": "зэ магаш катан",
+        "ru": "Это маленький поднос"
+      },
+      "reviewed": false,
+      "image": "/words/home-5-tray.webp"
+    }
+  ]
+}

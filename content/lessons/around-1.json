@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "id": "around-1",
+  "topicId": "around",
+  "section": "basics",
+  "topic": "В городе",
+  "number": 1,
+  "free": true,
+  "title": "Как добраться",
+  "words": [
+    {
+      "id": "around-1-how-get",
+      "he": "איך מגיעים לשם",
+      "niqqud": "אֵיךְ מַגִּיעִים לְשָׁם",
+      "translit": "эйх магии́м леша́м",
+      "ru": "как туда добраться",
+      "example": {
+        "he": "סליחה איך מגיעים לשם",
+        "translit": "слиха эйх магиим лешам",
+        "ru": "Извините, как туда добраться?"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-how-get.webp"
+    },
+    {
+      "id": "around-1-where-stop",
+      "he": "איפה התחנה",
+      "niqqud": "אֵיפֹה הַתַּחֲנָה",
+      "translit": "эйфо́ хатахана́",
+      "ru": "где остановка",
+      "example": {
+        "he": "איפה התחנה של האוטובוס",
+        "translit": "эйфо хатахана шель хаотобус",
+        "ru": "Где остановка автобуса?"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-where-stop.webp"
+    },
+    {
+      "id": "around-1-far",
+      "he": "זה רחוק מכאן",
+      "niqqud": "זֶה רָחוֹק מִכָּאן",
+      "translit": "зэ рахо́к мика́н",
+      "ru": "это далеко отсюда",
+      "example": {
+        "he": "כן זה רחוק מכאן",
+        "translit": "кен зэ рахок микан",
+        "ru": "Да это далеко отсюда"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-far.webp"
+    },
+    {
+      "id": "around-1-stop-here",
+      "he": "תעצור כאן בבקשה",
+      "niqqud": "תַּעֲצוֹר כָּאן בְּבַקָּשָׁה",
+      "translit": "таацо́р кан бевакаша́",
+      "ru": "остановите здесь, пожалуйста (мужчине)",
+      "example": {
+        "he": "נהג תעצור כאן בבקשה",
+        "translit": "нахаг таацор кан бевакаша",
+        "ru": "Водитель, остановите здесь, пожалуйста"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-stop-here.webp"
+    },
+    {
+      "id": "around-1-straight",
+      "he": "ישר עד הסוף",
+      "niqqud": "יָשָׁר עַד הַסּוֹף",
+      "translit": "яша́р ад хасо́ф",
+      "ru": "прямо до конца",
+      "example": {
+        "he": "לך ישר עד הסוף",
+        "translit": "лех яшар ад хасоф",
+        "ru": "Идите прямо до конца"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-straight.webp"
+    },
+    {
+      "id": "around-1-turn-right",
+      "he": "פנה ימינה",
+      "niqqud": "פְּנֵה יָמִינָה",
+      "translit": "пне ями́на",
+      "ru": "поверните направо (мужчине)",
+      "example": {
+        "he": "פנה ימינה ברמזור",
+        "translit": "пне ямина барамзор",
+        "ru": "Поверните направо на светофоре"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-turn-right.webp"
+    },
+    {
+      "id": "around-1-turn-left",
+      "he": "פנה שמאלה",
+      "niqqud": "פְּנֵה שְׂמֹאלָה",
+      "translit": "пне смо́ла",
+      "ru": "поверните налево (мужчине)",
+      "example": {
+        "he": "פנה שמאלה בכיכר",
+        "translit": "пне смола бакикар",
+        "ru": "Поверните налево на площади"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-turn-left.webp"
+    },
+    {
+      "id": "around-1-near-bank",
+      "he": "ליד הבנק",
+      "niqqud": "לְיַד הַבַּנְק",
+      "translit": "лея́д хаба́нк",
+      "ru": "возле банка",
+      "example": {
+        "he": "התחנה ליד הבנק",
+        "translit": "хатахана леяд хабанк",
+        "ru": "Остановка возле банка"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-near-bank.webp"
+    },
+    {
+      "id": "around-1-opposite",
+      "he": "מול התחנה",
+      "niqqud": "מוּל הַתַּחֲנָה",
+      "translit": "муль хатахана́",
+      "ru": "напротив остановки",
+      "example": {
+        "he": "החנות מול התחנה",
+        "translit": "хаханут муль хатахана",
+        "ru": "Магазин напротив остановки"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-opposite.webp"
+    },
+    {
+      "id": "around-1-which-line",
+      "he": "איזה קו זה",
+      "niqqud": "אֵיזֶה קַו זֶה",
+      "translit": "э́йзэ кав зэ",
+      "ru": "какой это маршрут",
+      "example": {
+        "he": "סליחה איזה קו זה",
+        "translit": "слиха эйзэ кав зэ",
+        "ru": "Извините, какой это маршрут?"
+      },
+      "reviewed": false,
+      "image": "/words/around-1-which-line.webp"
+    }
+  ]
+}

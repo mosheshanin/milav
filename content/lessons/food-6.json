@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "food-6",
+  "topicId": "food",
+  "section": "nouns",
+  "topic": "Еда",
+  "number": 6,
+  "free": false,
+  "title": "В кафе",
+  "words": [
+    {
+      "id": "food-6-menu",
+      "he": "תפריט",
+      "niqqud": "תַּפְרִיט",
+      "translit": "тафри́т",
+      "ru": "меню",
+      "gender": "m",
+      "example": {
+        "he": "איפה התפריט",
+        "translit": "эйфо хатафрит",
+        "ru": "Где меню?"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-menu.webp"
+    },
+    {
+      "id": "food-6-waiter",
+      "he": "מלצר",
+      "niqqud": "מֶלְצַר",
+      "translit": "мельца́р",
+      "ru": "официант",
+      "gender": "m",
+      "example": {
+        "he": "זה מלצר טוב",
+        "translit": "зэ мельцар тов",
+        "ru": "Это хороший официант"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-waiter.webp"
+    },
+    {
+      "id": "food-6-bill",
+      "he": "חשבון",
+      "niqqud": "חֶשְׁבּוֹן",
+      "translit": "хешбо́н",
+      "ru": "счёт",
+      "gender": "m",
+      "example": {
+        "he": "אפשר חשבון",
+        "translit": "эфшар хешбон",
+        "ru": "Можно счёт?"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-bill.webp"
+    },
+    {
+      "id": "food-6-tip",
+      "he": "טיפ",
+      "niqqud": "טִיפּ",
+      "translit": "тип",
+      "ru": "чаевые",
+      "gender": "m",
+      "example": {
+        "he": "זה טיפ למלצר",
+        "translit": "зэ тип ламельцар",
+        "ru": "Это чаевые официанту"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-tip.webp"
+    },
+    {
+      "id": "food-6-portion",
+      "he": "מנה",
+      "niqqud": "מָנָה",
+      "translit": "мана́",
+      "ru": "порция, блюдо",
+      "gender": "f",
+      "example": {
+        "he": "זאת מנה גדולה",
+        "translit": "зот мана гдола",
+        "ru": "Это большая порция"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-portion.webp"
+    },
+    {
+      "id": "food-6-dessert",
+      "he": "קינוח",
+      "niqqud": "קִינּוּחַ",
+      "translit": "кину́ах",
+      "ru": "десерт",
+      "gender": "m",
+      "example": {
+        "he": "זה קינוח מתוק",
+        "translit": "зэ кинуах маток",
+        "ru": "Это сладкий десерт"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-dessert.webp"
+    },
+    {
+      "id": "food-6-drink",
+      "he": "שתייה",
+      "niqqud": "שְׁתִיָּיה",
+      "translit": "штия́",
+      "ru": "питьё, напитки",
+      "gender": "f",
+      "example": {
+        "he": "זאת שתייה קרה",
+        "translit": "зот штия кара",
+        "ru": "Это холодный напиток"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-drink.webp"
+    },
+    {
+      "id": "food-6-wine",
+      "he": "יין",
+      "niqqud": "יַיִן",
+      "translit": "я́ин",
+      "ru": "вино",
+      "gender": "m",
+      "example": {
+        "he": "זה יין אדום",
+        "translit": "зэ яин адом",
+        "ru": "Это красное вино"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-wine.webp"
+    },
+    {
+      "id": "food-6-beer",
+      "he": "בירה",
+      "niqqud": "בִּירָה",
+      "translit": "би́ра",
+      "ru": "пиво",
+      "gender": "f",
+      "example": {
+        "he": "זאת בירה קרה",
+        "translit": "зот бира кара",
+        "ru": "Это холодное пиво"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-beer.webp"
+    },
+    {
+      "id": "food-6-ice",
+      "he": "קרח",
+      "niqqud": "קֶרַח",
+      "translit": "ке́рах",
+      "ru": "лёд",
+      "gender": "m",
+      "example": {
+        "he": "אפשר בלי קרח",
+        "translit": "эфшар бли керах",
+        "ru": "Можно без льда?"
+      },
+      "reviewed": false,
+      "image": "/words/food-6-ice.webp"
+    }
+  ]
+}

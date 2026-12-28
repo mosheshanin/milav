@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "holidays-1",
+  "topicId": "holidays",
+  "section": "nouns",
+  "topic": "Праздники",
+  "number": 1,
+  "free": true,
+  "title": "Главные праздники",
+  "words": [
+    {
+      "id": "holidays-1-rosh",
+      "he": "ראש השנה",
+      "niqqud": "רֹאשׁ הַשָּׁנָה",
+      "translit": "рош хашана́",
+      "ru": "Рош ха-Шана, еврейский Новый год",
+      "gender": "m",
+      "example": {
+        "he": "ראש השנה בספטמבר",
+        "translit": "рош хашана бесептембер",
+        "ru": "Рош ха-Шана в сентябре"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-rosh.webp"
+    },
+    {
+      "id": "holidays-1-kipur",
+      "he": "יום כיפור",
+      "niqqud": "יוֹם כִּיפּוּר",
+      "translit": "йом кипу́р",
+      "ru": "Йом-Киппур, День искупления",
+      "gender": "m",
+      "example": {
+        "he": "היום יום כיפור",
+        "translit": "хайом йом кипур",
+        "ru": "Сегодня Йом-Киппур"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-kipur.webp"
+    },
+    {
+      "id": "holidays-1-sukot",
+      "he": "סוכות",
+      "niqqud": "סוּכּוֹת",
+      "translit": "суко́т",
+      "ru": "Суккот",
+      "gender": "m",
+      "example": {
+        "he": "סוכות שמח",
+        "translit": "сукот самеах",
+        "ru": "Весёлого Суккота!"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-sukot.webp"
+    },
+    {
+      "id": "holidays-1-hanuka",
+      "he": "חנוכה",
+      "niqqud": "חֲנוּכָּה",
+      "translit": "ханука́",
+      "ru": "Ханука",
+      "gender": "m",
+      "example": {
+        "he": "חנוכה שמח",
+        "translit": "ханука самеах",
+        "ru": "Весёлой Хануки!"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-hanuka.webp"
+    },
+    {
+      "id": "holidays-1-purim",
+      "he": "פורים",
+      "niqqud": "פּוּרִים",
+      "translit": "пури́м",
+      "ru": "Пурим",
+      "gender": "m",
+      "example": {
+        "he": "פורים שמח",
+        "translit": "пурим самеах",
+        "ru": "Весёлого Пурима!"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-purim.webp"
+    },
+    {
+      "id": "holidays-1-pesah",
+      "he": "פסח",
+      "niqqud": "פֶּסַח",
+      "translit": "пе́сах",
+      "ru": "Песах",
+      "gender": "m",
+      "example": {
+        "he": "פסח שמח",
+        "translit": "песах самеах",
+        "ru": "Счастливого Песаха!"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-pesah.webp"
+    },
+    {
+      "id": "holidays-1-shavuot",
+      "he": "שבועות",
+      "niqqud": "שָׁבוּעוֹת",
+      "translit": "шавуо́т",
+      "ru": "Шавуот",
+      "gender": "m",
+      "example": {
+        "he": "שבועות שמח",
+        "translit": "шавуот самеах",
+        "ru": "Счастливого Шавуота!"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-shavuot.webp"
+    },
+    {
+      "id": "holidays-1-independence",
+      "he": "יום העצמאות",
+      "niqqud": "יוֹם הָעַצְמָאוּת",
+      "translit": "йом хаацмау́т",
+      "ru": "День независимости",
+      "gender": "m",
+      "example": {
+        "he": "מחר יום העצמאות",
+        "translit": "махар йом хаацмаут",
+        "ru": "Завтра День независимости"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-independence.webp"
+    },
+    {
+      "id": "holidays-1-hanukiya",
+      "he": "חנוכייה",
+      "niqqud": "חֲנוּכִּיָּיה",
+      "translit": "ханукия́",
+      "ru": "ханукия, ханукальный светильник",
+      "gender": "f",
+      "example": {
+        "he": "זאת חנוכייה יפה",
+        "translit": "зот ханукия яфа",
+        "ru": "Это красивая ханукия"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-hanukiya.webp"
+    },
+    {
+      "id": "holidays-1-matza",
+      "he": "מצה",
+      "niqqud": "מַצָּה",
+      "translit": "маца́",
+      "ru": "маца",
+      "gender": "f",
+      "example": {
+        "he": "זאת מצה טרייה",
+        "translit": "зот маца трия",
+        "ru": "Это свежая маца"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-1-matza.webp"
+    }
+  ]
+}

@@ -57,6 +57,9 @@ export const TOPIC_EMOJI: Record<string, string> = {
   weak: "🍃",
   taste: "🍯",
   morning: "☀️",
+  around: "🧭",
+  holidays: "🎁",
+  money: "💰",
 };
 
 /** По id урока. */
@@ -169,6 +172,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "weak-6": "👀",
   "taste-1": "🍉",
   "morning-1": "🌅",
+  "home-5": "🍽️",
+  "food-6": "🍉",
+  "around-1": "📍",
+  "holidays-1": "🎁",
+  "money-1": "💰",
 };
 
 export function sectionEmoji(section: Section): string {

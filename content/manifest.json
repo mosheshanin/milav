@@ -291,6 +291,23 @@
       "v": "a473806550"
     },
     {
+      "id": "around-1",
+      "topicId": "around",
+      "section": "basics",
+      "topic": "В городе",
+      "number": 1,
+      "free": true,
+      "title": "Как добраться",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "fb396c8349"
+    },
+    {
       "id": "body-1",
       "topicId": "body",
       "section": "nouns",
@@ -733,6 +750,23 @@
       "v": "ff43b11763"
     },
     {
+      "id": "food-6",
+      "topicId": "food",
+      "section": "nouns",
+      "topic": "Еда",
+      "number": 6,
+      "free": false,
+      "title": "В кафе",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "5917578c54"
+    },
+    {
       "id": "gov-1",
       "topicId": "gov",
       "section": "nouns",
@@ -869,6 +903,23 @@
       "v": "1b2f7526c1"
     },
     {
+      "id": "holidays-1",
+      "topicId": "holidays",
+      "section": "nouns",
+      "topic": "Праздники",
+      "number": 1,
+      "free": true,
+      "title": "Главные праздники",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "5a375d2ac0"
+    },
+    {
       "id": "home-1",
       "topicId": "home",
       "section": "nouns",
@@ -935,6 +986,40 @@
         "type"
       ],
       "v": "5465392d53"
+    },
+    {
+      "id": "home-5",
+      "topicId": "home",
+      "section": "nouns",
+      "topic": "Дом и мебель",
+      "number": 5,
+      "free": false,
+      "title": "Посуда и кухня",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "5f307597bc"
+    },
+    {
+      "id": "money-1",
+      "topicId": "money",
+      "section": "verbs",
+      "topic": "Деньги и вещи",
+      "number": 1,
+      "free": true,
+      "title": "Купить, вернуть, обменять",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "1e0dd39669"
     },
     {
       "id": "mood-1",
@@ -1873,8 +1958,8 @@
     }
   ],
   "info": {
-    "totalWords": 1020,
-    "totalLessons": 108,
+    "totalWords": 1070,
+    "totalLessons": 113,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -1911,6 +1996,13 @@
         "title": "Животные",
         "lessonIds": [
           "animals-1"
+        ]
+      },
+      {
+        "id": "around",
+        "title": "В городе",
+        "lessonIds": [
+          "around-1"
         ]
       },
       {
@@ -1978,7 +2070,8 @@
           "food-2",
           "food-3",
           "food-4",
-          "food-5"
+          "food-5",
+          "food-6"
         ]
       },
       {
@@ -2008,13 +2101,28 @@
         ]
       },
       {
+        "id": "holidays",
+        "title": "Праздники",
+        "lessonIds": [
+          "holidays-1"
+        ]
+      },
+      {
         "id": "home",
         "title": "Дом и мебель",
         "lessonIds": [
           "home-1",
           "home-2",
           "home-3",
-          "home-4"
+          "home-4",
+          "home-5"
+        ]
+      },
+      {
+        "id": "money",
+        "title": "Деньги и вещи",
+        "lessonIds": [
+          "money-1"
         ]
       },
       {
