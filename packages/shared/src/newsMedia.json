@@ -355,5 +355,21 @@
       "height": 1688,
       "bytes": 118699
     }
+  ],
+  "2026-12-28-morning-lessons": [
+    {
+      "file": "news/2026-12-28-morning-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 170047
+    },
+    {
+      "file": "news/2026-12-28-morning-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 175616
+    }
   ]
 }
