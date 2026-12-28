@@ -403,5 +403,21 @@
       "height": 1688,
       "bytes": 152903
     }
+  ],
+  "2026-12-28-move-lessons": [
+    {
+      "file": "news/2026-12-28-move-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 176475
+    },
+    {
+      "file": "news/2026-12-28-move-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 145615
+    }
   ]
 }
