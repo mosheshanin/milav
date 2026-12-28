@@ -18,9 +18,11 @@
       "example": {
         "he": "זאת עבודה קשה",
         "translit": "зот авода каша",
-        "ru": "Это тяжёлая работа"
+        "ru": "Это тяжёлая работа",
+        "audio": "/audio/work-1-work-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-work.mp3"
     },
     {
       "id": "work-1-worker",
@@ -32,9 +34,11 @@
       "example": {
         "he": "זה עובד חדש",
         "translit": "зэ овед хадаш",
-        "ru": "Это новый сотрудник"
+        "ru": "Это новый сотрудник",
+        "audio": "/audio/work-1-worker-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-worker.mp3"
     },
     {
       "id": "work-1-manager",
@@ -46,9 +50,11 @@
       "example": {
         "he": "זה מנהל טוב",
         "translit": "зэ менахель тов",
-        "ru": "Это хороший начальник"
+        "ru": "Это хороший начальник",
+        "audio": "/audio/work-1-manager-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-manager.mp3"
     },
     {
       "id": "work-1-salary",
@@ -60,9 +66,11 @@
       "example": {
         "he": "זאת משכורת טובה",
         "translit": "зот маскорет това",
-        "ru": "Это хорошая зарплата"
+        "ru": "Это хорошая зарплата",
+        "audio": "/audio/work-1-salary-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-salary.mp3"
     },
     {
       "id": "work-1-shift",
@@ -74,9 +82,11 @@
       "example": {
         "he": "זאת משמרת ארוכה",
         "translit": "зот мишмерет аруха",
-        "ru": "Это длинная смена"
+        "ru": "Это длинная смена",
+        "audio": "/audio/work-1-shift-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-shift.mp3"
     },
     {
       "id": "work-1-vacation",
@@ -88,9 +98,11 @@
       "example": {
         "he": "זאת חופשה קצרה",
         "translit": "зот хуфша кцара",
-        "ru": "Это короткий отпуск"
+        "ru": "Это короткий отпуск",
+        "audio": "/audio/work-1-vacation-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-vacation.mp3"
     },
     {
       "id": "work-1-meeting",
@@ -102,9 +114,11 @@
       "example": {
         "he": "זאת פגישה חשובה",
         "translit": "зот пгиша хашува",
-        "ru": "Это важная встреча"
+        "ru": "Это важная встреча",
+        "audio": "/audio/work-1-meeting-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-meeting.mp3"
     },
     {
       "id": "work-1-profession",
@@ -116,9 +130,11 @@
       "example": {
         "he": "זה מקצוע טוב",
         "translit": "зэ микцоа тов",
-        "ru": "Это хорошая профессия"
+        "ru": "Это хорошая профессия",
+        "audio": "/audio/work-1-profession-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-profession.mp3"
     },
     {
       "id": "work-1-team",
@@ -130,9 +146,11 @@
       "example": {
         "he": "זה צוות טוב",
         "translit": "зэ цевет тов",
-        "ru": "Это хорошая команда"
+        "ru": "Это хорошая команда",
+        "audio": "/audio/work-1-team-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-team.mp3"
     },
     {
       "id": "work-1-interview",
@@ -144,9 +162,11 @@
       "example": {
         "he": "זה ראיון עבודה חשוב",
         "translit": "зэ реайон авода хашув",
-        "ru": "Это важное собеседование"
+        "ru": "Это важное собеседование",
+        "audio": "/audio/work-1-interview-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-1-interview.mp3"
     }
   ]
 }

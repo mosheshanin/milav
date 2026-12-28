@@ -17,9 +17,11 @@
       "example": {
         "he": "זה הבית שלי",
         "translit": "зэ хабайит шели",
-        "ru": "Это мой дом"
+        "ru": "Это мой дом",
+        "audio": "/audio/pronouns-4-my-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-my.mp3"
     },
     {
       "id": "pronouns-4-your",
@@ -30,9 +32,11 @@
       "example": {
         "he": "איפה הטלפון שלך",
         "translit": "эйфо хателефон шелха",
-        "ru": "Где твой телефон?"
+        "ru": "Где твой телефон?",
+        "audio": "/audio/pronouns-4-your-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-your.mp3"
     },
     {
       "id": "pronouns-4-his",
@@ -43,9 +47,11 @@
       "example": {
         "he": "זה הכלב שלו",
         "translit": "зэ хакелев шело",
-        "ru": "Это его собака"
+        "ru": "Это его собака",
+        "audio": "/audio/pronouns-4-his-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-his.mp3"
     },
     {
       "id": "pronouns-4-her",
@@ -56,9 +62,11 @@
       "example": {
         "he": "זאת המכונית שלה",
         "translit": "зот хамехонит шела",
-        "ru": "Это её машина"
+        "ru": "Это её машина",
+        "audio": "/audio/pronouns-4-her-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-her.mp3"
     },
     {
       "id": "pronouns-4-our",
@@ -69,9 +77,11 @@
       "example": {
         "he": "זאת הדירה שלנו",
         "translit": "зот хадира шелану",
-        "ru": "Это наша квартира"
+        "ru": "Это наша квартира",
+        "audio": "/audio/pronouns-4-our-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-our.mp3"
     },
     {
       "id": "pronouns-4-to-me",
@@ -82,9 +92,11 @@
       "example": {
         "he": "קשה לי",
         "translit": "каше ли",
-        "ru": "Мне трудно"
+        "ru": "Мне трудно",
+        "audio": "/audio/pronouns-4-to-me-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-to-me.mp3"
     },
     {
       "id": "pronouns-4-to-you",
@@ -95,9 +107,11 @@
       "example": {
         "he": "מה יש לך",
         "translit": "ма йеш леха",
-        "ru": "Что с тобой?"
+        "ru": "Что с тобой?",
+        "audio": "/audio/pronouns-4-to-you-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-to-you.mp3"
     },
     {
       "id": "pronouns-4-to-him",
@@ -108,9 +122,11 @@
       "example": {
         "he": "יש לו אח",
         "translit": "йеш ло ах",
-        "ru": "У него есть брат"
+        "ru": "У него есть брат",
+        "audio": "/audio/pronouns-4-to-him-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-to-him.mp3"
     },
     {
       "id": "pronouns-4-to-her",
@@ -121,9 +137,11 @@
       "example": {
         "he": "קר לה",
         "translit": "кар ла",
-        "ru": "Ей холодно"
+        "ru": "Ей холодно",
+        "audio": "/audio/pronouns-4-to-her-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-to-her.mp3"
     },
     {
       "id": "pronouns-4-to-us",
@@ -134,9 +152,11 @@
       "example": {
         "he": "אין לנו זמן",
         "translit": "эйн лану зман",
-        "ru": "У нас нет времени"
+        "ru": "У нас нет времени",
+        "audio": "/audio/pronouns-4-to-us-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/pronouns-4-to-us.mp3"
     }
   ]
 }

@@ -18,9 +18,11 @@
       "example": {
         "he": "זה ספר מעניין",
         "translit": "зэ сефер меаньен",
-        "ru": "Это интересная книга"
+        "ru": "Это интересная книга",
+        "audio": "/audio/study-1-book-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-book.mp3"
     },
     {
       "id": "study-1-notebook",
@@ -32,9 +34,11 @@
       "example": {
         "he": "זאת מחברת חדשה",
         "translit": "зот махберет хадаша",
-        "ru": "Это новая тетрадь"
+        "ru": "Это новая тетрадь",
+        "audio": "/audio/study-1-notebook-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-notebook.mp3"
     },
     {
       "id": "study-1-pen",
@@ -46,9 +50,11 @@
       "example": {
         "he": "זה עט כחול",
         "translit": "зэ эт кахоль",
-        "ru": "Это синяя ручка"
+        "ru": "Это синяя ручка",
+        "audio": "/audio/study-1-pen-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-pen.mp3"
     },
     {
       "id": "study-1-pencil",
@@ -60,9 +66,11 @@
       "example": {
         "he": "זה עיפרון קצר",
         "translit": "зэ ипарон кацар",
-        "ru": "Это короткий карандаш"
+        "ru": "Это короткий карандаш",
+        "audio": "/audio/study-1-pencil-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-pencil.mp3"
     },
     {
       "id": "study-1-lesson",
@@ -74,9 +82,11 @@
       "example": {
         "he": "זה שיעור קל",
         "translit": "зэ шиур каль",
-        "ru": "Это лёгкий урок"
+        "ru": "Это лёгкий урок",
+        "audio": "/audio/study-1-lesson-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-lesson.mp3"
     },
     {
       "id": "study-1-class",
@@ -88,9 +98,11 @@
       "example": {
         "he": "זאת כיתה גדולה",
         "translit": "зот кита гдола",
-        "ru": "Это большой класс"
+        "ru": "Это большой класс",
+        "audio": "/audio/study-1-class-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-class.mp3"
     },
     {
       "id": "study-1-teacher",
@@ -102,9 +114,11 @@
       "example": {
         "he": "זה מורה טוב",
         "translit": "зэ морэ тов",
-        "ru": "Это хороший учитель"
+        "ru": "Это хороший учитель",
+        "audio": "/audio/study-1-teacher-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-teacher.mp3"
     },
     {
       "id": "study-1-pupil",
@@ -116,9 +130,11 @@
       "example": {
         "he": "זה תלמיד חדש",
         "translit": "зэ тальмид хадаш",
-        "ru": "Это новый ученик"
+        "ru": "Это новый ученик",
+        "audio": "/audio/study-1-pupil-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-pupil.mp3"
     },
     {
       "id": "study-1-ulpan",
@@ -130,9 +146,11 @@
       "example": {
         "he": "זה אולפן טוב",
         "translit": "зэ ульпан тов",
-        "ru": "Это хороший ульпан"
+        "ru": "Это хороший ульпан",
+        "audio": "/audio/study-1-ulpan-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-ulpan.mp3"
     },
     {
       "id": "study-1-exam",
@@ -144,9 +162,11 @@
       "example": {
         "he": "זה מבחן קשה",
         "translit": "зэ мивхан каше",
-        "ru": "Это трудный экзамен"
+        "ru": "Это трудный экзамен",
+        "audio": "/audio/study-1-exam-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/study-1-exam.mp3"
     }
   ]
 }

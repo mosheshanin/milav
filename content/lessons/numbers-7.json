@@ -18,10 +18,12 @@
       "example": {
         "he": "מאתיים שקלים",
         "translit": "матаим шкалим",
-        "ru": "Двести шекелей"
+        "ru": "Двести шекелей",
+        "audio": "/audio/numbers-7-two-hundred-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-two-hundred.svg"
+      "image": "/words/numbers-7-two-hundred.svg",
+      "audio": "/audio/numbers-7-two-hundred.mp3"
     },
     {
       "id": "numbers-7-three-hundred",
@@ -33,10 +35,12 @@
       "example": {
         "he": "שלוש מאות איש",
         "translit": "шлош меот иш",
-        "ru": "Триста человек"
+        "ru": "Триста человек",
+        "audio": "/audio/numbers-7-three-hundred-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-three-hundred.svg"
+      "image": "/words/numbers-7-three-hundred.svg",
+      "audio": "/audio/numbers-7-three-hundred.mp3"
     },
     {
       "id": "numbers-7-four-hundred",
@@ -48,10 +52,12 @@
       "example": {
         "he": "ארבע מאות גרם",
         "translit": "арба меот грам",
-        "ru": "Четыреста граммов"
+        "ru": "Четыреста граммов",
+        "audio": "/audio/numbers-7-four-hundred-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-four-hundred.svg"
+      "image": "/words/numbers-7-four-hundred.svg",
+      "audio": "/audio/numbers-7-four-hundred.mp3"
     },
     {
       "id": "numbers-7-five-hundred",
@@ -63,10 +69,12 @@
       "example": {
         "he": "חמש מאות מטר",
         "translit": "хамеш меот метер",
-        "ru": "Пятьсот метров"
+        "ru": "Пятьсот метров",
+        "audio": "/audio/numbers-7-five-hundred-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-five-hundred.svg"
+      "image": "/words/numbers-7-five-hundred.svg",
+      "audio": "/audio/numbers-7-five-hundred.mp3"
     },
     {
       "id": "numbers-7-thousand",
@@ -78,10 +86,12 @@
       "example": {
         "he": "אלף תודות",
         "translit": "элеф тодот",
-        "ru": "Тысяча благодарностей"
+        "ru": "Тысяча благодарностей",
+        "audio": "/audio/numbers-7-thousand-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-thousand.svg"
+      "image": "/words/numbers-7-thousand.svg",
+      "audio": "/audio/numbers-7-thousand.mp3"
     },
     {
       "id": "numbers-7-two-thousand",
@@ -93,10 +103,12 @@
       "example": {
         "he": "אלפיים שנה",
         "translit": "альпаим шана",
-        "ru": "Две тысячи лет"
+        "ru": "Две тысячи лет",
+        "audio": "/audio/numbers-7-two-thousand-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-two-thousand.svg"
+      "image": "/words/numbers-7-two-thousand.svg",
+      "audio": "/audio/numbers-7-two-thousand.mp3"
     },
     {
       "id": "numbers-7-three-thousand",
@@ -108,10 +120,12 @@
       "example": {
         "he": "שלושת אלפים שקלים",
         "translit": "шлошет алафим шкалим",
-        "ru": "Три тысячи шекелей"
+        "ru": "Три тысячи шекелей",
+        "audio": "/audio/numbers-7-three-thousand-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-three-thousand.svg"
+      "image": "/words/numbers-7-three-thousand.svg",
+      "audio": "/audio/numbers-7-three-thousand.mp3"
     },
     {
       "id": "numbers-7-ten-thousand",
@@ -123,10 +137,12 @@
       "example": {
         "he": "עשרת אלפים צעדים",
         "translit": "асерет алафим цеадим",
-        "ru": "Десять тысяч шагов"
+        "ru": "Десять тысяч шагов",
+        "audio": "/audio/numbers-7-ten-thousand-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-ten-thousand.svg"
+      "image": "/words/numbers-7-ten-thousand.svg",
+      "audio": "/audio/numbers-7-ten-thousand.mp3"
     },
     {
       "id": "numbers-7-hundred-thousand",
@@ -138,10 +154,12 @@
       "example": {
         "he": "מאה אלף תושבים",
         "translit": "меа элеф тошавим",
-        "ru": "Сто тысяч жителей"
+        "ru": "Сто тысяч жителей",
+        "audio": "/audio/numbers-7-hundred-thousand-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-hundred-thousand.svg"
+      "image": "/words/numbers-7-hundred-thousand.svg",
+      "audio": "/audio/numbers-7-hundred-thousand.mp3"
     },
     {
       "id": "numbers-7-million",
@@ -153,10 +171,12 @@
       "example": {
         "he": "מיליון דולר",
         "translit": "мильон долар",
-        "ru": "Миллион долларов"
+        "ru": "Миллион долларов",
+        "audio": "/audio/numbers-7-million-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/numbers-7-million.svg"
+      "image": "/words/numbers-7-million.svg",
+      "audio": "/audio/numbers-7-million.mp3"
     }
   ]
 }
