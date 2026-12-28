@@ -22,8 +22,10 @@
         "female": {
           "he": "אני מתעוררת בשבע",
           "translit": "ани миторерет бешева",
-          "ru": "Я просыпаюсь в семь"
-        }
+          "ru": "Я просыпаюсь в семь",
+          "audio": "/audio/morning-1-wake-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-wake-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -32,148 +34,176 @@
           "ms": {
             "he": "מתעורר",
             "niqqud": "מִתְעוֹרֵר",
-            "translit": "миторе́р"
+            "translit": "миторе́р",
+            "audio": "/audio/morning-1-wake-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתעוררת",
             "niqqud": "מִתְעוֹרֶרֶת",
-            "translit": "миторе́рет"
+            "translit": "миторе́рет",
+            "audio": "/audio/morning-1-wake-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתעוררים",
             "niqqud": "מִתְעוֹרְרִים",
-            "translit": "миторери́м"
+            "translit": "миторери́м",
+            "audio": "/audio/morning-1-wake-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתעוררות",
             "niqqud": "מִתְעוֹרְרוֹת",
-            "translit": "митореро́т"
+            "translit": "митореро́т",
+            "audio": "/audio/morning-1-wake-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התעוררתי",
             "niqqud": "הִתְעוֹרַרְתִּי",
-            "translit": "хитора́рти"
+            "translit": "хитора́рти",
+            "audio": "/audio/morning-1-wake-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התעוררת",
             "niqqud": "הִתְעוֹרַרְתָּ",
-            "translit": "хитора́рта"
+            "translit": "хитора́рта",
+            "audio": "/audio/morning-1-wake-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התעוררת",
             "niqqud": "הִתְעוֹרַרְתְּ",
-            "translit": "хитора́рт"
+            "translit": "хитора́рт",
+            "audio": "/audio/morning-1-wake-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התעורר",
             "niqqud": "הִתְעוֹרֵר",
-            "translit": "хиторе́р"
+            "translit": "хиторе́р",
+            "audio": "/audio/morning-1-wake-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התעוררה",
             "niqqud": "הִתְעוֹרְרָה",
-            "translit": "хиторера́"
+            "translit": "хиторера́",
+            "audio": "/audio/morning-1-wake-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התעוררנו",
             "niqqud": "הִתְעוֹרַרְנוּ",
-            "translit": "хитора́рну"
+            "translit": "хитора́рну",
+            "audio": "/audio/morning-1-wake-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התעוררתם",
             "niqqud": "הִתְעוֹרַרְתֶּם",
-            "translit": "хиторарте́м"
+            "translit": "хиторарте́м",
+            "audio": "/audio/morning-1-wake-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התעוררתן",
             "niqqud": "הִתְעוֹרַרְתֶּן",
-            "translit": "хиторарте́н"
+            "translit": "хиторарте́н",
+            "audio": "/audio/morning-1-wake-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התעוררו",
             "niqqud": "הִתְעוֹרְרוּ",
-            "translit": "хитореру́"
+            "translit": "хитореру́",
+            "audio": "/audio/morning-1-wake-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתעורר",
             "niqqud": "אֶתְעוֹרֵר",
-            "translit": "эторе́р"
+            "translit": "эторе́р",
+            "audio": "/audio/morning-1-wake-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתעורר",
             "niqqud": "תִּתְעוֹרֵר",
-            "translit": "титоре́р"
+            "translit": "титоре́р",
+            "audio": "/audio/morning-1-wake-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתעוררי",
             "niqqud": "תִּתְעוֹרְרִי",
-            "translit": "титорери́"
+            "translit": "титорери́",
+            "audio": "/audio/morning-1-wake-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתעורר",
             "niqqud": "יִתְעוֹרֵר",
-            "translit": "иторе́р"
+            "translit": "иторе́р",
+            "audio": "/audio/morning-1-wake-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתעורר",
             "niqqud": "תִּתְעוֹרֵר",
-            "translit": "титоре́р"
+            "translit": "титоре́р",
+            "audio": "/audio/morning-1-wake-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתעורר",
             "niqqud": "נִתְעוֹרֵר",
-            "translit": "ниторе́р"
+            "translit": "ниторе́р",
+            "audio": "/audio/morning-1-wake-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתעוררו",
             "niqqud": "תִּתְעוֹרְרוּ",
-            "translit": "титореру́"
+            "translit": "титореру́",
+            "audio": "/audio/morning-1-wake-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתעוררנה",
             "niqqud": "תִּתְעוֹרֵרְנָה",
-            "translit": "титоре́рна"
+            "translit": "титоре́рна",
+            "audio": "/audio/morning-1-wake-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתעוררו",
             "niqqud": "יִתְעוֹרְרוּ",
-            "translit": "итореру́"
+            "translit": "итореру́",
+            "audio": "/audio/morning-1-wake-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתעוררנה",
             "niqqud": "יִתְעוֹרֵרְנָה",
-            "translit": "иторе́рна"
+            "translit": "иторе́рна",
+            "audio": "/audio/morning-1-wake-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התעורר",
             "niqqud": "הִתְעוֹרֵר",
-            "translit": "хиторе́р"
+            "translit": "хиторе́р",
+            "audio": "/audio/morning-1-wake-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התעוררי",
             "niqqud": "הִתְעוֹרְרִי",
-            "translit": "хиторери́"
+            "translit": "хиторери́",
+            "audio": "/audio/morning-1-wake-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התעוררו",
             "niqqud": "הִתְעוֹרְרוּ",
-            "translit": "хитореру́"
+            "translit": "хитореру́",
+            "audio": "/audio/morning-1-wake-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התעוררנה",
             "niqqud": "הִתְעוֹרֵרְנָה",
-            "translit": "хиторе́рна"
+            "translit": "хиторе́рна",
+            "audio": "/audio/morning-1-wake-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-wake.webp"
+      "image": "/words/morning-1-wake.webp",
+      "audio": "/audio/morning-1-wake.mp3"
     },
     {
       "id": "morning-1-shower",
@@ -189,8 +219,10 @@
         "female": {
           "he": "אני מתקלחת בבוקר",
           "translit": "ани миткалахат бабокер",
-          "ru": "Я принимаю душ утром"
-        }
+          "ru": "Я принимаю душ утром",
+          "audio": "/audio/morning-1-shower-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-shower-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -199,148 +231,176 @@
           "ms": {
             "he": "מתקלח",
             "niqqud": "מִתְקַלֵּחַ",
-            "translit": "миткале́ах"
+            "translit": "миткале́ах",
+            "audio": "/audio/morning-1-shower-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתקלחת",
             "niqqud": "מִתְקַלַּחַת",
-            "translit": "миткала́хат"
+            "translit": "миткала́хат",
+            "audio": "/audio/morning-1-shower-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתקלחים",
             "niqqud": "מִתְקַלְּחִים",
-            "translit": "миткалхи́м"
+            "translit": "миткалхи́м",
+            "audio": "/audio/morning-1-shower-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתקלחות",
             "niqqud": "מִתְקַלְּחוֹת",
-            "translit": "миткалхо́т"
+            "translit": "миткалхо́т",
+            "audio": "/audio/morning-1-shower-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התקלחתי",
             "niqqud": "הִתְקַלַּחְתִּי",
-            "translit": "хиткала́хти"
+            "translit": "хиткала́хти",
+            "audio": "/audio/morning-1-shower-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התקלחת",
             "niqqud": "הִתְקַלַּחְתָּ",
-            "translit": "хиткала́хта"
+            "translit": "хиткала́хта",
+            "audio": "/audio/morning-1-shower-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התקלחת",
             "niqqud": "הִתְקַלַּחְתְּ",
-            "translit": "хиткала́хт"
+            "translit": "хиткала́хт",
+            "audio": "/audio/morning-1-shower-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התקלח",
             "niqqud": "הִתְקַלֵּחַ",
-            "translit": "хиткале́ах"
+            "translit": "хиткале́ах",
+            "audio": "/audio/morning-1-shower-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התקלחה",
             "niqqud": "הִתְקַלְּחָה",
-            "translit": "хиткалха́"
+            "translit": "хиткалха́",
+            "audio": "/audio/morning-1-shower-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התקלחנו",
             "niqqud": "הִתְקַלַּחְנוּ",
-            "translit": "хиткала́хну"
+            "translit": "хиткала́хну",
+            "audio": "/audio/morning-1-shower-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התקלחתם",
             "niqqud": "הִתְקַלַּחְתֶּם",
-            "translit": "хиткалахте́м"
+            "translit": "хиткалахте́м",
+            "audio": "/audio/morning-1-shower-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התקלחתן",
             "niqqud": "הִתְקַלַּחְתֶּן",
-            "translit": "хиткалахте́н"
+            "translit": "хиткалахте́н",
+            "audio": "/audio/morning-1-shower-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התקלחו",
             "niqqud": "הִתְקַלְּחוּ",
-            "translit": "хиткалху́"
+            "translit": "хиткалху́",
+            "audio": "/audio/morning-1-shower-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתקלח",
             "niqqud": "אֶתְקַלֵּחַ",
-            "translit": "эткале́ах"
+            "translit": "эткале́ах",
+            "audio": "/audio/morning-1-shower-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתקלח",
             "niqqud": "תִּתְקַלֵּחַ",
-            "translit": "титкале́ах"
+            "translit": "титкале́ах",
+            "audio": "/audio/morning-1-shower-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתקלחי",
             "niqqud": "תִּתְקַלְּחִי",
-            "translit": "титкалхи́"
+            "translit": "титкалхи́",
+            "audio": "/audio/morning-1-shower-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתקלח",
             "niqqud": "יִתְקַלֵּחַ",
-            "translit": "иткале́ах"
+            "translit": "иткале́ах",
+            "audio": "/audio/morning-1-shower-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתקלח",
             "niqqud": "תִּתְקַלֵּחַ",
-            "translit": "титкале́ах"
+            "translit": "титкале́ах",
+            "audio": "/audio/morning-1-shower-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתקלח",
             "niqqud": "נִתְקַלֵּחַ",
-            "translit": "ниткале́ах"
+            "translit": "ниткале́ах",
+            "audio": "/audio/morning-1-shower-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתקלחו",
             "niqqud": "תִּתְקַלְּחוּ",
-            "translit": "титкалху́"
+            "translit": "титкалху́",
+            "audio": "/audio/morning-1-shower-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתקלחנה",
             "niqqud": "תִּתְקַלַּחְנָה",
-            "translit": "титкала́хна"
+            "translit": "титкала́хна",
+            "audio": "/audio/morning-1-shower-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתקלחו",
             "niqqud": "יִתְקַלְּחוּ",
-            "translit": "иткалху́"
+            "translit": "иткалху́",
+            "audio": "/audio/morning-1-shower-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתקלחנה",
             "niqqud": "יִתְקַלַּחְנָה",
-            "translit": "иткала́хна"
+            "translit": "иткала́хна",
+            "audio": "/audio/morning-1-shower-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התקלח",
             "niqqud": "הִתְקַלֵּחַ",
-            "translit": "хиткале́ах"
+            "translit": "хиткале́ах",
+            "audio": "/audio/morning-1-shower-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התקלחי",
             "niqqud": "הִתְקַלְּחִי",
-            "translit": "хиткалхи́"
+            "translit": "хиткалхи́",
+            "audio": "/audio/morning-1-shower-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התקלחו",
             "niqqud": "הִתְקַלְּחוּ",
-            "translit": "хиткалху́"
+            "translit": "хиткалху́",
+            "audio": "/audio/morning-1-shower-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התקלחנה",
             "niqqud": "הִתְקַלַּחְנָה",
-            "translit": "хиткала́хна"
+            "translit": "хиткала́хна",
+            "audio": "/audio/morning-1-shower-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-shower.webp"
+      "image": "/words/morning-1-shower.webp",
+      "audio": "/audio/morning-1-shower.mp3"
     },
     {
       "id": "morning-1-shave",
@@ -356,8 +416,10 @@
         "female": {
           "he": "אני מתגלחת כל בוקר",
           "translit": "ани митгалахат коль бокер",
-          "ru": "Я бреюсь каждое утро"
-        }
+          "ru": "Я бреюсь каждое утро",
+          "audio": "/audio/morning-1-shave-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-shave-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -366,148 +428,176 @@
           "ms": {
             "he": "מתגלח",
             "niqqud": "מִתְגַּלֵּחַ",
-            "translit": "митгале́ах"
+            "translit": "митгале́ах",
+            "audio": "/audio/morning-1-shave-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתגלחת",
             "niqqud": "מִתְגַּלַּחַת",
-            "translit": "митгала́хат"
+            "translit": "митгала́хат",
+            "audio": "/audio/morning-1-shave-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתגלחים",
             "niqqud": "מִתְגַּלְּחִים",
-            "translit": "митгалхи́м"
+            "translit": "митгалхи́м",
+            "audio": "/audio/morning-1-shave-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתגלחות",
             "niqqud": "מִתְגַּלְּחוֹת",
-            "translit": "митгалхо́т"
+            "translit": "митгалхо́т",
+            "audio": "/audio/morning-1-shave-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התגלחתי",
             "niqqud": "הִתְגַּלַּחְתִּי",
-            "translit": "хитгала́хти"
+            "translit": "хитгала́хти",
+            "audio": "/audio/morning-1-shave-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התגלחת",
             "niqqud": "הִתְגַּלַּחְתָּ",
-            "translit": "хитгала́хта"
+            "translit": "хитгала́хта",
+            "audio": "/audio/morning-1-shave-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התגלחת",
             "niqqud": "הִתְגַּלַּחְתְּ",
-            "translit": "хитгала́хт"
+            "translit": "хитгала́хт",
+            "audio": "/audio/morning-1-shave-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התגלח",
             "niqqud": "הִתְגַּלֵּחַ",
-            "translit": "хитгале́ах"
+            "translit": "хитгале́ах",
+            "audio": "/audio/morning-1-shave-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התגלחה",
             "niqqud": "הִתְגַּלְּחָה",
-            "translit": "хитгалха́"
+            "translit": "хитгалха́",
+            "audio": "/audio/morning-1-shave-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התגלחנו",
             "niqqud": "הִתְגַּלַּחְנוּ",
-            "translit": "хитгала́хну"
+            "translit": "хитгала́хну",
+            "audio": "/audio/morning-1-shave-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התגלחתם",
             "niqqud": "הִתְגַּלַּחְתֶּם",
-            "translit": "хитгалахте́м"
+            "translit": "хитгалахте́м",
+            "audio": "/audio/morning-1-shave-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התגלחתן",
             "niqqud": "הִתְגַּלַּחְתֶּן",
-            "translit": "хитгалахте́н"
+            "translit": "хитгалахте́н",
+            "audio": "/audio/morning-1-shave-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התגלחו",
             "niqqud": "הִתְגַּלְּחוּ",
-            "translit": "хитгалху́"
+            "translit": "хитгалху́",
+            "audio": "/audio/morning-1-shave-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתגלח",
             "niqqud": "אֶתְגַּלֵּחַ",
-            "translit": "этгале́ах"
+            "translit": "этгале́ах",
+            "audio": "/audio/morning-1-shave-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתגלח",
             "niqqud": "תִּתְגַּלֵּחַ",
-            "translit": "титгале́ах"
+            "translit": "титгале́ах",
+            "audio": "/audio/morning-1-shave-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתגלחי",
             "niqqud": "תִּתְגַּלְּחִי",
-            "translit": "титгалхи́"
+            "translit": "титгалхи́",
+            "audio": "/audio/morning-1-shave-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתגלח",
             "niqqud": "יִתְגַּלֵּחַ",
-            "translit": "итгале́ах"
+            "translit": "итгале́ах",
+            "audio": "/audio/morning-1-shave-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתגלח",
             "niqqud": "תִּתְגַּלֵּחַ",
-            "translit": "титгале́ах"
+            "translit": "титгале́ах",
+            "audio": "/audio/morning-1-shave-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתגלח",
             "niqqud": "נִתְגַּלֵּחַ",
-            "translit": "нитгале́ах"
+            "translit": "нитгале́ах",
+            "audio": "/audio/morning-1-shave-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתגלחו",
             "niqqud": "תִּתְגַּלְּחוּ",
-            "translit": "титгалху́"
+            "translit": "титгалху́",
+            "audio": "/audio/morning-1-shave-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתגלחנה",
             "niqqud": "תִּתְגַּלַּחְנָה",
-            "translit": "титгала́хна"
+            "translit": "титгала́хна",
+            "audio": "/audio/morning-1-shave-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתגלחו",
             "niqqud": "יִתְגַּלְּחוּ",
-            "translit": "итгалху́"
+            "translit": "итгалху́",
+            "audio": "/audio/morning-1-shave-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתגלחנה",
             "niqqud": "יִתְגַּלַּחְנָה",
-            "translit": "итгала́хна"
+            "translit": "итгала́хна",
+            "audio": "/audio/morning-1-shave-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התגלח",
             "niqqud": "הִתְגַּלֵּחַ",
-            "translit": "хитгале́ах"
+            "translit": "хитгале́ах",
+            "audio": "/audio/morning-1-shave-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התגלחי",
             "niqqud": "הִתְגַּלְּחִי",
-            "translit": "хитгалхи́"
+            "translit": "хитгалхи́",
+            "audio": "/audio/morning-1-shave-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התגלחו",
             "niqqud": "הִתְגַּלְּחוּ",
-            "translit": "хитгалху́"
+            "translit": "хитгалху́",
+            "audio": "/audio/morning-1-shave-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התגלחנה",
             "niqqud": "הִתְגַּלַּחְנָה",
-            "translit": "хитгала́хна"
+            "translit": "хитгала́хна",
+            "audio": "/audio/morning-1-shave-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-shave.webp"
+      "image": "/words/morning-1-shave.webp",
+      "audio": "/audio/morning-1-shave.mp3"
     },
     {
       "id": "morning-1-makeup",
@@ -518,7 +608,8 @@
       "example": {
         "he": "היא מתאפרת לפני העבודה",
         "translit": "хи митаперет лифней хаавода",
-        "ru": "Она красится перед работой"
+        "ru": "Она красится перед работой",
+        "audio": "/audio/morning-1-makeup-phrase.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -527,148 +618,176 @@
           "ms": {
             "he": "מתאפר",
             "niqqud": "מִתְאַפֵּר",
-            "translit": "митапе́р"
+            "translit": "митапе́р",
+            "audio": "/audio/morning-1-makeup-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתאפרת",
             "niqqud": "מִתְאַפֶּרֶת",
-            "translit": "митапе́рет"
+            "translit": "митапе́рет",
+            "audio": "/audio/morning-1-makeup-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתאפרים",
             "niqqud": "מִתְאַפְּרִים",
-            "translit": "митапри́м"
+            "translit": "митапри́м",
+            "audio": "/audio/morning-1-makeup-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתאפרות",
             "niqqud": "מִתְאַפְּרוֹת",
-            "translit": "митапро́т"
+            "translit": "митапро́т",
+            "audio": "/audio/morning-1-makeup-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התאפרתי",
             "niqqud": "הִתְאַפַּרְתִּי",
-            "translit": "хитапа́рти"
+            "translit": "хитапа́рти",
+            "audio": "/audio/morning-1-makeup-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התאפרת",
             "niqqud": "הִתְאַפַּרְתָּ",
-            "translit": "хитапа́рта"
+            "translit": "хитапа́рта",
+            "audio": "/audio/morning-1-makeup-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התאפרת",
             "niqqud": "הִתְאַפַּרְתְּ",
-            "translit": "хитапа́рт"
+            "translit": "хитапа́рт",
+            "audio": "/audio/morning-1-makeup-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התאפר",
             "niqqud": "הִתְאַפֵּר",
-            "translit": "хитапе́р"
+            "translit": "хитапе́р",
+            "audio": "/audio/morning-1-makeup-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התאפרה",
             "niqqud": "הִתְאַפְּרָה",
-            "translit": "хитапра́"
+            "translit": "хитапра́",
+            "audio": "/audio/morning-1-makeup-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התאפרנו",
             "niqqud": "הִתְאַפַּרְנוּ",
-            "translit": "хитапа́рну"
+            "translit": "хитапа́рну",
+            "audio": "/audio/morning-1-makeup-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התאפרתם",
             "niqqud": "הִתְאַפַּרְתֶּם",
-            "translit": "хитапарте́м"
+            "translit": "хитапарте́м",
+            "audio": "/audio/morning-1-makeup-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התאפרתן",
             "niqqud": "הִתְאַפַּרְתֶּן",
-            "translit": "хитапарте́н"
+            "translit": "хитапарте́н",
+            "audio": "/audio/morning-1-makeup-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התאפרו",
             "niqqud": "הִתְאַפְּרוּ",
-            "translit": "хитапру́"
+            "translit": "хитапру́",
+            "audio": "/audio/morning-1-makeup-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתאפר",
             "niqqud": "אֶתְאַפֵּר",
-            "translit": "этапе́р"
+            "translit": "этапе́р",
+            "audio": "/audio/morning-1-makeup-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתאפר",
             "niqqud": "תִּתְאַפֵּר",
-            "translit": "титапе́р"
+            "translit": "титапе́р",
+            "audio": "/audio/morning-1-makeup-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתאפרי",
             "niqqud": "תִּתְאַפְּרִי",
-            "translit": "титапри́"
+            "translit": "титапри́",
+            "audio": "/audio/morning-1-makeup-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתאפר",
             "niqqud": "יִתְאַפֵּר",
-            "translit": "итапе́р"
+            "translit": "итапе́р",
+            "audio": "/audio/morning-1-makeup-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתאפר",
             "niqqud": "תִּתְאַפֵּר",
-            "translit": "титапе́р"
+            "translit": "титапе́р",
+            "audio": "/audio/morning-1-makeup-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתאפר",
             "niqqud": "נִתְאַפֵּר",
-            "translit": "нитапе́р"
+            "translit": "нитапе́р",
+            "audio": "/audio/morning-1-makeup-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתאפרו",
             "niqqud": "תִּתְאַפְּרוּ",
-            "translit": "титапру́"
+            "translit": "титапру́",
+            "audio": "/audio/morning-1-makeup-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתאפרנה",
             "niqqud": "תִּתְאַפֵּרְנָה",
-            "translit": "титапе́рна"
+            "translit": "титапе́рна",
+            "audio": "/audio/morning-1-makeup-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתאפרו",
             "niqqud": "יִתְאַפְּרוּ",
-            "translit": "итапру́"
+            "translit": "итапру́",
+            "audio": "/audio/morning-1-makeup-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתאפרנה",
             "niqqud": "יִתְאַפֵּרְנָה",
-            "translit": "итапе́рна"
+            "translit": "итапе́рна",
+            "audio": "/audio/morning-1-makeup-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התאפר",
             "niqqud": "הִתְאַפֵּר",
-            "translit": "хитапе́р"
+            "translit": "хитапе́р",
+            "audio": "/audio/morning-1-makeup-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התאפרי",
             "niqqud": "הִתְאַפְּרִי",
-            "translit": "хитапри́"
+            "translit": "хитапри́",
+            "audio": "/audio/morning-1-makeup-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התאפרו",
             "niqqud": "הִתְאַפְּרוּ",
-            "translit": "хитапру́"
+            "translit": "хитапру́",
+            "audio": "/audio/morning-1-makeup-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התאפרנה",
             "niqqud": "הִתְאַפֵּרְנָה",
-            "translit": "хитапе́рна"
+            "translit": "хитапе́рна",
+            "audio": "/audio/morning-1-makeup-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-makeup.webp"
+      "image": "/words/morning-1-makeup.webp",
+      "audio": "/audio/morning-1-makeup.mp3"
     },
     {
       "id": "morning-1-getready",
@@ -684,8 +803,10 @@
         "female": {
           "he": "אני מתארגנת לעבודה",
           "translit": "ани митаргенет лаавода",
-          "ru": "Я собираюсь на работу"
-        }
+          "ru": "Я собираюсь на работу",
+          "audio": "/audio/morning-1-getready-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-getready-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -694,148 +815,176 @@
           "ms": {
             "he": "מתארגן",
             "niqqud": "מִתְאַרְגֵּן",
-            "translit": "митарге́н"
+            "translit": "митарге́н",
+            "audio": "/audio/morning-1-getready-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתארגנת",
             "niqqud": "מִתְאַרְגֶּנֶת",
-            "translit": "митарге́нет"
+            "translit": "митарге́нет",
+            "audio": "/audio/morning-1-getready-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתארגנים",
             "niqqud": "מִתְאַרְגְּנִים",
-            "translit": "митаргени́м"
+            "translit": "митаргени́м",
+            "audio": "/audio/morning-1-getready-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתארגנות",
             "niqqud": "מִתְאַרְגְּנוֹת",
-            "translit": "митаргено́т"
+            "translit": "митаргено́т",
+            "audio": "/audio/morning-1-getready-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התארגנתי",
             "niqqud": "הִתְאַרְגַּנְתִּי",
-            "translit": "хитарга́нти"
+            "translit": "хитарга́нти",
+            "audio": "/audio/morning-1-getready-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התארגנת",
             "niqqud": "הִתְאַרְגַּנְתָּ",
-            "translit": "хитарга́нта"
+            "translit": "хитарга́нта",
+            "audio": "/audio/morning-1-getready-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התארגנת",
             "niqqud": "הִתְאַרְגַּנְתְּ",
-            "translit": "хитарга́нт"
+            "translit": "хитарга́нт",
+            "audio": "/audio/morning-1-getready-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התארגן",
             "niqqud": "הִתְאַרְגֵּן",
-            "translit": "хитарге́н"
+            "translit": "хитарге́н",
+            "audio": "/audio/morning-1-getready-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התארגנה",
             "niqqud": "הִתְאַרְגְּנָה",
-            "translit": "хитаргена́"
+            "translit": "хитаргена́",
+            "audio": "/audio/morning-1-getready-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התארגנו",
             "niqqud": "הִתְאַרְגַּנּוּ",
-            "translit": "хитарга́нну"
+            "translit": "хитарга́нну",
+            "audio": "/audio/morning-1-getready-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התארגנתם",
             "niqqud": "הִתְאַרְגַּנְתֶּם",
-            "translit": "хитарганте́м"
+            "translit": "хитарганте́м",
+            "audio": "/audio/morning-1-getready-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התארגנתן",
             "niqqud": "הִתְאַרְגַּנְתֶּן",
-            "translit": "хитарганте́н"
+            "translit": "хитарганте́н",
+            "audio": "/audio/morning-1-getready-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התארגנו",
             "niqqud": "הִתְאַרְגְּנוּ",
-            "translit": "хитаргену́"
+            "translit": "хитаргену́",
+            "audio": "/audio/morning-1-getready-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתארגן",
             "niqqud": "אֶתְאַרְגֵּן",
-            "translit": "этарге́н"
+            "translit": "этарге́н",
+            "audio": "/audio/morning-1-getready-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתארגן",
             "niqqud": "תִּתְאַרְגֵּן",
-            "translit": "титарге́н"
+            "translit": "титарге́н",
+            "audio": "/audio/morning-1-getready-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתארגני",
             "niqqud": "תִּתְאַרְגְּנִי",
-            "translit": "титаргени́"
+            "translit": "титаргени́",
+            "audio": "/audio/morning-1-getready-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתארגן",
             "niqqud": "יִתְאַרְגֵּן",
-            "translit": "итарге́н"
+            "translit": "итарге́н",
+            "audio": "/audio/morning-1-getready-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתארגן",
             "niqqud": "תִּתְאַרְגֵּן",
-            "translit": "титарге́н"
+            "translit": "титарге́н",
+            "audio": "/audio/morning-1-getready-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתארגן",
             "niqqud": "נִתְאַרְגֵּן",
-            "translit": "нитарге́н"
+            "translit": "нитарге́н",
+            "audio": "/audio/morning-1-getready-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתארגנו",
             "niqqud": "תִּתְאַרְגְּנוּ",
-            "translit": "титаргену́"
+            "translit": "титаргену́",
+            "audio": "/audio/morning-1-getready-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתארגנה",
             "niqqud": "תִּתְאַרְגֵּנָּה",
-            "translit": "титарге́нна"
+            "translit": "титарге́нна",
+            "audio": "/audio/morning-1-getready-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתארגנו",
             "niqqud": "יִתְאַרְגְּנוּ",
-            "translit": "итаргену́"
+            "translit": "итаргену́",
+            "audio": "/audio/morning-1-getready-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתארגנה",
             "niqqud": "יִתְאַרְגֵּנָּה",
-            "translit": "итарге́нна"
+            "translit": "итарге́нна",
+            "audio": "/audio/morning-1-getready-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התארגן",
             "niqqud": "הִתְאַרְגֵּן",
-            "translit": "хитарге́н"
+            "translit": "хитарге́н",
+            "audio": "/audio/morning-1-getready-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התארגני",
             "niqqud": "הִתְאַרְגְּנִי",
-            "translit": "хитаргени́"
+            "translit": "хитаргени́",
+            "audio": "/audio/morning-1-getready-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התארגנו",
             "niqqud": "הִתְאַרְגְּנוּ",
-            "translit": "хитаргену́"
+            "translit": "хитаргену́",
+            "audio": "/audio/morning-1-getready-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התארגנה",
             "niqqud": "הִתְאַרְגֵּנָּה",
-            "translit": "хитарге́нна"
+            "translit": "хитарге́нна",
+            "audio": "/audio/morning-1-getready-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-getready.webp"
+      "image": "/words/morning-1-getready.webp",
+      "audio": "/audio/morning-1-getready.mp3"
     },
     {
       "id": "morning-1-exercise",
@@ -851,8 +1000,10 @@
         "female": {
           "he": "אני מתעמלת בבוקר",
           "translit": "ани митамелет бабокер",
-          "ru": "Я делаю зарядку утром"
-        }
+          "ru": "Я делаю зарядку утром",
+          "audio": "/audio/morning-1-exercise-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-exercise-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -861,148 +1012,176 @@
           "ms": {
             "he": "מתעמל",
             "niqqud": "מִתְעַמֵּל",
-            "translit": "митаме́л"
+            "translit": "митаме́л",
+            "audio": "/audio/morning-1-exercise-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתעמלת",
             "niqqud": "מִתְעַמֶּלֶת",
-            "translit": "митаме́лет"
+            "translit": "митаме́лет",
+            "audio": "/audio/morning-1-exercise-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתעמלים",
             "niqqud": "מִתְעַמְּלִים",
-            "translit": "митамли́м"
+            "translit": "митамли́м",
+            "audio": "/audio/morning-1-exercise-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתעמלות",
             "niqqud": "מִתְעַמְּלוֹת",
-            "translit": "митамло́т"
+            "translit": "митамло́т",
+            "audio": "/audio/morning-1-exercise-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התעמלתי",
             "niqqud": "הִתְעַמַּלְתִּי",
-            "translit": "хитама́лти"
+            "translit": "хитама́лти",
+            "audio": "/audio/morning-1-exercise-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התעמלת",
             "niqqud": "הִתְעַמַּלְתָּ",
-            "translit": "хитама́лта"
+            "translit": "хитама́лта",
+            "audio": "/audio/morning-1-exercise-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התעמלת",
             "niqqud": "הִתְעַמַּלְתְּ",
-            "translit": "хитама́лт"
+            "translit": "хитама́лт",
+            "audio": "/audio/morning-1-exercise-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התעמל",
             "niqqud": "הִתְעַמֵּל",
-            "translit": "хитаме́л"
+            "translit": "хитаме́л",
+            "audio": "/audio/morning-1-exercise-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התעמלה",
             "niqqud": "הִתְעַמְּלָה",
-            "translit": "хитамла́"
+            "translit": "хитамла́",
+            "audio": "/audio/morning-1-exercise-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התעמלנו",
             "niqqud": "הִתְעַמַּלְנוּ",
-            "translit": "хитама́лну"
+            "translit": "хитама́лну",
+            "audio": "/audio/morning-1-exercise-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התעמלתם",
             "niqqud": "הִתְעַמַּלְתֶּם",
-            "translit": "хитамалте́м"
+            "translit": "хитамалте́м",
+            "audio": "/audio/morning-1-exercise-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התעמלתן",
             "niqqud": "הִתְעַמַּלְתֶּן",
-            "translit": "хитамалте́н"
+            "translit": "хитамалте́н",
+            "audio": "/audio/morning-1-exercise-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התעמלו",
             "niqqud": "הִתְעַמְּלוּ",
-            "translit": "хитамлу́"
+            "translit": "хитамлу́",
+            "audio": "/audio/morning-1-exercise-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתעמל",
             "niqqud": "אֶתְעַמֵּל",
-            "translit": "этаме́л"
+            "translit": "этаме́л",
+            "audio": "/audio/morning-1-exercise-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתעמל",
             "niqqud": "תִּתְעַמֵּל",
-            "translit": "титаме́л"
+            "translit": "титаме́л",
+            "audio": "/audio/morning-1-exercise-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתעמלי",
             "niqqud": "תִּתְעַמְּלִי",
-            "translit": "титамли́"
+            "translit": "титамли́",
+            "audio": "/audio/morning-1-exercise-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתעמל",
             "niqqud": "יִתְעַמֵּל",
-            "translit": "итаме́л"
+            "translit": "итаме́л",
+            "audio": "/audio/morning-1-exercise-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתעמל",
             "niqqud": "תִּתְעַמֵּל",
-            "translit": "титаме́л"
+            "translit": "титаме́л",
+            "audio": "/audio/morning-1-exercise-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתעמל",
             "niqqud": "נִתְעַמֵּל",
-            "translit": "нитаме́л"
+            "translit": "нитаме́л",
+            "audio": "/audio/morning-1-exercise-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתעמלו",
             "niqqud": "תִּתְעַמְּלוּ",
-            "translit": "титамлу́"
+            "translit": "титамлу́",
+            "audio": "/audio/morning-1-exercise-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתעמלנה",
             "niqqud": "תִּתְעַמֵּלְנָה",
-            "translit": "титаме́лна"
+            "translit": "титаме́лна",
+            "audio": "/audio/morning-1-exercise-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתעמלו",
             "niqqud": "יִתְעַמְּלוּ",
-            "translit": "итамлу́"
+            "translit": "итамлу́",
+            "audio": "/audio/morning-1-exercise-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתעמלנה",
             "niqqud": "יִתְעַמֵּלְנָה",
-            "translit": "итаме́лна"
+            "translit": "итаме́лна",
+            "audio": "/audio/morning-1-exercise-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התעמל",
             "niqqud": "הִתְעַמֵּל",
-            "translit": "хитаме́л"
+            "translit": "хитаме́л",
+            "audio": "/audio/morning-1-exercise-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התעמלי",
             "niqqud": "הִתְעַמְּלִי",
-            "translit": "хитамли́"
+            "translit": "хитамли́",
+            "audio": "/audio/morning-1-exercise-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התעמלו",
             "niqqud": "הִתְעַמְּלוּ",
-            "translit": "хитамлу́"
+            "translit": "хитамлу́",
+            "audio": "/audio/morning-1-exercise-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התעמלנה",
             "niqqud": "הִתְעַמֵּלְנָה",
-            "translit": "хитаме́лна"
+            "translit": "хитаме́лна",
+            "audio": "/audio/morning-1-exercise-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-exercise.webp"
+      "image": "/words/morning-1-exercise.webp",
+      "audio": "/audio/morning-1-exercise.mp3"
     },
     {
       "id": "morning-1-brush",
@@ -1018,8 +1197,10 @@
         "female": {
           "he": "אני מצחצחת שיניים",
           "translit": "ани мецахцахат шинаим",
-          "ru": "Я чищу зубы"
-        }
+          "ru": "Я чищу зубы",
+          "audio": "/audio/morning-1-brush-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-brush-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1028,148 +1209,176 @@
           "ms": {
             "he": "מצחצח",
             "niqqud": "מְצַחְצֵחַ",
-            "translit": "мецахце́ах"
+            "translit": "мецахце́ах",
+            "audio": "/audio/morning-1-brush-form-present-ms.mp3"
           },
           "fs": {
             "he": "מצחצחת",
             "niqqud": "מְצַחְצַחַת",
-            "translit": "мецахца́хат"
+            "translit": "мецахца́хат",
+            "audio": "/audio/morning-1-brush-form-present-fs.mp3"
           },
           "mp": {
             "he": "מצחצחים",
             "niqqud": "מְצַחְצְחִים",
-            "translit": "мецахцехи́м"
+            "translit": "мецахцехи́м",
+            "audio": "/audio/morning-1-brush-form-present-mp.mp3"
           },
           "fp": {
             "he": "מצחצחות",
             "niqqud": "מְצַחְצְחוֹת",
-            "translit": "мецахцехо́т"
+            "translit": "мецахцехо́т",
+            "audio": "/audio/morning-1-brush-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "צחצחתי",
             "niqqud": "צִחְצַחְתִּי",
-            "translit": "цихца́хти"
+            "translit": "цихца́хти",
+            "audio": "/audio/morning-1-brush-form-past-1s.mp3"
           },
           "2ms": {
             "he": "צחצחת",
             "niqqud": "צִחְצַחְתָּ",
-            "translit": "цихца́хта"
+            "translit": "цихца́хта",
+            "audio": "/audio/morning-1-brush-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "צחצחת",
             "niqqud": "צִחְצַחְתְּ",
-            "translit": "цихца́хт"
+            "translit": "цихца́хт",
+            "audio": "/audio/morning-1-brush-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "צחצח",
             "niqqud": "צִחְצֵחַ",
-            "translit": "цихце́ах"
+            "translit": "цихце́ах",
+            "audio": "/audio/morning-1-brush-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "צחצחה",
             "niqqud": "צִחְצְחָה",
-            "translit": "цихцеха́"
+            "translit": "цихцеха́",
+            "audio": "/audio/morning-1-brush-form-past-3fs.mp3"
           },
           "1p": {
             "he": "צחצחנו",
             "niqqud": "צִחְצַחְנוּ",
-            "translit": "цихца́хну"
+            "translit": "цихца́хну",
+            "audio": "/audio/morning-1-brush-form-past-1p.mp3"
           },
           "2mp": {
             "he": "צחצחתם",
             "niqqud": "צִחְצַחְתֶּם",
-            "translit": "цихцахте́м"
+            "translit": "цихцахте́м",
+            "audio": "/audio/morning-1-brush-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "צחצחתן",
             "niqqud": "צִחְצַחְתֶּן",
-            "translit": "цихцахте́н"
+            "translit": "цихцахте́н",
+            "audio": "/audio/morning-1-brush-form-past-2fp.mp3"
           },
           "3p": {
             "he": "צחצחו",
             "niqqud": "צִחְצְחוּ",
-            "translit": "цихцеху́"
+            "translit": "цихцеху́",
+            "audio": "/audio/morning-1-brush-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אצחצח",
             "niqqud": "אֲצַחְצֵחַ",
-            "translit": "ацахце́ах"
+            "translit": "ацахце́ах",
+            "audio": "/audio/morning-1-brush-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תצחצח",
             "niqqud": "תְּצַחְצֵחַ",
-            "translit": "тецахце́ах"
+            "translit": "тецахце́ах",
+            "audio": "/audio/morning-1-brush-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תצחצחי",
             "niqqud": "תְּצַחְצְחִי",
-            "translit": "тецахцехи́"
+            "translit": "тецахцехи́",
+            "audio": "/audio/morning-1-brush-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יצחצח",
             "niqqud": "יְצַחְצֵחַ",
-            "translit": "ецахце́ах"
+            "translit": "ецахце́ах",
+            "audio": "/audio/morning-1-brush-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תצחצח",
             "niqqud": "תְּצַחְצֵחַ",
-            "translit": "тецахце́ах"
+            "translit": "тецахце́ах",
+            "audio": "/audio/morning-1-brush-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נצחצח",
             "niqqud": "נְצַחְצֵחַ",
-            "translit": "нецахце́ах"
+            "translit": "нецахце́ах",
+            "audio": "/audio/morning-1-brush-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תצחצחו",
             "niqqud": "תְּצַחְצְחוּ",
-            "translit": "тецахцеху́"
+            "translit": "тецахцеху́",
+            "audio": "/audio/morning-1-brush-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תצחצחנה",
             "niqqud": "תְּצַחְצַחְנָה",
-            "translit": "тецахца́хна"
+            "translit": "тецахца́хна",
+            "audio": "/audio/morning-1-brush-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יצחצחו",
             "niqqud": "יְצַחְצְחוּ",
-            "translit": "ецахцеху́"
+            "translit": "ецахцеху́",
+            "audio": "/audio/morning-1-brush-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יצחצחנה",
             "niqqud": "יְצַחְצַחְנָה",
-            "translit": "ецахца́хна"
+            "translit": "ецахца́хна",
+            "audio": "/audio/morning-1-brush-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "צחצח",
             "niqqud": "צַחְצֵחַ",
-            "translit": "цахце́ах"
+            "translit": "цахце́ах",
+            "audio": "/audio/morning-1-brush-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "צחצחי",
             "niqqud": "צַחְצְחִי",
-            "translit": "цахцехи́"
+            "translit": "цахцехи́",
+            "audio": "/audio/morning-1-brush-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "צחצחו",
             "niqqud": "צַחְצְחוּ",
-            "translit": "цахцеху́"
+            "translit": "цахцеху́",
+            "audio": "/audio/morning-1-brush-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "צחצחנה",
             "niqqud": "צַחְצַחְנָה",
-            "translit": "цахца́хна"
+            "translit": "цахца́хна",
+            "audio": "/audio/morning-1-brush-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-brush.webp"
+      "image": "/words/morning-1-brush.webp",
+      "audio": "/audio/morning-1-brush.mp3"
     },
     {
       "id": "morning-1-comb",
@@ -1185,8 +1394,10 @@
         "female": {
           "he": "אני מסתרקת ליד המראה",
           "translit": "ани мистарекет ляяд хамара",
-          "ru": "Я причёсываюсь у зеркала"
-        }
+          "ru": "Я причёсываюсь у зеркала",
+          "audio": "/audio/morning-1-comb-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-comb-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -1195,148 +1406,176 @@
           "ms": {
             "he": "מסתרק",
             "niqqud": "מִסְתָּרֵק",
-            "translit": "мистаре́к"
+            "translit": "мистаре́к",
+            "audio": "/audio/morning-1-comb-form-present-ms.mp3"
           },
           "fs": {
             "he": "מסתרקת",
             "niqqud": "מִסְתָּרֶקֶת",
-            "translit": "мистаре́кет"
+            "translit": "мистаре́кет",
+            "audio": "/audio/morning-1-comb-form-present-fs.mp3"
           },
           "mp": {
             "he": "מסתרקים",
             "niqqud": "מִסְתָּרְקִים",
-            "translit": "мистарки́м"
+            "translit": "мистарки́м",
+            "audio": "/audio/morning-1-comb-form-present-mp.mp3"
           },
           "fp": {
             "he": "מסתרקות",
             "niqqud": "מִסְתָּרְקוֹת",
-            "translit": "мистарко́т"
+            "translit": "мистарко́т",
+            "audio": "/audio/morning-1-comb-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "הסתרקתי",
             "niqqud": "הִסְתָּרַקְתִּי",
-            "translit": "хистара́кти"
+            "translit": "хистара́кти",
+            "audio": "/audio/morning-1-comb-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הסתרקת",
             "niqqud": "הִסְתָּרַקְתָּ",
-            "translit": "хистара́кта"
+            "translit": "хистара́кта",
+            "audio": "/audio/morning-1-comb-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הסתרקת",
             "niqqud": "הִסְתָּרַקְתְּ",
-            "translit": "хистара́кт"
+            "translit": "хистара́кт",
+            "audio": "/audio/morning-1-comb-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הסתרק",
             "niqqud": "הִסְתָּרֵק",
-            "translit": "хистаре́к"
+            "translit": "хистаре́к",
+            "audio": "/audio/morning-1-comb-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הסתרקה",
             "niqqud": "הִסְתָּרְקָה",
-            "translit": "хистарка́"
+            "translit": "хистарка́",
+            "audio": "/audio/morning-1-comb-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הסתרקנו",
             "niqqud": "הִסְתָּרַקְנוּ",
-            "translit": "хистара́кну"
+            "translit": "хистара́кну",
+            "audio": "/audio/morning-1-comb-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הסתרקתם",
             "niqqud": "הִסְתָּרַקְתֶּם",
-            "translit": "хистаракте́м"
+            "translit": "хистаракте́м",
+            "audio": "/audio/morning-1-comb-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הסתרקתן",
             "niqqud": "הִסְתָּרַקְתֶּן",
-            "translit": "хистаракте́н"
+            "translit": "хистаракте́н",
+            "audio": "/audio/morning-1-comb-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הסתרקו",
             "niqqud": "הִסְתָּרְקוּ",
-            "translit": "хистарку́"
+            "translit": "хистарку́",
+            "audio": "/audio/morning-1-comb-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אסתרק",
             "niqqud": "אֶסְתָּרֵק",
-            "translit": "эстаре́к"
+            "translit": "эстаре́к",
+            "audio": "/audio/morning-1-comb-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תסתרק",
             "niqqud": "תִּסְתָּרֵק",
-            "translit": "тистаре́к"
+            "translit": "тистаре́к",
+            "audio": "/audio/morning-1-comb-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תסתרקי",
             "niqqud": "תִּסְתָּרְקִי",
-            "translit": "тистарки́"
+            "translit": "тистарки́",
+            "audio": "/audio/morning-1-comb-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יסתרק",
             "niqqud": "יִסְתָּרֵק",
-            "translit": "истаре́к"
+            "translit": "истаре́к",
+            "audio": "/audio/morning-1-comb-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תסתרק",
             "niqqud": "תִּסְתָּרֵק",
-            "translit": "тистаре́к"
+            "translit": "тистаре́к",
+            "audio": "/audio/morning-1-comb-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נסתרק",
             "niqqud": "נִסְתָּרֵק",
-            "translit": "нистаре́к"
+            "translit": "нистаре́к",
+            "audio": "/audio/morning-1-comb-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תסתרקו",
             "niqqud": "תִּסְתָּרְקוּ",
-            "translit": "тистарку́"
+            "translit": "тистарку́",
+            "audio": "/audio/morning-1-comb-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תסתרקנה",
             "niqqud": "תִּסְתָּרֵקְנָה",
-            "translit": "тистаре́кна"
+            "translit": "тистаре́кна",
+            "audio": "/audio/morning-1-comb-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יסתרקו",
             "niqqud": "יִסְתָּרְקוּ",
-            "translit": "истарку́"
+            "translit": "истарку́",
+            "audio": "/audio/morning-1-comb-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יסתרקנה",
             "niqqud": "יִסְתָּרֵקְנָה",
-            "translit": "истаре́кна"
+            "translit": "истаре́кна",
+            "audio": "/audio/morning-1-comb-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הסתרק",
             "niqqud": "הִסְתָּרֵק",
-            "translit": "хистаре́к"
+            "translit": "хистаре́к",
+            "audio": "/audio/morning-1-comb-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הסתרקי",
             "niqqud": "הִסְתָּרְקִי",
-            "translit": "хистарки́"
+            "translit": "хистарки́",
+            "audio": "/audio/morning-1-comb-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הסתרקו",
             "niqqud": "הִסְתָּרְקוּ",
-            "translit": "хистарку́"
+            "translit": "хистарку́",
+            "audio": "/audio/morning-1-comb-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הסתרקנה",
             "niqqud": "הִסְתָּרֵקְנָה",
-            "translit": "хистаре́кна"
+            "translit": "хистаре́кна",
+            "audio": "/audio/morning-1-comb-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-comb.webp"
+      "image": "/words/morning-1-comb.webp",
+      "audio": "/audio/morning-1-comb.mp3"
     },
     {
       "id": "morning-1-dry",
@@ -1352,8 +1591,10 @@
         "female": {
           "he": "אני מתנגבת במגבת",
           "translit": "ани митнагевет бамагевет",
-          "ru": "Я вытираюсь полотенцем"
-        }
+          "ru": "Я вытираюсь полотенцем",
+          "audio": "/audio/morning-1-dry-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-dry-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -1362,148 +1603,176 @@
           "ms": {
             "he": "מתנגב",
             "niqqud": "מִתְנַגֵּב",
-            "translit": "митнаге́в"
+            "translit": "митнаге́в",
+            "audio": "/audio/morning-1-dry-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתנגבת",
             "niqqud": "מִתְנַגֶּבֶת",
-            "translit": "митнаге́вет"
+            "translit": "митнаге́вет",
+            "audio": "/audio/morning-1-dry-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתנגבים",
             "niqqud": "מִתְנַגְּבִים",
-            "translit": "митнагви́м"
+            "translit": "митнагви́м",
+            "audio": "/audio/morning-1-dry-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתנגבות",
             "niqqud": "מִתְנַגְּבוֹת",
-            "translit": "митнагво́т"
+            "translit": "митнагво́т",
+            "audio": "/audio/morning-1-dry-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התנגבתי",
             "niqqud": "הִתְנַגַּבְתִּי",
-            "translit": "хитнага́вти"
+            "translit": "хитнага́вти",
+            "audio": "/audio/morning-1-dry-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התנגבת",
             "niqqud": "הִתְנַגַּבְתָּ",
-            "translit": "хитнага́вта"
+            "translit": "хитнага́вта",
+            "audio": "/audio/morning-1-dry-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התנגבת",
             "niqqud": "הִתְנַגַּבְתְּ",
-            "translit": "хитнага́вт"
+            "translit": "хитнага́вт",
+            "audio": "/audio/morning-1-dry-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התנגב",
             "niqqud": "הִתְנַגֵּב",
-            "translit": "хитнаге́в"
+            "translit": "хитнаге́в",
+            "audio": "/audio/morning-1-dry-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התנגבה",
             "niqqud": "הִתְנַגְּבָה",
-            "translit": "хитнагва́"
+            "translit": "хитнагва́",
+            "audio": "/audio/morning-1-dry-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התנגבנו",
             "niqqud": "הִתְנַגַּבְנוּ",
-            "translit": "хитнага́вну"
+            "translit": "хитнага́вну",
+            "audio": "/audio/morning-1-dry-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התנגבתם",
             "niqqud": "הִתְנַגַּבְתֶּם",
-            "translit": "хитнагавте́м"
+            "translit": "хитнагавте́м",
+            "audio": "/audio/morning-1-dry-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התנגבתן",
             "niqqud": "הִתְנַגַּבְתֶּן",
-            "translit": "хитнагавте́н"
+            "translit": "хитнагавте́н",
+            "audio": "/audio/morning-1-dry-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התנגבו",
             "niqqud": "הִתְנַגְּבוּ",
-            "translit": "хитнагву́"
+            "translit": "хитнагву́",
+            "audio": "/audio/morning-1-dry-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתנגב",
             "niqqud": "אֶתְנַגֵּב",
-            "translit": "этнаге́в"
+            "translit": "этнаге́в",
+            "audio": "/audio/morning-1-dry-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתנגב",
             "niqqud": "תִּתְנַגֵּב",
-            "translit": "титнаге́в"
+            "translit": "титнаге́в",
+            "audio": "/audio/morning-1-dry-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתנגבי",
             "niqqud": "תִּתְנַגְּבִי",
-            "translit": "титнагви́"
+            "translit": "титнагви́",
+            "audio": "/audio/morning-1-dry-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתנגב",
             "niqqud": "יִתְנַגֵּב",
-            "translit": "итнаге́в"
+            "translit": "итнаге́в",
+            "audio": "/audio/morning-1-dry-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתנגב",
             "niqqud": "תִּתְנַגֵּב",
-            "translit": "титнаге́в"
+            "translit": "титнаге́в",
+            "audio": "/audio/morning-1-dry-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתנגב",
             "niqqud": "נִתְנַגֵּב",
-            "translit": "нитнаге́в"
+            "translit": "нитнаге́в",
+            "audio": "/audio/morning-1-dry-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתנגבו",
             "niqqud": "תִּתְנַגְּבוּ",
-            "translit": "титнагву́"
+            "translit": "титнагву́",
+            "audio": "/audio/morning-1-dry-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתנגבנה",
             "niqqud": "תִּתְנַגֵּבְנָה",
-            "translit": "титнаге́вна"
+            "translit": "титнаге́вна",
+            "audio": "/audio/morning-1-dry-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתנגבו",
             "niqqud": "יִתְנַגְּבוּ",
-            "translit": "итнагву́"
+            "translit": "итнагву́",
+            "audio": "/audio/morning-1-dry-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתנגבנה",
             "niqqud": "יִתְנַגֵּבְנָה",
-            "translit": "итнаге́вна"
+            "translit": "итнаге́вна",
+            "audio": "/audio/morning-1-dry-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התנגב",
             "niqqud": "הִתְנַגֵּב",
-            "translit": "хитнаге́в"
+            "translit": "хитнаге́в",
+            "audio": "/audio/morning-1-dry-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התנגבי",
             "niqqud": "הִתְנַגְּבִי",
-            "translit": "хитнагви́"
+            "translit": "хитнагви́",
+            "audio": "/audio/morning-1-dry-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התנגבו",
             "niqqud": "הִתְנַגְּבוּ",
-            "translit": "хитнагву́"
+            "translit": "хитнагву́",
+            "audio": "/audio/morning-1-dry-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התנגבנה",
             "niqqud": "הִתְנַגֵּבְנָה",
-            "translit": "хитнаге́вна"
+            "translit": "хитнаге́вна",
+            "audio": "/audio/morning-1-dry-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-dry.webp"
+      "image": "/words/morning-1-dry.webp",
+      "audio": "/audio/morning-1-dry.mp3"
     },
     {
       "id": "morning-1-hurry",
@@ -1519,8 +1788,10 @@
         "female": {
           "he": "אני ממהרת לאוטובוס",
           "translit": "ани мемахерет лаотобус",
-          "ru": "Я спешу на автобус"
-        }
+          "ru": "Я спешу на автобус",
+          "audio": "/audio/morning-1-hurry-phrase-f.mp3"
+        },
+        "audio": "/audio/morning-1-hurry-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1529,148 +1800,176 @@
           "ms": {
             "he": "ממהר",
             "niqqud": "מְמַהֵר",
-            "translit": "мемахе́р"
+            "translit": "мемахе́р",
+            "audio": "/audio/morning-1-hurry-form-present-ms.mp3"
           },
           "fs": {
             "he": "ממהרת",
             "niqqud": "מְמַהֶרֶת",
-            "translit": "мемахе́рет"
+            "translit": "мемахе́рет",
+            "audio": "/audio/morning-1-hurry-form-present-fs.mp3"
           },
           "mp": {
             "he": "ממהרים",
             "niqqud": "מְמַהֲרִים",
-            "translit": "мемахари́м"
+            "translit": "мемахари́м",
+            "audio": "/audio/morning-1-hurry-form-present-mp.mp3"
           },
           "fp": {
             "he": "ממהרות",
             "niqqud": "מְמַהֲרוֹת",
-            "translit": "мемахаро́т"
+            "translit": "мемахаро́т",
+            "audio": "/audio/morning-1-hurry-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "מיהרתי",
             "niqqud": "מִיהַרְתִּי",
-            "translit": "миха́рти"
+            "translit": "миха́рти",
+            "audio": "/audio/morning-1-hurry-form-past-1s.mp3"
           },
           "2ms": {
             "he": "מיהרת",
             "niqqud": "מִיהַרְתָּ",
-            "translit": "миха́рта"
+            "translit": "миха́рта",
+            "audio": "/audio/morning-1-hurry-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "מיהרת",
             "niqqud": "מִיהַרְתְּ",
-            "translit": "миха́рт"
+            "translit": "миха́рт",
+            "audio": "/audio/morning-1-hurry-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "מיהר",
             "niqqud": "מִיהֵר",
-            "translit": "михе́р"
+            "translit": "михе́р",
+            "audio": "/audio/morning-1-hurry-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "מיהרה",
             "niqqud": "מִיהֲרָה",
-            "translit": "михара́"
+            "translit": "михара́",
+            "audio": "/audio/morning-1-hurry-form-past-3fs.mp3"
           },
           "1p": {
             "he": "מיהרנו",
             "niqqud": "מִיהַרְנוּ",
-            "translit": "миха́рну"
+            "translit": "миха́рну",
+            "audio": "/audio/morning-1-hurry-form-past-1p.mp3"
           },
           "2mp": {
             "he": "מיהרתם",
             "niqqud": "מִיהַרְתֶּם",
-            "translit": "михарте́м"
+            "translit": "михарте́м",
+            "audio": "/audio/morning-1-hurry-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "מיהרתן",
             "niqqud": "מִיהַרְתֶּן",
-            "translit": "михарте́н"
+            "translit": "михарте́н",
+            "audio": "/audio/morning-1-hurry-form-past-2fp.mp3"
           },
           "3p": {
             "he": "מיהרו",
             "niqqud": "מִיהֲרוּ",
-            "translit": "михару́"
+            "translit": "михару́",
+            "audio": "/audio/morning-1-hurry-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אמהר",
             "niqqud": "אֲמַהֵר",
-            "translit": "амахе́р"
+            "translit": "амахе́р",
+            "audio": "/audio/morning-1-hurry-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תמהר",
             "niqqud": "תְּמַהֵר",
-            "translit": "темахе́р"
+            "translit": "темахе́р",
+            "audio": "/audio/morning-1-hurry-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תמהרי",
             "niqqud": "תְּמַהֲרִי",
-            "translit": "темахари́"
+            "translit": "темахари́",
+            "audio": "/audio/morning-1-hurry-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ימהר",
             "niqqud": "יְמַהֵר",
-            "translit": "емахе́р"
+            "translit": "емахе́р",
+            "audio": "/audio/morning-1-hurry-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תמהר",
             "niqqud": "תְּמַהֵר",
-            "translit": "темахе́р"
+            "translit": "темахе́р",
+            "audio": "/audio/morning-1-hurry-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נמהר",
             "niqqud": "נְמַהֵר",
-            "translit": "немахе́р"
+            "translit": "немахе́р",
+            "audio": "/audio/morning-1-hurry-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תמהרו",
             "niqqud": "תְּמַהֲרוּ",
-            "translit": "темахару́"
+            "translit": "темахару́",
+            "audio": "/audio/morning-1-hurry-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תמהרנה",
             "niqqud": "תְּמַהֵרְנָה",
-            "translit": "темахе́рна"
+            "translit": "темахе́рна",
+            "audio": "/audio/morning-1-hurry-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ימהרו",
             "niqqud": "יְמַהֲרוּ",
-            "translit": "емахару́"
+            "translit": "емахару́",
+            "audio": "/audio/morning-1-hurry-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ימהרנה",
             "niqqud": "יְמַהֵרְנָה",
-            "translit": "емахе́рна"
+            "translit": "емахе́рна",
+            "audio": "/audio/morning-1-hurry-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "מהר",
             "niqqud": "מַהֵר",
-            "translit": "махе́р"
+            "translit": "махе́р",
+            "audio": "/audio/morning-1-hurry-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "מהרי",
             "niqqud": "מַהֲרִי",
-            "translit": "махари́"
+            "translit": "махари́",
+            "audio": "/audio/morning-1-hurry-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "מהרו",
             "niqqud": "מַהֲרוּ",
-            "translit": "махару́"
+            "translit": "махару́",
+            "audio": "/audio/morning-1-hurry-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "מהרנה",
             "niqqud": "מַהֵרְנָה",
-            "translit": "махе́рна"
+            "translit": "махе́рна",
+            "audio": "/audio/morning-1-hurry-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/morning-1-hurry.webp"
+      "image": "/words/morning-1-hurry.webp",
+      "audio": "/audio/morning-1-hurry.mp3"
     }
   ]
 }

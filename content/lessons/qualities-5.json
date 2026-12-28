@@ -17,27 +17,32 @@
       "example": {
         "he": "יום ראשון",
         "translit": "йом ришон",
-        "ru": "Первый день"
+        "ru": "Первый день",
+        "audio": "/audio/qualities-5-first-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ראשונה",
           "niqqud": "רִאשׁוֹנָה",
-          "translit": "ришона́"
+          "translit": "ришона́",
+          "audio": "/audio/qualities-5-first-form-f.mp3"
         },
         "mp": {
           "he": "ראשונים",
           "niqqud": "רִאשׁוֹנִים",
-          "translit": "ришони́м"
+          "translit": "ришони́м",
+          "audio": "/audio/qualities-5-first-form-mp.mp3"
         },
         "fp": {
           "he": "ראשונות",
           "niqqud": "רִאשׁוֹנוֹת",
-          "translit": "ришоно́т"
+          "translit": "ришоно́т",
+          "audio": "/audio/qualities-5-first-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-first.webp"
+      "image": "/words/qualities-5-first.webp",
+      "audio": "/audio/qualities-5-first.mp3"
     },
     {
       "id": "qualities-5-last",
@@ -48,27 +53,32 @@
       "example": {
         "he": "הזדמנות אחרונה",
         "translit": "хиздамнут ахарона",
-        "ru": "Последний шанс"
+        "ru": "Последний шанс",
+        "audio": "/audio/qualities-5-last-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אחרונה",
           "niqqud": "אַחֲרוֹנָה",
-          "translit": "ахарона́"
+          "translit": "ахарона́",
+          "audio": "/audio/qualities-5-last-form-f.mp3"
         },
         "mp": {
           "he": "אחרונים",
           "niqqud": "אַחֲרוֹנִים",
-          "translit": "ахарони́м"
+          "translit": "ахарони́м",
+          "audio": "/audio/qualities-5-last-form-mp.mp3"
         },
         "fp": {
           "he": "אחרונות",
           "niqqud": "אַחֲרוֹנוֹת",
-          "translit": "ахароно́т"
+          "translit": "ахароно́т",
+          "audio": "/audio/qualities-5-last-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-last.webp"
+      "image": "/words/qualities-5-last.webp",
+      "audio": "/audio/qualities-5-last.mp3"
     },
     {
       "id": "qualities-5-next",
@@ -79,27 +89,32 @@
       "example": {
         "he": "בשבוע הבא",
         "translit": "башавуа хаба",
-        "ru": "На следующей неделе"
+        "ru": "На следующей неделе",
+        "audio": "/audio/qualities-5-next-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "הבאה",
           "niqqud": "הַבָּאָה",
-          "translit": "хабаа́"
+          "translit": "хабаа́",
+          "audio": "/audio/qualities-5-next-form-f.mp3"
         },
         "mp": {
           "he": "הבאים",
           "niqqud": "הַבָּאִים",
-          "translit": "хабаи́м"
+          "translit": "хабаи́м",
+          "audio": "/audio/qualities-5-next-form-mp.mp3"
         },
         "fp": {
           "he": "הבאות",
           "niqqud": "הַבָּאוֹת",
-          "translit": "хабао́т"
+          "translit": "хабао́т",
+          "audio": "/audio/qualities-5-next-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-next.webp"
+      "image": "/words/qualities-5-next.webp",
+      "audio": "/audio/qualities-5-next.mp3"
     },
     {
       "id": "qualities-5-previous",
@@ -110,27 +125,32 @@
       "example": {
         "he": "השיעור הקודם",
         "translit": "хашиур хакодем",
-        "ru": "Предыдущий урок"
+        "ru": "Предыдущий урок",
+        "audio": "/audio/qualities-5-previous-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "קודמת",
           "niqqud": "קוֹדֶמֶת",
-          "translit": "коде́мет"
+          "translit": "коде́мет",
+          "audio": "/audio/qualities-5-previous-form-f.mp3"
         },
         "mp": {
           "he": "קודמים",
           "niqqud": "קוֹדְמִים",
-          "translit": "кодми́м"
+          "translit": "кодми́м",
+          "audio": "/audio/qualities-5-previous-form-mp.mp3"
         },
         "fp": {
           "he": "קודמות",
           "niqqud": "קוֹדְמוֹת",
-          "translit": "кодмо́т"
+          "translit": "кодмо́т",
+          "audio": "/audio/qualities-5-previous-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-previous.webp"
+      "image": "/words/qualities-5-previous.webp",
+      "audio": "/audio/qualities-5-previous.mp3"
     },
     {
       "id": "qualities-5-young",
@@ -141,27 +161,32 @@
       "example": {
         "he": "עובד צעיר",
         "translit": "овед цаир",
-        "ru": "Молодой работник"
+        "ru": "Молодой работник",
+        "audio": "/audio/qualities-5-young-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "צעירה",
           "niqqud": "צְעִירָה",
-          "translit": "цеира́"
+          "translit": "цеира́",
+          "audio": "/audio/qualities-5-young-form-f.mp3"
         },
         "mp": {
           "he": "צעירים",
           "niqqud": "צְעִירִים",
-          "translit": "цеири́м"
+          "translit": "цеири́м",
+          "audio": "/audio/qualities-5-young-form-mp.mp3"
         },
         "fp": {
           "he": "צעירות",
           "niqqud": "צְעִירוֹת",
-          "translit": "цеиро́т"
+          "translit": "цеиро́т",
+          "audio": "/audio/qualities-5-young-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-young.webp"
+      "image": "/words/qualities-5-young.webp",
+      "audio": "/audio/qualities-5-young.mp3"
     },
     {
       "id": "qualities-5-open",
@@ -172,27 +197,32 @@
       "example": {
         "he": "החלון פתוח",
         "translit": "хахалон патуах",
-        "ru": "Окно открыто"
+        "ru": "Окно открыто",
+        "audio": "/audio/qualities-5-open-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "פתוחה",
           "niqqud": "פְּתוּחָה",
-          "translit": "птуха́"
+          "translit": "птуха́",
+          "audio": "/audio/qualities-5-open-form-f.mp3"
         },
         "mp": {
           "he": "פתוחים",
           "niqqud": "פְּתוּחִים",
-          "translit": "птухи́м"
+          "translit": "птухи́м",
+          "audio": "/audio/qualities-5-open-form-mp.mp3"
         },
         "fp": {
           "he": "פתוחות",
           "niqqud": "פְּתוּחוֹת",
-          "translit": "птухо́т"
+          "translit": "птухо́т",
+          "audio": "/audio/qualities-5-open-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-open.webp"
+      "image": "/words/qualities-5-open.webp",
+      "audio": "/audio/qualities-5-open.mp3"
     },
     {
       "id": "qualities-5-closed",
@@ -203,27 +233,32 @@
       "example": {
         "he": "הבנק סגור",
         "translit": "хабанк сагур",
-        "ru": "Банк закрыт"
+        "ru": "Банк закрыт",
+        "audio": "/audio/qualities-5-closed-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "סגורה",
           "niqqud": "סְגוּרָה",
-          "translit": "сгура́"
+          "translit": "сгура́",
+          "audio": "/audio/qualities-5-closed-form-f.mp3"
         },
         "mp": {
           "he": "סגורים",
           "niqqud": "סְגוּרִים",
-          "translit": "сгури́м"
+          "translit": "сгури́м",
+          "audio": "/audio/qualities-5-closed-form-mp.mp3"
         },
         "fp": {
           "he": "סגורות",
           "niqqud": "סְגוּרוֹת",
-          "translit": "сгуро́т"
+          "translit": "сгуро́т",
+          "audio": "/audio/qualities-5-closed-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-closed.webp"
+      "image": "/words/qualities-5-closed.webp",
+      "audio": "/audio/qualities-5-closed.mp3"
     },
     {
       "id": "qualities-5-interesting",
@@ -234,27 +269,32 @@
       "example": {
         "he": "ספר מעניין",
         "translit": "сефер меаньен",
-        "ru": "Интересная книга"
+        "ru": "Интересная книга",
+        "audio": "/audio/qualities-5-interesting-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מעניינת",
           "niqqud": "מְעַנְיֶינֶת",
-          "translit": "меанье́нет"
+          "translit": "меанье́нет",
+          "audio": "/audio/qualities-5-interesting-form-f.mp3"
         },
         "mp": {
           "he": "מעניינים",
           "niqqud": "מְעַנְיְינִים",
-          "translit": "меаньени́м"
+          "translit": "меаньени́м",
+          "audio": "/audio/qualities-5-interesting-form-mp.mp3"
         },
         "fp": {
           "he": "מעניינות",
           "niqqud": "מְעַנְיְינוֹת",
-          "translit": "меаньено́т"
+          "translit": "меаньено́т",
+          "audio": "/audio/qualities-5-interesting-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-interesting.webp"
+      "image": "/words/qualities-5-interesting.webp",
+      "audio": "/audio/qualities-5-interesting.mp3"
     },
     {
       "id": "qualities-5-boring",
@@ -265,27 +305,32 @@
       "example": {
         "he": "סרט משעמם",
         "translit": "серет мешаамем",
-        "ru": "Скучный фильм"
+        "ru": "Скучный фильм",
+        "audio": "/audio/qualities-5-boring-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "משעממת",
           "niqqud": "מְשַׁעֲמֶמֶת",
-          "translit": "мешааме́мет"
+          "translit": "мешааме́мет",
+          "audio": "/audio/qualities-5-boring-form-f.mp3"
         },
         "mp": {
           "he": "משעממים",
           "niqqud": "מְשַׁעַמְמִים",
-          "translit": "мешаамеми́м"
+          "translit": "мешаамеми́м",
+          "audio": "/audio/qualities-5-boring-form-mp.mp3"
         },
         "fp": {
           "he": "משעממות",
           "niqqud": "מְשַׁעַמְמוֹת",
-          "translit": "мешаамемо́т"
+          "translit": "мешаамемо́т",
+          "audio": "/audio/qualities-5-boring-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-boring.webp"
+      "image": "/words/qualities-5-boring.webp",
+      "audio": "/audio/qualities-5-boring.mp3"
     },
     {
       "id": "qualities-5-free",
@@ -296,27 +341,32 @@
       "example": {
         "he": "המקום פנוי",
         "translit": "хамаком пануй",
-        "ru": "Место свободно"
+        "ru": "Место свободно",
+        "audio": "/audio/qualities-5-free-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "פנויה",
           "niqqud": "פְּנוּיָה",
-          "translit": "пнуя́"
+          "translit": "пнуя́",
+          "audio": "/audio/qualities-5-free-form-f.mp3"
         },
         "mp": {
           "he": "פנויים",
           "niqqud": "פְּנוּיִים",
-          "translit": "пнуйи́м"
+          "translit": "пнуйи́м",
+          "audio": "/audio/qualities-5-free-form-mp.mp3"
         },
         "fp": {
           "he": "פנויות",
           "niqqud": "פְּנוּיוֹת",
-          "translit": "пнуйо́т"
+          "translit": "пнуйо́т",
+          "audio": "/audio/qualities-5-free-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/qualities-5-free.webp"
+      "image": "/words/qualities-5-free.webp",
+      "audio": "/audio/qualities-5-free.mp3"
     }
   ]
 }

@@ -18,10 +18,12 @@
       "example": {
         "he": "הים שקט",
         "translit": "хаям шакет",
-        "ru": "Море спокойное"
+        "ru": "Море спокойное",
+        "audio": "/audio/nature-2-sea-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-sea.webp"
+      "image": "/words/nature-2-sea.webp",
+      "audio": "/audio/nature-2-sea.mp3"
     },
     {
       "id": "nature-2-beach",
@@ -33,10 +35,12 @@
       "example": {
         "he": "החוף יפה",
         "translit": "хахоф яфе",
-        "ru": "Пляж красивый"
+        "ru": "Пляж красивый",
+        "audio": "/audio/nature-2-beach-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-beach.webp"
+      "image": "/words/nature-2-beach.webp",
+      "audio": "/audio/nature-2-beach.mp3"
     },
     {
       "id": "nature-2-mountain",
@@ -48,10 +52,12 @@
       "example": {
         "he": "ההר גבוה",
         "translit": "хахар гавоа",
-        "ru": "Гора высокая"
+        "ru": "Гора высокая",
+        "audio": "/audio/nature-2-mountain-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-mountain.webp"
+      "image": "/words/nature-2-mountain.webp",
+      "audio": "/audio/nature-2-mountain.mp3"
     },
     {
       "id": "nature-2-river",
@@ -63,10 +69,12 @@
       "example": {
         "he": "הנהר ארוך",
         "translit": "ханахар арох",
-        "ru": "Река длинная"
+        "ru": "Река длинная",
+        "audio": "/audio/nature-2-river-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-river.webp"
+      "image": "/words/nature-2-river.webp",
+      "audio": "/audio/nature-2-river.mp3"
     },
     {
       "id": "nature-2-lake",
@@ -78,10 +86,12 @@
       "example": {
         "he": "האגם עמוק",
         "translit": "хаагам амок",
-        "ru": "Озеро глубокое"
+        "ru": "Озеро глубокое",
+        "audio": "/audio/nature-2-lake-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-lake.webp"
+      "image": "/words/nature-2-lake.webp",
+      "audio": "/audio/nature-2-lake.mp3"
     },
     {
       "id": "nature-2-tree",
@@ -93,10 +103,12 @@
       "example": {
         "he": "העץ ישן",
         "translit": "хаэц яшан",
-        "ru": "Дерево старое"
+        "ru": "Дерево старое",
+        "audio": "/audio/nature-2-tree-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-tree.webp"
+      "image": "/words/nature-2-tree.webp",
+      "audio": "/audio/nature-2-tree.mp3"
     },
     {
       "id": "nature-2-flower",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הפרח אדום",
         "translit": "хаперах адом",
-        "ru": "Цветок красный"
+        "ru": "Цветок красный",
+        "audio": "/audio/nature-2-flower-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-flower.webp"
+      "image": "/words/nature-2-flower.webp",
+      "audio": "/audio/nature-2-flower.mp3"
     },
     {
       "id": "nature-2-grass",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הדשא ירוק",
         "translit": "хадеше ярок",
-        "ru": "Трава зелёная"
+        "ru": "Трава зелёная",
+        "audio": "/audio/nature-2-grass-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-grass.webp"
+      "image": "/words/nature-2-grass.webp",
+      "audio": "/audio/nature-2-grass.mp3"
     },
     {
       "id": "nature-2-sand",
@@ -138,10 +154,12 @@
       "example": {
         "he": "החול חם",
         "translit": "хахоль хам",
-        "ru": "Песок горячий"
+        "ru": "Песок горячий",
+        "audio": "/audio/nature-2-sand-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-sand.webp"
+      "image": "/words/nature-2-sand.webp",
+      "audio": "/audio/nature-2-sand.mp3"
     },
     {
       "id": "nature-2-stone",
@@ -153,10 +171,12 @@
       "example": {
         "he": "האבן כבדה",
         "translit": "хаэвен кведа",
-        "ru": "Камень тяжёлый"
+        "ru": "Камень тяжёлый",
+        "audio": "/audio/nature-2-stone-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-2-stone.webp"
+      "image": "/words/nature-2-stone.webp",
+      "audio": "/audio/nature-2-stone.mp3"
     }
   ]
 }

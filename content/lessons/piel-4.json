@@ -22,8 +22,10 @@
         "female": {
           "he": "אני מחפשת מפתח",
           "translit": "ани мехапесет мафтеах",
-          "ru": "Я ищу ключ"
-        }
+          "ru": "Я ищу ключ",
+          "audio": "/audio/piel-4-search-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-search-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -32,148 +34,176 @@
           "ms": {
             "he": "מחפש",
             "niqqud": "מְחַפֵּשׂ",
-            "translit": "мехапе́с"
+            "translit": "мехапе́с",
+            "audio": "/audio/piel-4-search-form-present-ms.mp3"
           },
           "fs": {
             "he": "מחפשת",
             "niqqud": "מְחַפֶּשֶׂת",
-            "translit": "мехапе́сет"
+            "translit": "мехапе́сет",
+            "audio": "/audio/piel-4-search-form-present-fs.mp3"
           },
           "mp": {
             "he": "מחפשים",
             "niqqud": "מְחַפְּשִׂים",
-            "translit": "мехапси́м"
+            "translit": "мехапси́м",
+            "audio": "/audio/piel-4-search-form-present-mp.mp3"
           },
           "fp": {
             "he": "מחפשות",
             "niqqud": "מְחַפְּשׂוֹת",
-            "translit": "мехапсо́т"
+            "translit": "мехапсо́т",
+            "audio": "/audio/piel-4-search-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "חיפשתי",
             "niqqud": "חִיפַּשְׂתִּי",
-            "translit": "хипа́сти"
+            "translit": "хипа́сти",
+            "audio": "/audio/piel-4-search-form-past-1s.mp3"
           },
           "2ms": {
             "he": "חיפשת",
             "niqqud": "חִיפַּשְׂתָּ",
-            "translit": "хипа́ста"
+            "translit": "хипа́ста",
+            "audio": "/audio/piel-4-search-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "חיפשת",
             "niqqud": "חִיפַּשְׂתְּ",
-            "translit": "хипа́ст"
+            "translit": "хипа́ст",
+            "audio": "/audio/piel-4-search-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "חיפש",
             "niqqud": "חִיפֵּשׂ",
-            "translit": "хипе́с"
+            "translit": "хипе́с",
+            "audio": "/audio/piel-4-search-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "חיפשה",
             "niqqud": "חִיפְּשָׂה",
-            "translit": "хипса́"
+            "translit": "хипса́",
+            "audio": "/audio/piel-4-search-form-past-3fs.mp3"
           },
           "1p": {
             "he": "חיפשנו",
             "niqqud": "חִיפַּשְׂנוּ",
-            "translit": "хипа́сну"
+            "translit": "хипа́сну",
+            "audio": "/audio/piel-4-search-form-past-1p.mp3"
           },
           "2mp": {
             "he": "חיפשתם",
             "niqqud": "חִיפַּשְׂתֶּם",
-            "translit": "хипасте́м"
+            "translit": "хипасте́м",
+            "audio": "/audio/piel-4-search-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "חיפשתן",
             "niqqud": "חִיפַּשְׂתֶּן",
-            "translit": "хипасте́н"
+            "translit": "хипасте́н",
+            "audio": "/audio/piel-4-search-form-past-2fp.mp3"
           },
           "3p": {
             "he": "חיפשו",
             "niqqud": "חִיפְּשׂוּ",
-            "translit": "хипсу́"
+            "translit": "хипсу́",
+            "audio": "/audio/piel-4-search-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אחפש",
             "niqqud": "אֲחַפֵּשׂ",
-            "translit": "ахапе́с"
+            "translit": "ахапе́с",
+            "audio": "/audio/piel-4-search-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תחפש",
             "niqqud": "תְּחַפֵּשׂ",
-            "translit": "техапе́с"
+            "translit": "техапе́с",
+            "audio": "/audio/piel-4-search-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תחפשי",
             "niqqud": "תְּחַפְּשִׂי",
-            "translit": "техапси́"
+            "translit": "техапси́",
+            "audio": "/audio/piel-4-search-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יחפש",
             "niqqud": "יְחַפֵּשׂ",
-            "translit": "ехапе́с"
+            "translit": "ехапе́с",
+            "audio": "/audio/piel-4-search-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תחפש",
             "niqqud": "תְּחַפֵּשׂ",
-            "translit": "техапе́с"
+            "translit": "техапе́с",
+            "audio": "/audio/piel-4-search-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נחפש",
             "niqqud": "נְחַפֵּשׂ",
-            "translit": "нехапе́с"
+            "translit": "нехапе́с",
+            "audio": "/audio/piel-4-search-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תחפשו",
             "niqqud": "תְּחַפְּשׂוּ",
-            "translit": "техапсу́"
+            "translit": "техапсу́",
+            "audio": "/audio/piel-4-search-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תחפשנה",
             "niqqud": "תְּחַפֵּשְׂנָה",
-            "translit": "техапе́сна"
+            "translit": "техапе́сна",
+            "audio": "/audio/piel-4-search-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יחפשו",
             "niqqud": "יְחַפְּשׂוּ",
-            "translit": "ехапсу́"
+            "translit": "ехапсу́",
+            "audio": "/audio/piel-4-search-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יחפשנה",
             "niqqud": "יְחַפֵּשְׂנָה",
-            "translit": "ехапе́сна"
+            "translit": "ехапе́сна",
+            "audio": "/audio/piel-4-search-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "חפש",
             "niqqud": "חַפֵּשׂ",
-            "translit": "хапе́с"
+            "translit": "хапе́с",
+            "audio": "/audio/piel-4-search-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "חפשי",
             "niqqud": "חַפְּשִׂי",
-            "translit": "хапси́"
+            "translit": "хапси́",
+            "audio": "/audio/piel-4-search-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "חפשו",
             "niqqud": "חַפְּשׂוּ",
-            "translit": "хапсу́"
+            "translit": "хапсу́",
+            "audio": "/audio/piel-4-search-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "חפשנה",
             "niqqud": "חַפֵּשְׂנָה",
-            "translit": "хапе́сна"
+            "translit": "хапе́сна",
+            "audio": "/audio/piel-4-search-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-search.webp"
+      "image": "/words/piel-4-search.webp",
+      "audio": "/audio/piel-4-search.mp3"
     },
     {
       "id": "piel-4-play",
@@ -189,8 +219,10 @@
         "female": {
           "he": "אני משחקת בכדור",
           "translit": "ани месахекет бекадур",
-          "ru": "Я играю в мяч"
-        }
+          "ru": "Я играю в мяч",
+          "audio": "/audio/piel-4-play-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-play-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -199,148 +231,176 @@
           "ms": {
             "he": "משחק",
             "niqqud": "מְשַׂחֵק",
-            "translit": "месахе́к"
+            "translit": "месахе́к",
+            "audio": "/audio/piel-4-play-form-present-ms.mp3"
           },
           "fs": {
             "he": "משחקת",
             "niqqud": "מְשַׂחֶקֶת",
-            "translit": "месахе́кет"
+            "translit": "месахе́кет",
+            "audio": "/audio/piel-4-play-form-present-fs.mp3"
           },
           "mp": {
             "he": "משחקים",
             "niqqud": "מְשַׂחֲקִים",
-            "translit": "месахаки́м"
+            "translit": "месахаки́м",
+            "audio": "/audio/piel-4-play-form-present-mp.mp3"
           },
           "fp": {
             "he": "משחקות",
             "niqqud": "מְשַׂחֲקוֹת",
-            "translit": "месахако́т"
+            "translit": "месахако́т",
+            "audio": "/audio/piel-4-play-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "שיחקתי",
             "niqqud": "שִׂיחַקְתִּי",
-            "translit": "сиха́кти"
+            "translit": "сиха́кти",
+            "audio": "/audio/piel-4-play-form-past-1s.mp3"
           },
           "2ms": {
             "he": "שיחקת",
             "niqqud": "שִׂיחַקְתָּ",
-            "translit": "сиха́кта"
+            "translit": "сиха́кта",
+            "audio": "/audio/piel-4-play-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "שיחקת",
             "niqqud": "שִׂיחַקְתְּ",
-            "translit": "сиха́кт"
+            "translit": "сиха́кт",
+            "audio": "/audio/piel-4-play-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "שיחק",
             "niqqud": "שִׂיחֵק",
-            "translit": "сихе́к"
+            "translit": "сихе́к",
+            "audio": "/audio/piel-4-play-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "שיחקה",
             "niqqud": "שִׂיחֲקָה",
-            "translit": "сихака́"
+            "translit": "сихака́",
+            "audio": "/audio/piel-4-play-form-past-3fs.mp3"
           },
           "1p": {
             "he": "שיחקנו",
             "niqqud": "שִׂיחַקְנוּ",
-            "translit": "сиха́кну"
+            "translit": "сиха́кну",
+            "audio": "/audio/piel-4-play-form-past-1p.mp3"
           },
           "2mp": {
             "he": "שיחקתם",
             "niqqud": "שִׂיחַקְתֶּם",
-            "translit": "сихакте́м"
+            "translit": "сихакте́м",
+            "audio": "/audio/piel-4-play-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "שיחקתן",
             "niqqud": "שִׂיחַקְתֶּן",
-            "translit": "сихакте́н"
+            "translit": "сихакте́н",
+            "audio": "/audio/piel-4-play-form-past-2fp.mp3"
           },
           "3p": {
             "he": "שיחקו",
             "niqqud": "שִׂיחֲקוּ",
-            "translit": "сихаку́"
+            "translit": "сихаку́",
+            "audio": "/audio/piel-4-play-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אשחק",
             "niqqud": "אֲשַׂחֵק",
-            "translit": "асахе́к"
+            "translit": "асахе́к",
+            "audio": "/audio/piel-4-play-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תשחק",
             "niqqud": "תְּשַׂחֵק",
-            "translit": "тесахе́к"
+            "translit": "тесахе́к",
+            "audio": "/audio/piel-4-play-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תשחקי",
             "niqqud": "תְּשַׂחֲקִי",
-            "translit": "тесахаки́"
+            "translit": "тесахаки́",
+            "audio": "/audio/piel-4-play-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ישחק",
             "niqqud": "יְשַׂחֵק",
-            "translit": "есахе́к"
+            "translit": "есахе́к",
+            "audio": "/audio/piel-4-play-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תשחק",
             "niqqud": "תְּשַׂחֵק",
-            "translit": "тесахе́к"
+            "translit": "тесахе́к",
+            "audio": "/audio/piel-4-play-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נשחק",
             "niqqud": "נְשַׂחֵק",
-            "translit": "несахе́к"
+            "translit": "несахе́к",
+            "audio": "/audio/piel-4-play-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תשחקו",
             "niqqud": "תְּשַׂחֲקוּ",
-            "translit": "тесахаку́"
+            "translit": "тесахаку́",
+            "audio": "/audio/piel-4-play-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תשחקנה",
             "niqqud": "תְּשַׂחֵקְנָה",
-            "translit": "тесахе́кна"
+            "translit": "тесахе́кна",
+            "audio": "/audio/piel-4-play-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ישחקו",
             "niqqud": "יְשַׂחֲקוּ",
-            "translit": "есахаку́"
+            "translit": "есахаку́",
+            "audio": "/audio/piel-4-play-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ישחקנה",
             "niqqud": "יְשַׂחֵקְנָה",
-            "translit": "есахе́кна"
+            "translit": "есахе́кна",
+            "audio": "/audio/piel-4-play-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "שחק",
             "niqqud": "שַׂחֵק",
-            "translit": "сахе́к"
+            "translit": "сахе́к",
+            "audio": "/audio/piel-4-play-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "שחקי",
             "niqqud": "שַׂחֲקִי",
-            "translit": "сахаки́"
+            "translit": "сахаки́",
+            "audio": "/audio/piel-4-play-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "שחקו",
             "niqqud": "שַׂחֲקוּ",
-            "translit": "сахаку́"
+            "translit": "сахаку́",
+            "audio": "/audio/piel-4-play-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "שחקנה",
             "niqqud": "שַׂחֵקְנָה",
-            "translit": "сахе́кна"
+            "translit": "сахе́кна",
+            "audio": "/audio/piel-4-play-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-play.webp"
+      "image": "/words/piel-4-play.webp",
+      "audio": "/audio/piel-4-play.mp3"
     },
     {
       "id": "piel-4-hike",
@@ -356,8 +416,10 @@
         "female": {
           "he": "אני מטיילת בפארק",
           "translit": "ани метаелет бапарк",
-          "ru": "Я гуляю в парке"
-        }
+          "ru": "Я гуляю в парке",
+          "audio": "/audio/piel-4-hike-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-hike-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -366,148 +428,176 @@
           "ms": {
             "he": "מטייל",
             "niqqud": "מְטַיֵּיל",
-            "translit": "метае́л"
+            "translit": "метае́л",
+            "audio": "/audio/piel-4-hike-form-present-ms.mp3"
           },
           "fs": {
             "he": "מטיילת",
             "niqqud": "מְטַיֶּילֶת",
-            "translit": "метае́лет"
+            "translit": "метае́лет",
+            "audio": "/audio/piel-4-hike-form-present-fs.mp3"
           },
           "mp": {
             "he": "מטיילים",
             "niqqud": "מְטַיְּילִים",
-            "translit": "метайли́м"
+            "translit": "метайли́м",
+            "audio": "/audio/piel-4-hike-form-present-mp.mp3"
           },
           "fp": {
             "he": "מטיילות",
             "niqqud": "מְטַיְּילוֹת",
-            "translit": "метайло́т"
+            "translit": "метайло́т",
+            "audio": "/audio/piel-4-hike-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "טיילתי",
             "niqqud": "טִיַּילְתִּי",
-            "translit": "тия́лти"
+            "translit": "тия́лти",
+            "audio": "/audio/piel-4-hike-form-past-1s.mp3"
           },
           "2ms": {
             "he": "טיילת",
             "niqqud": "טִיַּילְתָּ",
-            "translit": "тия́лта"
+            "translit": "тия́лта",
+            "audio": "/audio/piel-4-hike-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "טיילת",
             "niqqud": "טִיַּילְתְּ",
-            "translit": "тия́лт"
+            "translit": "тия́лт",
+            "audio": "/audio/piel-4-hike-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "טייל",
             "niqqud": "טִיֵּיל",
-            "translit": "тие́л"
+            "translit": "тие́л",
+            "audio": "/audio/piel-4-hike-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "טיילה",
             "niqqud": "טִיְּילָה",
-            "translit": "тийла́"
+            "translit": "тийла́",
+            "audio": "/audio/piel-4-hike-form-past-3fs.mp3"
           },
           "1p": {
             "he": "טיילנו",
             "niqqud": "טִיַּילְנוּ",
-            "translit": "тия́лну"
+            "translit": "тия́лну",
+            "audio": "/audio/piel-4-hike-form-past-1p.mp3"
           },
           "2mp": {
             "he": "טיילתם",
             "niqqud": "טִיַּילְתֶּם",
-            "translit": "тиялте́м"
+            "translit": "тиялте́м",
+            "audio": "/audio/piel-4-hike-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "טיילתן",
             "niqqud": "טִיַּילְתֶּן",
-            "translit": "тиялте́н"
+            "translit": "тиялте́н",
+            "audio": "/audio/piel-4-hike-form-past-2fp.mp3"
           },
           "3p": {
             "he": "טיילו",
             "niqqud": "טִיְּילוּ",
-            "translit": "тийлу́"
+            "translit": "тийлу́",
+            "audio": "/audio/piel-4-hike-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אטייל",
             "niqqud": "אֲטַיֵּיל",
-            "translit": "атае́л"
+            "translit": "атае́л",
+            "audio": "/audio/piel-4-hike-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תטייל",
             "niqqud": "תְּטַיֵּיל",
-            "translit": "тетае́л"
+            "translit": "тетае́л",
+            "audio": "/audio/piel-4-hike-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תטיילי",
             "niqqud": "תְּטַיְּילִי",
-            "translit": "тетайли́"
+            "translit": "тетайли́",
+            "audio": "/audio/piel-4-hike-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יטייל",
             "niqqud": "יְטַיֵּיל",
-            "translit": "етае́л"
+            "translit": "етае́л",
+            "audio": "/audio/piel-4-hike-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תטייל",
             "niqqud": "תְּטַיֵּיל",
-            "translit": "тетае́л"
+            "translit": "тетае́л",
+            "audio": "/audio/piel-4-hike-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נטייל",
             "niqqud": "נְטַיֵּיל",
-            "translit": "нетае́л"
+            "translit": "нетае́л",
+            "audio": "/audio/piel-4-hike-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תטיילו",
             "niqqud": "תְּטַיְּילוּ",
-            "translit": "тетайлу́"
+            "translit": "тетайлу́",
+            "audio": "/audio/piel-4-hike-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תטיילנה",
             "niqqud": "תְּטַיֵּילְנָה",
-            "translit": "тетае́лна"
+            "translit": "тетае́лна",
+            "audio": "/audio/piel-4-hike-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יטיילו",
             "niqqud": "יְטַיְּילוּ",
-            "translit": "етайлу́"
+            "translit": "етайлу́",
+            "audio": "/audio/piel-4-hike-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יטיילנה",
             "niqqud": "יְטַיֵּילְנָה",
-            "translit": "етае́лна"
+            "translit": "етае́лна",
+            "audio": "/audio/piel-4-hike-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "טייל",
             "niqqud": "טַיֵּיל",
-            "translit": "тае́л"
+            "translit": "тае́л",
+            "audio": "/audio/piel-4-hike-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "טיילי",
             "niqqud": "טַיְּילִי",
-            "translit": "тайли́"
+            "translit": "тайли́",
+            "audio": "/audio/piel-4-hike-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "טיילו",
             "niqqud": "טַיְּילוּ",
-            "translit": "тайлу́"
+            "translit": "тайлу́",
+            "audio": "/audio/piel-4-hike-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "טיילנה",
             "niqqud": "טַיֵּילְנָה",
-            "translit": "тае́лна"
+            "translit": "тае́лна",
+            "audio": "/audio/piel-4-hike-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-hike.webp"
+      "image": "/words/piel-4-hike.webp",
+      "audio": "/audio/piel-4-hike.mp3"
     },
     {
       "id": "piel-4-fix",
@@ -523,8 +613,10 @@
         "female": {
           "he": "אני מתקנת שולחן",
           "translit": "ани метакенет шульхан",
-          "ru": "Я чиню стол"
-        }
+          "ru": "Я чиню стол",
+          "audio": "/audio/piel-4-fix-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-fix-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -533,148 +625,176 @@
           "ms": {
             "he": "מתקן",
             "niqqud": "מְתַקֵּן",
-            "translit": "метаке́н"
+            "translit": "метаке́н",
+            "audio": "/audio/piel-4-fix-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתקנת",
             "niqqud": "מְתַקֶּנֶת",
-            "translit": "метаке́нет"
+            "translit": "метаке́нет",
+            "audio": "/audio/piel-4-fix-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתקנים",
             "niqqud": "מְתַקְּנִים",
-            "translit": "метакни́м"
+            "translit": "метакни́м",
+            "audio": "/audio/piel-4-fix-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתקנות",
             "niqqud": "מְתַקְּנוֹת",
-            "translit": "метакно́т"
+            "translit": "метакно́т",
+            "audio": "/audio/piel-4-fix-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "תיקנתי",
             "niqqud": "תִּיקַּנְתִּי",
-            "translit": "тика́нти"
+            "translit": "тика́нти",
+            "audio": "/audio/piel-4-fix-form-past-1s.mp3"
           },
           "2ms": {
             "he": "תיקנת",
             "niqqud": "תִּיקַּנְתָּ",
-            "translit": "тика́нта"
+            "translit": "тика́нта",
+            "audio": "/audio/piel-4-fix-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "תיקנת",
             "niqqud": "תִּיקַּנְתְּ",
-            "translit": "тика́нт"
+            "translit": "тика́нт",
+            "audio": "/audio/piel-4-fix-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "תיקן",
             "niqqud": "תִּיקֵּן",
-            "translit": "тике́н"
+            "translit": "тике́н",
+            "audio": "/audio/piel-4-fix-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "תיקנה",
             "niqqud": "תִּיקְּנָה",
-            "translit": "тикна́"
+            "translit": "тикна́",
+            "audio": "/audio/piel-4-fix-form-past-3fs.mp3"
           },
           "1p": {
             "he": "תיקנו",
             "niqqud": "תִּיקַּנּוּ",
-            "translit": "тика́нну"
+            "translit": "тика́нну",
+            "audio": "/audio/piel-4-fix-form-past-1p.mp3"
           },
           "2mp": {
             "he": "תיקנתם",
             "niqqud": "תִּיקַּנְתֶּם",
-            "translit": "тиканте́м"
+            "translit": "тиканте́м",
+            "audio": "/audio/piel-4-fix-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "תיקנתן",
             "niqqud": "תִּיקַּנְתֶּן",
-            "translit": "тиканте́н"
+            "translit": "тиканте́н",
+            "audio": "/audio/piel-4-fix-form-past-2fp.mp3"
           },
           "3p": {
             "he": "תיקנו",
             "niqqud": "תִּיקְּנוּ",
-            "translit": "тикну́"
+            "translit": "тикну́",
+            "audio": "/audio/piel-4-fix-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתקן",
             "niqqud": "אֲתַקֵּן",
-            "translit": "атаке́н"
+            "translit": "атаке́н",
+            "audio": "/audio/piel-4-fix-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתקן",
             "niqqud": "תְּתַקֵּן",
-            "translit": "тетаке́н"
+            "translit": "тетаке́н",
+            "audio": "/audio/piel-4-fix-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתקני",
             "niqqud": "תְּתַקְּנִי",
-            "translit": "тетакни́"
+            "translit": "тетакни́",
+            "audio": "/audio/piel-4-fix-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתקן",
             "niqqud": "יְתַקֵּן",
-            "translit": "етаке́н"
+            "translit": "етаке́н",
+            "audio": "/audio/piel-4-fix-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתקן",
             "niqqud": "תְּתַקֵּן",
-            "translit": "тетаке́н"
+            "translit": "тетаке́н",
+            "audio": "/audio/piel-4-fix-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתקן",
             "niqqud": "נְתַקֵּן",
-            "translit": "нетаке́н"
+            "translit": "нетаке́н",
+            "audio": "/audio/piel-4-fix-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתקנו",
             "niqqud": "תְּתַקְּנוּ",
-            "translit": "тетакну́"
+            "translit": "тетакну́",
+            "audio": "/audio/piel-4-fix-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתקנה",
             "niqqud": "תְּתַקֵּנָּה",
-            "translit": "тетаке́нна"
+            "translit": "тетаке́нна",
+            "audio": "/audio/piel-4-fix-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתקנו",
             "niqqud": "יְתַקְּנוּ",
-            "translit": "етакну́"
+            "translit": "етакну́",
+            "audio": "/audio/piel-4-fix-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתקנה",
             "niqqud": "יְתַקֵּנָּה",
-            "translit": "етаке́нна"
+            "translit": "етаке́нна",
+            "audio": "/audio/piel-4-fix-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "תקן",
             "niqqud": "תַּקֵּן",
-            "translit": "таке́н"
+            "translit": "таке́н",
+            "audio": "/audio/piel-4-fix-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "תקני",
             "niqqud": "תַּקְּנִי",
-            "translit": "такни́"
+            "translit": "такни́",
+            "audio": "/audio/piel-4-fix-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "תקנו",
             "niqqud": "תַּקְּנוּ",
-            "translit": "такну́"
+            "translit": "такну́",
+            "audio": "/audio/piel-4-fix-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "תקנה",
             "niqqud": "תַּקֵּנָּה",
-            "translit": "таке́нна"
+            "translit": "таке́нна",
+            "audio": "/audio/piel-4-fix-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-fix.webp"
+      "image": "/words/piel-4-fix.webp",
+      "audio": "/audio/piel-4-fix.mp3"
     },
     {
       "id": "piel-4-late",
@@ -690,8 +810,10 @@
         "female": {
           "he": "אני מאחרת לשיעור",
           "translit": "ани меахерет лашиур",
-          "ru": "Я опаздываю на урок"
-        }
+          "ru": "Я опаздываю на урок",
+          "audio": "/audio/piel-4-late-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-late-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -700,148 +822,176 @@
           "ms": {
             "he": "מאחר",
             "niqqud": "מְאַחֵר",
-            "translit": "меахе́р"
+            "translit": "меахе́р",
+            "audio": "/audio/piel-4-late-form-present-ms.mp3"
           },
           "fs": {
             "he": "מאחרת",
             "niqqud": "מְאַחֶרֶת",
-            "translit": "меахе́рет"
+            "translit": "меахе́рет",
+            "audio": "/audio/piel-4-late-form-present-fs.mp3"
           },
           "mp": {
             "he": "מאחרים",
             "niqqud": "מְאַחֲרִים",
-            "translit": "меахари́м"
+            "translit": "меахари́м",
+            "audio": "/audio/piel-4-late-form-present-mp.mp3"
           },
           "fp": {
             "he": "מאחרות",
             "niqqud": "מְאַחֲרוֹת",
-            "translit": "меахаро́т"
+            "translit": "меахаро́т",
+            "audio": "/audio/piel-4-late-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "איחרתי",
             "niqqud": "אִיחַרְתִּי",
-            "translit": "иха́рти"
+            "translit": "иха́рти",
+            "audio": "/audio/piel-4-late-form-past-1s.mp3"
           },
           "2ms": {
             "he": "איחרת",
             "niqqud": "אִיחַרְתָּ",
-            "translit": "иха́рта"
+            "translit": "иха́рта",
+            "audio": "/audio/piel-4-late-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "איחרת",
             "niqqud": "אִיחַרְתְּ",
-            "translit": "иха́рт"
+            "translit": "иха́рт",
+            "audio": "/audio/piel-4-late-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "איחר",
             "niqqud": "אִיחֵר",
-            "translit": "ихе́р"
+            "translit": "ихе́р",
+            "audio": "/audio/piel-4-late-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "איחרה",
             "niqqud": "אִיחֲרָה",
-            "translit": "ихара́"
+            "translit": "ихара́",
+            "audio": "/audio/piel-4-late-form-past-3fs.mp3"
           },
           "1p": {
             "he": "איחרנו",
             "niqqud": "אִיחַרְנוּ",
-            "translit": "иха́рну"
+            "translit": "иха́рну",
+            "audio": "/audio/piel-4-late-form-past-1p.mp3"
           },
           "2mp": {
             "he": "איחרתם",
             "niqqud": "אִיחַרְתֶּם",
-            "translit": "ихарте́м"
+            "translit": "ихарте́м",
+            "audio": "/audio/piel-4-late-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "איחרתן",
             "niqqud": "אִיחַרְתֶּן",
-            "translit": "ихарте́н"
+            "translit": "ихарте́н",
+            "audio": "/audio/piel-4-late-form-past-2fp.mp3"
           },
           "3p": {
             "he": "איחרו",
             "niqqud": "אִיחֲרוּ",
-            "translit": "ихару́"
+            "translit": "ихару́",
+            "audio": "/audio/piel-4-late-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אאחר",
             "niqqud": "אֲאַחֵר",
-            "translit": "аахе́р"
+            "translit": "аахе́р",
+            "audio": "/audio/piel-4-late-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תאחר",
             "niqqud": "תְּאַחֵר",
-            "translit": "теахе́р"
+            "translit": "теахе́р",
+            "audio": "/audio/piel-4-late-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תאחרי",
             "niqqud": "תְּאַחֲרִי",
-            "translit": "теахари́"
+            "translit": "теахари́",
+            "audio": "/audio/piel-4-late-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יאחר",
             "niqqud": "יְאַחֵר",
-            "translit": "еахе́р"
+            "translit": "еахе́р",
+            "audio": "/audio/piel-4-late-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תאחר",
             "niqqud": "תְּאַחֵר",
-            "translit": "теахе́р"
+            "translit": "теахе́р",
+            "audio": "/audio/piel-4-late-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נאחר",
             "niqqud": "נְאַחֵר",
-            "translit": "неахе́р"
+            "translit": "неахе́р",
+            "audio": "/audio/piel-4-late-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תאחרו",
             "niqqud": "תְּאַחֲרוּ",
-            "translit": "теахару́"
+            "translit": "теахару́",
+            "audio": "/audio/piel-4-late-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תאחרנה",
             "niqqud": "תְּאַחֵרְנָה",
-            "translit": "теахе́рна"
+            "translit": "теахе́рна",
+            "audio": "/audio/piel-4-late-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יאחרו",
             "niqqud": "יְאַחֲרוּ",
-            "translit": "еахару́"
+            "translit": "еахару́",
+            "audio": "/audio/piel-4-late-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יאחרנה",
             "niqqud": "יְאַחֵרְנָה",
-            "translit": "еахе́рна"
+            "translit": "еахе́рна",
+            "audio": "/audio/piel-4-late-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "אחר",
             "niqqud": "אַחֵר",
-            "translit": "ахе́р"
+            "translit": "ахе́р",
+            "audio": "/audio/piel-4-late-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "אחרי",
             "niqqud": "אַחֲרִי",
-            "translit": "ахари́"
+            "translit": "ахари́",
+            "audio": "/audio/piel-4-late-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "אחרו",
             "niqqud": "אַחֲרוּ",
-            "translit": "ахару́"
+            "translit": "ахару́",
+            "audio": "/audio/piel-4-late-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "אחרנה",
             "niqqud": "אַחֵרְנָה",
-            "translit": "ахе́рна"
+            "translit": "ахе́рна",
+            "audio": "/audio/piel-4-late-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-late.webp"
+      "image": "/words/piel-4-late.webp",
+      "audio": "/audio/piel-4-late.mp3"
     },
     {
       "id": "piel-4-music",
@@ -857,8 +1007,10 @@
         "female": {
           "he": "אני מנגנת בגיטרה",
           "translit": "ани менагенет багитара",
-          "ru": "Я играю на гитаре"
-        }
+          "ru": "Я играю на гитаре",
+          "audio": "/audio/piel-4-music-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-music-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -867,148 +1019,176 @@
           "ms": {
             "he": "מנגן",
             "niqqud": "מְנַגֵּן",
-            "translit": "менаге́н"
+            "translit": "менаге́н",
+            "audio": "/audio/piel-4-music-form-present-ms.mp3"
           },
           "fs": {
             "he": "מנגנת",
             "niqqud": "מְנַגֶּנֶת",
-            "translit": "менаге́нет"
+            "translit": "менаге́нет",
+            "audio": "/audio/piel-4-music-form-present-fs.mp3"
           },
           "mp": {
             "he": "מנגנים",
             "niqqud": "מְנַגְּנִים",
-            "translit": "менагни́м"
+            "translit": "менагни́м",
+            "audio": "/audio/piel-4-music-form-present-mp.mp3"
           },
           "fp": {
             "he": "מנגנות",
             "niqqud": "מְנַגְּנוֹת",
-            "translit": "менагно́т"
+            "translit": "менагно́т",
+            "audio": "/audio/piel-4-music-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "ניגנתי",
             "niqqud": "נִיגַּנְתִּי",
-            "translit": "нига́нти"
+            "translit": "нига́нти",
+            "audio": "/audio/piel-4-music-form-past-1s.mp3"
           },
           "2ms": {
             "he": "ניגנת",
             "niqqud": "נִיגַּנְתָּ",
-            "translit": "нига́нта"
+            "translit": "нига́нта",
+            "audio": "/audio/piel-4-music-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "ניגנת",
             "niqqud": "נִיגַּנְתְּ",
-            "translit": "нига́нт"
+            "translit": "нига́нт",
+            "audio": "/audio/piel-4-music-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "ניגן",
             "niqqud": "נִיגֵּן",
-            "translit": "ниге́н"
+            "translit": "ниге́н",
+            "audio": "/audio/piel-4-music-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "ניגנה",
             "niqqud": "נִיגְּנָה",
-            "translit": "нигна́"
+            "translit": "нигна́",
+            "audio": "/audio/piel-4-music-form-past-3fs.mp3"
           },
           "1p": {
             "he": "ניגנו",
             "niqqud": "נִיגַּנּוּ",
-            "translit": "нига́нну"
+            "translit": "нига́нну",
+            "audio": "/audio/piel-4-music-form-past-1p.mp3"
           },
           "2mp": {
             "he": "ניגנתם",
             "niqqud": "נִיגַּנְתֶּם",
-            "translit": "ниганте́м"
+            "translit": "ниганте́м",
+            "audio": "/audio/piel-4-music-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "ניגנתן",
             "niqqud": "נִיגַּנְתֶּן",
-            "translit": "ниганте́н"
+            "translit": "ниганте́н",
+            "audio": "/audio/piel-4-music-form-past-2fp.mp3"
           },
           "3p": {
             "he": "ניגנו",
             "niqqud": "נִיגְּנוּ",
-            "translit": "нигну́"
+            "translit": "нигну́",
+            "audio": "/audio/piel-4-music-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אנגן",
             "niqqud": "אֲנַגֵּן",
-            "translit": "анаге́н"
+            "translit": "анаге́н",
+            "audio": "/audio/piel-4-music-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תנגן",
             "niqqud": "תְּנַגֵּן",
-            "translit": "тенаге́н"
+            "translit": "тенаге́н",
+            "audio": "/audio/piel-4-music-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תנגני",
             "niqqud": "תְּנַגְּנִי",
-            "translit": "тенагни́"
+            "translit": "тенагни́",
+            "audio": "/audio/piel-4-music-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ינגן",
             "niqqud": "יְנַגֵּן",
-            "translit": "енаге́н"
+            "translit": "енаге́н",
+            "audio": "/audio/piel-4-music-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תנגן",
             "niqqud": "תְּנַגֵּן",
-            "translit": "тенаге́н"
+            "translit": "тенаге́н",
+            "audio": "/audio/piel-4-music-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ננגן",
             "niqqud": "נְנַגֵּן",
-            "translit": "ненаге́н"
+            "translit": "ненаге́н",
+            "audio": "/audio/piel-4-music-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תנגנו",
             "niqqud": "תְּנַגְּנוּ",
-            "translit": "тенагну́"
+            "translit": "тенагну́",
+            "audio": "/audio/piel-4-music-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תנגנה",
             "niqqud": "תְּנַגֵּנָּה",
-            "translit": "тенаге́нна"
+            "translit": "тенаге́нна",
+            "audio": "/audio/piel-4-music-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ינגנו",
             "niqqud": "יְנַגְּנוּ",
-            "translit": "енагну́"
+            "translit": "енагну́",
+            "audio": "/audio/piel-4-music-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ינגנה",
             "niqqud": "יְנַגֵּנָּה",
-            "translit": "енаге́нна"
+            "translit": "енаге́нна",
+            "audio": "/audio/piel-4-music-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "נגן",
             "niqqud": "נַגֵּן",
-            "translit": "наге́н"
+            "translit": "наге́н",
+            "audio": "/audio/piel-4-music-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "נגני",
             "niqqud": "נַגְּנִי",
-            "translit": "нагни́"
+            "translit": "нагни́",
+            "audio": "/audio/piel-4-music-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "נגנו",
             "niqqud": "נַגְּנוּ",
-            "translit": "нагну́"
+            "translit": "нагну́",
+            "audio": "/audio/piel-4-music-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "נגנה",
             "niqqud": "נַגֵּנָּה",
-            "translit": "наге́нна"
+            "translit": "наге́нна",
+            "audio": "/audio/piel-4-music-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-music.webp"
+      "image": "/words/piel-4-music.webp",
+      "audio": "/audio/piel-4-music.mp3"
     },
     {
       "id": "piel-4-ring",
@@ -1024,8 +1204,10 @@
         "female": {
           "he": "אני מצלצלת לחבר",
           "translit": "ани мецалцелет лехавер",
-          "ru": "Я звоню другу"
-        }
+          "ru": "Я звоню другу",
+          "audio": "/audio/piel-4-ring-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-ring-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1034,148 +1216,176 @@
           "ms": {
             "he": "מצלצל",
             "niqqud": "מְצַלְצֵל",
-            "translit": "мецалце́л"
+            "translit": "мецалце́л",
+            "audio": "/audio/piel-4-ring-form-present-ms.mp3"
           },
           "fs": {
             "he": "מצלצלת",
             "niqqud": "מְצַלְצֶלֶת",
-            "translit": "мецалце́лет"
+            "translit": "мецалце́лет",
+            "audio": "/audio/piel-4-ring-form-present-fs.mp3"
           },
           "mp": {
             "he": "מצלצלים",
             "niqqud": "מְצַלְצְלִים",
-            "translit": "мецалцели́м"
+            "translit": "мецалцели́м",
+            "audio": "/audio/piel-4-ring-form-present-mp.mp3"
           },
           "fp": {
             "he": "מצלצלות",
             "niqqud": "מְצַלְצְלוֹת",
-            "translit": "мецалцело́т"
+            "translit": "мецалцело́т",
+            "audio": "/audio/piel-4-ring-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "צלצלתי",
             "niqqud": "צִלְצַלְתִּי",
-            "translit": "цилца́лти"
+            "translit": "цилца́лти",
+            "audio": "/audio/piel-4-ring-form-past-1s.mp3"
           },
           "2ms": {
             "he": "צלצלת",
             "niqqud": "צִלְצַלְתָּ",
-            "translit": "цилца́лта"
+            "translit": "цилца́лта",
+            "audio": "/audio/piel-4-ring-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "צלצלת",
             "niqqud": "צִלְצַלְתְּ",
-            "translit": "цилца́лт"
+            "translit": "цилца́лт",
+            "audio": "/audio/piel-4-ring-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "צלצל",
             "niqqud": "צִלְצֵל",
-            "translit": "цилце́л"
+            "translit": "цилце́л",
+            "audio": "/audio/piel-4-ring-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "צלצלה",
             "niqqud": "צִלְצְלָה",
-            "translit": "цилцела́"
+            "translit": "цилцела́",
+            "audio": "/audio/piel-4-ring-form-past-3fs.mp3"
           },
           "1p": {
             "he": "צלצלנו",
             "niqqud": "צִלְצַלְנוּ",
-            "translit": "цилца́лну"
+            "translit": "цилца́лну",
+            "audio": "/audio/piel-4-ring-form-past-1p.mp3"
           },
           "2mp": {
             "he": "צלצלתם",
             "niqqud": "צִלְצַלְתֶּם",
-            "translit": "цилцалте́м"
+            "translit": "цилцалте́м",
+            "audio": "/audio/piel-4-ring-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "צלצלתן",
             "niqqud": "צִלְצַלְתֶּן",
-            "translit": "цилцалте́н"
+            "translit": "цилцалте́н",
+            "audio": "/audio/piel-4-ring-form-past-2fp.mp3"
           },
           "3p": {
             "he": "צלצלו",
             "niqqud": "צִלְצְלוּ",
-            "translit": "цилцелу́"
+            "translit": "цилцелу́",
+            "audio": "/audio/piel-4-ring-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אצלצל",
             "niqqud": "אֲצַלְצֵל",
-            "translit": "ацалце́л"
+            "translit": "ацалце́л",
+            "audio": "/audio/piel-4-ring-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תצלצל",
             "niqqud": "תְּצַלְצֵל",
-            "translit": "тецалце́л"
+            "translit": "тецалце́л",
+            "audio": "/audio/piel-4-ring-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תצלצלי",
             "niqqud": "תְּצַלְצְלִי",
-            "translit": "тецалцели́"
+            "translit": "тецалцели́",
+            "audio": "/audio/piel-4-ring-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יצלצל",
             "niqqud": "יְצַלְצֵל",
-            "translit": "ецалце́л"
+            "translit": "ецалце́л",
+            "audio": "/audio/piel-4-ring-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תצלצל",
             "niqqud": "תְּצַלְצֵל",
-            "translit": "тецалце́л"
+            "translit": "тецалце́л",
+            "audio": "/audio/piel-4-ring-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נצלצל",
             "niqqud": "נְצַלְצֵל",
-            "translit": "нецалце́л"
+            "translit": "нецалце́л",
+            "audio": "/audio/piel-4-ring-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תצלצלו",
             "niqqud": "תְּצַלְצְלוּ",
-            "translit": "тецалцелу́"
+            "translit": "тецалцелу́",
+            "audio": "/audio/piel-4-ring-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תצלצלנה",
             "niqqud": "תְּצַלְצֵלְנָה",
-            "translit": "тецалце́лна"
+            "translit": "тецалце́лна",
+            "audio": "/audio/piel-4-ring-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יצלצלו",
             "niqqud": "יְצַלְצְלוּ",
-            "translit": "ецалцелу́"
+            "translit": "ецалцелу́",
+            "audio": "/audio/piel-4-ring-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יצלצלנה",
             "niqqud": "יְצַלְצֵלְנָה",
-            "translit": "ецалце́лна"
+            "translit": "ецалце́лна",
+            "audio": "/audio/piel-4-ring-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "צלצל",
             "niqqud": "צַלְצֵל",
-            "translit": "цалце́л"
+            "translit": "цалце́л",
+            "audio": "/audio/piel-4-ring-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "צלצלי",
             "niqqud": "צַלְצְלִי",
-            "translit": "цалцели́"
+            "translit": "цалцели́",
+            "audio": "/audio/piel-4-ring-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "צלצלו",
             "niqqud": "צַלְצְלוּ",
-            "translit": "цалцелу́"
+            "translit": "цалцелу́",
+            "audio": "/audio/piel-4-ring-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "צלצלנה",
             "niqqud": "צַלְצֵלְנָה",
-            "translit": "цалце́лна"
+            "translit": "цалце́лна",
+            "audio": "/audio/piel-4-ring-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-ring.webp"
+      "image": "/words/piel-4-ring.webp",
+      "audio": "/audio/piel-4-ring.mp3"
     },
     {
       "id": "piel-4-approve",
@@ -1191,8 +1401,10 @@
         "female": {
           "he": "אני מאשרת את הפגישה",
           "translit": "ани меашерет эт хапгиша",
-          "ru": "Я подтверждаю встречу"
-        }
+          "ru": "Я подтверждаю встречу",
+          "audio": "/audio/piel-4-approve-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-approve-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1201,148 +1413,176 @@
           "ms": {
             "he": "מאשר",
             "niqqud": "מְאַשֵּׁר",
-            "translit": "меаше́р"
+            "translit": "меаше́р",
+            "audio": "/audio/piel-4-approve-form-present-ms.mp3"
           },
           "fs": {
             "he": "מאשרת",
             "niqqud": "מְאַשֶּׁרֶת",
-            "translit": "меаше́рет"
+            "translit": "меаше́рет",
+            "audio": "/audio/piel-4-approve-form-present-fs.mp3"
           },
           "mp": {
             "he": "מאשרים",
             "niqqud": "מְאַשְּׁרִים",
-            "translit": "меашри́м"
+            "translit": "меашри́м",
+            "audio": "/audio/piel-4-approve-form-present-mp.mp3"
           },
           "fp": {
             "he": "מאשרות",
             "niqqud": "מְאַשְּׁרוֹת",
-            "translit": "меашро́т"
+            "translit": "меашро́т",
+            "audio": "/audio/piel-4-approve-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "אישרתי",
             "niqqud": "אִישַּׁרְתִּי",
-            "translit": "иша́рти"
+            "translit": "иша́рти",
+            "audio": "/audio/piel-4-approve-form-past-1s.mp3"
           },
           "2ms": {
             "he": "אישרת",
             "niqqud": "אִישַּׁרְתָּ",
-            "translit": "иша́рта"
+            "translit": "иша́рта",
+            "audio": "/audio/piel-4-approve-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "אישרת",
             "niqqud": "אִישַּׁרְתְּ",
-            "translit": "иша́рт"
+            "translit": "иша́рт",
+            "audio": "/audio/piel-4-approve-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "אישר",
             "niqqud": "אִישֵּׁר",
-            "translit": "ише́р"
+            "translit": "ише́р",
+            "audio": "/audio/piel-4-approve-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "אישרה",
             "niqqud": "אִישְּׁרָה",
-            "translit": "ишра́"
+            "translit": "ишра́",
+            "audio": "/audio/piel-4-approve-form-past-3fs.mp3"
           },
           "1p": {
             "he": "אישרנו",
             "niqqud": "אִישַּׁרְנוּ",
-            "translit": "иша́рну"
+            "translit": "иша́рну",
+            "audio": "/audio/piel-4-approve-form-past-1p.mp3"
           },
           "2mp": {
             "he": "אישרתם",
             "niqqud": "אִישַּׁרְתֶּם",
-            "translit": "ишарте́м"
+            "translit": "ишарте́м",
+            "audio": "/audio/piel-4-approve-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "אישרתן",
             "niqqud": "אִישַּׁרְתֶּן",
-            "translit": "ишарте́н"
+            "translit": "ишарте́н",
+            "audio": "/audio/piel-4-approve-form-past-2fp.mp3"
           },
           "3p": {
             "he": "אישרו",
             "niqqud": "אִישְּׁרוּ",
-            "translit": "ишру́"
+            "translit": "ишру́",
+            "audio": "/audio/piel-4-approve-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אאשר",
             "niqqud": "אֲאַשֵּׁר",
-            "translit": "ааше́р"
+            "translit": "ааше́р",
+            "audio": "/audio/piel-4-approve-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תאשר",
             "niqqud": "תְּאַשֵּׁר",
-            "translit": "теаше́р"
+            "translit": "теаше́р",
+            "audio": "/audio/piel-4-approve-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תאשרי",
             "niqqud": "תְּאַשְּׁרִי",
-            "translit": "теашри́"
+            "translit": "теашри́",
+            "audio": "/audio/piel-4-approve-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יאשר",
             "niqqud": "יְאַשֵּׁר",
-            "translit": "еаше́р"
+            "translit": "еаше́р",
+            "audio": "/audio/piel-4-approve-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תאשר",
             "niqqud": "תְּאַשֵּׁר",
-            "translit": "теаше́р"
+            "translit": "теаше́р",
+            "audio": "/audio/piel-4-approve-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נאשר",
             "niqqud": "נְאַשֵּׁר",
-            "translit": "неаше́р"
+            "translit": "неаше́р",
+            "audio": "/audio/piel-4-approve-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תאשרו",
             "niqqud": "תְּאַשְּׁרוּ",
-            "translit": "теашру́"
+            "translit": "теашру́",
+            "audio": "/audio/piel-4-approve-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תאשרנה",
             "niqqud": "תְּאַשֵּׁרְנָה",
-            "translit": "теаше́рна"
+            "translit": "теаше́рна",
+            "audio": "/audio/piel-4-approve-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יאשרו",
             "niqqud": "יְאַשְּׁרוּ",
-            "translit": "еашру́"
+            "translit": "еашру́",
+            "audio": "/audio/piel-4-approve-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יאשרנה",
             "niqqud": "יְאַשֵּׁרְנָה",
-            "translit": "еаше́рна"
+            "translit": "еаше́рна",
+            "audio": "/audio/piel-4-approve-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "אשר",
             "niqqud": "אַשֵּׁר",
-            "translit": "аше́р"
+            "translit": "аше́р",
+            "audio": "/audio/piel-4-approve-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "אשרי",
             "niqqud": "אַשְּׁרִי",
-            "translit": "ашри́"
+            "translit": "ашри́",
+            "audio": "/audio/piel-4-approve-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "אשרו",
             "niqqud": "אַשְּׁרוּ",
-            "translit": "ашру́"
+            "translit": "ашру́",
+            "audio": "/audio/piel-4-approve-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "אשרנה",
             "niqqud": "אַשֵּׁרְנָה",
-            "translit": "аше́рна"
+            "translit": "аше́рна",
+            "audio": "/audio/piel-4-approve-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-approve.webp"
+      "image": "/words/piel-4-approve.webp",
+      "audio": "/audio/piel-4-approve.mp3"
     },
     {
       "id": "piel-4-manage",
@@ -1358,8 +1598,10 @@
         "female": {
           "he": "אני מנהלת את הצוות",
           "translit": "ани менахелет эт хацевет",
-          "ru": "Я руковожу командой"
-        }
+          "ru": "Я руковожу командой",
+          "audio": "/audio/piel-4-manage-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-manage-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1368,148 +1610,176 @@
           "ms": {
             "he": "מנהל",
             "niqqud": "מְנַהֵל",
-            "translit": "менахе́л"
+            "translit": "менахе́л",
+            "audio": "/audio/piel-4-manage-form-present-ms.mp3"
           },
           "fs": {
             "he": "מנהלת",
             "niqqud": "מְנַהֶלֶת",
-            "translit": "менахе́лет"
+            "translit": "менахе́лет",
+            "audio": "/audio/piel-4-manage-form-present-fs.mp3"
           },
           "mp": {
             "he": "מנהלים",
             "niqqud": "מְנַהֲלִים",
-            "translit": "менахали́м"
+            "translit": "менахали́м",
+            "audio": "/audio/piel-4-manage-form-present-mp.mp3"
           },
           "fp": {
             "he": "מנהלות",
             "niqqud": "מְנַהֲלוֹת",
-            "translit": "менахало́т"
+            "translit": "менахало́т",
+            "audio": "/audio/piel-4-manage-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "ניהלתי",
             "niqqud": "נִיהַלְתִּי",
-            "translit": "ниха́лти"
+            "translit": "ниха́лти",
+            "audio": "/audio/piel-4-manage-form-past-1s.mp3"
           },
           "2ms": {
             "he": "ניהלת",
             "niqqud": "נִיהַלְתָּ",
-            "translit": "ниха́лта"
+            "translit": "ниха́лта",
+            "audio": "/audio/piel-4-manage-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "ניהלת",
             "niqqud": "נִיהַלְתְּ",
-            "translit": "ниха́лт"
+            "translit": "ниха́лт",
+            "audio": "/audio/piel-4-manage-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "ניהל",
             "niqqud": "נִיהֵל",
-            "translit": "нихе́л"
+            "translit": "нихе́л",
+            "audio": "/audio/piel-4-manage-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "ניהלה",
             "niqqud": "נִיהֲלָה",
-            "translit": "нихала́"
+            "translit": "нихала́",
+            "audio": "/audio/piel-4-manage-form-past-3fs.mp3"
           },
           "1p": {
             "he": "ניהלנו",
             "niqqud": "נִיהַלְנוּ",
-            "translit": "ниха́лну"
+            "translit": "ниха́лну",
+            "audio": "/audio/piel-4-manage-form-past-1p.mp3"
           },
           "2mp": {
             "he": "ניהלתם",
             "niqqud": "נִיהַלְתֶּם",
-            "translit": "нихалте́м"
+            "translit": "нихалте́м",
+            "audio": "/audio/piel-4-manage-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "ניהלתן",
             "niqqud": "נִיהַלְתֶּן",
-            "translit": "нихалте́н"
+            "translit": "нихалте́н",
+            "audio": "/audio/piel-4-manage-form-past-2fp.mp3"
           },
           "3p": {
             "he": "ניהלו",
             "niqqud": "נִיהֲלוּ",
-            "translit": "нихалу́"
+            "translit": "нихалу́",
+            "audio": "/audio/piel-4-manage-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אנהל",
             "niqqud": "אֲנַהֵל",
-            "translit": "анахе́л"
+            "translit": "анахе́л",
+            "audio": "/audio/piel-4-manage-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תנהל",
             "niqqud": "תְּנַהֵל",
-            "translit": "тенахе́л"
+            "translit": "тенахе́л",
+            "audio": "/audio/piel-4-manage-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תנהלי",
             "niqqud": "תְּנַהֲלִי",
-            "translit": "тенахали́"
+            "translit": "тенахали́",
+            "audio": "/audio/piel-4-manage-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ינהל",
             "niqqud": "יְנַהֵל",
-            "translit": "енахе́л"
+            "translit": "енахе́л",
+            "audio": "/audio/piel-4-manage-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תנהל",
             "niqqud": "תְּנַהֵל",
-            "translit": "тенахе́л"
+            "translit": "тенахе́л",
+            "audio": "/audio/piel-4-manage-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ננהל",
             "niqqud": "נְנַהֵל",
-            "translit": "ненахе́л"
+            "translit": "ненахе́л",
+            "audio": "/audio/piel-4-manage-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תנהלו",
             "niqqud": "תְּנַהֲלוּ",
-            "translit": "тенахалу́"
+            "translit": "тенахалу́",
+            "audio": "/audio/piel-4-manage-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תנהלנה",
             "niqqud": "תְּנַהֵלְנָה",
-            "translit": "тенахе́лна"
+            "translit": "тенахе́лна",
+            "audio": "/audio/piel-4-manage-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ינהלו",
             "niqqud": "יְנַהֲלוּ",
-            "translit": "енахалу́"
+            "translit": "енахалу́",
+            "audio": "/audio/piel-4-manage-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ינהלנה",
             "niqqud": "יְנַהֵלְנָה",
-            "translit": "енахе́лна"
+            "translit": "енахе́лна",
+            "audio": "/audio/piel-4-manage-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "נהל",
             "niqqud": "נַהֵל",
-            "translit": "нахе́л"
+            "translit": "нахе́л",
+            "audio": "/audio/piel-4-manage-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "נהלי",
             "niqqud": "נַהֲלִי",
-            "translit": "нахали́"
+            "translit": "нахали́",
+            "audio": "/audio/piel-4-manage-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "נהלו",
             "niqqud": "נַהֲלוּ",
-            "translit": "нахалу́"
+            "translit": "нахалу́",
+            "audio": "/audio/piel-4-manage-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "נהלנה",
             "niqqud": "נַהֵלְנָה",
-            "translit": "нахе́лна"
+            "translit": "нахе́лна",
+            "audio": "/audio/piel-4-manage-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-manage.webp"
+      "image": "/words/piel-4-manage.webp",
+      "audio": "/audio/piel-4-manage.mp3"
     },
     {
       "id": "piel-4-coordinate",
@@ -1525,8 +1795,10 @@
         "female": {
           "he": "אני מתאמת פגישה",
           "translit": "ани метаэмет пгиша",
-          "ru": "Я согласовываю встречу"
-        }
+          "ru": "Я согласовываю встречу",
+          "audio": "/audio/piel-4-coordinate-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-4-coordinate-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1535,148 +1807,176 @@
           "ms": {
             "he": "מתאם",
             "niqqud": "מְתָאֵם",
-            "translit": "метаэ́м"
+            "translit": "метаэ́м",
+            "audio": "/audio/piel-4-coordinate-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתאמת",
             "niqqud": "מְתָאֶמֶת",
-            "translit": "метаэ́мет"
+            "translit": "метаэ́мет",
+            "audio": "/audio/piel-4-coordinate-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתאמים",
             "niqqud": "מְתָאֲמִים",
-            "translit": "метаами́м"
+            "translit": "метаами́м",
+            "audio": "/audio/piel-4-coordinate-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתאמות",
             "niqqud": "מְתָאֲמוֹת",
-            "translit": "метаамо́т"
+            "translit": "метаамо́т",
+            "audio": "/audio/piel-4-coordinate-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "תיאמתי",
             "niqqud": "תֵּיאַמְתִּי",
-            "translit": "теа́мти"
+            "translit": "теа́мти",
+            "audio": "/audio/piel-4-coordinate-form-past-1s.mp3"
           },
           "2ms": {
             "he": "תיאמת",
             "niqqud": "תֵּיאַמְתָּ",
-            "translit": "теа́мта"
+            "translit": "теа́мта",
+            "audio": "/audio/piel-4-coordinate-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "תיאמת",
             "niqqud": "תֵּיאַמְתְּ",
-            "translit": "теа́мт"
+            "translit": "теа́мт",
+            "audio": "/audio/piel-4-coordinate-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "תיאם",
             "niqqud": "תֵּיאֵם",
-            "translit": "теэ́м"
+            "translit": "теэ́м",
+            "audio": "/audio/piel-4-coordinate-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "תיאמה",
             "niqqud": "תֵּיאֲמָה",
-            "translit": "теама́"
+            "translit": "теама́",
+            "audio": "/audio/piel-4-coordinate-form-past-3fs.mp3"
           },
           "1p": {
             "he": "תיאמנו",
             "niqqud": "תֵּיאַמְנוּ",
-            "translit": "теа́мну"
+            "translit": "теа́мну",
+            "audio": "/audio/piel-4-coordinate-form-past-1p.mp3"
           },
           "2mp": {
             "he": "תיאמתם",
             "niqqud": "תֵּיאַמְתֶּם",
-            "translit": "теамте́м"
+            "translit": "теамте́м",
+            "audio": "/audio/piel-4-coordinate-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "תיאמתן",
             "niqqud": "תֵּיאַמְתֶּן",
-            "translit": "теамте́н"
+            "translit": "теамте́н",
+            "audio": "/audio/piel-4-coordinate-form-past-2fp.mp3"
           },
           "3p": {
             "he": "תיאמו",
             "niqqud": "תֵּיאֲמוּ",
-            "translit": "теаму́"
+            "translit": "теаму́",
+            "audio": "/audio/piel-4-coordinate-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתאם",
             "niqqud": "אֲתָאֵם",
-            "translit": "атаэ́м"
+            "translit": "атаэ́м",
+            "audio": "/audio/piel-4-coordinate-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתאם",
             "niqqud": "תְּתָאֵם",
-            "translit": "тетаэ́м"
+            "translit": "тетаэ́м",
+            "audio": "/audio/piel-4-coordinate-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתאמי",
             "niqqud": "תְּתָאֲמִי",
-            "translit": "тетаами́"
+            "translit": "тетаами́",
+            "audio": "/audio/piel-4-coordinate-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתאם",
             "niqqud": "יְתָאֵם",
-            "translit": "етаэ́м"
+            "translit": "етаэ́м",
+            "audio": "/audio/piel-4-coordinate-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתאם",
             "niqqud": "תְּתָאֵם",
-            "translit": "тетаэ́м"
+            "translit": "тетаэ́м",
+            "audio": "/audio/piel-4-coordinate-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתאם",
             "niqqud": "נְתָאֵם",
-            "translit": "нетаэ́м"
+            "translit": "нетаэ́м",
+            "audio": "/audio/piel-4-coordinate-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתאמו",
             "niqqud": "תְּתָאֲמוּ",
-            "translit": "тетааму́"
+            "translit": "тетааму́",
+            "audio": "/audio/piel-4-coordinate-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתאמנה",
             "niqqud": "תְּתָאֵמְנָה",
-            "translit": "тетаэ́мна"
+            "translit": "тетаэ́мна",
+            "audio": "/audio/piel-4-coordinate-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתאמו",
             "niqqud": "יְתָאֲמוּ",
-            "translit": "етааму́"
+            "translit": "етааму́",
+            "audio": "/audio/piel-4-coordinate-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתאמנה",
             "niqqud": "יְתָאֵמְנָה",
-            "translit": "етаэ́мна"
+            "translit": "етаэ́мна",
+            "audio": "/audio/piel-4-coordinate-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "תאם",
             "niqqud": "תָּאֵם",
-            "translit": "таэ́м"
+            "translit": "таэ́м",
+            "audio": "/audio/piel-4-coordinate-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "תאמי",
             "niqqud": "תָּאֲמִי",
-            "translit": "таами́"
+            "translit": "таами́",
+            "audio": "/audio/piel-4-coordinate-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "תאמו",
             "niqqud": "תָּאֲמוּ",
-            "translit": "тааму́"
+            "translit": "тааму́",
+            "audio": "/audio/piel-4-coordinate-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "תאמנה",
             "niqqud": "תָּאֵמְנָה",
-            "translit": "таэ́мна"
+            "translit": "таэ́мна",
+            "audio": "/audio/piel-4-coordinate-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-4-coordinate.webp"
+      "image": "/words/piel-4-coordinate.webp",
+      "audio": "/audio/piel-4-coordinate.mp3"
     }
   ]
 }
