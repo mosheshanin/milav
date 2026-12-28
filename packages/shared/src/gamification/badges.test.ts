@@ -54,7 +54,7 @@ describe("каталог бейджей", () => {
 
   it("пороги внутри семейства растут, редкость не убывает", () => {
     const rank = { common: 0, rare: 1, epic: 2, legendary: 3 };
-    for (const family of ["words", "lessons", "rhythm", "days", "goal"]) {
+    for (const family of ["words", "lessons", "rhythm", "days", "goal", "repeat", "mastered"]) {
       const members = catalog.badges.filter((b) => b.id.startsWith(`${family}-`));
       for (let i = 1; i < members.length; i++) {
         expect(members[i]!.threshold, members[i]!.id).toBeGreaterThan(members[i - 1]!.threshold);
@@ -71,7 +71,9 @@ describe("каталог бейджей", () => {
     expect(ids).not.toContain("variety-4");
     expect(ids).toContain("variety-3");
     const big = buildCatalog({ ...info, totalWords: 1200, totalLessons: 130, sections: ["alphabet", "nouns", "verbs", "adjectives"] });
-    expect(big.badges.map((b) => b.id)).toEqual(expect.arrayContaining(["words-1000", "lessons-25", "variety-4"]));
+    expect(big.badges.map((b) => b.id)).toEqual(
+      expect.arrayContaining(["words-750", "words-900", "words-1000", "lessons-25", "lessons-50", "lessons-75", "repeat-1000", "repeat-2500", "variety-4"]),
+    );
   });
 
   it("бейджи алфавита берут пороги из контента, у тем по бейджу на тему", () => {
@@ -107,6 +109,11 @@ describe("каталог бейджей", () => {
       "quiz-perfect-5", "words-100", "first-word", "days-7",
     ]);
     expect(pick("first-word", "words-100", "quiz-perfect-5", "rhythm-52").map(isBigBadge)).toEqual([false, false, true, true]);
+  });
+
+  it("бейдж длинной темы эпический, остальных тем редкий", () => {
+    expect(catalog.byId.get("topic-food")!.rarity).toBe("epic");
+    expect(catalog.byId.get("topic-animals")!.rarity).toBe("rare");
   });
 
   it("распределение по редкости: есть все четыре", () => {

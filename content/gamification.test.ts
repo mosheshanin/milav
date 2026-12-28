@@ -1,5 +1,6 @@
 // Каталог бейджей на настоящем контенте: каждый показываемый бейдж достижим, пороги берутся из уроков.
 import { describe, expect, it } from "vitest";
+import { LONG_TOPICS, LONG_TOPIC_LESSONS } from "@milav/shared";
 import { alphabetLessons, allLessons, catalog, contentInfo, lessons } from "./index";
 
 const info = contentInfo();
@@ -59,6 +60,11 @@ describe("каталог на настоящем контенте", () => {
     expect(ids).toContain("topic-animals");
     expect(ids).toContain("first-word");
     if (!info.sections.includes("verbs")) expect(ids).not.toContain("variety-4");
+  });
+
+  it("список длинных тем совпадает с уроками (разошёлся — нужны правка LONG_TOPICS и миграция badge_points)", () => {
+    const long = info.topics.filter((t) => t.lessonIds.length >= LONG_TOPIC_LESSONS).map((t) => t.id);
+    expect([...LONG_TOPICS].sort()).toEqual(long.sort());
   });
 
   it("версия каталога: положительное целое", () => {

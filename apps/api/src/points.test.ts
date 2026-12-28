@@ -114,7 +114,7 @@ describe("викторина", () => {
   });
 });
 
-describe("миграция 0022: пересчёт прежнего прогресса", () => {
+describe("миграции очков", () => {
   const dir = new URL("../../../migrations/", import.meta.url);
   const files = readdirSync(dir).filter((f) => f.endsWith(".sql")).sort();
   const run = (db: DatabaseSync, upTo: (f: string) => boolean) => {
@@ -142,6 +142,28 @@ describe("миграция 0022: пересчёт прежнего прогре�
     ]);
     expect(db.prepare("SELECT user_id, lesson_id, learned_at FROM lesson_learned").all()).toEqual([
       { user_id: 1, lesson_id: lesson.id, learned_at: "2026-10-01 08:00:00" },
+    ]);
+    expect((db.prepare("SELECT COUNT(*) AS n FROM board_snapshots").get() as { n: number }).n).toBe(0);
+  });
+
+  it("0026: после смены редкости сумма очков за бейджи равна каталогу, чужие бейджи и неделя не меняются", () => {
+    const db = new DatabaseSync(":memory:");
+    run(db, (f) => f < "0026");
+    db.exec("INSERT INTO users (id, first_name) VALUES (1, 'Все'), (2, 'Начал')");
+    const all = catalog.badges.map((b) => b.id);
+    const raised = ["words-250", "days-30", "topic-body", "topic-family", "topic-food", "topic-numbers", "topic-paal", "topic-time", "topic-weak"];
+    // До миграции: 30 очков за каждый из бейджей, что стали эпическими.
+    const before = badgePointsOf(all) - 70 * raised.length;
+    db.exec(`INSERT INTO user_stats (user_id, created_at, badge_points, lb_week_points) VALUES (1, 0, ${before}, 5), (2, 0, 10, 5)`);
+    const add = db.prepare("INSERT INTO user_badges (user_id, badge_id, earned_at) VALUES (?, ?, 0)");
+    for (const id of all) add.run(1, id);
+    add.run(2, "first-word");
+    db.exec("INSERT INTO board_snapshots (board, week_idx, built_at, data) VALUES ('all', 0, 1, '[]')");
+
+    run(db, (f) => f.startsWith("0026"));
+    expect(db.prepare("SELECT badge_points, lb_week_points FROM user_stats ORDER BY user_id").all()).toEqual([
+      { badge_points: badgePointsOf(all), lb_week_points: 5 },
+      { badge_points: 10, lb_week_points: 5 },
     ]);
     expect((db.prepare("SELECT COUNT(*) AS n FROM board_snapshots").get() as { n: number }).n).toBe(0);
   });

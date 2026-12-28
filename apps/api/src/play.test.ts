@@ -268,6 +268,20 @@ describe("пересчёт для существующих пользовате�
   });
 });
 
+describe("новые ступени каталога", () => {
+  it("кто уже прошёл порог, получает бейдж при входе: очки в общий зачёт, неделя не меняется", async () => {
+    await meOf(1);
+    const db = ctx.env.DB;
+    const old = catalog.badges.filter((b) => b.metric === "repeats" && b.threshold <= 500);
+    for (const b of old) await db.prepare("INSERT INTO user_badges (user_id, badge_id, earned_at, retro, seen) VALUES (1, ?, 1, 0, 1)").bind(b.id).run();
+    await db.prepare("UPDATE user_stats SET repeats_done = 1925, badges_ver = 1061, badge_points = 140, lb_week_points = 7 WHERE user_id = 1").run();
+    const me = await meOf(1);
+    expect(await badgeIds(1)).toEqual(["repeat-10", "repeat-100", "repeat-1000", "repeat-500"]);
+    expect(await statsRow(1)).toMatchObject({ badge_points: 240, lb_week_points: 7 });
+    expect(me.play.unseenBadges).toBe(1); // при входе покажется лист «Мы нашли 1 ваше достижение»
+  });
+});
+
 describe("ритм по дням (воскресенье — первый день недели, граница дня — местная полночь)", () => {
   it("три дня за неделю дают «Ритм найден», неделя закрывается итогами", async () => {
     at("2026-10-11T08:00:00Z"); // воскресенье

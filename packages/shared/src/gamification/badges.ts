@@ -126,6 +126,16 @@ function spec(
   return { id, category, rarity, icon, title, description, metric, threshold, need };
 }
 
+/** С какого числа уроков тема считается длинной: её бейдж эпический, а не редкий (28.12.2026, решение владельца). */
+export const LONG_TOPIC_LESSONS = 5;
+
+/**
+ * Длинные темы, списком, а не по числу уроков: сумма очков за бейджи хранится готовой (`user_stats.badge_points`), и если
+ * бы редкость менялась сама при добавлении урока, сумма разошлась бы с бейджами. Тема доросла до LONG_TOPIC_LESSONS (тест
+ * content/gamification.test.ts покраснеет) — добавьте её сюда и миграцию по образцу 0026.
+ */
+export const LONG_TOPICS: ReadonlySet<string> = new Set(["body", "family", "food", "numbers", "paal", "time", "weak"]);
+
 /** Каталог для данного контента. Недостижимые бейджи (например, «1000 слов» при 200 словах в приложении) в него не попадают. */
 export function buildCatalog(info: ContentInfo): Catalog {
   const words = (n: number) => (i: ContentInfo) => i.totalWords >= n;
@@ -141,11 +151,15 @@ export function buildCatalog(info: ContentInfo): Catalog {
     spec("words-10", "milestones", "common", "BookOpen", "Дебют", "Выучите 10 слов", "words", 10, words(10)),
     spec("words-50", "milestones", "common", "Layers", "Развитие фигур", "Выучите 50 слов", "words", 50, words(50)),
     spec("words-100", "milestones", "rare", "Target", "Центр доски", "Выучите 100 слов", "words", 100, words(100)),
-    spec("words-250", "milestones", "rare", "Compass", "Миттельшпиль", "Выучите 250 слов", "words", 250, words(250)),
+    spec("words-250", "milestones", "epic", "Compass", "Миттельшпиль", "Выучите 250 слов", "words", 250, words(250)),
     spec("words-500", "milestones", "epic", "Castle", "Эндшпиль", "Выучите 500 слов", "words", 500, words(500)),
+    spec("words-750", "milestones", "epic", "Medal", "Мастер", "Выучите 750 слов", "words", 750, words(750)),
+    spec("words-900", "milestones", "legendary", "Crown", "Международный мастер", "Выучите 900 слов", "words", 900, words(900)),
     spec("words-1000", "milestones", "legendary", "Crown", "Гроссмейстер", "Выучите 1000 слов", "words", 1000, words(1000)),
     spec("lessons-10", "milestones", "rare", "Medal", "Десять партий", "Сдайте 10 разных уроков", "lessons", 10, lessonsAtLeast(10)),
     spec("lessons-25", "milestones", "epic", "Trophy", "Турнирный игрок", "Сдайте 25 разных уроков", "lessons", 25, lessonsAtLeast(25)),
+    spec("lessons-50", "milestones", "epic", "Trophy", "Чемпион клуба", "Сдайте 50 разных уроков", "lessons", 50, lessonsAtLeast(50)),
+    spec("lessons-75", "milestones", "legendary", "Crown", "Чемпион турнира", "Сдайте 75 разных уроков", "lessons", 75, lessonsAtLeast(75)),
     // Алфавит
     spec("alphabet-letters", "alphabet", "rare", "Languages", `Все ${info.alphabetLetters} форм`, `Пройдите все этапы всех ${info.alphabetLetters} форм букв`, "letters", info.alphabetLetters, (i) => i.alphabetLetters > 0),
     spec("alphabet-passed", "alphabet", "rare", "Award", "Алфавит покорён", "Сдайте все уроки алфавита", "alphabetLessons", info.alphabetLessons, (i) => i.alphabetLessons > 0),
@@ -156,7 +170,7 @@ export function buildCatalog(info: ContentInfo): Catalog {
     spec("quiz-perfect-5", "quality", "epic", "Sparkles", "Чистая игра", "Пройдите без ошибок викторины в 5 разных уроках", "perfectQuizzes", 5, lessonsAtLeast(5)),
     // Регулярность
     spec("days-7", "regularity", "common", "CalendarDays", "Неделя занятий", "Позанимайтесь в 7 разных дней (необязательно подряд)", "activeDays", 7),
-    spec("days-30", "regularity", "rare", "CalendarCheck", "Месяц занятий", "Позанимайтесь в 30 разных дней", "activeDays", 30),
+    spec("days-30", "regularity", "epic", "CalendarCheck", "Месяц занятий", "Позанимайтесь в 30 разных дней", "activeDays", 30),
     spec("days-100", "regularity", "epic", "Calendar", "Сто дней", "Позанимайтесь в 100 разных дней", "activeDays", 100),
     spec("rhythm-1", "regularity", "common", "Waves", "Ритм найден", "Позанимайтесь 3 дня за одну неделю", "rhythmWeeks", 1),
     spec("rhythm-4", "regularity", "rare", "Waves", "Месяц ритма", "Наберите 4 недели ритма (необязательно подряд)", "rhythmWeeks", 4),
@@ -169,6 +183,8 @@ export function buildCatalog(info: ContentInfo): Catalog {
     spec("repeat-10", "memory", "common", "RefreshCw", "Освежили память", "Вспомните 10 слов при повторении", "repeats", 10, words(10)),
     spec("repeat-100", "memory", "rare", "History", "Ничего не забыто", "Вспомните 100 слов при повторении", "repeats", 100, words(10)),
     spec("repeat-500", "memory", "epic", "History", "Слоновья память", "Вспомните 500 слов при повторении", "repeats", 500, words(50)),
+    spec("repeat-1000", "memory", "epic", "Brain", "Железная память", "Вспомните 1000 слов при повторении", "repeats", 1000, words(50)),
+    spec("repeat-2500", "memory", "legendary", "Crown", "Живой словарь", "Вспомните 2500 слов при повторении", "repeats", 2500, words(50)),
     spec("mastered-10", "memory", "rare", "Brain", "Прочно выучено", "Доведите 10 слов до самой долгой паузы повторения (60 дней)", "mastered", 10, words(10)),
     spec("mastered-50", "memory", "epic", "Anchor", "Якорь в памяти", "Доведите 50 слов до самой долгой паузы повторения", "mastered", 50, words(50)),
     // Разнообразие
@@ -188,7 +204,7 @@ export function buildCatalog(info: ContentInfo): Catalog {
     badges.push({
       id: `topic-${topic.id}`,
       category: "topics",
-      rarity: "rare",
+      rarity: LONG_TOPICS.has(topic.id) ? "epic" : "rare",
       icon: "Shield",
       title: `Тема закрыта: «${topic.title}»`,
       description: `Сдайте все уроки темы «${topic.title}»`,
