@@ -1,0 +1,168 @@
+{
+  "$schema": "../schema.json",
+  "id": "city-5",
+  "topicId": "city",
+  "section": "nouns",
+  "topic": "Город и транспорт",
+  "number": 5,
+  "free": false,
+  "title": "В дороге",
+  "words": [
+    {
+      "id": "city-5-crosswalk",
+      "he": "מעבר חצייה",
+      "niqqud": "מַעֲבַר חֲצִיָּיה",
+      "translit": "маава́р хация́",
+      "ru": "пешеходный переход",
+      "gender": "m",
+      "example": {
+        "he": "יש כאן מעבר חצייה",
+        "translit": "йеш кан маавар хация",
+        "ru": "Здесь есть пешеходный переход"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-crosswalk.webp"
+    },
+    {
+      "id": "city-5-lot",
+      "he": "חניון",
+      "niqqud": "חַנְיוֹן",
+      "translit": "ханьо́н",
+      "ru": "парковка (стоянка машин)",
+      "gender": "m",
+      "example": {
+        "he": "החניון מלא",
+        "translit": "хаханьон мале",
+        "ru": "Парковка заполнена"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-lot.webp"
+    },
+    {
+      "id": "city-5-platform",
+      "he": "רציף",
+      "niqqud": "רָצִיף",
+      "translit": "раци́ф",
+      "ru": "платформа, перрон",
+      "gender": "m",
+      "example": {
+        "he": "הרכבת ברציף שתיים",
+        "translit": "харакевет барациф штаим",
+        "ru": "Поезд на второй платформе"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-platform.webp"
+    },
+    {
+      "id": "city-5-multi-pass",
+      "he": "כרטיסייה",
+      "niqqud": "כַּרְטִיסִיָּיה",
+      "translit": "картисия́",
+      "ru": "проездной на несколько поездок",
+      "gender": "f",
+      "example": {
+        "he": "קניתי כרטיסייה",
+        "translit": "канити картисия",
+        "ru": "Я купил проездной",
+        "speaker": "m",
+        "female": {
+          "he": "קניתי כרטיסייה",
+          "translit": "канити картисия",
+          "ru": "Я купила проездной"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/city-5-multi-pass.webp"
+    },
+    {
+      "id": "city-5-passenger",
+      "he": "נוסע",
+      "niqqud": "נוֹסֵעַ",
+      "translit": "носе́а",
+      "ru": "пассажир",
+      "gender": "m",
+      "example": {
+        "he": "הנוסע מחכה בתחנה",
+        "translit": "ханосеа мехаке батахана",
+        "ru": "Пассажир ждёт на остановке"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-passenger.webp"
+    },
+    {
+      "id": "city-5-road-sign",
+      "he": "תמרור",
+      "niqqud": "תַּמְרוּר",
+      "translit": "тамру́р",
+      "ru": "дорожный знак",
+      "gender": "m",
+      "example": {
+        "he": "זה תמרור עצור",
+        "translit": "зэ тамрур ацор",
+        "ru": "Это знак «стоп»"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-road-sign.webp"
+    },
+    {
+      "id": "city-5-tunnel",
+      "he": "מנהרה",
+      "niqqud": "מִנְהָרָה",
+      "translit": "минхара́",
+      "ru": "туннель",
+      "gender": "f",
+      "example": {
+        "he": "המנהרה ארוכה",
+        "translit": "хаминхара аруха",
+        "ru": "Туннель длинный"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-tunnel.webp"
+    },
+    {
+      "id": "city-5-gas-station",
+      "he": "תחנת דלק",
+      "niqqud": "תַּחֲנַת דֶּלֶק",
+      "translit": "тахана́т де́лек",
+      "ru": "заправка",
+      "gender": "f",
+      "example": {
+        "he": "איפה תחנת דלק",
+        "translit": "эйфо таханат делек",
+        "ru": "Где заправка?"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-gas-station.webp"
+    },
+    {
+      "id": "city-5-entrance",
+      "he": "כניסה",
+      "niqqud": "כְּנִיסָה",
+      "translit": "книса́",
+      "ru": "вход",
+      "gender": "f",
+      "example": {
+        "he": "הכניסה מכאן",
+        "translit": "хакниса микан",
+        "ru": "Вход отсюда"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-entrance.webp"
+    },
+    {
+      "id": "city-5-exit",
+      "he": "יציאה",
+      "niqqud": "יְצִיאָה",
+      "translit": "ецийа́",
+      "ru": "выход",
+      "gender": "f",
+      "example": {
+        "he": "איפה היציאה",
+        "translit": "эйфо хаецийа",
+        "ru": "Где выход?"
+      },
+      "reviewed": false,
+      "image": "/words/city-5-exit.webp"
+    }
+  ]
+}

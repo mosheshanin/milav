@@ -10,7 +10,7 @@ const FINAL_LETTERS = "ךםןףץ";
 const REGULAR_FORMS_OF_FINALS = "כמנפצ";
 
 /** Заимствования, которые на иврите пишут с обычной буквой в конце: звук «п», а не «ф». */
-const PLAIN_ENDING_LOANS = new Set(["טיפ"]);
+const PLAIN_ENDING_LOANS = new Set(["טיפ", "קטשופ"]);
 
 describe("уроки", () => {
   it("есть хотя бы один урок", () => {

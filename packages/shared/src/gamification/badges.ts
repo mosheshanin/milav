@@ -134,7 +134,7 @@ export const LONG_TOPIC_LESSONS = 5;
  * бы редкость менялась сама при добавлении урока, сумма разошлась бы с бейджами. Тема доросла до LONG_TOPIC_LESSONS (тест
  * content/gamification.test.ts покраснеет) — добавьте её сюда и миграцию по образцу 0026.
  */
-export const LONG_TOPICS: ReadonlySet<string> = new Set(["body", "family", "food", "home", "numbers", "paal", "qualities", "time", "weak"]);
+export const LONG_TOPICS: ReadonlySet<string> = new Set(["body", "city", "family", "food", "home", "numbers", "paal", "qualities", "time", "weak"]);
 
 /** Каталог для данного контента. Недостижимые бейджи (например, «1000 слов» при 200 словах в приложении) в него не попадают. */
 export function buildCatalog(info: ContentInfo): Catalog {

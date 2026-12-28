@@ -62,6 +62,7 @@ export const TOPIC_EMOJI: Record<string, string> = {
   money: "💰",
   kitchen: "🍽️",
   clinic: "🏥",
+  motion: "🏃",
 };
 
 /** По id урока. */
@@ -184,6 +185,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "kitchen-1": "🍯",
   "clinic-1": "🤒",
   "holidays-2": "✨",
+  "food-8": "🛒",
+  "home-6": "✨",
+  "city-5": "📍",
+  "motion-1": "🏃",
+  "around-2": "🛍️",
 };
 
 export function sectionEmoji(section: Section): string {

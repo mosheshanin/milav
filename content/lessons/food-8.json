@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "food-8",
+  "topicId": "food",
+  "section": "nouns",
+  "topic": "Еда",
+  "number": 8,
+  "free": false,
+  "title": "Бакалея и соусы",
+  "words": [
+    {
+      "id": "food-8-olive-oil",
+      "he": "שמן זית",
+      "niqqud": "שֶׁמֶן זַיִת",
+      "translit": "ше́мен за́ит",
+      "ru": "оливковое масло",
+      "gender": "m",
+      "example": {
+        "he": "שמן זית לסלט",
+        "translit": "шемен заит ласалат",
+        "ru": "Оливковое масло для салата"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-olive-oil.webp"
+    },
+    {
+      "id": "food-8-hummus",
+      "he": "חומוס",
+      "niqqud": "חוּמּוּס",
+      "translit": "ху́мус",
+      "ru": "хумус",
+      "gender": "m",
+      "example": {
+        "he": "זה חומוס טעים",
+        "translit": "зэ хумус таим",
+        "ru": "Это вкусный хумус"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-hummus.webp"
+    },
+    {
+      "id": "food-8-tahini",
+      "he": "טחינה",
+      "niqqud": "טְחִינָה",
+      "translit": "тхина́",
+      "ru": "тхина, кунжутная паста",
+      "gender": "f",
+      "example": {
+        "he": "פיתה עם טחינה",
+        "translit": "пита им тхина",
+        "ru": "Пита с тхиной"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-tahini.webp"
+    },
+    {
+      "id": "food-8-lentils",
+      "he": "עדשים",
+      "niqqud": "עֲדָשִׁים",
+      "translit": "адаши́м",
+      "ru": "чечевица",
+      "gender": "f",
+      "example": {
+        "he": "מרק עדשים חם",
+        "translit": "мерак адашим хам",
+        "ru": "Горячий чечевичный суп"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-lentils.webp"
+    },
+    {
+      "id": "food-8-jam",
+      "he": "ריבה",
+      "niqqud": "רִיבָּה",
+      "translit": "риба́",
+      "ru": "варенье",
+      "gender": "f",
+      "example": {
+        "he": "לחם עם ריבה",
+        "translit": "лехем им риба",
+        "ru": "Хлеб с вареньем"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-jam.webp"
+    },
+    {
+      "id": "food-8-pita",
+      "he": "פיתה",
+      "niqqud": "פִּיתָּה",
+      "translit": "пи́та",
+      "ru": "пита",
+      "gender": "f",
+      "example": {
+        "he": "פיתה אחת בבקשה",
+        "translit": "пита ахат бевакаша",
+        "ru": "Одну питу пожалуйста"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-pita.webp"
+    },
+    {
+      "id": "food-8-roll",
+      "he": "לחמנייה",
+      "niqqud": "לַחְמָנִיָּיה",
+      "translit": "лахмания́",
+      "ru": "булочка",
+      "gender": "f",
+      "example": {
+        "he": "זאת לחמנייה טרייה",
+        "translit": "зот лахмания трия",
+        "ru": "Это свежая булочка"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-roll.webp"
+    },
+    {
+      "id": "food-8-ketchup",
+      "he": "קטשופ",
+      "niqqud": "קֶטְשׁוֹפּ",
+      "translit": "ке́тшоп",
+      "ru": "кетчуп",
+      "gender": "m",
+      "example": {
+        "he": "אפשר קטשופ בבקשה",
+        "translit": "эфшар кетшоп бевакаша",
+        "ru": "Можно кетчуп пожалуйста"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-ketchup.webp"
+    },
+    {
+      "id": "food-8-vinegar",
+      "he": "חומץ",
+      "niqqud": "חוֹמֶץ",
+      "translit": "хо́мец",
+      "ru": "уксус",
+      "gender": "m",
+      "example": {
+        "he": "קצת חומץ בסלט",
+        "translit": "кцат хомец басалат",
+        "ru": "Немного уксуса в салат"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-vinegar.webp"
+    },
+    {
+      "id": "food-8-sweet",
+      "he": "ממתק",
+      "niqqud": "מַמְתָּק",
+      "translit": "мамта́к",
+      "ru": "сладость, конфета",
+      "gender": "m",
+      "example": {
+        "he": "הילד רוצה ממתק",
+        "translit": "хайелед роце мамтак",
+        "ru": "Мальчик хочет конфету"
+      },
+      "reviewed": false,
+      "image": "/words/food-8-sweet.webp"
+    }
+  ]
+}

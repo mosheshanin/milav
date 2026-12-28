@@ -1,0 +1,153 @@
+{
+  "$schema": "../schema.json",
+  "id": "around-2",
+  "topicId": "around",
+  "section": "basics",
+  "topic": "В городе",
+  "number": 2,
+  "free": false,
+  "title": "В магазине",
+  "words": [
+    {
+      "id": "around-2-bag",
+      "he": "אפשר לקבל שקית",
+      "niqqud": "אֶפְשָׁר לְקַבֵּל שַׂקִּית",
+      "translit": "эфша́р лекабе́ль саки́т",
+      "ru": "можно пакет?",
+      "example": {
+        "he": "אפשר לקבל שקית בבקשה",
+        "translit": "эфшар лекабель сакит бевакаша",
+        "ru": "Можно пакет, пожалуйста?"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-bag.webp"
+    },
+    {
+      "id": "around-2-expensive",
+      "he": "זה יקר מדי",
+      "niqqud": "זֶה יָקָר מִדַּי",
+      "translit": "зэ яка́р мида́й",
+      "ru": "это слишком дорого",
+      "example": {
+        "he": "לא תודה זה יקר מדי",
+        "translit": "ло тода зэ якар мидай",
+        "ru": "Нет, спасибо, это слишком дорого"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-expensive.webp"
+    },
+    {
+      "id": "around-2-checkout",
+      "he": "איפה הקופה",
+      "niqqud": "אֵיפֹה הַקּוּפָּה",
+      "translit": "эйфо́ хакупа́",
+      "ru": "где касса?",
+      "example": {
+        "he": "סליחה איפה הקופה",
+        "translit": "слиха эйфо хакупа",
+        "ru": "Извините, где касса?"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-checkout.webp"
+    },
+    {
+      "id": "around-2-looking",
+      "he": "אני רק מסתכל",
+      "niqqud": "אֲנִי רַק מִסְתַּכֵּל",
+      "translit": "ани́ рак мистаке́ль",
+      "ru": "я только смотрю (м.)",
+      "example": {
+        "he": "תודה אני רק מסתכל",
+        "translit": "тода ани рак мистакель",
+        "ru": "Спасибо, я только смотрю",
+        "speaker": "m"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-looking.webp"
+    },
+    {
+      "id": "around-2-try-on",
+      "he": "אפשר למדוד",
+      "niqqud": "אֶפְשָׁר לִמְדּוֹד",
+      "translit": "эфша́р лимдо́д",
+      "ru": "можно примерить?",
+      "example": {
+        "he": "אפשר למדוד את זה",
+        "translit": "эфшар лимдод эт зэ",
+        "ru": "Можно это примерить?"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-try-on.webp"
+    },
+    {
+      "id": "around-2-discount",
+      "he": "יש הנחה",
+      "niqqud": "יֵשׁ הֲנָחָה",
+      "translit": "йеш ханаха́",
+      "ru": "есть скидка?",
+      "example": {
+        "he": "יש הנחה על זה",
+        "translit": "йеш ханаха аль зэ",
+        "ru": "На это есть скидка?"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-discount.webp"
+    },
+    {
+      "id": "around-2-no-cash",
+      "he": "אין לי מזומן",
+      "niqqud": "אֵין לִי מְזוּמָּן",
+      "translit": "эйн ли мезума́н",
+      "ru": "у меня нет наличных",
+      "example": {
+        "he": "אין לי מזומן היום",
+        "translit": "эйн ли мезуман хайом",
+        "ru": "У меня сегодня нет наличных"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-no-cash.webp"
+    },
+    {
+      "id": "around-2-other-size",
+      "he": "יש מידה אחרת",
+      "niqqud": "יֵשׁ מִידָּה אַחֶרֶת",
+      "translit": "йеш мида́ ахе́рет",
+      "ru": "есть другой размер?",
+      "example": {
+        "he": "סליחה יש מידה אחרת",
+        "translit": "слиха йеш мида ахерет",
+        "ru": "Извините, есть другой размер?"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-other-size.webp"
+    },
+    {
+      "id": "around-2-closing",
+      "he": "מתי סוגרים",
+      "niqqud": "מָתַי סוֹגְרִים",
+      "translit": "мата́й согри́м",
+      "ru": "когда закрываетесь?",
+      "example": {
+        "he": "מתי סוגרים היום",
+        "translit": "матай согрим хайом",
+        "ru": "Когда сегодня закрываетесь?"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-closing.webp"
+    },
+    {
+      "id": "around-2-toilet",
+      "he": "איפה השירותים",
+      "niqqud": "אֵיפֹה הַשֵּׁירוּתִים",
+      "translit": "эйфо́ хашерути́м",
+      "ru": "где туалет?",
+      "example": {
+        "he": "איפה השירותים בבקשה",
+        "translit": "эйфо хашерутим бевакаша",
+        "ru": "Где туалет, пожалуйста?"
+      },
+      "reviewed": false,
+      "image": "/words/around-2-toilet.webp"
+    }
+  ]
+}

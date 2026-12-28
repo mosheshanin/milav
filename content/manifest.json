@@ -308,6 +308,23 @@
       "v": "2cb6dc31bc"
     },
     {
+      "id": "around-2",
+      "topicId": "around",
+      "section": "basics",
+      "topic": "В городе",
+      "number": 2,
+      "free": false,
+      "title": "В магазине",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "bddbd98be0"
+    },
+    {
       "id": "body-1",
       "topicId": "body",
       "section": "nouns",
@@ -459,6 +476,23 @@
         "type"
       ],
       "v": "278b9c6da2"
+    },
+    {
+      "id": "city-5",
+      "topicId": "city",
+      "section": "nouns",
+      "topic": "Город и транспорт",
+      "number": 5,
+      "free": false,
+      "title": "В дороге",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "b747f345de"
     },
     {
       "id": "clinic-1",
@@ -801,6 +835,23 @@
       "v": "62a8a15807"
     },
     {
+      "id": "food-8",
+      "topicId": "food",
+      "section": "nouns",
+      "topic": "Еда",
+      "number": 8,
+      "free": false,
+      "title": "Бакалея и соусы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "61ae9d85c9"
+    },
+    {
       "id": "gov-1",
       "topicId": "gov",
       "section": "nouns",
@@ -1056,6 +1107,23 @@
       "v": "6cd8a4e37b"
     },
     {
+      "id": "home-6",
+      "topicId": "home",
+      "section": "nouns",
+      "topic": "Дом и мебель",
+      "number": 6,
+      "free": false,
+      "title": "Ванная и уборка",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "fcdfa4f01f"
+    },
+    {
       "id": "kitchen-1",
       "topicId": "kitchen",
       "section": "verbs",
@@ -1139,6 +1207,23 @@
         "type"
       ],
       "v": "6687b8b43c"
+    },
+    {
+      "id": "motion-1",
+      "topicId": "motion",
+      "section": "verbs",
+      "topic": "Движение",
+      "number": 1,
+      "free": true,
+      "title": "Как мы двигаемся",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "2cc67cd3b9"
     },
     {
       "id": "nature-1",
@@ -2043,8 +2128,8 @@
     }
   ],
   "info": {
-    "totalWords": 1120,
-    "totalLessons": 118,
+    "totalWords": 1170,
+    "totalLessons": 123,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2087,7 +2172,8 @@
         "id": "around",
         "title": "В городе",
         "lessonIds": [
-          "around-1"
+          "around-1",
+          "around-2"
         ]
       },
       {
@@ -2108,7 +2194,8 @@
           "city-1",
           "city-2",
           "city-3",
-          "city-4"
+          "city-4",
+          "city-5"
         ]
       },
       {
@@ -2164,7 +2251,8 @@
           "food-4",
           "food-5",
           "food-6",
-          "food-7"
+          "food-7",
+          "food-8"
         ]
       },
       {
@@ -2209,7 +2297,8 @@
           "home-2",
           "home-3",
           "home-4",
-          "home-5"
+          "home-5",
+          "home-6"
         ]
       },
       {
@@ -2239,6 +2328,13 @@
         "title": "Мой день",
         "lessonIds": [
           "morning-1"
+        ]
+      },
+      {
+        "id": "motion",
+        "title": "Движение",
+        "lessonIds": [
+          "motion-1"
         ]
       },
       {

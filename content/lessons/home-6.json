@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "home-6",
+  "topicId": "home",
+  "section": "nouns",
+  "topic": "Дом и мебель",
+  "number": 6,
+  "free": false,
+  "title": "Ванная и уборка",
+  "words": [
+    {
+      "id": "home-6-soap",
+      "he": "סבון",
+      "niqqud": "סַבּוֹן",
+      "translit": "сабо́н",
+      "ru": "мыло",
+      "gender": "m",
+      "example": {
+        "he": "איפה הסבון",
+        "translit": "эйфо хасабон",
+        "ru": "Где мыло?"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-soap.webp"
+    },
+    {
+      "id": "home-6-shampoo",
+      "he": "שמפו",
+      "niqqud": "שַׁמְפּוּ",
+      "translit": "шампу́",
+      "ru": "шампунь",
+      "gender": "m",
+      "example": {
+        "he": "זה שמפו טוב",
+        "translit": "зэ шампу тов",
+        "ru": "Это хороший шампунь"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-shampoo.webp"
+    },
+    {
+      "id": "home-6-towel",
+      "he": "מגבת",
+      "niqqud": "מַגֶּבֶת",
+      "translit": "маге́вет",
+      "ru": "полотенце",
+      "gender": "f",
+      "example": {
+        "he": "המגבת רטובה",
+        "translit": "хамагевет ретуба",
+        "ru": "Полотенце мокрое"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-towel.webp"
+    },
+    {
+      "id": "home-6-toothbrush",
+      "he": "מברשת שיניים",
+      "niqqud": "מִבְרֶשֶׁת שִׁינַּיִים",
+      "translit": "мивре́шет шина́им",
+      "ru": "зубная щётка",
+      "gender": "f",
+      "example": {
+        "he": "זאת מברשת שיניים חדשה",
+        "translit": "зот миврешет шинаим хадаша",
+        "ru": "Это новая зубная щётка"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-toothbrush.webp"
+    },
+    {
+      "id": "home-6-toilet-paper",
+      "he": "נייר טואלט",
+      "niqqud": "נְיָיר טוּאָלֶט",
+      "translit": "ньяр туале́т",
+      "ru": "туалетная бумага",
+      "gender": "m",
+      "example": {
+        "he": "אין נייר טואלט",
+        "translit": "эйн ньяр туалет",
+        "ru": "Нет туалетной бумаги"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-toilet-paper.webp"
+    },
+    {
+      "id": "home-6-broom",
+      "he": "מטאטא",
+      "niqqud": "מַטְאֲטֵא",
+      "translit": "мататэ́",
+      "ru": "метла",
+      "gender": "m",
+      "example": {
+        "he": "המטאטא במטבח",
+        "translit": "хамататэ бамитбах",
+        "ru": "Метла на кухне"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-broom.webp"
+    },
+    {
+      "id": "home-6-rag",
+      "he": "סמרטוט",
+      "niqqud": "סְמַרְטוּט",
+      "translit": "смарту́т",
+      "ru": "тряпка",
+      "gender": "m",
+      "example": {
+        "he": "זה סמרטוט לרצפה",
+        "translit": "зэ смартут ларицпа",
+        "ru": "Это тряпка для пола"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-rag.webp"
+    },
+    {
+      "id": "home-6-bucket",
+      "he": "דלי",
+      "niqqud": "דְּלִי",
+      "translit": "дли",
+      "ru": "ведро",
+      "gender": "m",
+      "example": {
+        "he": "דלי עם מים",
+        "translit": "дли им маим",
+        "ru": "Ведро с водой"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-bucket.webp"
+    },
+    {
+      "id": "home-6-garbage",
+      "he": "אשפה",
+      "niqqud": "אַשְׁפָּה",
+      "translit": "ашпа́",
+      "ru": "мусор",
+      "gender": "f",
+      "example": {
+        "he": "איפה האשפה",
+        "translit": "эйфо хаашпа",
+        "ru": "Где мусор?"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-garbage.webp"
+    },
+    {
+      "id": "home-6-laundry",
+      "he": "כביסה",
+      "niqqud": "כְּבִיסָה",
+      "translit": "квиса́",
+      "ru": "стирка, бельё",
+      "gender": "f",
+      "example": {
+        "he": "יש לי הרבה כביסה",
+        "translit": "йеш ли харбэ квиса",
+        "ru": "У меня много стирки"
+      },
+      "reviewed": false,
+      "image": "/words/home-6-laundry.webp"
+    }
+  ]
+}
