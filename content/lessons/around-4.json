@@ -17,10 +17,12 @@
       "example": {
         "he": "סליחה איפה לוקחים מספר",
         "translit": "слиха эйфо локхим миспар",
-        "ru": "Извините, где берут номерок?"
+        "ru": "Извините, где берут номерок?",
+        "audio": "/audio/around-4-number-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-number.webp"
+      "image": "/words/around-4-number.webp",
+      "audio": "/audio/around-4-number.mp3"
     },
     {
       "id": "around-4-appointment",
@@ -31,10 +33,12 @@
       "example": {
         "he": "יש לי תור בעשר",
         "translit": "йеш ли тор беэсер",
-        "ru": "У меня запись на десять"
+        "ru": "У меня запись на десять",
+        "audio": "/audio/around-4-appointment-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-appointment.webp"
+      "image": "/words/around-4-appointment.webp",
+      "audio": "/audio/around-4-appointment.mp3"
     },
     {
       "id": "around-4-documents",
@@ -45,10 +49,12 @@
       "example": {
         "he": "איזה מסמכים צריך להביא",
         "translit": "эйзэ мисмахим царих лехави",
-        "ru": "Какие документы нужно принести?"
+        "ru": "Какие документы нужно принести?",
+        "audio": "/audio/around-4-documents-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-documents.webp"
+      "image": "/words/around-4-documents.webp",
+      "audio": "/audio/around-4-documents.mp3"
     },
     {
       "id": "around-4-form",
@@ -59,10 +65,12 @@
       "example": {
         "he": "איפה הטופס בבקשה",
         "translit": "эйфо хатофес бевакаша",
-        "ru": "Где бланк, пожалуйста?"
+        "ru": "Где бланк, пожалуйста?",
+        "audio": "/audio/around-4-form-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-form.webp"
+      "image": "/words/around-4-form.webp",
+      "audio": "/audio/around-4-form.mp3"
     },
     {
       "id": "around-4-sign",
@@ -73,10 +81,12 @@
       "example": {
         "he": "סליחה איפה לחתום",
         "translit": "слиха эйфо лахтом",
-        "ru": "Извините, где расписаться?"
+        "ru": "Извините, где расписаться?",
+        "audio": "/audio/around-4-sign-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-sign.webp"
+      "image": "/words/around-4-sign.webp",
+      "audio": "/audio/around-4-sign.mp3"
     },
     {
       "id": "around-4-approval",
@@ -87,10 +97,12 @@
       "example": {
         "he": "אני צריך אישור מהבנק",
         "translit": "ани царих ишур мехабанк",
-        "ru": "Мне нужна справка из банка"
+        "ru": "Мне нужна справка из банка",
+        "audio": "/audio/around-4-approval-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-approval.webp"
+      "image": "/words/around-4-approval.webp",
+      "audio": "/audio/around-4-approval.mp3"
     },
     {
       "id": "around-4-brought",
@@ -106,11 +118,14 @@
         "female": {
           "he": "הבאתי את המסמכים שלי",
           "translit": "хевети эт хамисмахим шели",
-          "ru": "Я принесла свои документы"
-        }
+          "ru": "Я принесла свои документы",
+          "audio": "/audio/around-4-brought-phrase-f.mp3"
+        },
+        "audio": "/audio/around-4-brought-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-brought.webp"
+      "image": "/words/around-4-brought.webp",
+      "audio": "/audio/around-4-brought.mp3"
     },
     {
       "id": "around-4-russian",
@@ -121,10 +136,12 @@
       "example": {
         "he": "אפשר לדבר רוסית בבקשה",
         "translit": "эфшар ледабер русит бевакаша",
-        "ru": "Можно говорить по-русски?"
+        "ru": "Можно говорить по-русски?",
+        "audio": "/audio/around-4-russian-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-russian.webp"
+      "image": "/words/around-4-russian.webp",
+      "audio": "/audio/around-4-russian.mp3"
     },
     {
       "id": "around-4-wait",
@@ -135,10 +152,12 @@
       "example": {
         "he": "כמה זמן לחכות כאן",
         "translit": "кама зман лехакот кан",
-        "ru": "Сколько здесь ждать?"
+        "ru": "Сколько здесь ждать?",
+        "audio": "/audio/around-4-wait-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-wait.webp"
+      "image": "/words/around-4-wait.webp",
+      "audio": "/audio/around-4-wait.mp3"
     },
     {
       "id": "around-4-ready",
@@ -149,10 +168,12 @@
       "example": {
         "he": "מתי זה מוכן בערך",
         "translit": "матай зэ мухан беэрех",
-        "ru": "Когда примерно будет готово?"
+        "ru": "Когда примерно будет готово?",
+        "audio": "/audio/around-4-ready-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-4-ready.webp"
+      "image": "/words/around-4-ready.webp",
+      "audio": "/audio/around-4-ready.mp3"
     }
   ]
 }

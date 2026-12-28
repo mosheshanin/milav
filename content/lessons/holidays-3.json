@@ -18,10 +18,12 @@
       "example": {
         "he": "יש לנו בר מצווה",
         "translit": "йеш лану бар мицва",
-        "ru": "У нас бар-мицва"
+        "ru": "У нас бар-мицва",
+        "audio": "/audio/holidays-3-bar-mitzvah-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-bar-mitzvah.webp"
+      "image": "/words/holidays-3-bar-mitzvah.webp",
+      "audio": "/audio/holidays-3-bar-mitzvah.mp3"
     },
     {
       "id": "holidays-3-bat-mitzvah",
@@ -33,10 +35,12 @@
       "example": {
         "he": "מתי בת מצווה שלה",
         "translit": "матай бат мицва шела",
-        "ru": "Когда у неё бат-мицва?"
+        "ru": "Когда у неё бат-мицва?",
+        "audio": "/audio/holidays-3-bat-mitzvah-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-bat-mitzvah.webp"
+      "image": "/words/holidays-3-bat-mitzvah.webp",
+      "audio": "/audio/holidays-3-bat-mitzvah.mp3"
     },
     {
       "id": "holidays-3-brit",
@@ -48,10 +52,12 @@
       "example": {
         "he": "מחר יש ברית",
         "translit": "махар йеш брит",
-        "ru": "Завтра брит-мила"
+        "ru": "Завтра брит-мила",
+        "audio": "/audio/holidays-3-brit-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-brit.webp"
+      "image": "/words/holidays-3-brit.webp",
+      "audio": "/audio/holidays-3-brit.mp3"
     },
     {
       "id": "holidays-3-engagement",
@@ -63,10 +69,12 @@
       "example": {
         "he": "מסיבת אירוסין בערב",
         "translit": "месибат эрусин баэрев",
-        "ru": "Вечером праздник помолвки"
+        "ru": "Вечером праздник помолвки",
+        "audio": "/audio/holidays-3-engagement-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-engagement.webp"
+      "image": "/words/holidays-3-engagement.webp",
+      "audio": "/audio/holidays-3-engagement.mp3"
     },
     {
       "id": "holidays-3-party",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זאת מסיבה שמחה",
         "translit": "зот месиба смеха",
-        "ru": "Это весёлая вечеринка"
+        "ru": "Это весёлая вечеринка",
+        "audio": "/audio/holidays-3-party-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-party.webp"
+      "image": "/words/holidays-3-party.webp",
+      "audio": "/audio/holidays-3-party.mp3"
     },
     {
       "id": "holidays-3-invitation",
@@ -93,10 +103,12 @@
       "example": {
         "he": "קיבלתי הזמנה לחתונה",
         "translit": "кибальти хазмана лахатуна",
-        "ru": "Мне пришло приглашение на свадьбу"
+        "ru": "Мне пришло приглашение на свадьбу",
+        "audio": "/audio/holidays-3-invitation-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-invitation.webp"
+      "image": "/words/holidays-3-invitation.webp",
+      "audio": "/audio/holidays-3-invitation.mp3"
     },
     {
       "id": "holidays-3-blessing",
@@ -108,10 +120,12 @@
       "example": {
         "he": "כתבנו ברכה יפה",
         "translit": "катавну браха яфа",
-        "ru": "Мы написали красивое поздравление"
+        "ru": "Мы написали красивое поздравление",
+        "audio": "/audio/holidays-3-blessing-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-blessing.webp"
+      "image": "/words/holidays-3-blessing.webp",
+      "audio": "/audio/holidays-3-blessing.mp3"
     },
     {
       "id": "holidays-3-balloon",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הילד רוצה בלון",
         "translit": "хайелед роце балон",
-        "ru": "Мальчик хочет шарик"
+        "ru": "Мальчик хочет шарик",
+        "audio": "/audio/holidays-3-balloon-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-balloon.webp"
+      "image": "/words/holidays-3-balloon.webp",
+      "audio": "/audio/holidays-3-balloon.mp3"
     },
     {
       "id": "holidays-3-bouquet",
@@ -138,10 +154,12 @@
       "example": {
         "he": "זר פרחים לכלה",
         "translit": "зэр прахим лакала",
-        "ru": "Букет цветов для невесты"
+        "ru": "Букет цветов для невесты",
+        "audio": "/audio/holidays-3-bouquet-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-bouquet.webp"
+      "image": "/words/holidays-3-bouquet.webp",
+      "audio": "/audio/holidays-3-bouquet.mp3"
     },
     {
       "id": "holidays-3-fireworks",
@@ -153,10 +171,12 @@
       "example": {
         "he": "בלילה יש זיקוקים",
         "translit": "балайла йеш зикуким",
-        "ru": "Ночью будет фейерверк"
+        "ru": "Ночью будет фейерверк",
+        "audio": "/audio/holidays-3-fireworks-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-3-fireworks.webp"
+      "image": "/words/holidays-3-fireworks.webp",
+      "audio": "/audio/holidays-3-fireworks.mp3"
     }
   ]
 }

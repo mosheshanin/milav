@@ -18,10 +18,12 @@
       "example": {
         "he": "זאת מחלקה חדשה",
         "translit": "зот махлака хадаша",
-        "ru": "Это новый отдел"
+        "ru": "Это новый отдел",
+        "audio": "/audio/shops-4-department-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-department.webp"
+      "image": "/words/shops-4-department.webp",
+      "audio": "/audio/shops-4-department.mp3"
     },
     {
       "id": "shops-4-selection",
@@ -33,10 +35,12 @@
       "example": {
         "he": "יש מבחר גדול",
         "translit": "йеш мивхар гадоль",
-        "ru": "Есть большой выбор"
+        "ru": "Есть большой выбор",
+        "audio": "/audio/shops-4-selection-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-selection.webp"
+      "image": "/words/shops-4-selection.webp",
+      "audio": "/audio/shops-4-selection.mp3"
     },
     {
       "id": "shops-4-dairy",
@@ -48,10 +52,12 @@
       "example": {
         "he": "איפה מוצרי חלב",
         "translit": "эйфо муцре халав",
-        "ru": "Где молочные продукты?"
+        "ru": "Где молочные продукты?",
+        "audio": "/audio/shops-4-dairy-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-dairy.webp"
+      "image": "/words/shops-4-dairy.webp",
+      "audio": "/audio/shops-4-dairy.mp3"
     },
     {
       "id": "shops-4-butcher",
@@ -63,10 +69,12 @@
       "example": {
         "he": "הקצבייה סגורה היום",
         "translit": "хакацавия сгура хайом",
-        "ru": "Мясная лавка сегодня закрыта"
+        "ru": "Мясная лавка сегодня закрыта",
+        "audio": "/audio/shops-4-butcher-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-butcher.webp"
+      "image": "/words/shops-4-butcher.webp",
+      "audio": "/audio/shops-4-butcher.mp3"
     },
     {
       "id": "shops-4-bakery",
@@ -78,10 +86,12 @@
       "example": {
         "he": "יש כאן מאפייה טובה",
         "translit": "йеш кан маафия това",
-        "ru": "Здесь есть хорошая пекарня"
+        "ru": "Здесь есть хорошая пекарня",
+        "audio": "/audio/shops-4-bakery-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-bakery.webp"
+      "image": "/words/shops-4-bakery.webp",
+      "audio": "/audio/shops-4-bakery.mp3"
     },
     {
       "id": "shops-4-freezer",
@@ -93,10 +103,12 @@
       "example": {
         "he": "הגלידה במקפיא",
         "translit": "хаглида бамакпи",
-        "ru": "Мороженое в морозильнике"
+        "ru": "Мороженое в морозильнике",
+        "audio": "/audio/shops-4-freezer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-freezer.webp"
+      "image": "/words/shops-4-freezer.webp",
+      "audio": "/audio/shops-4-freezer.mp3"
     },
     {
       "id": "shops-4-label",
@@ -108,10 +120,12 @@
       "example": {
         "he": "מה כתוב על התווית",
         "translit": "ма катув аль хатавит",
-        "ru": "Что написано на этикетке?"
+        "ru": "Что написано на этикетке?",
+        "audio": "/audio/shops-4-label-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-label.webp"
+      "image": "/words/shops-4-label.webp",
+      "audio": "/audio/shops-4-label.mp3"
     },
     {
       "id": "shops-4-barcode",
@@ -123,10 +137,12 @@
       "example": {
         "he": "אין כאן ברקוד",
         "translit": "эйн кан баркод",
-        "ru": "Здесь нет штрихкода"
+        "ru": "Здесь нет штрихкода",
+        "audio": "/audio/shops-4-barcode-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-barcode.webp"
+      "image": "/words/shops-4-barcode.webp",
+      "audio": "/audio/shops-4-barcode.mp3"
     },
     {
       "id": "shops-4-coupon",
@@ -138,10 +154,12 @@
       "example": {
         "he": "יש לי קופון",
         "translit": "йеш ли купон",
-        "ru": "У меня есть купон"
+        "ru": "У меня есть купон",
+        "audio": "/audio/shops-4-coupon-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-coupon.webp"
+      "image": "/words/shops-4-coupon.webp",
+      "audio": "/audio/shops-4-coupon.mp3"
     },
     {
       "id": "shops-4-warehouse",
@@ -153,10 +171,12 @@
       "example": {
         "he": "זה לא במחסן",
         "translit": "зэ ло бамахсан",
-        "ru": "Этого нет на складе"
+        "ru": "Этого нет на складе",
+        "audio": "/audio/shops-4-warehouse-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-4-warehouse.webp"
+      "image": "/words/shops-4-warehouse.webp",
+      "audio": "/audio/shops-4-warehouse.mp3"
     }
   ]
 }

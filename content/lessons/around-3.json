@@ -17,10 +17,12 @@
       "example": {
         "he": "אפשר שולחן לשניים",
         "translit": "эфшар шульхан лишнаим",
-        "ru": "Можно столик на двоих?"
+        "ru": "Можно столик на двоих?",
+        "audio": "/audio/around-3-table-two-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-table-two.webp"
+      "image": "/words/around-3-table-two.webp",
+      "audio": "/audio/around-3-table-two.mp3"
     },
     {
       "id": "around-3-menu",
@@ -31,10 +33,12 @@
       "example": {
         "he": "אפשר תפריט בבקשה",
         "translit": "эфшар тафрит бевакаша",
-        "ru": "Можно меню, пожалуйста?"
+        "ru": "Можно меню, пожалуйста?",
+        "audio": "/audio/around-3-menu-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-menu.webp"
+      "image": "/words/around-3-menu.webp",
+      "audio": "/audio/around-3-menu.mp3"
     },
     {
       "id": "around-3-recommend",
@@ -45,10 +49,12 @@
       "example": {
         "he": "מה אתם ממליצים היום",
         "translit": "ма атем мамлицим хайом",
-        "ru": "Что вы посоветуете сегодня?"
+        "ru": "Что вы посоветуете сегодня?",
+        "audio": "/audio/around-3-recommend-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-recommend.webp"
+      "image": "/words/around-3-recommend.webp",
+      "audio": "/audio/around-3-recommend.mp3"
     },
     {
       "id": "around-3-order",
@@ -64,11 +70,14 @@
         "female": {
           "he": "אני רוצה להזמין סלט",
           "translit": "ани роца лехазмин салат",
-          "ru": "Я хочу заказать салат"
-        }
+          "ru": "Я хочу заказать салат",
+          "audio": "/audio/around-3-order-phrase-f.mp3"
+        },
+        "audio": "/audio/around-3-order-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-order.webp"
+      "image": "/words/around-3-order.webp",
+      "audio": "/audio/around-3-order.mp3"
     },
     {
       "id": "around-3-bill",
@@ -79,10 +88,12 @@
       "example": {
         "he": "אפשר את החשבון בבקשה",
         "translit": "эфшар эт хахешбон бевакаша",
-        "ru": "Можно счёт, пожалуйста?"
+        "ru": "Можно счёт, пожалуйста?",
+        "audio": "/audio/around-3-bill-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-bill.webp"
+      "image": "/words/around-3-bill.webp",
+      "audio": "/audio/around-3-bill.mp3"
     },
     {
       "id": "around-3-tasty",
@@ -93,10 +104,12 @@
       "example": {
         "he": "תודה היה טעים מאוד",
         "translit": "тода хая таим меод",
-        "ru": "Спасибо, было очень вкусно"
+        "ru": "Спасибо, было очень вкусно",
+        "audio": "/audio/around-3-tasty-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-tasty.webp"
+      "image": "/words/around-3-tasty.webp",
+      "audio": "/audio/around-3-tasty.mp3"
     },
     {
       "id": "around-3-no-sugar",
@@ -107,10 +120,12 @@
       "example": {
         "he": "קפה בלי סוכר בבקשה",
         "translit": "кафэ бли сукар бевакаша",
-        "ru": "Кофе без сахара, пожалуйста"
+        "ru": "Кофе без сахара, пожалуйста",
+        "audio": "/audio/around-3-no-sugar-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-no-sugar.webp"
+      "image": "/words/around-3-no-sugar.webp",
+      "audio": "/audio/around-3-no-sugar.mp3"
     },
     {
       "id": "around-3-more-water",
@@ -121,10 +136,12 @@
       "example": {
         "he": "אפשר עוד מים בבקשה",
         "translit": "эфшар од маим бевакаша",
-        "ru": "Можно ещё воды, пожалуйста?"
+        "ru": "Можно ещё воды, пожалуйста?",
+        "audio": "/audio/around-3-more-water-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-more-water.webp"
+      "image": "/words/around-3-more-water.webp",
+      "audio": "/audio/around-3-more-water.mp3"
     },
     {
       "id": "around-3-spicy",
@@ -135,10 +152,12 @@
       "example": {
         "he": "תגידו זה חריף",
         "translit": "тагиду зэ хариф",
-        "ru": "Скажите, это острое?"
+        "ru": "Скажите, это острое?",
+        "audio": "/audio/around-3-spicy-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-spicy.webp"
+      "image": "/words/around-3-spicy.webp",
+      "audio": "/audio/around-3-spicy.mp3"
     },
     {
       "id": "around-3-togo",
@@ -149,10 +168,12 @@
       "example": {
         "he": "סליחה לקחת או לשבת",
         "translit": "слиха лакахат о лашевет",
-        "ru": "Простите, с собой или здесь?"
+        "ru": "Простите, с собой или здесь?",
+        "audio": "/audio/around-3-togo-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-3-togo.webp"
+      "image": "/words/around-3-togo.webp",
+      "audio": "/audio/around-3-togo.mp3"
     }
   ]
 }

@@ -18,10 +18,12 @@
       "example": {
         "he": "הספרייה פתוחה היום",
         "translit": "хасифрия птуха хайом",
-        "ru": "Библиотека сегодня открыта"
+        "ru": "Библиотека сегодня открыта",
+        "audio": "/audio/city-6-library-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-library.webp"
+      "image": "/words/city-6-library.webp",
+      "audio": "/audio/city-6-library.mp3"
     },
     {
       "id": "city-6-museum",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זה מוזיאון מעניין",
         "translit": "зэ музэон меаньен",
-        "ru": "Это интересный музей"
+        "ru": "Это интересный музей",
+        "audio": "/audio/city-6-museum-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-museum.webp"
+      "image": "/words/city-6-museum.webp",
+      "audio": "/audio/city-6-museum.mp3"
     },
     {
       "id": "city-6-cinema",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הולכים לקולנוע בערב",
         "translit": "холхим лекольноа баэрев",
-        "ru": "Вечером идём в кино"
+        "ru": "Вечером идём в кино",
+        "audio": "/audio/city-6-cinema-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-cinema.webp"
+      "image": "/words/city-6-cinema.webp",
+      "audio": "/audio/city-6-cinema.mp3"
     },
     {
       "id": "city-6-theater",
@@ -63,10 +69,12 @@
       "example": {
         "he": "יש לי כרטיס לתיאטרון",
         "translit": "йеш ли картис латеатрон",
-        "ru": "У меня есть билет в театр"
+        "ru": "У меня есть билет в театр",
+        "audio": "/audio/city-6-theater-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-theater.webp"
+      "image": "/words/city-6-theater.webp",
+      "audio": "/audio/city-6-theater.mp3"
     },
     {
       "id": "city-6-pool",
@@ -78,10 +86,12 @@
       "example": {
         "he": "הילדים בבריכה",
         "translit": "хайеладим ба бреха",
-        "ru": "Дети в бассейне"
+        "ru": "Дети в бассейне",
+        "audio": "/audio/city-6-pool-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-pool.webp"
+      "image": "/words/city-6-pool.webp",
+      "audio": "/audio/city-6-pool.mp3"
     },
     {
       "id": "city-6-stadium",
@@ -93,10 +103,12 @@
       "example": {
         "he": "האצטדיון מלא",
         "translit": "хаицтадьон мале",
-        "ru": "Стадион полон"
+        "ru": "Стадион полон",
+        "audio": "/audio/city-6-stadium-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-stadium.webp"
+      "image": "/words/city-6-stadium.webp",
+      "audio": "/audio/city-6-stadium.mp3"
     },
     {
       "id": "city-6-zoo",
@@ -108,10 +120,12 @@
       "example": {
         "he": "נלך לגן חיות",
         "translit": "нелех леган хайот",
-        "ru": "Пойдём в зоопарк"
+        "ru": "Пойдём в зоопарк",
+        "audio": "/audio/city-6-zoo-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-zoo.webp"
+      "image": "/words/city-6-zoo.webp",
+      "audio": "/audio/city-6-zoo.mp3"
     },
     {
       "id": "city-6-synagogue",
@@ -123,10 +137,12 @@
       "example": {
         "he": "איפה יש בית כנסת",
         "translit": "эйфо йеш бейт кнесет",
-        "ru": "Где есть синагога?"
+        "ru": "Где есть синагога?",
+        "audio": "/audio/city-6-synagogue-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-synagogue.webp"
+      "image": "/words/city-6-synagogue.webp",
+      "audio": "/audio/city-6-synagogue.mp3"
     },
     {
       "id": "city-6-police",
@@ -138,10 +154,12 @@
       "example": {
         "he": "איפה תחנת משטרה",
         "translit": "эйфо таханат миштара",
-        "ru": "Где полицейский участок?"
+        "ru": "Где полицейский участок?",
+        "audio": "/audio/city-6-police-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-police.webp"
+      "image": "/words/city-6-police.webp",
+      "audio": "/audio/city-6-police.mp3"
     },
     {
       "id": "city-6-airport",
@@ -153,10 +171,12 @@
       "example": {
         "he": "נוסעים לשדה תעופה",
         "translit": "носим лисде теуфа",
-        "ru": "Едем в аэропорт"
+        "ru": "Едем в аэропорт",
+        "audio": "/audio/city-6-airport-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-6-airport.webp"
+      "image": "/words/city-6-airport.webp",
+      "audio": "/audio/city-6-airport.mp3"
     }
   ]
 }
