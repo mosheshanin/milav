@@ -18,10 +18,12 @@
       "example": {
         "he": "מדליקים נרות בשבת",
         "translit": "мадликим нерот бешабат",
-        "ru": "В субботу зажигают свечи"
+        "ru": "В субботу зажигают свечи",
+        "audio": "/audio/holidays-2-candles-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-candles.webp"
+      "image": "/words/holidays-2-candles.webp",
+      "audio": "/audio/holidays-2-candles.mp3"
     },
     {
       "id": "holidays-2-kiddush",
@@ -33,10 +35,12 @@
       "example": {
         "he": "עושים קידוש לפני האוכל",
         "translit": "осим кидуш лифней хаохель",
-        "ru": "Перед едой делают кидуш"
+        "ru": "Перед едой делают кидуш",
+        "audio": "/audio/holidays-2-kiddush-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-kiddush.webp"
+      "image": "/words/holidays-2-kiddush.webp",
+      "audio": "/audio/holidays-2-kiddush.mp3"
     },
     {
       "id": "holidays-2-challah",
@@ -48,10 +52,12 @@
       "example": {
         "he": "זאת חלה טרייה",
         "translit": "зот хала трия",
-        "ru": "Это свежая хала"
+        "ru": "Это свежая хала",
+        "audio": "/audio/holidays-2-challah-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-challah.webp"
+      "image": "/words/holidays-2-challah.webp",
+      "audio": "/audio/holidays-2-challah.mp3"
     },
     {
       "id": "holidays-2-dreidel",
@@ -63,10 +69,12 @@
       "example": {
         "he": "הילד משחק בסביבון",
         "translit": "хайелед месахек басвивон",
-        "ru": "Мальчик играет с волчком"
+        "ru": "Мальчик играет с волчком",
+        "audio": "/audio/holidays-2-dreidel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-dreidel.webp"
+      "image": "/words/holidays-2-dreidel.webp",
+      "audio": "/audio/holidays-2-dreidel.mp3"
     },
     {
       "id": "holidays-2-donut",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זאת סופגנייה מתוקה",
         "translit": "зот суфгания метука",
-        "ru": "Это сладкий пончик"
+        "ru": "Это сладкий пончик",
+        "audio": "/audio/holidays-2-donut-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-donut.webp"
+      "image": "/words/holidays-2-donut.webp",
+      "audio": "/audio/holidays-2-donut.mp3"
     },
     {
       "id": "holidays-2-costume",
@@ -93,10 +103,12 @@
       "example": {
         "he": "יש לי תחפושת לפורים",
         "translit": "йеш ли тахпосет лепурим",
-        "ru": "У меня есть костюм на Пурим"
+        "ru": "У меня есть костюм на Пурим",
+        "audio": "/audio/holidays-2-costume-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-costume.webp"
+      "image": "/words/holidays-2-costume.webp",
+      "audio": "/audio/holidays-2-costume.mp3"
     },
     {
       "id": "holidays-2-gifts",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הכנו משלוח מנות",
         "translit": "хехану мишлоах манот",
-        "ru": "Мы приготовили пуримские гостинцы"
+        "ru": "Мы приготовили пуримские гостинцы",
+        "audio": "/audio/holidays-2-gifts-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-gifts.webp"
+      "image": "/words/holidays-2-gifts.webp",
+      "audio": "/audio/holidays-2-gifts.mp3"
     },
     {
       "id": "holidays-2-haggadah",
@@ -123,10 +137,12 @@
       "example": {
         "he": "קוראים את ההגדה",
         "translit": "корим эт хахагада",
-        "ru": "Читают пасхальную Агаду"
+        "ru": "Читают пасхальную Агаду",
+        "audio": "/audio/holidays-2-haggadah-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-haggadah.webp"
+      "image": "/words/holidays-2-haggadah.webp",
+      "audio": "/audio/holidays-2-haggadah.mp3"
     },
     {
       "id": "holidays-2-sukkah",
@@ -138,10 +154,12 @@
       "example": {
         "he": "בנינו סוכה בחצר",
         "translit": "банину сука бахацер",
-        "ru": "Мы построили шалаш во дворе"
+        "ru": "Мы построили шалаш во дворе",
+        "audio": "/audio/holidays-2-sukkah-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-sukkah.webp"
+      "image": "/words/holidays-2-sukkah.webp",
+      "audio": "/audio/holidays-2-sukkah.mp3"
     },
     {
       "id": "holidays-2-shofar",
@@ -153,10 +171,12 @@
       "example": {
         "he": "שומעים שופר בראש השנה",
         "translit": "шомим шофар берош хашана",
-        "ru": "В Рош ха-Шана слушают шофар"
+        "ru": "В Рош ха-Шана слушают шофар",
+        "audio": "/audio/holidays-2-shofar-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-2-shofar.webp"
+      "image": "/words/holidays-2-shofar.webp",
+      "audio": "/audio/holidays-2-shofar.mp3"
     }
   ]
 }

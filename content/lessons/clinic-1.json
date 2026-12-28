@@ -17,10 +17,12 @@
       "example": {
         "he": "הוא לא מרגיש טוב",
         "translit": "ху ло маргиш тов",
-        "ru": "Он плохо себя чувствует"
+        "ru": "Он плохо себя чувствует",
+        "audio": "/audio/clinic-1-unwell-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-unwell.webp"
+      "image": "/words/clinic-1-unwell.webp",
+      "audio": "/audio/clinic-1-unwell.mp3"
     },
     {
       "id": "clinic-1-headache",
@@ -31,10 +33,12 @@
       "example": {
         "he": "כואב לי הראש מהבוקר",
         "translit": "коэв ли харош мехабокер",
-        "ru": "У меня болит голова с утра"
+        "ru": "У меня болит голова с утра",
+        "audio": "/audio/clinic-1-headache-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-headache.webp"
+      "image": "/words/clinic-1-headache.webp",
+      "audio": "/audio/clinic-1-headache.mp3"
     },
     {
       "id": "clinic-1-throat",
@@ -45,10 +49,12 @@
       "example": {
         "he": "כואב לי הגרון מאוד",
         "translit": "коэв ли хагарон меод",
-        "ru": "У меня сильно болит горло"
+        "ru": "У меня сильно болит горло",
+        "audio": "/audio/clinic-1-throat-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-throat.webp"
+      "image": "/words/clinic-1-throat.webp",
+      "audio": "/audio/clinic-1-throat.mp3"
     },
     {
       "id": "clinic-1-fever",
@@ -59,10 +65,12 @@
       "example": {
         "he": "יש לי חום גבוה",
         "translit": "йеш ли хом гавоа",
-        "ru": "У меня высокая температура"
+        "ru": "У меня высокая температура",
+        "audio": "/audio/clinic-1-fever-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-fever.webp"
+      "image": "/words/clinic-1-fever.webp",
+      "audio": "/audio/clinic-1-fever.mp3"
     },
     {
       "id": "clinic-1-allergy",
@@ -73,10 +81,12 @@
       "example": {
         "he": "יש לי אלרגיה לאגוזים",
         "translit": "йеш ли алергия леэгозим",
-        "ru": "У меня аллергия на орехи"
+        "ru": "У меня аллергия на орехи",
+        "audio": "/audio/clinic-1-allergy-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-allergy.webp"
+      "image": "/words/clinic-1-allergy.webp",
+      "audio": "/audio/clinic-1-allergy.mp3"
     },
     {
       "id": "clinic-1-need-doctor",
@@ -88,10 +98,12 @@
         "he": "אני צריך רופא דחוף",
         "translit": "ани царих рофэ дахуф",
         "ru": "Мне срочно нужен врач",
-        "speaker": "m"
+        "speaker": "m",
+        "audio": "/audio/clinic-1-need-doctor-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-need-doctor.webp"
+      "image": "/words/clinic-1-need-doctor.webp",
+      "audio": "/audio/clinic-1-need-doctor.mp3"
     },
     {
       "id": "clinic-1-pharmacy",
@@ -102,10 +114,12 @@
       "example": {
         "he": "סליחה איפה בית מרקחת",
         "translit": "слиха эйфо бейт миркахат",
-        "ru": "Извините где аптека"
+        "ru": "Извините где аптека",
+        "audio": "/audio/clinic-1-pharmacy-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-pharmacy.webp"
+      "image": "/words/clinic-1-pharmacy.webp",
+      "audio": "/audio/clinic-1-pharmacy.mp3"
     },
     {
       "id": "clinic-1-appointment",
@@ -116,10 +130,12 @@
       "example": {
         "he": "שלום אפשר לקבוע תור",
         "translit": "шалом эфшар ликбоа тор",
-        "ru": "Здравствуйте можно записаться на приём"
+        "ru": "Здравствуйте можно записаться на приём",
+        "audio": "/audio/clinic-1-appointment-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-appointment.webp"
+      "image": "/words/clinic-1-appointment.webp",
+      "audio": "/audio/clinic-1-appointment.mp3"
     },
     {
       "id": "clinic-1-how-often",
@@ -130,10 +146,12 @@
       "example": {
         "he": "כמה פעמים ביום לקחת",
         "translit": "кама пеамим бейом лакахат",
-        "ru": "Сколько раз в день принимать"
+        "ru": "Сколько раз в день принимать",
+        "audio": "/audio/clinic-1-how-often-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-how-often.webp"
+      "image": "/words/clinic-1-how-often.webp",
+      "audio": "/audio/clinic-1-how-often.mp3"
     },
     {
       "id": "clinic-1-get-well",
@@ -144,10 +162,12 @@
       "example": {
         "he": "תרגיש טוב ותנוח",
         "translit": "таргиш тов ветануах",
-        "ru": "Поправляйся и отдыхай"
+        "ru": "Поправляйся и отдыхай",
+        "audio": "/audio/clinic-1-get-well-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/clinic-1-get-well.webp"
+      "image": "/words/clinic-1-get-well.webp",
+      "audio": "/audio/clinic-1-get-well.mp3"
     }
   ]
 }

@@ -18,10 +18,12 @@
       "example": {
         "he": "הקופאי נחמד מאוד",
         "translit": "хакупай нехмад меод",
-        "ru": "Кассир очень милый"
+        "ru": "Кассир очень милый",
+        "audio": "/audio/shops-3-cashier-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-cashier.webp"
+      "image": "/words/shops-3-cashier.webp",
+      "audio": "/audio/shops-3-cashier.mp3"
     },
     {
       "id": "shops-3-credit",
@@ -33,10 +35,12 @@
       "example": {
         "he": "אפשר לשלם באשראי",
         "translit": "эфшар лешалем беашрай",
-        "ru": "Можно платить картой"
+        "ru": "Можно платить картой",
+        "audio": "/audio/shops-3-credit-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-credit.webp"
+      "image": "/words/shops-3-credit.webp",
+      "audio": "/audio/shops-3-credit.mp3"
     },
     {
       "id": "shops-3-payment",
@@ -48,10 +52,12 @@
       "example": {
         "he": "זה תשלום ראשון",
         "translit": "зэ ташлум ришон",
-        "ru": "Это первый платёж"
+        "ru": "Это первый платёж",
+        "audio": "/audio/shops-3-payment-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-payment.webp"
+      "image": "/words/shops-3-payment.webp",
+      "audio": "/audio/shops-3-payment.mp3"
     },
     {
       "id": "shops-3-voucher",
@@ -63,10 +69,12 @@
       "example": {
         "he": "קיבלתי זיכוי בחנות",
         "translit": "кибальти зикуй баханут",
-        "ru": "Мне дали кредит в магазине"
+        "ru": "Мне дали кредит в магазине",
+        "audio": "/audio/shops-3-voucher-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-voucher.webp"
+      "image": "/words/shops-3-voucher.webp",
+      "audio": "/audio/shops-3-voucher.mp3"
     },
     {
       "id": "shops-3-expiry",
@@ -78,10 +86,12 @@
       "example": {
         "he": "מה תוקף הכרטיס",
         "translit": "ма токеф хакартис",
-        "ru": "Какой срок действия карты"
+        "ru": "Какой срок действия карты",
+        "audio": "/audio/shops-3-expiry-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-expiry.webp"
+      "image": "/words/shops-3-expiry.webp",
+      "audio": "/audio/shops-3-expiry.mp3"
     },
     {
       "id": "shops-3-weight",
@@ -93,10 +103,12 @@
       "example": {
         "he": "מה המשקל של זה",
         "translit": "ма хамишкаль шель зэ",
-        "ru": "Сколько это весит"
+        "ru": "Сколько это весит",
+        "audio": "/audio/shops-3-weight-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-weight.webp"
+      "image": "/words/shops-3-weight.webp",
+      "audio": "/audio/shops-3-weight.mp3"
     },
     {
       "id": "shops-3-kilo",
@@ -108,10 +120,12 @@
       "example": {
         "he": "קילו עגבניות בבקשה",
         "translit": "кило агваниот бевакаша",
-        "ru": "Килограмм помидоров пожалуйста"
+        "ru": "Килограмм помидоров пожалуйста",
+        "audio": "/audio/shops-3-kilo-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-kilo.webp"
+      "image": "/words/shops-3-kilo.webp",
+      "audio": "/audio/shops-3-kilo.mp3"
     },
     {
       "id": "shops-3-gram",
@@ -123,10 +137,12 @@
       "example": {
         "he": "מאה גרם גבינה",
         "translit": "меа грам гвина",
-        "ru": "Сто граммов сыра"
+        "ru": "Сто граммов сыра",
+        "audio": "/audio/shops-3-gram-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-gram.webp"
+      "image": "/words/shops-3-gram.webp",
+      "audio": "/audio/shops-3-gram.mp3"
     },
     {
       "id": "shops-3-package",
@@ -138,10 +154,12 @@
       "example": {
         "he": "האריזה פתוחה",
         "translit": "хаариза птуха",
-        "ru": "Упаковка открыта"
+        "ru": "Упаковка открыта",
+        "audio": "/audio/shops-3-package-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-package.webp"
+      "image": "/words/shops-3-package.webp",
+      "audio": "/audio/shops-3-package.mp3"
     },
     {
       "id": "shops-3-delivery",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש משלוח חינם",
         "translit": "йеш мишлоах хинам",
-        "ru": "Есть бесплатная доставка"
+        "ru": "Есть бесплатная доставка",
+        "audio": "/audio/shops-3-delivery-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/shops-3-delivery.webp"
+      "image": "/words/shops-3-delivery.webp",
+      "audio": "/audio/shops-3-delivery.mp3"
     }
   ]
 }

@@ -18,10 +18,12 @@
       "example": {
         "he": "זה הודו בתנור",
         "translit": "зэ ходу батанур",
-        "ru": "Это индейка в духовке"
+        "ru": "Это индейка в духовке",
+        "audio": "/audio/food-7-turkey-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-turkey.webp"
+      "image": "/words/food-7-turkey.webp",
+      "audio": "/audio/food-7-turkey.mp3"
     },
     {
       "id": "food-7-sausage",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זה נקניק טעים",
         "translit": "зэ накник таим",
-        "ru": "Это вкусная колбаса"
+        "ru": "Это вкусная колбаса",
+        "audio": "/audio/food-7-sausage-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-sausage.webp"
+      "image": "/words/food-7-sausage.webp",
+      "audio": "/audio/food-7-sausage.mp3"
     },
     {
       "id": "food-7-frank",
@@ -48,10 +52,12 @@
       "example": {
         "he": "זאת נקניקייה חמה",
         "translit": "зот накникия хама",
-        "ru": "Это горячая сосиска"
+        "ru": "Это горячая сосиска",
+        "audio": "/audio/food-7-frank-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-frank.webp"
+      "image": "/words/food-7-frank.webp",
+      "audio": "/audio/food-7-frank.mp3"
     },
     {
       "id": "food-7-schnitzel",
@@ -63,10 +69,12 @@
       "example": {
         "he": "זה שניצל עם אורז",
         "translit": "зэ шницель им орез",
-        "ru": "Это шницель с рисом"
+        "ru": "Это шницель с рисом",
+        "audio": "/audio/food-7-schnitzel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-schnitzel.webp"
+      "image": "/words/food-7-schnitzel.webp",
+      "audio": "/audio/food-7-schnitzel.mp3"
     },
     {
       "id": "food-7-patty",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זאת קציצה טעימה",
         "translit": "зот кцица теима",
-        "ru": "Это вкусная котлета"
+        "ru": "Это вкусная котлета",
+        "audio": "/audio/food-7-patty-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-patty.webp"
+      "image": "/words/food-7-patty.webp",
+      "audio": "/audio/food-7-patty.mp3"
     },
     {
       "id": "food-7-burger",
@@ -93,10 +103,12 @@
       "example": {
         "he": "זה המבורגר גדול",
         "translit": "зэ хамбургер гадоль",
-        "ru": "Это большой гамбургер"
+        "ru": "Это большой гамбургер",
+        "audio": "/audio/food-7-burger-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-burger.webp"
+      "image": "/words/food-7-burger.webp",
+      "audio": "/audio/food-7-burger.mp3"
     },
     {
       "id": "food-7-tuna",
@@ -108,10 +120,12 @@
       "example": {
         "he": "זאת טונה בשמן",
         "translit": "зот туна бешемен",
-        "ru": "Это тунец в масле"
+        "ru": "Это тунец в масле",
+        "audio": "/audio/food-7-tuna-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-tuna.webp"
+      "image": "/words/food-7-tuna.webp",
+      "audio": "/audio/food-7-tuna.mp3"
     },
     {
       "id": "food-7-salmon",
@@ -123,10 +137,12 @@
       "example": {
         "he": "זה סלמון טרי",
         "translit": "зэ салмон тари",
-        "ru": "Это свежий лосось"
+        "ru": "Это свежий лосось",
+        "audio": "/audio/food-7-salmon-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-salmon.webp"
+      "image": "/words/food-7-salmon.webp",
+      "audio": "/audio/food-7-salmon.mp3"
     },
     {
       "id": "food-7-breast",
@@ -138,10 +154,12 @@
       "example": {
         "he": "קילו חזה עוף בבקשה",
         "translit": "кило хазэ оф бевакаша",
-        "ru": "Килограмм куриной грудки пожалуйста"
+        "ru": "Килограмм куриной грудки пожалуйста",
+        "audio": "/audio/food-7-breast-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-breast.webp"
+      "image": "/words/food-7-breast.webp",
+      "audio": "/audio/food-7-breast.mp3"
     },
     {
       "id": "food-7-kebab",
@@ -153,10 +171,12 @@
       "example": {
         "he": "זה קבב חריף",
         "translit": "зэ кабаб хариф",
-        "ru": "Это острый кебаб"
+        "ru": "Это острый кебаб",
+        "audio": "/audio/food-7-kebab-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-7-kebab.webp"
+      "image": "/words/food-7-kebab.webp",
+      "audio": "/audio/food-7-kebab.mp3"
     }
   ]
 }
