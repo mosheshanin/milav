@@ -419,5 +419,21 @@
       "height": 1688,
       "bytes": 145615
     }
+  ],
+  "2026-12-29-places-lessons": [
+    {
+      "file": "news/2026-12-29-places-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 164034
+    },
+    {
+      "file": "news/2026-12-29-places-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 128049
+    }
   ]
 }
