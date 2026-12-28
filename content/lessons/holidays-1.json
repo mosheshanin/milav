@@ -18,10 +18,12 @@
       "example": {
         "he": "ראש השנה בספטמבר",
         "translit": "рош хашана бесептембер",
-        "ru": "Рош ха-Шана в сентябре"
+        "ru": "Рош ха-Шана в сентябре",
+        "audio": "/audio/holidays-1-rosh-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-rosh.webp"
+      "image": "/words/holidays-1-rosh.webp",
+      "audio": "/audio/holidays-1-rosh.mp3"
     },
     {
       "id": "holidays-1-kipur",
@@ -33,10 +35,12 @@
       "example": {
         "he": "היום יום כיפור",
         "translit": "хайом йом кипур",
-        "ru": "Сегодня Йом-Киппур"
+        "ru": "Сегодня Йом-Киппур",
+        "audio": "/audio/holidays-1-kipur-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-kipur.webp"
+      "image": "/words/holidays-1-kipur.webp",
+      "audio": "/audio/holidays-1-kipur.mp3"
     },
     {
       "id": "holidays-1-sukot",
@@ -48,10 +52,12 @@
       "example": {
         "he": "סוכות שמח",
         "translit": "сукот самеах",
-        "ru": "Весёлого Суккота!"
+        "ru": "Весёлого Суккота!",
+        "audio": "/audio/holidays-1-sukot-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-sukot.webp"
+      "image": "/words/holidays-1-sukot.webp",
+      "audio": "/audio/holidays-1-sukot.mp3"
     },
     {
       "id": "holidays-1-hanuka",
@@ -63,10 +69,12 @@
       "example": {
         "he": "חנוכה שמח",
         "translit": "ханука самеах",
-        "ru": "Весёлой Хануки!"
+        "ru": "Весёлой Хануки!",
+        "audio": "/audio/holidays-1-hanuka-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-hanuka.webp"
+      "image": "/words/holidays-1-hanuka.webp",
+      "audio": "/audio/holidays-1-hanuka.mp3"
     },
     {
       "id": "holidays-1-purim",
@@ -78,10 +86,12 @@
       "example": {
         "he": "פורים שמח",
         "translit": "пурим самеах",
-        "ru": "Весёлого Пурима!"
+        "ru": "Весёлого Пурима!",
+        "audio": "/audio/holidays-1-purim-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-purim.webp"
+      "image": "/words/holidays-1-purim.webp",
+      "audio": "/audio/holidays-1-purim.mp3"
     },
     {
       "id": "holidays-1-pesah",
@@ -93,10 +103,12 @@
       "example": {
         "he": "פסח שמח",
         "translit": "песах самеах",
-        "ru": "Счастливого Песаха!"
+        "ru": "Счастливого Песаха!",
+        "audio": "/audio/holidays-1-pesah-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-pesah.webp"
+      "image": "/words/holidays-1-pesah.webp",
+      "audio": "/audio/holidays-1-pesah.mp3"
     },
     {
       "id": "holidays-1-shavuot",
@@ -108,10 +120,12 @@
       "example": {
         "he": "שבועות שמח",
         "translit": "шавуот самеах",
-        "ru": "Счастливого Шавуота!"
+        "ru": "Счастливого Шавуота!",
+        "audio": "/audio/holidays-1-shavuot-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-shavuot.webp"
+      "image": "/words/holidays-1-shavuot.webp",
+      "audio": "/audio/holidays-1-shavuot.mp3"
     },
     {
       "id": "holidays-1-independence",
@@ -123,10 +137,12 @@
       "example": {
         "he": "מחר יום העצמאות",
         "translit": "махар йом хаацмаут",
-        "ru": "Завтра День независимости"
+        "ru": "Завтра День независимости",
+        "audio": "/audio/holidays-1-independence-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-independence.webp"
+      "image": "/words/holidays-1-independence.webp",
+      "audio": "/audio/holidays-1-independence.mp3"
     },
     {
       "id": "holidays-1-hanukiya",
@@ -138,10 +154,12 @@
       "example": {
         "he": "זאת חנוכייה יפה",
         "translit": "зот ханукия яфа",
-        "ru": "Это красивая ханукия"
+        "ru": "Это красивая ханукия",
+        "audio": "/audio/holidays-1-hanukiya-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-hanukiya.webp"
+      "image": "/words/holidays-1-hanukiya.webp",
+      "audio": "/audio/holidays-1-hanukiya.mp3"
     },
     {
       "id": "holidays-1-matza",
@@ -153,10 +171,12 @@
       "example": {
         "he": "זאת מצה טרייה",
         "translit": "зот маца трия",
-        "ru": "Это свежая маца"
+        "ru": "Это свежая маца",
+        "audio": "/audio/holidays-1-matza-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/holidays-1-matza.webp"
+      "image": "/words/holidays-1-matza.webp",
+      "audio": "/audio/holidays-1-matza.mp3"
     }
   ]
 }

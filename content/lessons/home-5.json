@@ -18,10 +18,12 @@
       "example": {
         "he": "זה סיר גדול",
         "translit": "зэ сир гадоль",
-        "ru": "Это большая кастрюля"
+        "ru": "Это большая кастрюля",
+        "audio": "/audio/home-5-pot-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-pot.webp"
+      "image": "/words/home-5-pot.webp",
+      "audio": "/audio/home-5-pot.mp3"
     },
     {
       "id": "home-5-pan",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זאת מחבת חדשה",
         "translit": "зот махават хадаша",
-        "ru": "Это новая сковорода"
+        "ru": "Это новая сковорода",
+        "audio": "/audio/home-5-pan-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-pan.webp"
+      "image": "/words/home-5-pan.webp",
+      "audio": "/audio/home-5-pan.mp3"
     },
     {
       "id": "home-5-oven",
@@ -48,10 +52,12 @@
       "example": {
         "he": "זה תנור חם",
         "translit": "зэ танур хам",
-        "ru": "Это горячая духовка"
+        "ru": "Это горячая духовка",
+        "audio": "/audio/home-5-oven-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-oven.webp"
+      "image": "/words/home-5-oven.webp",
+      "audio": "/audio/home-5-oven.mp3"
     },
     {
       "id": "home-5-stove",
@@ -63,10 +69,12 @@
       "example": {
         "he": "אלה כיריים חדשות",
         "translit": "эле кираим хадашот",
-        "ru": "Это новая плита"
+        "ru": "Это новая плита",
+        "audio": "/audio/home-5-stove-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-stove.webp"
+      "image": "/words/home-5-stove.webp",
+      "audio": "/audio/home-5-stove.mp3"
     },
     {
       "id": "home-5-kettle",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זה קומקום חשמלי",
         "translit": "зэ кумкум хашмали",
-        "ru": "Это электрический чайник"
+        "ru": "Это электрический чайник",
+        "audio": "/audio/home-5-kettle-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-kettle.webp"
+      "image": "/words/home-5-kettle.webp",
+      "audio": "/audio/home-5-kettle.mp3"
     },
     {
       "id": "home-5-bowl",
@@ -93,10 +103,12 @@
       "example": {
         "he": "זאת קערה גדולה",
         "translit": "зот кеара гдола",
-        "ru": "Это большая миска"
+        "ru": "Это большая миска",
+        "audio": "/audio/home-5-bowl-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-bowl.webp"
+      "image": "/words/home-5-bowl.webp",
+      "audio": "/audio/home-5-bowl.mp3"
     },
     {
       "id": "home-5-jar",
@@ -108,10 +120,12 @@
       "example": {
         "he": "זאת צנצנת ריקה",
         "translit": "зот цинценет река",
-        "ru": "Это пустая банка"
+        "ru": "Это пустая банка",
+        "audio": "/audio/home-5-jar-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-jar.webp"
+      "image": "/words/home-5-jar.webp",
+      "audio": "/audio/home-5-jar.mp3"
     },
     {
       "id": "home-5-bottle",
@@ -123,10 +137,12 @@
       "example": {
         "he": "זה בקבוק מים",
         "translit": "зэ бакбук маим",
-        "ru": "Это бутылка воды"
+        "ru": "Это бутылка воды",
+        "audio": "/audio/home-5-bottle-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-bottle.webp"
+      "image": "/words/home-5-bottle.webp",
+      "audio": "/audio/home-5-bottle.mp3"
     },
     {
       "id": "home-5-napkin",
@@ -138,10 +154,12 @@
       "example": {
         "he": "זאת מפית לבנה",
         "translit": "зот мапит левана",
-        "ru": "Это белая салфетка"
+        "ru": "Это белая салфетка",
+        "audio": "/audio/home-5-napkin-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-napkin.webp"
+      "image": "/words/home-5-napkin.webp",
+      "audio": "/audio/home-5-napkin.mp3"
     },
     {
       "id": "home-5-tray",
@@ -153,10 +171,12 @@
       "example": {
         "he": "זה מגש קטן",
         "translit": "зэ магаш катан",
-        "ru": "Это маленький поднос"
+        "ru": "Это маленький поднос",
+        "audio": "/audio/home-5-tray-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-5-tray.webp"
+      "image": "/words/home-5-tray.webp",
+      "audio": "/audio/home-5-tray.mp3"
     }
   ]
 }

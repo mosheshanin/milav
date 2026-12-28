@@ -17,10 +17,12 @@
       "example": {
         "he": "סליחה איך מגיעים לשם",
         "translit": "слиха эйх магиим лешам",
-        "ru": "Извините, как туда добраться?"
+        "ru": "Извините, как туда добраться?",
+        "audio": "/audio/around-1-how-get-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-how-get.webp"
+      "image": "/words/around-1-how-get.webp",
+      "audio": "/audio/around-1-how-get.mp3"
     },
     {
       "id": "around-1-where-stop",
@@ -31,10 +33,12 @@
       "example": {
         "he": "איפה התחנה של האוטובוס",
         "translit": "эйфо хатахана шель хаотобус",
-        "ru": "Где остановка автобуса?"
+        "ru": "Где остановка автобуса?",
+        "audio": "/audio/around-1-where-stop-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-where-stop.webp"
+      "image": "/words/around-1-where-stop.webp",
+      "audio": "/audio/around-1-where-stop.mp3"
     },
     {
       "id": "around-1-far",
@@ -45,10 +49,12 @@
       "example": {
         "he": "כן זה רחוק מכאן",
         "translit": "кен зэ рахок микан",
-        "ru": "Да это далеко отсюда"
+        "ru": "Да это далеко отсюда",
+        "audio": "/audio/around-1-far-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-far.webp"
+      "image": "/words/around-1-far.webp",
+      "audio": "/audio/around-1-far.mp3"
     },
     {
       "id": "around-1-stop-here",
@@ -59,10 +65,12 @@
       "example": {
         "he": "נהג תעצור כאן בבקשה",
         "translit": "нахаг таацор кан бевакаша",
-        "ru": "Водитель, остановите здесь, пожалуйста"
+        "ru": "Водитель, остановите здесь, пожалуйста",
+        "audio": "/audio/around-1-stop-here-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-stop-here.webp"
+      "image": "/words/around-1-stop-here.webp",
+      "audio": "/audio/around-1-stop-here.mp3"
     },
     {
       "id": "around-1-straight",
@@ -73,10 +81,12 @@
       "example": {
         "he": "לך ישר עד הסוף",
         "translit": "лех яшар ад хасоф",
-        "ru": "Идите прямо до конца"
+        "ru": "Идите прямо до конца",
+        "audio": "/audio/around-1-straight-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-straight.webp"
+      "image": "/words/around-1-straight.webp",
+      "audio": "/audio/around-1-straight.mp3"
     },
     {
       "id": "around-1-turn-right",
@@ -87,10 +97,12 @@
       "example": {
         "he": "פנה ימינה ברמזור",
         "translit": "пне ямина барамзор",
-        "ru": "Поверните направо на светофоре"
+        "ru": "Поверните направо на светофоре",
+        "audio": "/audio/around-1-turn-right-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-turn-right.webp"
+      "image": "/words/around-1-turn-right.webp",
+      "audio": "/audio/around-1-turn-right.mp3"
     },
     {
       "id": "around-1-turn-left",
@@ -101,10 +113,12 @@
       "example": {
         "he": "פנה שמאלה בכיכר",
         "translit": "пне смола бакикар",
-        "ru": "Поверните налево на площади"
+        "ru": "Поверните налево на площади",
+        "audio": "/audio/around-1-turn-left-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-turn-left.webp"
+      "image": "/words/around-1-turn-left.webp",
+      "audio": "/audio/around-1-turn-left.mp3"
     },
     {
       "id": "around-1-near-bank",
@@ -115,10 +129,12 @@
       "example": {
         "he": "התחנה ליד הבנק",
         "translit": "хатахана леяд хабанк",
-        "ru": "Остановка возле банка"
+        "ru": "Остановка возле банка",
+        "audio": "/audio/around-1-near-bank-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-near-bank.webp"
+      "image": "/words/around-1-near-bank.webp",
+      "audio": "/audio/around-1-near-bank.mp3"
     },
     {
       "id": "around-1-opposite",
@@ -129,10 +145,12 @@
       "example": {
         "he": "החנות מול התחנה",
         "translit": "хаханут муль хатахана",
-        "ru": "Магазин напротив остановки"
+        "ru": "Магазин напротив остановки",
+        "audio": "/audio/around-1-opposite-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-opposite.webp"
+      "image": "/words/around-1-opposite.webp",
+      "audio": "/audio/around-1-opposite.mp3"
     },
     {
       "id": "around-1-which-line",
@@ -143,10 +161,12 @@
       "example": {
         "he": "סליחה איזה קו זה",
         "translit": "слиха эйзэ кав зэ",
-        "ru": "Извините, какой это маршрут?"
+        "ru": "Извините, какой это маршрут?",
+        "audio": "/audio/around-1-which-line-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-1-which-line.webp"
+      "image": "/words/around-1-which-line.webp",
+      "audio": "/audio/around-1-which-line.mp3"
     }
   ]
 }

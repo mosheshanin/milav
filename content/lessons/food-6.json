@@ -18,10 +18,12 @@
       "example": {
         "he": "איפה התפריט",
         "translit": "эйфо хатафрит",
-        "ru": "Где меню?"
+        "ru": "Где меню?",
+        "audio": "/audio/food-6-menu-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-menu.webp"
+      "image": "/words/food-6-menu.webp",
+      "audio": "/audio/food-6-menu.mp3"
     },
     {
       "id": "food-6-waiter",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זה מלצר טוב",
         "translit": "зэ мельцар тов",
-        "ru": "Это хороший официант"
+        "ru": "Это хороший официант",
+        "audio": "/audio/food-6-waiter-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-waiter.webp"
+      "image": "/words/food-6-waiter.webp",
+      "audio": "/audio/food-6-waiter.mp3"
     },
     {
       "id": "food-6-bill",
@@ -48,10 +52,12 @@
       "example": {
         "he": "אפשר חשבון",
         "translit": "эфшар хешбон",
-        "ru": "Можно счёт?"
+        "ru": "Можно счёт?",
+        "audio": "/audio/food-6-bill-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-bill.webp"
+      "image": "/words/food-6-bill.webp",
+      "audio": "/audio/food-6-bill.mp3"
     },
     {
       "id": "food-6-tip",
@@ -63,10 +69,12 @@
       "example": {
         "he": "זה טיפ למלצר",
         "translit": "зэ тип ламельцар",
-        "ru": "Это чаевые официанту"
+        "ru": "Это чаевые официанту",
+        "audio": "/audio/food-6-tip-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-tip.webp"
+      "image": "/words/food-6-tip.webp",
+      "audio": "/audio/food-6-tip.mp3"
     },
     {
       "id": "food-6-portion",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זאת מנה גדולה",
         "translit": "зот мана гдола",
-        "ru": "Это большая порция"
+        "ru": "Это большая порция",
+        "audio": "/audio/food-6-portion-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-portion.webp"
+      "image": "/words/food-6-portion.webp",
+      "audio": "/audio/food-6-portion.mp3"
     },
     {
       "id": "food-6-dessert",
@@ -93,10 +103,12 @@
       "example": {
         "he": "זה קינוח מתוק",
         "translit": "зэ кинуах маток",
-        "ru": "Это сладкий десерт"
+        "ru": "Это сладкий десерт",
+        "audio": "/audio/food-6-dessert-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-dessert.webp"
+      "image": "/words/food-6-dessert.webp",
+      "audio": "/audio/food-6-dessert.mp3"
     },
     {
       "id": "food-6-drink",
@@ -108,10 +120,12 @@
       "example": {
         "he": "זאת שתייה קרה",
         "translit": "зот штия кара",
-        "ru": "Это холодный напиток"
+        "ru": "Это холодный напиток",
+        "audio": "/audio/food-6-drink-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-drink.webp"
+      "image": "/words/food-6-drink.webp",
+      "audio": "/audio/food-6-drink.mp3"
     },
     {
       "id": "food-6-wine",
@@ -123,10 +137,12 @@
       "example": {
         "he": "זה יין אדום",
         "translit": "зэ яин адом",
-        "ru": "Это красное вино"
+        "ru": "Это красное вино",
+        "audio": "/audio/food-6-wine-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-wine.webp"
+      "image": "/words/food-6-wine.webp",
+      "audio": "/audio/food-6-wine.mp3"
     },
     {
       "id": "food-6-beer",
@@ -138,10 +154,12 @@
       "example": {
         "he": "זאת בירה קרה",
         "translit": "зот бира кара",
-        "ru": "Это холодное пиво"
+        "ru": "Это холодное пиво",
+        "audio": "/audio/food-6-beer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-beer.webp"
+      "image": "/words/food-6-beer.webp",
+      "audio": "/audio/food-6-beer.mp3"
     },
     {
       "id": "food-6-ice",
@@ -153,10 +171,12 @@
       "example": {
         "he": "אפשר בלי קרח",
         "translit": "эфшар бли керах",
-        "ru": "Можно без льда?"
+        "ru": "Можно без льда?",
+        "audio": "/audio/food-6-ice-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-6-ice.webp"
+      "image": "/words/food-6-ice.webp",
+      "audio": "/audio/food-6-ice.mp3"
     }
   ]
 }
