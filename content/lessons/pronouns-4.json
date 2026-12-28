@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema.json",
+  "id": "pronouns-4",
+  "topicId": "pronouns",
+  "section": "basics",
+  "topic": "Местоимения и вопросы",
+  "number": 4,
+  "free": false,
+  "title": "Мой и мне",
+  "words": [
+    {
+      "id": "pronouns-4-my",
+      "he": "שלי",
+      "niqqud": "שֶׁלִּי",
+      "translit": "шели́",
+      "ru": "мой, моя",
+      "example": {
+        "he": "זה הבית שלי",
+        "translit": "зэ хабайит шели",
+        "ru": "Это мой дом"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-your",
+      "he": "שלך",
+      "niqqud": "שֶׁלְּךָ",
+      "translit": "шелха́",
+      "ru": "твой, твоя (мужчине)",
+      "example": {
+        "he": "איפה הטלפון שלך",
+        "translit": "эйфо хателефон шелха",
+        "ru": "Где твой телефон?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-his",
+      "he": "שלו",
+      "niqqud": "שֶׁלּוֹ",
+      "translit": "шело́",
+      "ru": "его (чей)",
+      "example": {
+        "he": "זה הכלב שלו",
+        "translit": "зэ хакелев шело",
+        "ru": "Это его собака"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-her",
+      "he": "שלה",
+      "niqqud": "שֶׁלָּהּ",
+      "translit": "шела́",
+      "ru": "её (чей)",
+      "example": {
+        "he": "זאת המכונית שלה",
+        "translit": "зот хамехонит шела",
+        "ru": "Это её машина"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-our",
+      "he": "שלנו",
+      "niqqud": "שֶׁלָּנוּ",
+      "translit": "шела́ну",
+      "ru": "наш, наша",
+      "example": {
+        "he": "זאת הדירה שלנו",
+        "translit": "зот хадира шелану",
+        "ru": "Это наша квартира"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-to-me",
+      "he": "לי",
+      "niqqud": "לִי",
+      "translit": "ли",
+      "ru": "мне",
+      "example": {
+        "he": "קשה לי",
+        "translit": "каше ли",
+        "ru": "Мне трудно"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-to-you",
+      "he": "לך",
+      "niqqud": "לְךָ",
+      "translit": "леха́",
+      "ru": "тебе (мужчине)",
+      "example": {
+        "he": "מה יש לך",
+        "translit": "ма йеш леха",
+        "ru": "Что с тобой?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-to-him",
+      "he": "לו",
+      "niqqud": "לוֹ",
+      "translit": "ло",
+      "ru": "ему",
+      "example": {
+        "he": "יש לו אח",
+        "translit": "йеш ло ах",
+        "ru": "У него есть брат"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-to-her",
+      "he": "לה",
+      "niqqud": "לָהּ",
+      "translit": "ла",
+      "ru": "ей",
+      "example": {
+        "he": "קר לה",
+        "translit": "кар ла",
+        "ru": "Ей холодно"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-4-to-us",
+      "he": "לנו",
+      "niqqud": "לָנוּ",
+      "translit": "ла́ну",
+      "ru": "нам",
+      "example": {
+        "he": "אין לנו זמן",
+        "translit": "эйн лану зман",
+        "ru": "У нас нет времени"
+      },
+      "reviewed": false
+    }
+  ]
+}

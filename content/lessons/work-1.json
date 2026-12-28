@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "id": "work-1",
+  "topicId": "work",
+  "section": "nouns",
+  "topic": "Работа",
+  "number": 1,
+  "free": true,
+  "title": "Первые слова о работе",
+  "words": [
+    {
+      "id": "work-1-work",
+      "he": "עבודה",
+      "niqqud": "עֲבוֹדָה",
+      "translit": "авода́",
+      "ru": "работа",
+      "gender": "f",
+      "example": {
+        "he": "זאת עבודה קשה",
+        "translit": "зот авода каша",
+        "ru": "Это тяжёлая работа"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-worker",
+      "he": "עובד",
+      "niqqud": "עוֹבֵד",
+      "translit": "ове́д",
+      "ru": "работник, сотрудник",
+      "gender": "m",
+      "example": {
+        "he": "זה עובד חדש",
+        "translit": "зэ овед хадаш",
+        "ru": "Это новый сотрудник"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-manager",
+      "he": "מנהל",
+      "niqqud": "מְנַהֵל",
+      "translit": "менахе́ль",
+      "ru": "начальник, менеджер",
+      "gender": "m",
+      "example": {
+        "he": "זה מנהל טוב",
+        "translit": "зэ менахель тов",
+        "ru": "Это хороший начальник"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-salary",
+      "he": "משכורת",
+      "niqqud": "מַשְׂכּוֹרֶת",
+      "translit": "маско́рет",
+      "ru": "зарплата",
+      "gender": "f",
+      "example": {
+        "he": "זאת משכורת טובה",
+        "translit": "зот маскорет това",
+        "ru": "Это хорошая зарплата"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-shift",
+      "he": "משמרת",
+      "niqqud": "מִשְׁמֶרֶת",
+      "translit": "мишме́рет",
+      "ru": "смена",
+      "gender": "f",
+      "example": {
+        "he": "זאת משמרת ארוכה",
+        "translit": "зот мишмерет аруха",
+        "ru": "Это длинная смена"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-vacation",
+      "he": "חופשה",
+      "niqqud": "חוּפְשָׁה",
+      "translit": "хуфша́",
+      "ru": "отпуск",
+      "gender": "f",
+      "example": {
+        "he": "זאת חופשה קצרה",
+        "translit": "зот хуфша кцара",
+        "ru": "Это короткий отпуск"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-meeting",
+      "he": "פגישה",
+      "niqqud": "פְּגִישָׁה",
+      "translit": "пгиша́",
+      "ru": "встреча",
+      "gender": "f",
+      "example": {
+        "he": "זאת פגישה חשובה",
+        "translit": "зот пгиша хашува",
+        "ru": "Это важная встреча"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-profession",
+      "he": "מקצוע",
+      "niqqud": "מִקְצוֹעַ",
+      "translit": "микцо́а",
+      "ru": "профессия",
+      "gender": "m",
+      "example": {
+        "he": "זה מקצוע טוב",
+        "translit": "зэ микцоа тов",
+        "ru": "Это хорошая профессия"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-team",
+      "he": "צוות",
+      "niqqud": "צֶוֶות",
+      "translit": "це́вет",
+      "ru": "команда, коллектив",
+      "gender": "m",
+      "example": {
+        "he": "זה צוות טוב",
+        "translit": "зэ цевет тов",
+        "ru": "Это хорошая команда"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-1-interview",
+      "he": "ראיון עבודה",
+      "niqqud": "רֵאֲיוֹן עֲבוֹדָה",
+      "translit": "реайо́н авода́",
+      "ru": "собеседование",
+      "gender": "m",
+      "example": {
+        "he": "זה ראיון עבודה חשוב",
+        "translit": "зэ реайон авода хашув",
+        "ru": "Это важное собеседование"
+      },
+      "reviewed": false
+    }
+  ]
+}

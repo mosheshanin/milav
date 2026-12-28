@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "numbers-7",
+  "topicId": "numbers",
+  "section": "numbers",
+  "topic": "Числа",
+  "number": 7,
+  "free": false,
+  "title": "Сотни и тысячи",
+  "words": [
+    {
+      "id": "numbers-7-two-hundred",
+      "he": "מאתיים",
+      "niqqud": "מָאתַיִים",
+      "translit": "мата́им",
+      "ru": "двести",
+      "value": 200,
+      "example": {
+        "he": "מאתיים שקלים",
+        "translit": "матаим шкалим",
+        "ru": "Двести шекелей"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-two-hundred.svg"
+    },
+    {
+      "id": "numbers-7-three-hundred",
+      "he": "שלוש מאות",
+      "niqqud": "שְׁלוֹשׁ מֵאוֹת",
+      "translit": "шлош мео́т",
+      "ru": "триста",
+      "value": 300,
+      "example": {
+        "he": "שלוש מאות איש",
+        "translit": "шлош меот иш",
+        "ru": "Триста человек"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-three-hundred.svg"
+    },
+    {
+      "id": "numbers-7-four-hundred",
+      "he": "ארבע מאות",
+      "niqqud": "אַרְבַּע מֵאוֹת",
+      "translit": "а́рба мео́т",
+      "ru": "четыреста",
+      "value": 400,
+      "example": {
+        "he": "ארבע מאות גרם",
+        "translit": "арба меот грам",
+        "ru": "Четыреста граммов"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-four-hundred.svg"
+    },
+    {
+      "id": "numbers-7-five-hundred",
+      "he": "חמש מאות",
+      "niqqud": "חֲמֵשׁ מֵאוֹת",
+      "translit": "хаме́ш мео́т",
+      "ru": "пятьсот",
+      "value": 500,
+      "example": {
+        "he": "חמש מאות מטר",
+        "translit": "хамеш меот метер",
+        "ru": "Пятьсот метров"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-five-hundred.svg"
+    },
+    {
+      "id": "numbers-7-thousand",
+      "he": "אלף",
+      "niqqud": "אֶלֶף",
+      "translit": "э́леф",
+      "ru": "тысяча",
+      "value": 1000,
+      "example": {
+        "he": "אלף תודות",
+        "translit": "элеф тодот",
+        "ru": "Тысяча благодарностей"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-thousand.svg"
+    },
+    {
+      "id": "numbers-7-two-thousand",
+      "he": "אלפיים",
+      "niqqud": "אַלְפַּיִים",
+      "translit": "альпа́им",
+      "ru": "две тысячи",
+      "value": 2000,
+      "example": {
+        "he": "אלפיים שנה",
+        "translit": "альпаим шана",
+        "ru": "Две тысячи лет"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-two-thousand.svg"
+    },
+    {
+      "id": "numbers-7-three-thousand",
+      "he": "שלושת אלפים",
+      "niqqud": "שְׁלוֹשֶׁת אֲלָפִים",
+      "translit": "шло́шет алафи́м",
+      "ru": "три тысячи",
+      "value": 3000,
+      "example": {
+        "he": "שלושת אלפים שקלים",
+        "translit": "шлошет алафим шкалим",
+        "ru": "Три тысячи шекелей"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-three-thousand.svg"
+    },
+    {
+      "id": "numbers-7-ten-thousand",
+      "he": "עשרת אלפים",
+      "niqqud": "עֲשֶׂרֶת אֲלָפִים",
+      "translit": "асе́рет алафи́м",
+      "ru": "десять тысяч",
+      "value": 10000,
+      "example": {
+        "he": "עשרת אלפים צעדים",
+        "translit": "асерет алафим цеадим",
+        "ru": "Десять тысяч шагов"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-ten-thousand.svg"
+    },
+    {
+      "id": "numbers-7-hundred-thousand",
+      "he": "מאה אלף",
+      "niqqud": "מֵאָה אֶלֶף",
+      "translit": "меа́ э́леф",
+      "ru": "сто тысяч",
+      "value": 100000,
+      "example": {
+        "he": "מאה אלף תושבים",
+        "translit": "меа элеф тошавим",
+        "ru": "Сто тысяч жителей"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-hundred-thousand.svg"
+    },
+    {
+      "id": "numbers-7-million",
+      "he": "מיליון",
+      "niqqud": "מִילְיוֹן",
+      "translit": "мильо́н",
+      "ru": "миллион",
+      "value": 1000000,
+      "example": {
+        "he": "מיליון דולר",
+        "translit": "мильон долар",
+        "ru": "Миллион долларов"
+      },
+      "reviewed": false,
+      "image": "/words/numbers-7-million.svg"
+    }
+  ]
+}

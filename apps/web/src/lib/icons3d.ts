@@ -22,6 +22,8 @@ const noVariation = (s: string) => s.replace(/\uFE0F/g, "");
 
 const EMOJI_ICON: Record<string, Icon3DName> = {
   "📘": "book",
+  "🎓": "gradcap",
+  "📚": "openbook",
   "👋": "wave",
   "🎯": "target",
   "🧱": "bricks",

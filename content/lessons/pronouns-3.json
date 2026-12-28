@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema.json",
+  "id": "pronouns-3",
+  "topicId": "pronouns",
+  "section": "basics",
+  "topic": "Местоимения и вопросы",
+  "number": 3,
+  "free": false,
+  "title": "Это и кто-то",
+  "words": [
+    {
+      "id": "pronouns-3-this-m",
+      "he": "זה",
+      "niqqud": "זֶה",
+      "translit": "зэ",
+      "ru": "это, этот (м.)",
+      "example": {
+        "he": "זה ספר חדש",
+        "translit": "зэ сефер хадаш",
+        "ru": "Это новая книга"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-this-f",
+      "he": "זאת",
+      "niqqud": "זֹאת",
+      "translit": "зот",
+      "ru": "это, эта (ж.)",
+      "example": {
+        "he": "זאת העיר שלי",
+        "translit": "зот хаир шели",
+        "ru": "Это мой город"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-these",
+      "he": "אלה",
+      "niqqud": "אֵלֶּה",
+      "translit": "э́ле",
+      "ru": "эти, это (мн.)",
+      "example": {
+        "he": "אלה הילדים שלי",
+        "translit": "эле хайеладим шели",
+        "ru": "Это мои дети"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-that",
+      "he": "ההוא",
+      "niqqud": "הַהוּא",
+      "translit": "хаху́",
+      "ru": "тот, вон тот (м.)",
+      "example": {
+        "he": "הבית ההוא גדול",
+        "translit": "хабайит хаху гадоль",
+        "ru": "Вон тот дом большой"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-here",
+      "he": "כאן",
+      "niqqud": "כָּאן",
+      "translit": "кан",
+      "ru": "здесь, тут",
+      "example": {
+        "he": "אין כאן מים",
+        "translit": "эйн кан маим",
+        "ru": "Здесь нет воды"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-something",
+      "he": "משהו",
+      "niqqud": "מַשֶּׁהוּ",
+      "translit": "ма́шеху",
+      "ru": "что-то, что-нибудь",
+      "example": {
+        "he": "אתה רוצה משהו",
+        "translit": "ата роцэ машеху",
+        "ru": "Ты хочешь что-нибудь?"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-someone",
+      "he": "מישהו",
+      "niqqud": "מִישֶׁהוּ",
+      "translit": "ми́шеху",
+      "ru": "кто-то, кто-нибудь",
+      "example": {
+        "he": "מישהו בבית",
+        "translit": "мишеху бабайит",
+        "ru": "Кто-то дома"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-nothing",
+      "he": "כלום",
+      "niqqud": "כְּלוּם",
+      "translit": "клум",
+      "ru": "ничего",
+      "example": {
+        "he": "אין כלום במקרר",
+        "translit": "эйн клум бамекарер",
+        "ru": "В холодильнике ничего нет"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-no-one",
+      "he": "אף אחד",
+      "niqqud": "אַף אֶחָד",
+      "translit": "аф эха́д",
+      "ru": "никто",
+      "example": {
+        "he": "אף אחד לא בבית",
+        "translit": "аф эхад ло бабайит",
+        "ru": "Никого нет дома"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "pronouns-3-everything",
+      "he": "הכול",
+      "niqqud": "הַכּוֹל",
+      "translit": "хако́ль",
+      "ru": "всё",
+      "example": {
+        "he": "הכול בסדר",
+        "translit": "хаколь беседер",
+        "ru": "Всё в порядке"
+      },
+      "reviewed": false
+    }
+  ]
+}

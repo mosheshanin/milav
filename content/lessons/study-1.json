@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "id": "study-1",
+  "topicId": "study",
+  "section": "nouns",
+  "topic": "Учёба",
+  "number": 1,
+  "free": true,
+  "title": "В классе",
+  "words": [
+    {
+      "id": "study-1-book",
+      "he": "ספר",
+      "niqqud": "סֵפֶר",
+      "translit": "се́фер",
+      "ru": "книга",
+      "gender": "m",
+      "example": {
+        "he": "זה ספר מעניין",
+        "translit": "зэ сефер меаньен",
+        "ru": "Это интересная книга"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-notebook",
+      "he": "מחברת",
+      "niqqud": "מַחְבֶּרֶת",
+      "translit": "махбе́рет",
+      "ru": "тетрадь",
+      "gender": "f",
+      "example": {
+        "he": "זאת מחברת חדשה",
+        "translit": "зот махберет хадаша",
+        "ru": "Это новая тетрадь"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-pen",
+      "he": "עט",
+      "niqqud": "עֵט",
+      "translit": "эт",
+      "ru": "ручка (для письма)",
+      "gender": "m",
+      "example": {
+        "he": "זה עט כחול",
+        "translit": "зэ эт кахоль",
+        "ru": "Это синяя ручка"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-pencil",
+      "he": "עיפרון",
+      "niqqud": "עִיפָּרוֹן",
+      "translit": "ипаро́н",
+      "ru": "карандаш",
+      "gender": "m",
+      "example": {
+        "he": "זה עיפרון קצר",
+        "translit": "зэ ипарон кацар",
+        "ru": "Это короткий карандаш"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-lesson",
+      "he": "שיעור",
+      "niqqud": "שִׁיעוּר",
+      "translit": "шиу́р",
+      "ru": "урок",
+      "gender": "m",
+      "example": {
+        "he": "זה שיעור קל",
+        "translit": "зэ шиур каль",
+        "ru": "Это лёгкий урок"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-class",
+      "he": "כיתה",
+      "niqqud": "כִּיתָּה",
+      "translit": "кита́",
+      "ru": "класс",
+      "gender": "f",
+      "example": {
+        "he": "זאת כיתה גדולה",
+        "translit": "зот кита гдола",
+        "ru": "Это большой класс"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-teacher",
+      "he": "מורה",
+      "niqqud": "מוֹרֶה",
+      "translit": "морэ́",
+      "ru": "учитель",
+      "gender": "m",
+      "example": {
+        "he": "זה מורה טוב",
+        "translit": "зэ морэ тов",
+        "ru": "Это хороший учитель"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-pupil",
+      "he": "תלמיד",
+      "niqqud": "תַּלְמִיד",
+      "translit": "тальми́д",
+      "ru": "ученик",
+      "gender": "m",
+      "example": {
+        "he": "זה תלמיד חדש",
+        "translit": "зэ тальмид хадаш",
+        "ru": "Это новый ученик"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-ulpan",
+      "he": "אולפן",
+      "niqqud": "אוּלְפָּן",
+      "translit": "ульпа́н",
+      "ru": "ульпан (курсы иврита)",
+      "gender": "m",
+      "example": {
+        "he": "זה אולפן טוב",
+        "translit": "зэ ульпан тов",
+        "ru": "Это хороший ульпан"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "study-1-exam",
+      "he": "מבחן",
+      "niqqud": "מִבְחָן",
+      "translit": "мивха́н",
+      "ru": "экзамен, тест",
+      "gender": "m",
+      "example": {
+        "he": "זה מבחן קשה",
+        "translit": "зэ мивхан каше",
+        "ru": "Это трудный экзамен"
+      },
+      "reviewed": false
+    }
+  ]
+}

@@ -1141,6 +1141,23 @@
       "v": "36ec512de0"
     },
     {
+      "id": "numbers-7",
+      "topicId": "numbers",
+      "section": "numbers",
+      "topic": "Числа",
+      "number": 7,
+      "free": false,
+      "title": "Сотни и тысячи",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "d7e7c2f73f"
+    },
+    {
       "id": "paal-1",
       "topicId": "paal",
       "section": "verbs",
@@ -1379,6 +1396,40 @@
       "v": "f862643115"
     },
     {
+      "id": "pronouns-3",
+      "topicId": "pronouns",
+      "section": "basics",
+      "topic": "Местоимения и вопросы",
+      "number": 3,
+      "free": false,
+      "title": "Это и кто-то",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "4b0f85f94a"
+    },
+    {
+      "id": "pronouns-4",
+      "topicId": "pronouns",
+      "section": "basics",
+      "topic": "Местоимения и вопросы",
+      "number": 4,
+      "free": false,
+      "title": "Мой и мне",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "d1758f10da"
+    },
+    {
       "id": "qualities-1",
       "topicId": "qualities",
       "section": "adjectives",
@@ -1479,6 +1530,23 @@
         "type"
       ],
       "v": "8e16b6dc42"
+    },
+    {
+      "id": "study-1",
+      "topicId": "study",
+      "section": "nouns",
+      "topic": "Учёба",
+      "number": 1,
+      "free": true,
+      "title": "В классе",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "631c25cc14"
     },
     {
       "id": "time-1",
@@ -1668,6 +1736,23 @@
       "v": "0fba243b9a"
     },
     {
+      "id": "work-1",
+      "topicId": "work",
+      "section": "nouns",
+      "topic": "Работа",
+      "number": 1,
+      "free": true,
+      "title": "Первые слова о работе",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "ab275240aa"
+    },
+    {
       "id": "yesno-1",
       "topicId": "yesno",
       "section": "basics",
@@ -1703,8 +1788,8 @@
     }
   ],
   "info": {
-    "totalWords": 920,
-    "totalLessons": 98,
+    "totalWords": 970,
+    "totalLessons": 103,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -1880,7 +1965,8 @@
           "numbers-3",
           "numbers-4",
           "numbers-5",
-          "numbers-6"
+          "numbers-6",
+          "numbers-7"
         ]
       },
       {
@@ -1918,7 +2004,9 @@
         "title": "Местоимения и вопросы",
         "lessonIds": [
           "pronouns-1",
-          "pronouns-2"
+          "pronouns-2",
+          "pronouns-3",
+          "pronouns-4"
         ]
       },
       {
@@ -1937,6 +2025,13 @@
         "lessonIds": [
           "shops-1",
           "shops-2"
+        ]
+      },
+      {
+        "id": "study",
+        "title": "Учёба",
+        "lessonIds": [
+          "study-1"
         ]
       },
       {
@@ -1960,6 +2055,13 @@
           "weak-4",
           "weak-5",
           "weak-6"
+        ]
+      },
+      {
+        "id": "work",
+        "title": "Работа",
+        "lessonIds": [
+          "work-1"
         ]
       },
       {
