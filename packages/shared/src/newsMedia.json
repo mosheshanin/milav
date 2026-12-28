@@ -314,14 +314,30 @@
       "kind": "photo",
       "width": 780,
       "height": 1688,
-      "bytes": 195578
+      "bytes": 195444
     },
     {
       "file": "news/2026-12-28-nearest-badges/02-topics.png",
       "kind": "photo",
       "width": 780,
       "height": 1688,
-      "bytes": 163259
+      "bytes": 163162
+    }
+  ],
+  "2026-12-28-badge-steps": [
+    {
+      "file": "news/2026-12-28-badge-steps/01-milestones.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 208713
+    },
+    {
+      "file": "news/2026-12-28-badge-steps/02-legendary.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 154930
     }
   ]
 }

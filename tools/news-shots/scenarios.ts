@@ -564,4 +564,22 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(700);
     await kit.shot("topics");
   },
+
+  "2026-12-28-badge-steps": async (kit) => {
+    const abc = alphabetLessons().slice(0, 5).map((l) => l.id);
+    const done = [...abc, "animals-1", "adverbs-1", "adverbs-2", "adverbs-3", "colors-1", "pronouns-1", "pronouns-2"];
+    learn(done);
+    pass(done);
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-achievements"]');
+    await kit.page.waitForSelector('[data-testid="badge-group-milestones"]');
+    await kit.scrollTo('[data-testid="badge-group-milestones"]', 0.15);
+    await kit.wait(700);
+    await kit.shot("milestones");
+    await kit.tap('[data-testid="badge-words-900"]');
+    await kit.page.waitForSelector('[data-testid="badge-rarity"]');
+    await kit.wait(700);
+    await kit.shot("legendary");
+  },
 };
