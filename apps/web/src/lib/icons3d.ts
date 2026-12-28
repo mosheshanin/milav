@@ -21,6 +21,8 @@ export function icon3dPath(set: string, name: Icon3DName): string {
 const noVariation = (s: string) => s.replace(/\uFE0F/g, "");
 
 const EMOJI_ICON: Record<string, Icon3DName> = {
+  "🌊": "waves",
+  "🥇": "medal",
   "📘": "book",
   "🎓": "gradcap",
   "📚": "openbook",

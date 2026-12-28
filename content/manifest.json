@@ -971,6 +971,23 @@
       "v": "5379230d88"
     },
     {
+      "id": "morning-1",
+      "topicId": "morning",
+      "section": "verbs",
+      "topic": "Мой день",
+      "number": 1,
+      "free": true,
+      "title": "Утренние сборы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "340e9088c3"
+    },
+    {
       "id": "nature-1",
       "topicId": "nature",
       "section": "nouns",
@@ -986,6 +1003,23 @@
         "type"
       ],
       "v": "be0f265be8"
+    },
+    {
+      "id": "nature-2",
+      "topicId": "nature",
+      "section": "nouns",
+      "topic": "Природа и погода",
+      "number": 2,
+      "free": false,
+      "title": "Море и горы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "621ae34c28"
     },
     {
       "id": "nifal-1",
@@ -1362,6 +1396,23 @@
       "v": "529ba70a52"
     },
     {
+      "id": "piel-4",
+      "topicId": "piel",
+      "section": "verbs",
+      "topic": "Пиэль",
+      "number": 4,
+      "free": false,
+      "title": "Частые глаголы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "57670229a0"
+    },
+    {
       "id": "pronouns-1",
       "topicId": "pronouns",
       "section": "basics",
@@ -1498,6 +1549,23 @@
       "v": "790c590902"
     },
     {
+      "id": "qualities-5",
+      "topicId": "qualities",
+      "section": "adjectives",
+      "topic": "Главные качества",
+      "number": 5,
+      "free": false,
+      "title": "Какой по порядку",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "e4fee3d568"
+    },
+    {
       "id": "shops-1",
       "topicId": "shops",
       "section": "nouns",
@@ -1547,6 +1615,23 @@
         "type"
       ],
       "v": "71fd4993bf"
+    },
+    {
+      "id": "taste-1",
+      "topicId": "taste",
+      "section": "adjectives",
+      "topic": "Вкус и свежесть",
+      "number": 1,
+      "free": true,
+      "title": "Какой на вкус",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "db4f4b63b2"
     },
     {
       "id": "time-1",
@@ -1788,8 +1873,8 @@
     }
   ],
   "info": {
-    "totalWords": 970,
-    "totalLessons": 103,
+    "totalWords": 1020,
+    "totalLessons": 108,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -1941,10 +2026,18 @@
         ]
       },
       {
+        "id": "morning",
+        "title": "Мой день",
+        "lessonIds": [
+          "morning-1"
+        ]
+      },
+      {
         "id": "nature",
         "title": "Природа и погода",
         "lessonIds": [
-          "nature-1"
+          "nature-1",
+          "nature-2"
         ]
       },
       {
@@ -1996,7 +2089,8 @@
         "lessonIds": [
           "piel-1",
           "piel-2",
-          "piel-3"
+          "piel-3",
+          "piel-4"
         ]
       },
       {
@@ -2016,7 +2110,8 @@
           "qualities-1",
           "qualities-2",
           "qualities-3",
-          "qualities-4"
+          "qualities-4",
+          "qualities-5"
         ]
       },
       {
@@ -2032,6 +2127,13 @@
         "title": "Учёба",
         "lessonIds": [
           "study-1"
+        ]
+      },
+      {
+        "id": "taste",
+        "title": "Вкус и свежесть",
+        "lessonIds": [
+          "taste-1"
         ]
       },
       {

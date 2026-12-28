@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "taste-1",
+  "topicId": "taste",
+  "section": "adjectives",
+  "topic": "Вкус и свежесть",
+  "number": 1,
+  "free": true,
+  "title": "Какой на вкус",
+  "words": [
+    {
+      "id": "taste-1-tasty",
+      "he": "טעים",
+      "niqqud": "טָעִים",
+      "translit": "таи́м",
+      "ru": "вкусный",
+      "example": {
+        "he": "המרק טעים",
+        "translit": "хамарак таим",
+        "ru": "Суп вкусный"
+      },
+      "forms": {
+        "f": {
+          "he": "טעימה",
+          "niqqud": "טְעִימָה",
+          "translit": "теима́"
+        },
+        "mp": {
+          "he": "טעימים",
+          "niqqud": "טְעִימִים",
+          "translit": "теими́м"
+        },
+        "fp": {
+          "he": "טעימות",
+          "niqqud": "טְעִימוֹת",
+          "translit": "теимо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-tasty.webp"
+    },
+    {
+      "id": "taste-1-sweet",
+      "he": "מתוק",
+      "niqqud": "מָתוֹק",
+      "translit": "мато́к",
+      "ru": "сладкий",
+      "example": {
+        "he": "התה מתוק",
+        "translit": "хате маток",
+        "ru": "Чай сладкий"
+      },
+      "forms": {
+        "f": {
+          "he": "מתוקה",
+          "niqqud": "מְתוּקָה",
+          "translit": "метука́"
+        },
+        "mp": {
+          "he": "מתוקים",
+          "niqqud": "מְתוּקִים",
+          "translit": "метуки́м"
+        },
+        "fp": {
+          "he": "מתוקות",
+          "niqqud": "מְתוּקוֹת",
+          "translit": "метуко́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-sweet.webp"
+    },
+    {
+      "id": "taste-1-salty",
+      "he": "מלוח",
+      "niqqud": "מָלוּחַ",
+      "translit": "малу́ах",
+      "ru": "солёный",
+      "example": {
+        "he": "הדג מלוח",
+        "translit": "хадаг малуах",
+        "ru": "Рыба солёная"
+      },
+      "forms": {
+        "f": {
+          "he": "מלוחה",
+          "niqqud": "מְלוּחָה",
+          "translit": "мелуха́"
+        },
+        "mp": {
+          "he": "מלוחים",
+          "niqqud": "מְלוּחִים",
+          "translit": "мелухи́м"
+        },
+        "fp": {
+          "he": "מלוחות",
+          "niqqud": "מְלוּחוֹת",
+          "translit": "мелухо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-salty.webp"
+    },
+    {
+      "id": "taste-1-sour",
+      "he": "חמוץ",
+      "niqqud": "חָמוּץ",
+      "translit": "хаму́ц",
+      "ru": "кислый",
+      "example": {
+        "he": "הלימון חמוץ",
+        "translit": "халимон хамуц",
+        "ru": "Лимон кислый"
+      },
+      "forms": {
+        "f": {
+          "he": "חמוצה",
+          "niqqud": "חֲמוּצָה",
+          "translit": "хамуца́"
+        },
+        "mp": {
+          "he": "חמוצים",
+          "niqqud": "חֲמוּצִים",
+          "translit": "хамуци́м"
+        },
+        "fp": {
+          "he": "חמוצות",
+          "niqqud": "חֲמוּצוֹת",
+          "translit": "хамуцо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-sour.webp"
+    },
+    {
+      "id": "taste-1-bitter",
+      "he": "מר",
+      "niqqud": "מַר",
+      "translit": "мар",
+      "ru": "горький",
+      "example": {
+        "he": "הקפה מר",
+        "translit": "хакафе мар",
+        "ru": "Кофе горький"
+      },
+      "forms": {
+        "f": {
+          "he": "מרה",
+          "niqqud": "מָרָה",
+          "translit": "мара́"
+        },
+        "mp": {
+          "he": "מרים",
+          "niqqud": "מָרִים",
+          "translit": "мари́м"
+        },
+        "fp": {
+          "he": "מרות",
+          "niqqud": "מָרוֹת",
+          "translit": "маро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-bitter.webp"
+    },
+    {
+      "id": "taste-1-spicy",
+      "he": "חריף",
+      "niqqud": "חָרִיף",
+      "translit": "хари́ф",
+      "ru": "острый (на вкус)",
+      "example": {
+        "he": "הרוטב חריף",
+        "translit": "харотев хариф",
+        "ru": "Соус острый"
+      },
+      "forms": {
+        "f": {
+          "he": "חריפה",
+          "niqqud": "חֲרִיפָה",
+          "translit": "харифа́"
+        },
+        "mp": {
+          "he": "חריפים",
+          "niqqud": "חֲרִיפִים",
+          "translit": "харифи́м"
+        },
+        "fp": {
+          "he": "חריפות",
+          "niqqud": "חֲרִיפוֹת",
+          "translit": "харифо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-spicy.webp"
+    },
+    {
+      "id": "taste-1-fresh",
+      "he": "טרי",
+      "niqqud": "טָרִי",
+      "translit": "тари́",
+      "ru": "свежий",
+      "example": {
+        "he": "לחם טרי",
+        "translit": "лехем тари",
+        "ru": "Свежий хлеб"
+      },
+      "forms": {
+        "f": {
+          "he": "טרייה",
+          "niqqud": "טְרִיָּיה",
+          "translit": "трия́"
+        },
+        "mp": {
+          "he": "טריים",
+          "niqqud": "טְרִיִּים",
+          "translit": "трии́м"
+        },
+        "fp": {
+          "he": "טריות",
+          "niqqud": "טְרִיּוֹת",
+          "translit": "трийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-fresh.webp"
+    },
+    {
+      "id": "taste-1-frozen",
+      "he": "קפוא",
+      "niqqud": "קָפוּא",
+      "translit": "капу́",
+      "ru": "замороженный",
+      "example": {
+        "he": "בשר קפוא",
+        "translit": "басар капу",
+        "ru": "Замороженное мясо"
+      },
+      "forms": {
+        "f": {
+          "he": "קפואה",
+          "niqqud": "קְפוּאָה",
+          "translit": "кфуа́"
+        },
+        "mp": {
+          "he": "קפואים",
+          "niqqud": "קְפוּאִים",
+          "translit": "кфуи́м"
+        },
+        "fp": {
+          "he": "קפואות",
+          "niqqud": "קְפוּאוֹת",
+          "translit": "кфуо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-frozen.webp"
+    },
+    {
+      "id": "taste-1-cooked",
+      "he": "מבושל",
+      "niqqud": "מְבוּשָּׁל",
+      "translit": "мевуша́ль",
+      "ru": "варёный, приготовленный",
+      "example": {
+        "he": "אורז מבושל",
+        "translit": "орез мевушаль",
+        "ru": "Варёный рис"
+      },
+      "forms": {
+        "f": {
+          "he": "מבושלת",
+          "niqqud": "מְבוּשֶּׁלֶת",
+          "translit": "мевуше́лет"
+        },
+        "mp": {
+          "he": "מבושלים",
+          "niqqud": "מְבוּשָּׁלִים",
+          "translit": "мевушали́м"
+        },
+        "fp": {
+          "he": "מבושלות",
+          "niqqud": "מְבוּשָּׁלוֹת",
+          "translit": "мевушало́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-cooked.webp"
+    },
+    {
+      "id": "taste-1-raw",
+      "he": "חי",
+      "niqqud": "חַי",
+      "translit": "хай",
+      "ru": "живой; сырой",
+      "example": {
+        "he": "דג חי",
+        "translit": "даг хай",
+        "ru": "Живая рыба"
+      },
+      "forms": {
+        "f": {
+          "he": "חיה",
+          "niqqud": "חַיָּה",
+          "translit": "хая́"
+        },
+        "mp": {
+          "he": "חיים",
+          "niqqud": "חַיִּים",
+          "translit": "хаи́м"
+        },
+        "fp": {
+          "he": "חיות",
+          "niqqud": "חַיּוֹת",
+          "translit": "хайо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-1-raw.webp"
+    }
+  ]
+}

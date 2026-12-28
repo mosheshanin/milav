@@ -55,7 +55,9 @@ import lesson_home_3 from "./lessons/home-3.json";
 import lesson_home_4 from "./lessons/home-4.json";
 import lesson_mood_1 from "./lessons/mood-1.json";
 import lesson_mood_2 from "./lessons/mood-2.json";
+import lesson_morning_1 from "./lessons/morning-1.json";
 import lesson_nature_1 from "./lessons/nature-1.json";
+import lesson_nature_2 from "./lessons/nature-2.json";
 import lesson_nifal_1 from "./lessons/nifal-1.json";
 import lesson_nifal_2 from "./lessons/nifal-2.json";
 import lesson_nifal_3 from "./lessons/nifal-3.json";
@@ -78,6 +80,7 @@ import lesson_phrases_3 from "./lessons/phrases-3.json";
 import lesson_piel_1 from "./lessons/piel-1.json";
 import lesson_piel_2 from "./lessons/piel-2.json";
 import lesson_piel_3 from "./lessons/piel-3.json";
+import lesson_piel_4 from "./lessons/piel-4.json";
 import lesson_pronouns_1 from "./lessons/pronouns-1.json";
 import lesson_pronouns_2 from "./lessons/pronouns-2.json";
 import lesson_pronouns_3 from "./lessons/pronouns-3.json";
@@ -86,9 +89,11 @@ import lesson_qualities_1 from "./lessons/qualities-1.json";
 import lesson_qualities_2 from "./lessons/qualities-2.json";
 import lesson_qualities_3 from "./lessons/qualities-3.json";
 import lesson_qualities_4 from "./lessons/qualities-4.json";
+import lesson_qualities_5 from "./lessons/qualities-5.json";
 import lesson_shops_1 from "./lessons/shops-1.json";
 import lesson_shops_2 from "./lessons/shops-2.json";
 import lesson_study_1 from "./lessons/study-1.json";
+import lesson_taste_1 from "./lessons/taste-1.json";
 import lesson_time_1 from "./lessons/time-1.json";
 import lesson_time_2 from "./lessons/time-2.json";
 import lesson_time_3 from "./lessons/time-3.json";
@@ -160,7 +165,9 @@ export const lessonFiles: unknown[] = [
   lesson_home_4,
   lesson_mood_1,
   lesson_mood_2,
+  lesson_morning_1,
   lesson_nature_1,
+  lesson_nature_2,
   lesson_nifal_1,
   lesson_nifal_2,
   lesson_nifal_3,
@@ -183,6 +190,7 @@ export const lessonFiles: unknown[] = [
   lesson_piel_1,
   lesson_piel_2,
   lesson_piel_3,
+  lesson_piel_4,
   lesson_pronouns_1,
   lesson_pronouns_2,
   lesson_pronouns_3,
@@ -191,9 +199,11 @@ export const lessonFiles: unknown[] = [
   lesson_qualities_2,
   lesson_qualities_3,
   lesson_qualities_4,
+  lesson_qualities_5,
   lesson_shops_1,
   lesson_shops_2,
   lesson_study_1,
+  lesson_taste_1,
   lesson_time_1,
   lesson_time_2,
   lesson_time_3,

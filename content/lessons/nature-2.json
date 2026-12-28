@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "nature-2",
+  "topicId": "nature",
+  "section": "nouns",
+  "topic": "Природа и погода",
+  "number": 2,
+  "free": false,
+  "title": "Море и горы",
+  "words": [
+    {
+      "id": "nature-2-sea",
+      "he": "ים",
+      "niqqud": "יָם",
+      "translit": "ям",
+      "ru": "море",
+      "gender": "m",
+      "example": {
+        "he": "הים שקט",
+        "translit": "хаям шакет",
+        "ru": "Море спокойное"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-sea.webp"
+    },
+    {
+      "id": "nature-2-beach",
+      "he": "חוף",
+      "niqqud": "חוֹף",
+      "translit": "хоф",
+      "ru": "берег, пляж",
+      "gender": "m",
+      "example": {
+        "he": "החוף יפה",
+        "translit": "хахоф яфе",
+        "ru": "Пляж красивый"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-beach.webp"
+    },
+    {
+      "id": "nature-2-mountain",
+      "he": "הר",
+      "niqqud": "הַר",
+      "translit": "хар",
+      "ru": "гора",
+      "gender": "m",
+      "example": {
+        "he": "ההר גבוה",
+        "translit": "хахар гавоа",
+        "ru": "Гора высокая"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-mountain.webp"
+    },
+    {
+      "id": "nature-2-river",
+      "he": "נהר",
+      "niqqud": "נָהָר",
+      "translit": "наха́р",
+      "ru": "река",
+      "gender": "m",
+      "example": {
+        "he": "הנהר ארוך",
+        "translit": "ханахар арох",
+        "ru": "Река длинная"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-river.webp"
+    },
+    {
+      "id": "nature-2-lake",
+      "he": "אגם",
+      "niqqud": "אֲגַם",
+      "translit": "ага́м",
+      "ru": "озеро",
+      "gender": "m",
+      "example": {
+        "he": "האגם עמוק",
+        "translit": "хаагам амок",
+        "ru": "Озеро глубокое"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-lake.webp"
+    },
+    {
+      "id": "nature-2-tree",
+      "he": "עץ",
+      "niqqud": "עֵץ",
+      "translit": "эц",
+      "ru": "дерево",
+      "gender": "m",
+      "example": {
+        "he": "העץ ישן",
+        "translit": "хаэц яшан",
+        "ru": "Дерево старое"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-tree.webp"
+    },
+    {
+      "id": "nature-2-flower",
+      "he": "פרח",
+      "niqqud": "פֶּרַח",
+      "translit": "пе́рах",
+      "ru": "цветок",
+      "gender": "m",
+      "example": {
+        "he": "הפרח אדום",
+        "translit": "хаперах адом",
+        "ru": "Цветок красный"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-flower.webp"
+    },
+    {
+      "id": "nature-2-grass",
+      "he": "דשא",
+      "niqqud": "דֶּשֶׁא",
+      "translit": "де́ше",
+      "ru": "трава, газон",
+      "gender": "m",
+      "example": {
+        "he": "הדשא ירוק",
+        "translit": "хадеше ярок",
+        "ru": "Трава зелёная"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-grass.webp"
+    },
+    {
+      "id": "nature-2-sand",
+      "he": "חול",
+      "niqqud": "חוֹל",
+      "translit": "холь",
+      "ru": "песок",
+      "gender": "m",
+      "example": {
+        "he": "החול חם",
+        "translit": "хахоль хам",
+        "ru": "Песок горячий"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-sand.webp"
+    },
+    {
+      "id": "nature-2-stone",
+      "he": "אבן",
+      "niqqud": "אֶבֶן",
+      "translit": "э́вен",
+      "ru": "камень",
+      "gender": "f",
+      "example": {
+        "he": "האבן כבדה",
+        "translit": "хаэвен кведа",
+        "ru": "Камень тяжёлый"
+      },
+      "reviewed": false,
+      "image": "/words/nature-2-stone.webp"
+    }
+  ]
+}

@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "qualities-5",
+  "topicId": "qualities",
+  "section": "adjectives",
+  "topic": "Главные качества",
+  "number": 5,
+  "free": false,
+  "title": "Какой по порядку",
+  "words": [
+    {
+      "id": "qualities-5-first",
+      "he": "ראשון",
+      "niqqud": "רִאשׁוֹן",
+      "translit": "ришо́н",
+      "ru": "первый",
+      "example": {
+        "he": "יום ראשון",
+        "translit": "йом ришон",
+        "ru": "Первый день"
+      },
+      "forms": {
+        "f": {
+          "he": "ראשונה",
+          "niqqud": "רִאשׁוֹנָה",
+          "translit": "ришона́"
+        },
+        "mp": {
+          "he": "ראשונים",
+          "niqqud": "רִאשׁוֹנִים",
+          "translit": "ришони́м"
+        },
+        "fp": {
+          "he": "ראשונות",
+          "niqqud": "רִאשׁוֹנוֹת",
+          "translit": "ришоно́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-first.webp"
+    },
+    {
+      "id": "qualities-5-last",
+      "he": "אחרון",
+      "niqqud": "אַחֲרוֹן",
+      "translit": "ахаро́н",
+      "ru": "последний",
+      "example": {
+        "he": "הזדמנות אחרונה",
+        "translit": "хиздамнут ахарона",
+        "ru": "Последний шанс"
+      },
+      "forms": {
+        "f": {
+          "he": "אחרונה",
+          "niqqud": "אַחֲרוֹנָה",
+          "translit": "ахарона́"
+        },
+        "mp": {
+          "he": "אחרונים",
+          "niqqud": "אַחֲרוֹנִים",
+          "translit": "ахарони́м"
+        },
+        "fp": {
+          "he": "אחרונות",
+          "niqqud": "אַחֲרוֹנוֹת",
+          "translit": "ахароно́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-last.webp"
+    },
+    {
+      "id": "qualities-5-next",
+      "he": "הבא",
+      "niqqud": "הַבָּא",
+      "translit": "хаба́",
+      "ru": "следующий",
+      "example": {
+        "he": "בשבוע הבא",
+        "translit": "башавуа хаба",
+        "ru": "На следующей неделе"
+      },
+      "forms": {
+        "f": {
+          "he": "הבאה",
+          "niqqud": "הַבָּאָה",
+          "translit": "хабаа́"
+        },
+        "mp": {
+          "he": "הבאים",
+          "niqqud": "הַבָּאִים",
+          "translit": "хабаи́м"
+        },
+        "fp": {
+          "he": "הבאות",
+          "niqqud": "הַבָּאוֹת",
+          "translit": "хабао́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-next.webp"
+    },
+    {
+      "id": "qualities-5-previous",
+      "he": "קודם",
+      "niqqud": "קוֹדֵם",
+      "translit": "коде́м",
+      "ru": "предыдущий",
+      "example": {
+        "he": "השיעור הקודם",
+        "translit": "хашиур хакодем",
+        "ru": "Предыдущий урок"
+      },
+      "forms": {
+        "f": {
+          "he": "קודמת",
+          "niqqud": "קוֹדֶמֶת",
+          "translit": "коде́мет"
+        },
+        "mp": {
+          "he": "קודמים",
+          "niqqud": "קוֹדְמִים",
+          "translit": "кодми́м"
+        },
+        "fp": {
+          "he": "קודמות",
+          "niqqud": "קוֹדְמוֹת",
+          "translit": "кодмо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-previous.webp"
+    },
+    {
+      "id": "qualities-5-young",
+      "he": "צעיר",
+      "niqqud": "צָעִיר",
+      "translit": "цаи́р",
+      "ru": "молодой",
+      "example": {
+        "he": "עובד צעיר",
+        "translit": "овед цаир",
+        "ru": "Молодой работник"
+      },
+      "forms": {
+        "f": {
+          "he": "צעירה",
+          "niqqud": "צְעִירָה",
+          "translit": "цеира́"
+        },
+        "mp": {
+          "he": "צעירים",
+          "niqqud": "צְעִירִים",
+          "translit": "цеири́м"
+        },
+        "fp": {
+          "he": "צעירות",
+          "niqqud": "צְעִירוֹת",
+          "translit": "цеиро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-young.webp"
+    },
+    {
+      "id": "qualities-5-open",
+      "he": "פתוח",
+      "niqqud": "פָּתוּחַ",
+      "translit": "пату́ах",
+      "ru": "открытый",
+      "example": {
+        "he": "החלון פתוח",
+        "translit": "хахалон патуах",
+        "ru": "Окно открыто"
+      },
+      "forms": {
+        "f": {
+          "he": "פתוחה",
+          "niqqud": "פְּתוּחָה",
+          "translit": "птуха́"
+        },
+        "mp": {
+          "he": "פתוחים",
+          "niqqud": "פְּתוּחִים",
+          "translit": "птухи́м"
+        },
+        "fp": {
+          "he": "פתוחות",
+          "niqqud": "פְּתוּחוֹת",
+          "translit": "птухо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-open.webp"
+    },
+    {
+      "id": "qualities-5-closed",
+      "he": "סגור",
+      "niqqud": "סָגוּר",
+      "translit": "сагу́р",
+      "ru": "закрытый",
+      "example": {
+        "he": "הבנק סגור",
+        "translit": "хабанк сагур",
+        "ru": "Банк закрыт"
+      },
+      "forms": {
+        "f": {
+          "he": "סגורה",
+          "niqqud": "סְגוּרָה",
+          "translit": "сгура́"
+        },
+        "mp": {
+          "he": "סגורים",
+          "niqqud": "סְגוּרִים",
+          "translit": "сгури́м"
+        },
+        "fp": {
+          "he": "סגורות",
+          "niqqud": "סְגוּרוֹת",
+          "translit": "сгуро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-closed.webp"
+    },
+    {
+      "id": "qualities-5-interesting",
+      "he": "מעניין",
+      "niqqud": "מְעַנְיֵין",
+      "translit": "меанье́н",
+      "ru": "интересный",
+      "example": {
+        "he": "ספר מעניין",
+        "translit": "сефер меаньен",
+        "ru": "Интересная книга"
+      },
+      "forms": {
+        "f": {
+          "he": "מעניינת",
+          "niqqud": "מְעַנְיֶינֶת",
+          "translit": "меанье́нет"
+        },
+        "mp": {
+          "he": "מעניינים",
+          "niqqud": "מְעַנְיְינִים",
+          "translit": "меаньени́м"
+        },
+        "fp": {
+          "he": "מעניינות",
+          "niqqud": "מְעַנְיְינוֹת",
+          "translit": "меаньено́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-interesting.webp"
+    },
+    {
+      "id": "qualities-5-boring",
+      "he": "משעמם",
+      "niqqud": "מְשַׁעֲמֵם",
+      "translit": "мешааме́м",
+      "ru": "скучный",
+      "example": {
+        "he": "סרט משעמם",
+        "translit": "серет мешаамем",
+        "ru": "Скучный фильм"
+      },
+      "forms": {
+        "f": {
+          "he": "משעממת",
+          "niqqud": "מְשַׁעֲמֶמֶת",
+          "translit": "мешааме́мет"
+        },
+        "mp": {
+          "he": "משעממים",
+          "niqqud": "מְשַׁעַמְמִים",
+          "translit": "мешаамеми́м"
+        },
+        "fp": {
+          "he": "משעממות",
+          "niqqud": "מְשַׁעַמְמוֹת",
+          "translit": "мешаамемо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-boring.webp"
+    },
+    {
+      "id": "qualities-5-free",
+      "he": "פנוי",
+      "niqqud": "פָּנוּי",
+      "translit": "пану́й",
+      "ru": "свободный, незанятый",
+      "example": {
+        "he": "המקום פנוי",
+        "translit": "хамаком пануй",
+        "ru": "Место свободно"
+      },
+      "forms": {
+        "f": {
+          "he": "פנויה",
+          "niqqud": "פְּנוּיָה",
+          "translit": "пнуя́"
+        },
+        "mp": {
+          "he": "פנויים",
+          "niqqud": "פְּנוּיִים",
+          "translit": "пнуйи́м"
+        },
+        "fp": {
+          "he": "פנויות",
+          "niqqud": "פְּנוּיוֹת",
+          "translit": "пнуйо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/qualities-5-free.webp"
+    }
+  ]
+}

@@ -55,6 +55,8 @@ export const TOPIC_EMOJI: Record<string, string> = {
   nifal: "🔄",
   hitpael: "👔",
   weak: "🍃",
+  taste: "🍯",
+  morning: "☀️",
 };
 
 /** По id урока. */
@@ -130,6 +132,7 @@ export const LESSON_EMOJI: Record<string, string> = {
   "body-4": "🤒",
   "body-5": "🚑",
   "nature-1": "⛅",
+  "nature-2": "🌊",
   "mood-1": "😢",
   "mood-2": "🧠",
   "gov-1": "🛂",
@@ -138,6 +141,7 @@ export const LESSON_EMOJI: Record<string, string> = {
   "qualities-2": "💎",
   "qualities-3": "🐢",
   "qualities-4": "↔️",
+  "qualities-5": "🥇",
   "paal-1": "✏️",
   "paal-2": "🙌",
   "paal-3": "🔟",
@@ -147,6 +151,7 @@ export const LESSON_EMOJI: Record<string, string> = {
   "piel-1": "🗣️",
   "piel-2": "💼",
   "piel-3": "✨",
+  "piel-4": "🔭",
   "hifil-1": "▶️",
   "hifil-2": "📌",
   "hifil-3": "🧩",
@@ -162,6 +167,8 @@ export const LESSON_EMOJI: Record<string, string> = {
   "weak-4": "🎁",
   "weak-5": "⏳",
   "weak-6": "👀",
+  "taste-1": "🍉",
+  "morning-1": "🌅",
 };
 
 export function sectionEmoji(section: Section): string {
