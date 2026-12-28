@@ -325,6 +325,40 @@
       "v": "eb7dbaf5bc"
     },
     {
+      "id": "around-3",
+      "topicId": "around",
+      "section": "basics",
+      "topic": "В городе",
+      "number": 3,
+      "free": false,
+      "title": "В кафе и ресторане",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "843d2de1d9"
+    },
+    {
+      "id": "around-4",
+      "topicId": "around",
+      "section": "basics",
+      "topic": "В городе",
+      "number": 4,
+      "free": false,
+      "title": "В учреждении",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "a7559aeae3"
+    },
+    {
       "id": "body-1",
       "topicId": "body",
       "section": "nouns",
@@ -493,6 +527,23 @@
         "type"
       ],
       "v": "cc380d5a79"
+    },
+    {
+      "id": "city-6",
+      "topicId": "city",
+      "section": "nouns",
+      "topic": "Город и транспорт",
+      "number": 6,
+      "free": false,
+      "title": "Куда сходить",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "8f8becdca0"
     },
     {
       "id": "clinic-1",
@@ -1020,6 +1071,23 @@
         "type"
       ],
       "v": "1c9eb6be66"
+    },
+    {
+      "id": "holidays-3",
+      "topicId": "holidays",
+      "section": "nouns",
+      "topic": "Праздники",
+      "number": 3,
+      "free": false,
+      "title": "Семейные события",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "9299880203"
     },
     {
       "id": "home-1",
@@ -1855,6 +1923,23 @@
       "v": "0a812da1df"
     },
     {
+      "id": "shops-4",
+      "topicId": "shops",
+      "section": "nouns",
+      "topic": "Магазины и деньги",
+      "number": 4,
+      "free": false,
+      "title": "В супермаркете",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "17174c948b"
+    },
+    {
       "id": "study-1",
       "topicId": "study",
       "section": "nouns",
@@ -2128,8 +2213,8 @@
     }
   ],
   "info": {
-    "totalWords": 1170,
-    "totalLessons": 123,
+    "totalWords": 1220,
+    "totalLessons": 128,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2173,7 +2258,9 @@
         "title": "В городе",
         "lessonIds": [
           "around-1",
-          "around-2"
+          "around-2",
+          "around-3",
+          "around-4"
         ]
       },
       {
@@ -2195,7 +2282,8 @@
           "city-2",
           "city-3",
           "city-4",
-          "city-5"
+          "city-5",
+          "city-6"
         ]
       },
       {
@@ -2286,7 +2374,8 @@
         "title": "Праздники",
         "lessonIds": [
           "holidays-1",
-          "holidays-2"
+          "holidays-2",
+          "holidays-3"
         ]
       },
       {
@@ -2425,7 +2514,8 @@
         "lessonIds": [
           "shops-1",
           "shops-2",
-          "shops-3"
+          "shops-3",
+          "shops-4"
         ]
       },
       {

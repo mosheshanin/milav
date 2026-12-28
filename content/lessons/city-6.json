@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "city-6",
+  "topicId": "city",
+  "section": "nouns",
+  "topic": "Город и транспорт",
+  "number": 6,
+  "free": false,
+  "title": "Куда сходить",
+  "words": [
+    {
+      "id": "city-6-library",
+      "he": "ספרייה",
+      "niqqud": "סִפְרִיָּיה",
+      "translit": "сифрия́",
+      "ru": "библиотека",
+      "gender": "f",
+      "example": {
+        "he": "הספרייה פתוחה היום",
+        "translit": "хасифрия птуха хайом",
+        "ru": "Библиотека сегодня открыта"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-library.webp"
+    },
+    {
+      "id": "city-6-museum",
+      "he": "מוזיאון",
+      "niqqud": "מוּזֵיאוֹן",
+      "translit": "музэо́н",
+      "ru": "музей",
+      "gender": "m",
+      "example": {
+        "he": "זה מוזיאון מעניין",
+        "translit": "зэ музэон меаньен",
+        "ru": "Это интересный музей"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-museum.webp"
+    },
+    {
+      "id": "city-6-cinema",
+      "he": "קולנוע",
+      "niqqud": "קוֹלְנוֹעַ",
+      "translit": "кольно́а",
+      "ru": "кинотеатр",
+      "gender": "m",
+      "example": {
+        "he": "הולכים לקולנוע בערב",
+        "translit": "холхим лекольноа баэрев",
+        "ru": "Вечером идём в кино"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-cinema.webp"
+    },
+    {
+      "id": "city-6-theater",
+      "he": "תיאטרון",
+      "niqqud": "תֵּיאַטְרוֹן",
+      "translit": "театро́н",
+      "ru": "театр",
+      "gender": "m",
+      "example": {
+        "he": "יש לי כרטיס לתיאטרון",
+        "translit": "йеш ли картис латеатрон",
+        "ru": "У меня есть билет в театр"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-theater.webp"
+    },
+    {
+      "id": "city-6-pool",
+      "he": "בריכה",
+      "niqqud": "בְּרֵיכָה",
+      "translit": "бреха́",
+      "ru": "бассейн",
+      "gender": "f",
+      "example": {
+        "he": "הילדים בבריכה",
+        "translit": "хайеладим ба бреха",
+        "ru": "Дети в бассейне"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-pool.webp"
+    },
+    {
+      "id": "city-6-stadium",
+      "he": "אצטדיון",
+      "niqqud": "אִצְטַדְיוֹן",
+      "translit": "ицтадьо́н",
+      "ru": "стадион",
+      "gender": "m",
+      "example": {
+        "he": "האצטדיון מלא",
+        "translit": "хаицтадьон мале",
+        "ru": "Стадион полон"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-stadium.webp"
+    },
+    {
+      "id": "city-6-zoo",
+      "he": "גן חיות",
+      "niqqud": "גַּן חַיּוֹת",
+      "translit": "ган хайо́т",
+      "ru": "зоопарк",
+      "gender": "m",
+      "example": {
+        "he": "נלך לגן חיות",
+        "translit": "нелех леган хайот",
+        "ru": "Пойдём в зоопарк"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-zoo.webp"
+    },
+    {
+      "id": "city-6-synagogue",
+      "he": "בית כנסת",
+      "niqqud": "בֵּית כְּנֶסֶת",
+      "translit": "бейт кне́сет",
+      "ru": "синагога",
+      "gender": "m",
+      "example": {
+        "he": "איפה יש בית כנסת",
+        "translit": "эйфо йеш бейт кнесет",
+        "ru": "Где есть синагога?"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-synagogue.webp"
+    },
+    {
+      "id": "city-6-police",
+      "he": "תחנת משטרה",
+      "niqqud": "תַּחֲנַת מִשְׁטָרָה",
+      "translit": "тахана́т миштара́",
+      "ru": "полицейский участок",
+      "gender": "f",
+      "example": {
+        "he": "איפה תחנת משטרה",
+        "translit": "эйфо таханат миштара",
+        "ru": "Где полицейский участок?"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-police.webp"
+    },
+    {
+      "id": "city-6-airport",
+      "he": "שדה תעופה",
+      "niqqud": "שְׂדֵה תְּעוּפָה",
+      "translit": "сде теуфа́",
+      "ru": "аэропорт",
+      "gender": "m",
+      "example": {
+        "he": "נוסעים לשדה תעופה",
+        "translit": "носим лисде теуфа",
+        "ru": "Едем в аэропорт"
+      },
+      "reviewed": false,
+      "image": "/words/city-6-airport.webp"
+    }
+  ]
+}

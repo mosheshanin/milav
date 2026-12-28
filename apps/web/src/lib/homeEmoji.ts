@@ -190,6 +190,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "city-5": "📍",
   "motion-1": "🏃",
   "around-2": "🛍️",
+  "shops-4": "🛒",
+  "city-6": "🏛️",
+  "holidays-3": "💍",
+  "around-3": "☕",
+  "around-4": "✅",
 };
 
 export function sectionEmoji(section: Section): string {

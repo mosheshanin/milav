@@ -17,6 +17,8 @@ import lesson_alphabet_6 from "./lessons/alphabet-6.json";
 import lesson_animals_1 from "./lessons/animals-1.json";
 import lesson_around_1 from "./lessons/around-1.json";
 import lesson_around_2 from "./lessons/around-2.json";
+import lesson_around_3 from "./lessons/around-3.json";
+import lesson_around_4 from "./lessons/around-4.json";
 import lesson_body_1 from "./lessons/body-1.json";
 import lesson_body_2 from "./lessons/body-2.json";
 import lesson_body_3 from "./lessons/body-3.json";
@@ -27,6 +29,7 @@ import lesson_city_2 from "./lessons/city-2.json";
 import lesson_city_3 from "./lessons/city-3.json";
 import lesson_city_4 from "./lessons/city-4.json";
 import lesson_city_5 from "./lessons/city-5.json";
+import lesson_city_6 from "./lessons/city-6.json";
 import lesson_clinic_1 from "./lessons/clinic-1.json";
 import lesson_clothes_1 from "./lessons/clothes-1.json";
 import lesson_clothes_2 from "./lessons/clothes-2.json";
@@ -58,6 +61,7 @@ import lesson_hitpael_2 from "./lessons/hitpael-2.json";
 import lesson_hitpael_3 from "./lessons/hitpael-3.json";
 import lesson_holidays_1 from "./lessons/holidays-1.json";
 import lesson_holidays_2 from "./lessons/holidays-2.json";
+import lesson_holidays_3 from "./lessons/holidays-3.json";
 import lesson_home_1 from "./lessons/home-1.json";
 import lesson_home_2 from "./lessons/home-2.json";
 import lesson_home_3 from "./lessons/home-3.json";
@@ -107,6 +111,7 @@ import lesson_qualities_5 from "./lessons/qualities-5.json";
 import lesson_shops_1 from "./lessons/shops-1.json";
 import lesson_shops_2 from "./lessons/shops-2.json";
 import lesson_shops_3 from "./lessons/shops-3.json";
+import lesson_shops_4 from "./lessons/shops-4.json";
 import lesson_study_1 from "./lessons/study-1.json";
 import lesson_taste_1 from "./lessons/taste-1.json";
 import lesson_time_1 from "./lessons/time-1.json";
@@ -142,6 +147,8 @@ export const lessonFiles: unknown[] = [
   lesson_animals_1,
   lesson_around_1,
   lesson_around_2,
+  lesson_around_3,
+  lesson_around_4,
   lesson_body_1,
   lesson_body_2,
   lesson_body_3,
@@ -152,6 +159,7 @@ export const lessonFiles: unknown[] = [
   lesson_city_3,
   lesson_city_4,
   lesson_city_5,
+  lesson_city_6,
   lesson_clinic_1,
   lesson_clothes_1,
   lesson_clothes_2,
@@ -183,6 +191,7 @@ export const lessonFiles: unknown[] = [
   lesson_hitpael_3,
   lesson_holidays_1,
   lesson_holidays_2,
+  lesson_holidays_3,
   lesson_home_1,
   lesson_home_2,
   lesson_home_3,
@@ -232,6 +241,7 @@ export const lessonFiles: unknown[] = [
   lesson_shops_1,
   lesson_shops_2,
   lesson_shops_3,
+  lesson_shops_4,
   lesson_study_1,
   lesson_taste_1,
   lesson_time_1,

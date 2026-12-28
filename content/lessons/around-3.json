@@ -1,0 +1,158 @@
+{
+  "$schema": "../schema.json",
+  "id": "around-3",
+  "topicId": "around",
+  "section": "basics",
+  "topic": "В городе",
+  "number": 3,
+  "free": false,
+  "title": "В кафе и ресторане",
+  "words": [
+    {
+      "id": "around-3-table-two",
+      "he": "שולחן לשניים",
+      "niqqud": "שׁוּלְחָן לִשְׁנַיִים",
+      "translit": "шульха́н лишна́им",
+      "ru": "столик на двоих",
+      "example": {
+        "he": "אפשר שולחן לשניים",
+        "translit": "эфшар шульхан лишнаим",
+        "ru": "Можно столик на двоих?"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-table-two.webp"
+    },
+    {
+      "id": "around-3-menu",
+      "he": "אפשר תפריט",
+      "niqqud": "אֶפְשָׁר תַּפְרִיט",
+      "translit": "эфша́р тафри́т",
+      "ru": "можно меню?",
+      "example": {
+        "he": "אפשר תפריט בבקשה",
+        "translit": "эфшар тафрит бевакаша",
+        "ru": "Можно меню, пожалуйста?"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-menu.webp"
+    },
+    {
+      "id": "around-3-recommend",
+      "he": "מה אתם ממליצים",
+      "niqqud": "מָה אַתֶּם מַמְלִיצִים",
+      "translit": "ма ате́м мамлици́м",
+      "ru": "что вы посоветуете?",
+      "example": {
+        "he": "מה אתם ממליצים היום",
+        "translit": "ма атем мамлицим хайом",
+        "ru": "Что вы посоветуете сегодня?"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-recommend.webp"
+    },
+    {
+      "id": "around-3-order",
+      "he": "אני רוצה להזמין",
+      "niqqud": "אֲנִי רוֹצֶה לְהַזְמִין",
+      "translit": "ани́ роцэ́ лехазми́н",
+      "ru": "я хочу заказать",
+      "example": {
+        "he": "אני רוצה להזמין סלט",
+        "translit": "ани роцэ лехазмин салат",
+        "ru": "Я хочу заказать салат",
+        "speaker": "m",
+        "female": {
+          "he": "אני רוצה להזמין סלט",
+          "translit": "ани роца лехазмин салат",
+          "ru": "Я хочу заказать салат"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/around-3-order.webp"
+    },
+    {
+      "id": "around-3-bill",
+      "he": "אפשר את החשבון",
+      "niqqud": "אֶפְשָׁר אֶת הַחֶשְׁבּוֹן",
+      "translit": "эфша́р эт хахешбо́н",
+      "ru": "можно счёт?",
+      "example": {
+        "he": "אפשר את החשבון בבקשה",
+        "translit": "эфшар эт хахешбон бевакаша",
+        "ru": "Можно счёт, пожалуйста?"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-bill.webp"
+    },
+    {
+      "id": "around-3-tasty",
+      "he": "היה טעים מאוד",
+      "niqqud": "הָיָה טָעִים מְאוֹד",
+      "translit": "хая́ таи́м мео́д",
+      "ru": "было очень вкусно",
+      "example": {
+        "he": "תודה היה טעים מאוד",
+        "translit": "тода хая таим меод",
+        "ru": "Спасибо, было очень вкусно"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-tasty.webp"
+    },
+    {
+      "id": "around-3-no-sugar",
+      "he": "בלי סוכר בבקשה",
+      "niqqud": "בְּלִי סוּכָּר בְּבַקָּשָׁה",
+      "translit": "бли сука́р бевакаша́",
+      "ru": "без сахара, пожалуйста",
+      "example": {
+        "he": "קפה בלי סוכר בבקשה",
+        "translit": "кафэ бли сукар бевакаша",
+        "ru": "Кофе без сахара, пожалуйста"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-no-sugar.webp"
+    },
+    {
+      "id": "around-3-more-water",
+      "he": "אפשר עוד מים",
+      "niqqud": "אֶפְשָׁר עוֹד מַיִם",
+      "translit": "эфша́р од ма́им",
+      "ru": "можно ещё воды?",
+      "example": {
+        "he": "אפשר עוד מים בבקשה",
+        "translit": "эфшар од маим бевакаша",
+        "ru": "Можно ещё воды, пожалуйста?"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-more-water.webp"
+    },
+    {
+      "id": "around-3-spicy",
+      "he": "זה חריף",
+      "niqqud": "זֶה חָרִיף",
+      "translit": "зэ хари́ф",
+      "ru": "это острое?",
+      "example": {
+        "he": "תגידו זה חריף",
+        "translit": "тагиду зэ хариф",
+        "ru": "Скажите, это острое?"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-spicy.webp"
+    },
+    {
+      "id": "around-3-togo",
+      "he": "לקחת או לשבת",
+      "niqqud": "לָקַחַת אוֹ לָשֶׁבֶת",
+      "translit": "лака́хат о лаше́вет",
+      "ru": "с собой или здесь?",
+      "example": {
+        "he": "סליחה לקחת או לשבת",
+        "translit": "слиха лакахат о лашевет",
+        "ru": "Простите, с собой или здесь?"
+      },
+      "reviewed": false,
+      "image": "/words/around-3-togo.webp"
+    }
+  ]
+}

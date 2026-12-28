@@ -1,0 +1,158 @@
+{
+  "$schema": "../schema.json",
+  "id": "around-4",
+  "topicId": "around",
+  "section": "basics",
+  "topic": "В городе",
+  "number": 4,
+  "free": false,
+  "title": "В учреждении",
+  "words": [
+    {
+      "id": "around-4-number",
+      "he": "איפה לוקחים מספר",
+      "niqqud": "אֵיפֹה לוֹקְחִים מִסְפָּר",
+      "translit": "эйфо́ локхи́м миспа́р",
+      "ru": "где берут номерок?",
+      "example": {
+        "he": "סליחה איפה לוקחים מספר",
+        "translit": "слиха эйфо локхим миспар",
+        "ru": "Извините, где берут номерок?"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-number.webp"
+    },
+    {
+      "id": "around-4-appointment",
+      "he": "יש לי תור",
+      "niqqud": "יֵשׁ לִי תּוֹר",
+      "translit": "йеш ли тор",
+      "ru": "у меня запись",
+      "example": {
+        "he": "יש לי תור בעשר",
+        "translit": "йеш ли тор беэсер",
+        "ru": "У меня запись на десять"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-appointment.webp"
+    },
+    {
+      "id": "around-4-documents",
+      "he": "איזה מסמכים צריך",
+      "niqqud": "אֵיזֶה מִסְמָכִים צָרִיךְ",
+      "translit": "эйзэ́ мисмахи́м цари́х",
+      "ru": "какие нужны документы?",
+      "example": {
+        "he": "איזה מסמכים צריך להביא",
+        "translit": "эйзэ мисмахим царих лехави",
+        "ru": "Какие документы нужно принести?"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-documents.webp"
+    },
+    {
+      "id": "around-4-form",
+      "he": "איפה הטופס",
+      "niqqud": "אֵיפֹה הַטּוֹפֶס",
+      "translit": "эйфо́ хато́фес",
+      "ru": "где бланк?",
+      "example": {
+        "he": "איפה הטופס בבקשה",
+        "translit": "эйфо хатофес бевакаша",
+        "ru": "Где бланк, пожалуйста?"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-form.webp"
+    },
+    {
+      "id": "around-4-sign",
+      "he": "איפה לחתום",
+      "niqqud": "אֵיפֹה לַחְתּוֹם",
+      "translit": "эйфо́ лахто́м",
+      "ru": "где расписаться?",
+      "example": {
+        "he": "סליחה איפה לחתום",
+        "translit": "слиха эйфо лахтом",
+        "ru": "Извините, где расписаться?"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-sign.webp"
+    },
+    {
+      "id": "around-4-approval",
+      "he": "אני צריך אישור",
+      "niqqud": "אֲנִי צָרִיךְ אִישּׁוּר",
+      "translit": "ани́ цари́х ишу́р",
+      "ru": "мне нужна справка (м.)",
+      "example": {
+        "he": "אני צריך אישור מהבנק",
+        "translit": "ани царих ишур мехабанк",
+        "ru": "Мне нужна справка из банка"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-approval.webp"
+    },
+    {
+      "id": "around-4-brought",
+      "he": "הבאתי את המסמכים",
+      "niqqud": "הֵבֵאתִי אֶת הַמִּסְמָכִים",
+      "translit": "хеве́ти эт хамисмахи́м",
+      "ru": "я принёс документы",
+      "example": {
+        "he": "הבאתי את המסמכים שלי",
+        "translit": "хевети эт хамисмахим шели",
+        "ru": "Я принёс свои документы",
+        "speaker": "m",
+        "female": {
+          "he": "הבאתי את המסמכים שלי",
+          "translit": "хевети эт хамисмахим шели",
+          "ru": "Я принесла свои документы"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/around-4-brought.webp"
+    },
+    {
+      "id": "around-4-russian",
+      "he": "אפשר לדבר רוסית",
+      "niqqud": "אֶפְשָׁר לְדַבֵּר רוּסִית",
+      "translit": "эфша́р ледабе́р руси́т",
+      "ru": "можно говорить по-русски?",
+      "example": {
+        "he": "אפשר לדבר רוסית בבקשה",
+        "translit": "эфшар ледабер русит бевакаша",
+        "ru": "Можно говорить по-русски?"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-russian.webp"
+    },
+    {
+      "id": "around-4-wait",
+      "he": "כמה זמן לחכות",
+      "niqqud": "כַּמָּה זְמַן לְחַכּוֹת",
+      "translit": "ка́ма зман лехако́т",
+      "ru": "сколько ждать?",
+      "example": {
+        "he": "כמה זמן לחכות כאן",
+        "translit": "кама зман лехакот кан",
+        "ru": "Сколько здесь ждать?"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-wait.webp"
+    },
+    {
+      "id": "around-4-ready",
+      "he": "מתי זה מוכן",
+      "niqqud": "מָתַי זֶה מוּכָן",
+      "translit": "мата́й зэ муха́н",
+      "ru": "когда будет готово?",
+      "example": {
+        "he": "מתי זה מוכן בערך",
+        "translit": "матай зэ мухан беэрех",
+        "ru": "Когда примерно будет готово?"
+      },
+      "reviewed": false,
+      "image": "/words/around-4-ready.webp"
+    }
+  ]
+}

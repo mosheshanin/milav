@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "shops-4",
+  "topicId": "shops",
+  "section": "nouns",
+  "topic": "Магазины и деньги",
+  "number": 4,
+  "free": false,
+  "title": "В супермаркете",
+  "words": [
+    {
+      "id": "shops-4-department",
+      "he": "מחלקה",
+      "niqqud": "מַחְלָקָה",
+      "translit": "махлака́",
+      "ru": "отдел",
+      "gender": "f",
+      "example": {
+        "he": "זאת מחלקה חדשה",
+        "translit": "зот махлака хадаша",
+        "ru": "Это новый отдел"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-department.webp"
+    },
+    {
+      "id": "shops-4-selection",
+      "he": "מבחר",
+      "niqqud": "מִבְחָר",
+      "translit": "мивха́р",
+      "ru": "выбор, ассортимент",
+      "gender": "m",
+      "example": {
+        "he": "יש מבחר גדול",
+        "translit": "йеш мивхар гадоль",
+        "ru": "Есть большой выбор"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-selection.webp"
+    },
+    {
+      "id": "shops-4-dairy",
+      "he": "מוצרי חלב",
+      "niqqud": "מוּצְרֵי חָלָב",
+      "translit": "муцре́ хала́в",
+      "ru": "молочные продукты",
+      "gender": "m",
+      "example": {
+        "he": "איפה מוצרי חלב",
+        "translit": "эйфо муцре халав",
+        "ru": "Где молочные продукты?"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-dairy.webp"
+    },
+    {
+      "id": "shops-4-butcher",
+      "he": "קצבייה",
+      "niqqud": "קַצָּבִיָּיה",
+      "translit": "кацавия́",
+      "ru": "мясная лавка",
+      "gender": "f",
+      "example": {
+        "he": "הקצבייה סגורה היום",
+        "translit": "хакацавия сгура хайом",
+        "ru": "Мясная лавка сегодня закрыта"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-butcher.webp"
+    },
+    {
+      "id": "shops-4-bakery",
+      "he": "מאפייה",
+      "niqqud": "מַאֲפִיָּיה",
+      "translit": "маафия́",
+      "ru": "пекарня",
+      "gender": "f",
+      "example": {
+        "he": "יש כאן מאפייה טובה",
+        "translit": "йеш кан маафия това",
+        "ru": "Здесь есть хорошая пекарня"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-bakery.webp"
+    },
+    {
+      "id": "shops-4-freezer",
+      "he": "מקפיא",
+      "niqqud": "מַקְפִּיא",
+      "translit": "макпи́",
+      "ru": "морозильник",
+      "gender": "m",
+      "example": {
+        "he": "הגלידה במקפיא",
+        "translit": "хаглида бамакпи",
+        "ru": "Мороженое в морозильнике"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-freezer.webp"
+    },
+    {
+      "id": "shops-4-label",
+      "he": "תווית",
+      "niqqud": "תָּווִית",
+      "translit": "тави́т",
+      "ru": "этикетка",
+      "gender": "f",
+      "example": {
+        "he": "מה כתוב על התווית",
+        "translit": "ма катув аль хатавит",
+        "ru": "Что написано на этикетке?"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-label.webp"
+    },
+    {
+      "id": "shops-4-barcode",
+      "he": "ברקוד",
+      "niqqud": "בַּרְקוֹד",
+      "translit": "барко́д",
+      "ru": "штрихкод",
+      "gender": "m",
+      "example": {
+        "he": "אין כאן ברקוד",
+        "translit": "эйн кан баркод",
+        "ru": "Здесь нет штрихкода"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-barcode.webp"
+    },
+    {
+      "id": "shops-4-coupon",
+      "he": "קופון",
+      "niqqud": "קוּפּוֹן",
+      "translit": "купо́н",
+      "ru": "купон",
+      "gender": "m",
+      "example": {
+        "he": "יש לי קופון",
+        "translit": "йеш ли купон",
+        "ru": "У меня есть купон"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-coupon.webp"
+    },
+    {
+      "id": "shops-4-warehouse",
+      "he": "מחסן",
+      "niqqud": "מַחְסָן",
+      "translit": "махса́н",
+      "ru": "склад",
+      "gender": "m",
+      "example": {
+        "he": "זה לא במחסן",
+        "translit": "зэ ло бамахсан",
+        "ru": "Этого нет на складе"
+      },
+      "reviewed": false,
+      "image": "/words/shops-4-warehouse.webp"
+    }
+  ]
+}

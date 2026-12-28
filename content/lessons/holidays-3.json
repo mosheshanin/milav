@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "holidays-3",
+  "topicId": "holidays",
+  "section": "nouns",
+  "topic": "Праздники",
+  "number": 3,
+  "free": false,
+  "title": "Семейные события",
+  "words": [
+    {
+      "id": "holidays-3-bar-mitzvah",
+      "he": "בר מצווה",
+      "niqqud": "בַּר מִצְוָוה",
+      "translit": "бар ми́цва",
+      "ru": "бар-мицва (совершеннолетие мальчика)",
+      "gender": "m",
+      "example": {
+        "he": "יש לנו בר מצווה",
+        "translit": "йеш лану бар мицва",
+        "ru": "У нас бар-мицва"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-bar-mitzvah.webp"
+    },
+    {
+      "id": "holidays-3-bat-mitzvah",
+      "he": "בת מצווה",
+      "niqqud": "בַּת מִצְוָוה",
+      "translit": "бат ми́цва",
+      "ru": "бат-мицва (совершеннолетие девочки)",
+      "gender": "f",
+      "example": {
+        "he": "מתי בת מצווה שלה",
+        "translit": "матай бат мицва шела",
+        "ru": "Когда у неё бат-мицва?"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-bat-mitzvah.webp"
+    },
+    {
+      "id": "holidays-3-brit",
+      "he": "ברית",
+      "niqqud": "בְּרִית",
+      "translit": "брит",
+      "ru": "брит-мила (обрезание)",
+      "gender": "f",
+      "example": {
+        "he": "מחר יש ברית",
+        "translit": "махар йеш брит",
+        "ru": "Завтра брит-мила"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-brit.webp"
+    },
+    {
+      "id": "holidays-3-engagement",
+      "he": "אירוסין",
+      "niqqud": "אֵירוּסִין",
+      "translit": "эруси́н",
+      "ru": "помолвка",
+      "gender": "m",
+      "example": {
+        "he": "מסיבת אירוסין בערב",
+        "translit": "месибат эрусин баэрев",
+        "ru": "Вечером праздник помолвки"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-engagement.webp"
+    },
+    {
+      "id": "holidays-3-party",
+      "he": "מסיבה",
+      "niqqud": "מְסִיבָּה",
+      "translit": "месиба́",
+      "ru": "вечеринка",
+      "gender": "f",
+      "example": {
+        "he": "זאת מסיבה שמחה",
+        "translit": "зот месиба смеха",
+        "ru": "Это весёлая вечеринка"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-party.webp"
+    },
+    {
+      "id": "holidays-3-invitation",
+      "he": "הזמנה",
+      "niqqud": "הַזְמָנָה",
+      "translit": "хазмана́",
+      "ru": "приглашение, заказ",
+      "gender": "f",
+      "example": {
+        "he": "קיבלתי הזמנה לחתונה",
+        "translit": "кибальти хазмана лахатуна",
+        "ru": "Мне пришло приглашение на свадьбу"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-invitation.webp"
+    },
+    {
+      "id": "holidays-3-blessing",
+      "he": "ברכה",
+      "niqqud": "בְּרָכָה",
+      "translit": "браха́",
+      "ru": "поздравление, благословение",
+      "gender": "f",
+      "example": {
+        "he": "כתבנו ברכה יפה",
+        "translit": "катавну браха яфа",
+        "ru": "Мы написали красивое поздравление"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-blessing.webp"
+    },
+    {
+      "id": "holidays-3-balloon",
+      "he": "בלון",
+      "niqqud": "בָּלוֹן",
+      "translit": "бало́н",
+      "ru": "воздушный шар",
+      "gender": "m",
+      "example": {
+        "he": "הילד רוצה בלון",
+        "translit": "хайелед роце балон",
+        "ru": "Мальчик хочет шарик"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-balloon.webp"
+    },
+    {
+      "id": "holidays-3-bouquet",
+      "he": "זר",
+      "niqqud": "זֵר",
+      "translit": "зэр",
+      "ru": "букет, венок",
+      "gender": "m",
+      "example": {
+        "he": "זר פרחים לכלה",
+        "translit": "зэр прахим лакала",
+        "ru": "Букет цветов для невесты"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-bouquet.webp"
+    },
+    {
+      "id": "holidays-3-fireworks",
+      "he": "זיקוקים",
+      "niqqud": "זִיקּוּקִים",
+      "translit": "зикуки́м",
+      "ru": "фейерверк",
+      "gender": "m",
+      "example": {
+        "he": "בלילה יש זיקוקים",
+        "translit": "балайла йеш зикуким",
+        "ru": "Ночью будет фейерверк"
+      },
+      "reviewed": false,
+      "image": "/words/holidays-3-fireworks.webp"
+    }
+  ]
+}
