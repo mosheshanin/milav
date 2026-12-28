@@ -547,4 +547,21 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(700);
     await kit.shot("accept");
   },
+
+  "2026-12-28-nearest-badges": async (kit) => {
+    const abc = alphabetLessons().slice(0, 5).map((l) => l.id);
+    const done = [...abc, "animals-1", "adverbs-1", "adverbs-2", "adverbs-3"];
+    learn(done);
+    pass(done);
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-achievements"]');
+    await kit.page.waitForSelector('[data-testid="nearest-badges"]');
+    await kit.scrollTo('[data-testid="nearest-badges"]', 0.2);
+    await kit.wait(700);
+    await kit.shot("nearest");
+    await kit.scrollTo('[data-testid="badge-group-topics"]', 0.1);
+    await kit.wait(700);
+    await kit.shot("topics");
+  },
 };

@@ -307,5 +307,21 @@
       "height": 1688,
       "bytes": 153760
     }
+  ],
+  "2026-12-28-nearest-badges": [
+    {
+      "file": "news/2026-12-28-nearest-badges/01-nearest.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 195578
+    },
+    {
+      "file": "news/2026-12-28-nearest-badges/02-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 163259
+    }
   ]
 }
