@@ -18,10 +18,12 @@
       "example": {
         "he": "איפה הסבון",
         "translit": "эйфо хасабон",
-        "ru": "Где мыло?"
+        "ru": "Где мыло?",
+        "audio": "/audio/home-6-soap-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-soap.webp"
+      "image": "/words/home-6-soap.webp",
+      "audio": "/audio/home-6-soap.mp3"
     },
     {
       "id": "home-6-shampoo",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זה שמפו טוב",
         "translit": "зэ шампу тов",
-        "ru": "Это хороший шампунь"
+        "ru": "Это хороший шампунь",
+        "audio": "/audio/home-6-shampoo-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-shampoo.webp"
+      "image": "/words/home-6-shampoo.webp",
+      "audio": "/audio/home-6-shampoo.mp3"
     },
     {
       "id": "home-6-towel",
@@ -48,10 +52,12 @@
       "example": {
         "he": "המגבת רטובה",
         "translit": "хамагевет ретуба",
-        "ru": "Полотенце мокрое"
+        "ru": "Полотенце мокрое",
+        "audio": "/audio/home-6-towel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-towel.webp"
+      "image": "/words/home-6-towel.webp",
+      "audio": "/audio/home-6-towel.mp3"
     },
     {
       "id": "home-6-toothbrush",
@@ -63,10 +69,12 @@
       "example": {
         "he": "זאת מברשת שיניים חדשה",
         "translit": "зот миврешет шинаим хадаша",
-        "ru": "Это новая зубная щётка"
+        "ru": "Это новая зубная щётка",
+        "audio": "/audio/home-6-toothbrush-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-toothbrush.webp"
+      "image": "/words/home-6-toothbrush.webp",
+      "audio": "/audio/home-6-toothbrush.mp3"
     },
     {
       "id": "home-6-toilet-paper",
@@ -78,10 +86,12 @@
       "example": {
         "he": "אין נייר טואלט",
         "translit": "эйн ньяр туалет",
-        "ru": "Нет туалетной бумаги"
+        "ru": "Нет туалетной бумаги",
+        "audio": "/audio/home-6-toilet-paper-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-toilet-paper.webp"
+      "image": "/words/home-6-toilet-paper.webp",
+      "audio": "/audio/home-6-toilet-paper.mp3"
     },
     {
       "id": "home-6-broom",
@@ -93,10 +103,12 @@
       "example": {
         "he": "המטאטא במטבח",
         "translit": "хамататэ бамитбах",
-        "ru": "Метла на кухне"
+        "ru": "Метла на кухне",
+        "audio": "/audio/home-6-broom-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-broom.webp"
+      "image": "/words/home-6-broom.webp",
+      "audio": "/audio/home-6-broom.mp3"
     },
     {
       "id": "home-6-rag",
@@ -108,10 +120,12 @@
       "example": {
         "he": "זה סמרטוט לרצפה",
         "translit": "зэ смартут ларицпа",
-        "ru": "Это тряпка для пола"
+        "ru": "Это тряпка для пола",
+        "audio": "/audio/home-6-rag-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-rag.webp"
+      "image": "/words/home-6-rag.webp",
+      "audio": "/audio/home-6-rag.mp3"
     },
     {
       "id": "home-6-bucket",
@@ -123,10 +137,12 @@
       "example": {
         "he": "דלי עם מים",
         "translit": "дли им маим",
-        "ru": "Ведро с водой"
+        "ru": "Ведро с водой",
+        "audio": "/audio/home-6-bucket-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-bucket.webp"
+      "image": "/words/home-6-bucket.webp",
+      "audio": "/audio/home-6-bucket.mp3"
     },
     {
       "id": "home-6-garbage",
@@ -138,10 +154,12 @@
       "example": {
         "he": "איפה האשפה",
         "translit": "эйфо хаашпа",
-        "ru": "Где мусор?"
+        "ru": "Где мусор?",
+        "audio": "/audio/home-6-garbage-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-garbage.webp"
+      "image": "/words/home-6-garbage.webp",
+      "audio": "/audio/home-6-garbage.mp3"
     },
     {
       "id": "home-6-laundry",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש לי הרבה כביסה",
         "translit": "йеш ли харбэ квиса",
-        "ru": "У меня много стирки"
+        "ru": "У меня много стирки",
+        "audio": "/audio/home-6-laundry-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/home-6-laundry.webp"
+      "image": "/words/home-6-laundry.webp",
+      "audio": "/audio/home-6-laundry.mp3"
     }
   ]
 }

@@ -17,10 +17,12 @@
       "example": {
         "he": "אפשר לקבל שקית בבקשה",
         "translit": "эфшар лекабель сакит бевакаша",
-        "ru": "Можно пакет, пожалуйста?"
+        "ru": "Можно пакет, пожалуйста?",
+        "audio": "/audio/around-2-bag-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-bag.webp"
+      "image": "/words/around-2-bag.webp",
+      "audio": "/audio/around-2-bag.mp3"
     },
     {
       "id": "around-2-expensive",
@@ -31,10 +33,12 @@
       "example": {
         "he": "לא תודה זה יקר מדי",
         "translit": "ло тода зэ якар мидай",
-        "ru": "Нет, спасибо, это слишком дорого"
+        "ru": "Нет, спасибо, это слишком дорого",
+        "audio": "/audio/around-2-expensive-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-expensive.webp"
+      "image": "/words/around-2-expensive.webp",
+      "audio": "/audio/around-2-expensive.mp3"
     },
     {
       "id": "around-2-checkout",
@@ -45,10 +49,12 @@
       "example": {
         "he": "סליחה איפה הקופה",
         "translit": "слиха эйфо хакупа",
-        "ru": "Извините, где касса?"
+        "ru": "Извините, где касса?",
+        "audio": "/audio/around-2-checkout-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-checkout.webp"
+      "image": "/words/around-2-checkout.webp",
+      "audio": "/audio/around-2-checkout.mp3"
     },
     {
       "id": "around-2-looking",
@@ -60,10 +66,12 @@
         "he": "תודה אני רק מסתכל",
         "translit": "тода ани рак мистакель",
         "ru": "Спасибо, я только смотрю",
-        "speaker": "m"
+        "speaker": "m",
+        "audio": "/audio/around-2-looking-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-looking.webp"
+      "image": "/words/around-2-looking.webp",
+      "audio": "/audio/around-2-looking.mp3"
     },
     {
       "id": "around-2-try-on",
@@ -74,10 +82,12 @@
       "example": {
         "he": "אפשר למדוד את זה",
         "translit": "эфшар лимдод эт зэ",
-        "ru": "Можно это примерить?"
+        "ru": "Можно это примерить?",
+        "audio": "/audio/around-2-try-on-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-try-on.webp"
+      "image": "/words/around-2-try-on.webp",
+      "audio": "/audio/around-2-try-on.mp3"
     },
     {
       "id": "around-2-discount",
@@ -88,10 +98,12 @@
       "example": {
         "he": "יש הנחה על זה",
         "translit": "йеш ханаха аль зэ",
-        "ru": "На это есть скидка?"
+        "ru": "На это есть скидка?",
+        "audio": "/audio/around-2-discount-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-discount.webp"
+      "image": "/words/around-2-discount.webp",
+      "audio": "/audio/around-2-discount.mp3"
     },
     {
       "id": "around-2-no-cash",
@@ -102,10 +114,12 @@
       "example": {
         "he": "אין לי מזומן היום",
         "translit": "эйн ли мезуман хайом",
-        "ru": "У меня сегодня нет наличных"
+        "ru": "У меня сегодня нет наличных",
+        "audio": "/audio/around-2-no-cash-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-no-cash.webp"
+      "image": "/words/around-2-no-cash.webp",
+      "audio": "/audio/around-2-no-cash.mp3"
     },
     {
       "id": "around-2-other-size",
@@ -116,10 +130,12 @@
       "example": {
         "he": "סליחה יש מידה אחרת",
         "translit": "слиха йеш мида ахерет",
-        "ru": "Извините, есть другой размер?"
+        "ru": "Извините, есть другой размер?",
+        "audio": "/audio/around-2-other-size-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-other-size.webp"
+      "image": "/words/around-2-other-size.webp",
+      "audio": "/audio/around-2-other-size.mp3"
     },
     {
       "id": "around-2-closing",
@@ -130,10 +146,12 @@
       "example": {
         "he": "מתי סוגרים היום",
         "translit": "матай согрим хайом",
-        "ru": "Когда сегодня закрываетесь?"
+        "ru": "Когда сегодня закрываетесь?",
+        "audio": "/audio/around-2-closing-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-closing.webp"
+      "image": "/words/around-2-closing.webp",
+      "audio": "/audio/around-2-closing.mp3"
     },
     {
       "id": "around-2-toilet",
@@ -144,10 +162,12 @@
       "example": {
         "he": "איפה השירותים בבקשה",
         "translit": "эйфо хашерутим бевакаша",
-        "ru": "Где туалет, пожалуйста?"
+        "ru": "Где туалет, пожалуйста?",
+        "audio": "/audio/around-2-toilet-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/around-2-toilet.webp"
+      "image": "/words/around-2-toilet.webp",
+      "audio": "/audio/around-2-toilet.mp3"
     }
   ]
 }

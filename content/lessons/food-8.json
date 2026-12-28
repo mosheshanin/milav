@@ -18,10 +18,12 @@
       "example": {
         "he": "שמן זית לסלט",
         "translit": "шемен заит ласалат",
-        "ru": "Оливковое масло для салата"
+        "ru": "Оливковое масло для салата",
+        "audio": "/audio/food-8-olive-oil-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-olive-oil.webp"
+      "image": "/words/food-8-olive-oil.webp",
+      "audio": "/audio/food-8-olive-oil.mp3"
     },
     {
       "id": "food-8-hummus",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זה חומוס טעים",
         "translit": "зэ хумус таим",
-        "ru": "Это вкусный хумус"
+        "ru": "Это вкусный хумус",
+        "audio": "/audio/food-8-hummus-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-hummus.webp"
+      "image": "/words/food-8-hummus.webp",
+      "audio": "/audio/food-8-hummus.mp3"
     },
     {
       "id": "food-8-tahini",
@@ -48,10 +52,12 @@
       "example": {
         "he": "פיתה עם טחינה",
         "translit": "пита им тхина",
-        "ru": "Пита с тхиной"
+        "ru": "Пита с тхиной",
+        "audio": "/audio/food-8-tahini-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-tahini.webp"
+      "image": "/words/food-8-tahini.webp",
+      "audio": "/audio/food-8-tahini.mp3"
     },
     {
       "id": "food-8-lentils",
@@ -63,10 +69,12 @@
       "example": {
         "he": "מרק עדשים חם",
         "translit": "мерак адашим хам",
-        "ru": "Горячий чечевичный суп"
+        "ru": "Горячий чечевичный суп",
+        "audio": "/audio/food-8-lentils-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-lentils.webp"
+      "image": "/words/food-8-lentils.webp",
+      "audio": "/audio/food-8-lentils.mp3"
     },
     {
       "id": "food-8-jam",
@@ -78,10 +86,12 @@
       "example": {
         "he": "לחם עם ריבה",
         "translit": "лехем им риба",
-        "ru": "Хлеб с вареньем"
+        "ru": "Хлеб с вареньем",
+        "audio": "/audio/food-8-jam-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-jam.webp"
+      "image": "/words/food-8-jam.webp",
+      "audio": "/audio/food-8-jam.mp3"
     },
     {
       "id": "food-8-pita",
@@ -93,10 +103,12 @@
       "example": {
         "he": "פיתה אחת בבקשה",
         "translit": "пита ахат бевакаша",
-        "ru": "Одну питу пожалуйста"
+        "ru": "Одну питу пожалуйста",
+        "audio": "/audio/food-8-pita-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-pita.webp"
+      "image": "/words/food-8-pita.webp",
+      "audio": "/audio/food-8-pita.mp3"
     },
     {
       "id": "food-8-roll",
@@ -108,10 +120,12 @@
       "example": {
         "he": "זאת לחמנייה טרייה",
         "translit": "зот лахмания трия",
-        "ru": "Это свежая булочка"
+        "ru": "Это свежая булочка",
+        "audio": "/audio/food-8-roll-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-roll.webp"
+      "image": "/words/food-8-roll.webp",
+      "audio": "/audio/food-8-roll.mp3"
     },
     {
       "id": "food-8-ketchup",
@@ -123,10 +137,12 @@
       "example": {
         "he": "אפשר קטשופ בבקשה",
         "translit": "эфшар кетшоп бевакаша",
-        "ru": "Можно кетчуп пожалуйста"
+        "ru": "Можно кетчуп пожалуйста",
+        "audio": "/audio/food-8-ketchup-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-ketchup.webp"
+      "image": "/words/food-8-ketchup.webp",
+      "audio": "/audio/food-8-ketchup.mp3"
     },
     {
       "id": "food-8-vinegar",
@@ -138,10 +154,12 @@
       "example": {
         "he": "קצת חומץ בסלט",
         "translit": "кцат хомец басалат",
-        "ru": "Немного уксуса в салат"
+        "ru": "Немного уксуса в салат",
+        "audio": "/audio/food-8-vinegar-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-vinegar.webp"
+      "image": "/words/food-8-vinegar.webp",
+      "audio": "/audio/food-8-vinegar.mp3"
     },
     {
       "id": "food-8-sweet",
@@ -153,10 +171,12 @@
       "example": {
         "he": "הילד רוצה ממתק",
         "translit": "хайелед роце мамтак",
-        "ru": "Мальчик хочет конфету"
+        "ru": "Мальчик хочет конфету",
+        "audio": "/audio/food-8-sweet-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/food-8-sweet.webp"
+      "image": "/words/food-8-sweet.webp",
+      "audio": "/audio/food-8-sweet.mp3"
     }
   ]
 }

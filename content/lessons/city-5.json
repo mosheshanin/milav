@@ -18,10 +18,12 @@
       "example": {
         "he": "יש כאן מעבר חצייה",
         "translit": "йеш кан маавар хация",
-        "ru": "Здесь есть пешеходный переход"
+        "ru": "Здесь есть пешеходный переход",
+        "audio": "/audio/city-5-crosswalk-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-crosswalk.webp"
+      "image": "/words/city-5-crosswalk.webp",
+      "audio": "/audio/city-5-crosswalk.mp3"
     },
     {
       "id": "city-5-lot",
@@ -33,10 +35,12 @@
       "example": {
         "he": "החניון מלא",
         "translit": "хаханьон мале",
-        "ru": "Парковка заполнена"
+        "ru": "Парковка заполнена",
+        "audio": "/audio/city-5-lot-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-lot.webp"
+      "image": "/words/city-5-lot.webp",
+      "audio": "/audio/city-5-lot.mp3"
     },
     {
       "id": "city-5-platform",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הרכבת ברציף שתיים",
         "translit": "харакевет барациф штаим",
-        "ru": "Поезд на второй платформе"
+        "ru": "Поезд на второй платформе",
+        "audio": "/audio/city-5-platform-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-platform.webp"
+      "image": "/words/city-5-platform.webp",
+      "audio": "/audio/city-5-platform.mp3"
     },
     {
       "id": "city-5-multi-pass",
@@ -68,11 +74,14 @@
         "female": {
           "he": "קניתי כרטיסייה",
           "translit": "канити картисия",
-          "ru": "Я купила проездной"
-        }
+          "ru": "Я купила проездной",
+          "audio": "/audio/city-5-multi-pass-phrase-f.mp3"
+        },
+        "audio": "/audio/city-5-multi-pass-phrase-m.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-multi-pass.webp"
+      "image": "/words/city-5-multi-pass.webp",
+      "audio": "/audio/city-5-multi-pass.mp3"
     },
     {
       "id": "city-5-passenger",
@@ -84,10 +93,12 @@
       "example": {
         "he": "הנוסע מחכה בתחנה",
         "translit": "ханосеа мехаке батахана",
-        "ru": "Пассажир ждёт на остановке"
+        "ru": "Пассажир ждёт на остановке",
+        "audio": "/audio/city-5-passenger-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-passenger.webp"
+      "image": "/words/city-5-passenger.webp",
+      "audio": "/audio/city-5-passenger.mp3"
     },
     {
       "id": "city-5-road-sign",
@@ -99,10 +110,12 @@
       "example": {
         "he": "זה תמרור עצור",
         "translit": "зэ тамрур ацор",
-        "ru": "Это знак «стоп»"
+        "ru": "Это знак «стоп»",
+        "audio": "/audio/city-5-road-sign-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-road-sign.webp"
+      "image": "/words/city-5-road-sign.webp",
+      "audio": "/audio/city-5-road-sign.mp3"
     },
     {
       "id": "city-5-tunnel",
@@ -114,10 +127,12 @@
       "example": {
         "he": "המנהרה ארוכה",
         "translit": "хаминхара аруха",
-        "ru": "Туннель длинный"
+        "ru": "Туннель длинный",
+        "audio": "/audio/city-5-tunnel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-tunnel.webp"
+      "image": "/words/city-5-tunnel.webp",
+      "audio": "/audio/city-5-tunnel.mp3"
     },
     {
       "id": "city-5-gas-station",
@@ -129,10 +144,12 @@
       "example": {
         "he": "איפה תחנת דלק",
         "translit": "эйфо таханат делек",
-        "ru": "Где заправка?"
+        "ru": "Где заправка?",
+        "audio": "/audio/city-5-gas-station-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-gas-station.webp"
+      "image": "/words/city-5-gas-station.webp",
+      "audio": "/audio/city-5-gas-station.mp3"
     },
     {
       "id": "city-5-entrance",
@@ -144,10 +161,12 @@
       "example": {
         "he": "הכניסה מכאן",
         "translit": "хакниса микан",
-        "ru": "Вход отсюда"
+        "ru": "Вход отсюда",
+        "audio": "/audio/city-5-entrance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-entrance.webp"
+      "image": "/words/city-5-entrance.webp",
+      "audio": "/audio/city-5-entrance.mp3"
     },
     {
       "id": "city-5-exit",
@@ -159,10 +178,12 @@
       "example": {
         "he": "איפה היציאה",
         "translit": "эйфо хаецийа",
-        "ru": "Где выход?"
+        "ru": "Где выход?",
+        "audio": "/audio/city-5-exit-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/city-5-exit.webp"
+      "image": "/words/city-5-exit.webp",
+      "audio": "/audio/city-5-exit.mp3"
     }
   ]
 }
