@@ -610,4 +610,18 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(700);
     await kit.shot("card");
   },
+
+  "2026-12-28-city-lessons": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.revealLesson("holidays-1");
+    await kit.revealLesson("around-1");
+    await kit.scrollTo('[data-testid="lesson-around-1"]', 0.4);
+    await kit.wait(700);
+    await kit.shot("topics");
+    await kit.openLesson("around-1");
+    await kit.wait(700);
+    await kit.shot("card");
+  },
 };
