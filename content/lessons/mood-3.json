@@ -17,27 +17,32 @@
       "example": {
         "he": "שכן נדיב",
         "translit": "шахен надив",
-        "ru": "Щедрый сосед"
+        "ru": "Щедрый сосед",
+        "audio": "/audio/mood-3-generous-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "נדיבה",
           "niqqud": "נְדִיבָה",
-          "translit": "недива́"
+          "translit": "недива́",
+          "audio": "/audio/mood-3-generous-form-f.mp3"
         },
         "mp": {
           "he": "נדיבים",
           "niqqud": "נְדִיבִים",
-          "translit": "недиви́м"
+          "translit": "недиви́м",
+          "audio": "/audio/mood-3-generous-form-mp.mp3"
         },
         "fp": {
           "he": "נדיבות",
           "niqqud": "נְדִיבוֹת",
-          "translit": "недиво́т"
+          "translit": "недиво́т",
+          "audio": "/audio/mood-3-generous-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-generous.webp"
+      "image": "/words/mood-3-generous.webp",
+      "audio": "/audio/mood-3-generous.mp3"
     },
     {
       "id": "mood-3-stingy",
@@ -48,27 +53,32 @@
       "example": {
         "he": "הוא לא קמצן",
         "translit": "ху ло камцан",
-        "ru": "Он не жадный"
+        "ru": "Он не жадный",
+        "audio": "/audio/mood-3-stingy-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "קמצנית",
           "niqqud": "קַמְצָנִית",
-          "translit": "камцани́т"
+          "translit": "камцани́т",
+          "audio": "/audio/mood-3-stingy-form-f.mp3"
         },
         "mp": {
           "he": "קמצנים",
           "niqqud": "קַמְצָנִים",
-          "translit": "камцани́м"
+          "translit": "камцани́м",
+          "audio": "/audio/mood-3-stingy-form-mp.mp3"
         },
         "fp": {
           "he": "קמצניות",
           "niqqud": "קַמְצָנִיּוֹת",
-          "translit": "камцанийо́т"
+          "translit": "камцанийо́т",
+          "audio": "/audio/mood-3-stingy-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-stingy.webp"
+      "image": "/words/mood-3-stingy.webp",
+      "audio": "/audio/mood-3-stingy.mp3"
     },
     {
       "id": "mood-3-hardworking",
@@ -79,27 +89,32 @@
       "example": {
         "he": "תלמיד חרוץ",
         "translit": "тальмид харуц",
-        "ru": "Старательный ученик"
+        "ru": "Старательный ученик",
+        "audio": "/audio/mood-3-hardworking-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "חרוצה",
           "niqqud": "חֲרוּצָה",
-          "translit": "харуца́"
+          "translit": "харуца́",
+          "audio": "/audio/mood-3-hardworking-form-f.mp3"
         },
         "mp": {
           "he": "חרוצים",
           "niqqud": "חֲרוּצִים",
-          "translit": "харуци́м"
+          "translit": "харуци́м",
+          "audio": "/audio/mood-3-hardworking-form-mp.mp3"
         },
         "fp": {
           "he": "חרוצות",
           "niqqud": "חֲרוּצוֹת",
-          "translit": "харуцо́т"
+          "translit": "харуцо́т",
+          "audio": "/audio/mood-3-hardworking-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-hardworking.webp"
+      "image": "/words/mood-3-hardworking.webp",
+      "audio": "/audio/mood-3-hardworking.mp3"
     },
     {
       "id": "mood-3-lazy",
@@ -110,27 +125,32 @@
       "example": {
         "he": "חתול עצלן",
         "translit": "хатуль ацлан",
-        "ru": "Ленивый кот"
+        "ru": "Ленивый кот",
+        "audio": "/audio/mood-3-lazy-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "עצלנית",
           "niqqud": "עַצְלָנִית",
-          "translit": "ацлани́т"
+          "translit": "ацлани́т",
+          "audio": "/audio/mood-3-lazy-form-f.mp3"
         },
         "mp": {
           "he": "עצלנים",
           "niqqud": "עַצְלָנִים",
-          "translit": "ацлани́м"
+          "translit": "ацлани́м",
+          "audio": "/audio/mood-3-lazy-form-mp.mp3"
         },
         "fp": {
           "he": "עצלניות",
           "niqqud": "עַצְלָנִיּוֹת",
-          "translit": "ацланийо́т"
+          "translit": "ацланийо́т",
+          "audio": "/audio/mood-3-lazy-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-lazy.webp"
+      "image": "/words/mood-3-lazy.webp",
+      "audio": "/audio/mood-3-lazy.mp3"
     },
     {
       "id": "mood-3-curious",
@@ -141,27 +161,32 @@
       "example": {
         "he": "ילד סקרן",
         "translit": "елед сакран",
-        "ru": "Любопытный мальчик"
+        "ru": "Любопытный мальчик",
+        "audio": "/audio/mood-3-curious-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "סקרנית",
           "niqqud": "סַקְרָנִית",
-          "translit": "сакрани́т"
+          "translit": "сакрани́т",
+          "audio": "/audio/mood-3-curious-form-f.mp3"
         },
         "mp": {
           "he": "סקרנים",
           "niqqud": "סַקְרָנִים",
-          "translit": "сакрани́м"
+          "translit": "сакрани́м",
+          "audio": "/audio/mood-3-curious-form-mp.mp3"
         },
         "fp": {
           "he": "סקרניות",
           "niqqud": "סַקְרָנִיּוֹת",
-          "translit": "сакранийо́т"
+          "translit": "сакранийо́т",
+          "audio": "/audio/mood-3-curious-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-curious.webp"
+      "image": "/words/mood-3-curious.webp",
+      "audio": "/audio/mood-3-curious.mp3"
     },
     {
       "id": "mood-3-stubborn",
@@ -172,27 +197,32 @@
       "example": {
         "he": "אל תהיה עקשן",
         "translit": "аль тихйе акшан",
-        "ru": "Не упрямься"
+        "ru": "Не упрямься",
+        "audio": "/audio/mood-3-stubborn-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "עקשנית",
           "niqqud": "עַקְשָׁנִית",
-          "translit": "акшани́т"
+          "translit": "акшани́т",
+          "audio": "/audio/mood-3-stubborn-form-f.mp3"
         },
         "mp": {
           "he": "עקשנים",
           "niqqud": "עַקְשָׁנִים",
-          "translit": "акшани́м"
+          "translit": "акшани́м",
+          "audio": "/audio/mood-3-stubborn-form-mp.mp3"
         },
         "fp": {
           "he": "עקשניות",
           "niqqud": "עַקְשָׁנִיּוֹת",
-          "translit": "акшанийо́т"
+          "translit": "акшанийо́т",
+          "audio": "/audio/mood-3-stubborn-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-stubborn.webp"
+      "image": "/words/mood-3-stubborn.webp",
+      "audio": "/audio/mood-3-stubborn.mp3"
     },
     {
       "id": "mood-3-patient",
@@ -203,27 +233,32 @@
       "example": {
         "he": "מורה סבלני",
         "translit": "морэ савлани",
-        "ru": "Терпеливый учитель"
+        "ru": "Терпеливый учитель",
+        "audio": "/audio/mood-3-patient-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "סבלנית",
           "niqqud": "סַבְלָנִית",
-          "translit": "савлани́т"
+          "translit": "савлани́т",
+          "audio": "/audio/mood-3-patient-form-f.mp3"
         },
         "mp": {
           "he": "סבלניים",
           "niqqud": "סַבְלָנִיִּים",
-          "translit": "савланийи́м"
+          "translit": "савланийи́м",
+          "audio": "/audio/mood-3-patient-form-mp.mp3"
         },
         "fp": {
           "he": "סבלניות",
           "niqqud": "סַבְלָנִיּוֹת",
-          "translit": "савланийо́т"
+          "translit": "савланийо́т",
+          "audio": "/audio/mood-3-patient-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-patient.webp"
+      "image": "/words/mood-3-patient.webp",
+      "audio": "/audio/mood-3-patient.mp3"
     },
     {
       "id": "mood-3-honest",
@@ -234,27 +269,32 @@
       "example": {
         "he": "איש ישר",
         "translit": "иш яшар",
-        "ru": "Честный человек"
+        "ru": "Честный человек",
+        "audio": "/audio/mood-3-honest-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ישרה",
           "niqqud": "יְשָׁרָה",
-          "translit": "ешара́"
+          "translit": "ешара́",
+          "audio": "/audio/mood-3-honest-form-f.mp3"
         },
         "mp": {
           "he": "ישרים",
           "niqqud": "יְשָׁרִים",
-          "translit": "ешари́м"
+          "translit": "ешари́м",
+          "audio": "/audio/mood-3-honest-form-mp.mp3"
         },
         "fp": {
           "he": "ישרות",
           "niqqud": "יְשָׁרוֹת",
-          "translit": "ешаро́т"
+          "translit": "ешаро́т",
+          "audio": "/audio/mood-3-honest-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-honest.webp"
+      "image": "/words/mood-3-honest.webp",
+      "audio": "/audio/mood-3-honest.mp3"
     },
     {
       "id": "mood-3-polite",
@@ -265,27 +305,32 @@
       "example": {
         "he": "מוכר אדיב",
         "translit": "мохер адив",
-        "ru": "Вежливый продавец"
+        "ru": "Вежливый продавец",
+        "audio": "/audio/mood-3-polite-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אדיבה",
           "niqqud": "אֲדִיבָה",
-          "translit": "адива́"
+          "translit": "адива́",
+          "audio": "/audio/mood-3-polite-form-f.mp3"
         },
         "mp": {
           "he": "אדיבים",
           "niqqud": "אֲדִיבִים",
-          "translit": "адиви́м"
+          "translit": "адиви́м",
+          "audio": "/audio/mood-3-polite-form-mp.mp3"
         },
         "fp": {
           "he": "אדיבות",
           "niqqud": "אֲדִיבוֹת",
-          "translit": "адиво́т"
+          "translit": "адиво́т",
+          "audio": "/audio/mood-3-polite-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-polite.webp"
+      "image": "/words/mood-3-polite.webp",
+      "audio": "/audio/mood-3-polite.mp3"
     },
     {
       "id": "mood-3-modest",
@@ -296,27 +341,32 @@
       "example": {
         "he": "הוא איש צנוע",
         "translit": "ху иш цануа",
-        "ru": "Он скромный человек"
+        "ru": "Он скромный человек",
+        "audio": "/audio/mood-3-modest-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "צנועה",
           "niqqud": "צְנוּעָה",
-          "translit": "цнуа́"
+          "translit": "цнуа́",
+          "audio": "/audio/mood-3-modest-form-f.mp3"
         },
         "mp": {
           "he": "צנועים",
           "niqqud": "צְנוּעִים",
-          "translit": "цнуи́м"
+          "translit": "цнуи́м",
+          "audio": "/audio/mood-3-modest-form-mp.mp3"
         },
         "fp": {
           "he": "צנועות",
           "niqqud": "צְנוּעוֹת",
-          "translit": "цнуо́т"
+          "translit": "цнуо́т",
+          "audio": "/audio/mood-3-modest-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-3-modest.webp"
+      "image": "/words/mood-3-modest.webp",
+      "audio": "/audio/mood-3-modest.mp3"
     }
   ]
 }

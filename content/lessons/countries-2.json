@@ -18,10 +18,12 @@
       "example": {
         "he": "עברית שפה עתיקה",
         "translit": "иврит сафа атика",
-        "ru": "Иврит — древний язык"
+        "ru": "Иврит — древний язык",
+        "audio": "/audio/countries-2-hebrew-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-hebrew.webp"
+      "image": "/words/countries-2-hebrew.webp",
+      "audio": "/audio/countries-2-hebrew.mp3"
     },
     {
       "id": "countries-2-russian",
@@ -33,10 +35,12 @@
       "example": {
         "he": "רוסית שפה קשה",
         "translit": "русит сафа каша",
-        "ru": "Русский — трудный язык"
+        "ru": "Русский — трудный язык",
+        "audio": "/audio/countries-2-russian-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-russian.webp"
+      "image": "/words/countries-2-russian.webp",
+      "audio": "/audio/countries-2-russian.mp3"
     },
     {
       "id": "countries-2-english",
@@ -48,10 +52,12 @@
       "example": {
         "he": "יש שיעור אנגלית",
         "translit": "йеш шиур англит",
-        "ru": "Есть урок английского"
+        "ru": "Есть урок английского",
+        "audio": "/audio/countries-2-english-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-english.webp"
+      "image": "/words/countries-2-english.webp",
+      "audio": "/audio/countries-2-english.mp3"
     },
     {
       "id": "countries-2-arabic",
@@ -63,10 +69,12 @@
       "example": {
         "he": "שלט בערבית",
         "translit": "шелет беаравит",
-        "ru": "Вывеска на арабском"
+        "ru": "Вывеска на арабском",
+        "audio": "/audio/countries-2-arabic-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-arabic.webp"
+      "image": "/words/countries-2-arabic.webp",
+      "audio": "/audio/countries-2-arabic.mp3"
     },
     {
       "id": "countries-2-french",
@@ -78,10 +86,12 @@
       "example": {
         "he": "שיר בצרפתית",
         "translit": "шир бецарфатит",
-        "ru": "Песня на французском"
+        "ru": "Песня на французском",
+        "audio": "/audio/countries-2-french-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-french.webp"
+      "image": "/words/countries-2-french.webp",
+      "audio": "/audio/countries-2-french.mp3"
     },
     {
       "id": "countries-2-spanish",
@@ -93,10 +103,12 @@
       "example": {
         "he": "סרט בספרדית",
         "translit": "сэрет бисфарадит",
-        "ru": "Фильм на испанском"
+        "ru": "Фильм на испанском",
+        "audio": "/audio/countries-2-spanish-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-spanish.webp"
+      "image": "/words/countries-2-spanish.webp",
+      "audio": "/audio/countries-2-spanish.mp3"
     },
     {
       "id": "countries-2-german",
@@ -108,10 +120,12 @@
       "example": {
         "he": "ספר בגרמנית",
         "translit": "сэфер бегерманит",
-        "ru": "Книга на немецком"
+        "ru": "Книга на немецком",
+        "audio": "/audio/countries-2-german-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-german.webp"
+      "image": "/words/countries-2-german.webp",
+      "audio": "/audio/countries-2-german.mp3"
     },
     {
       "id": "countries-2-ukrainian",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הוא מדבר אוקראינית",
         "translit": "ху медабер украинит",
-        "ru": "Он говорит по-украински"
+        "ru": "Он говорит по-украински",
+        "audio": "/audio/countries-2-ukrainian-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-ukrainian.webp"
+      "image": "/words/countries-2-ukrainian.webp",
+      "audio": "/audio/countries-2-ukrainian.mp3"
     },
     {
       "id": "countries-2-accent",
@@ -138,10 +154,12 @@
       "example": {
         "he": "יש לו מבטא רוסי",
         "translit": "йеш ло мивта руси",
-        "ru": "У него русский акцент"
+        "ru": "У него русский акцент",
+        "audio": "/audio/countries-2-accent-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-accent.webp"
+      "image": "/words/countries-2-accent.webp",
+      "audio": "/audio/countries-2-accent.mp3"
     },
     {
       "id": "countries-2-sentence",
@@ -153,10 +171,12 @@
       "example": {
         "he": "זה משפט קצר",
         "translit": "зэ мишпат кацар",
-        "ru": "Это короткое предложение"
+        "ru": "Это короткое предложение",
+        "audio": "/audio/countries-2-sentence-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-2-sentence.webp"
+      "image": "/words/countries-2-sentence.webp",
+      "audio": "/audio/countries-2-sentence.mp3"
     }
   ]
 }

@@ -18,10 +18,12 @@
       "example": {
         "he": "הזאב ביער",
         "translit": "хазээв баяар",
-        "ru": "Волк в лесу"
+        "ru": "Волк в лесу",
+        "audio": "/audio/animals-2-wolf-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-wolf.webp"
+      "image": "/words/animals-2-wolf.webp",
+      "audio": "/audio/animals-2-wolf.mp3"
     },
     {
       "id": "animals-2-bear",
@@ -33,10 +35,12 @@
       "example": {
         "he": "הדוב גדול",
         "translit": "хадов гадоль",
-        "ru": "Медведь большой"
+        "ru": "Медведь большой",
+        "audio": "/audio/animals-2-bear-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-bear.webp"
+      "image": "/words/animals-2-bear.webp",
+      "audio": "/audio/animals-2-bear.mp3"
     },
     {
       "id": "animals-2-fox",
@@ -48,10 +52,12 @@
       "example": {
         "he": "שועל אדום",
         "translit": "шуаль адом",
-        "ru": "Рыжая лиса"
+        "ru": "Рыжая лиса",
+        "audio": "/audio/animals-2-fox-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-fox.webp"
+      "image": "/words/animals-2-fox.webp",
+      "audio": "/audio/animals-2-fox.mp3"
     },
     {
       "id": "animals-2-monkey",
@@ -63,10 +69,12 @@
       "example": {
         "he": "קוף על העץ",
         "translit": "коф аль хаэц",
-        "ru": "Обезьяна на дереве"
+        "ru": "Обезьяна на дереве",
+        "audio": "/audio/animals-2-monkey-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-monkey.webp"
+      "image": "/words/animals-2-monkey.webp",
+      "audio": "/audio/animals-2-monkey.mp3"
     },
     {
       "id": "animals-2-rabbit",
@@ -78,10 +86,12 @@
       "example": {
         "he": "ארנב לבן",
         "translit": "арнав лаван",
-        "ru": "Белый кролик"
+        "ru": "Белый кролик",
+        "audio": "/audio/animals-2-rabbit-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-rabbit.webp"
+      "image": "/words/animals-2-rabbit.webp",
+      "audio": "/audio/animals-2-rabbit.mp3"
     },
     {
       "id": "animals-2-turtle",
@@ -93,10 +103,12 @@
       "example": {
         "he": "הצב איטי",
         "translit": "хацав ити",
-        "ru": "Черепаха медленная"
+        "ru": "Черепаха медленная",
+        "audio": "/audio/animals-2-turtle-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-turtle.webp"
+      "image": "/words/animals-2-turtle.webp",
+      "audio": "/audio/animals-2-turtle.mp3"
     },
     {
       "id": "animals-2-snake",
@@ -108,10 +120,12 @@
       "example": {
         "he": "נחש ארוך",
         "translit": "нахаш арох",
-        "ru": "Длинная змея"
+        "ru": "Длинная змея",
+        "audio": "/audio/animals-2-snake-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-snake.webp"
+      "image": "/words/animals-2-snake.webp",
+      "audio": "/audio/animals-2-snake.mp3"
     },
     {
       "id": "animals-2-frog",
@@ -123,10 +137,12 @@
       "example": {
         "he": "צפרדע קטנה",
         "translit": "цфардэа ктана",
-        "ru": "Маленькая лягушка"
+        "ru": "Маленькая лягушка",
+        "audio": "/audio/animals-2-frog-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-frog.webp"
+      "image": "/words/animals-2-frog.webp",
+      "audio": "/audio/animals-2-frog.mp3"
     },
     {
       "id": "animals-2-butterfly",
@@ -138,10 +154,12 @@
       "example": {
         "he": "פרפר יפה",
         "translit": "парпар яфэ",
-        "ru": "Красивая бабочка"
+        "ru": "Красивая бабочка",
+        "audio": "/audio/animals-2-butterfly-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-butterfly.webp"
+      "image": "/words/animals-2-butterfly.webp",
+      "audio": "/audio/animals-2-butterfly.mp3"
     },
     {
       "id": "animals-2-bee",
@@ -153,10 +171,12 @@
       "example": {
         "he": "דבורה על פרח",
         "translit": "двора аль перах",
-        "ru": "Пчела на цветке"
+        "ru": "Пчела на цветке",
+        "audio": "/audio/animals-2-bee-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/animals-2-bee.webp"
+      "image": "/words/animals-2-bee.webp",
+      "audio": "/audio/animals-2-bee.mp3"
     }
   ]
 }

@@ -17,27 +17,32 @@
       "example": {
         "he": "אוכל ישראלי",
         "translit": "охель исраэли",
-        "ru": "Израильская еда"
+        "ru": "Израильская еда",
+        "audio": "/audio/nationalities-1-israeli-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ישראלית",
           "niqqud": "יִשְׂרְאֵלִית",
-          "translit": "исраэли́т"
+          "translit": "исраэли́т",
+          "audio": "/audio/nationalities-1-israeli-form-f.mp3"
         },
         "mp": {
           "he": "ישראלים",
           "niqqud": "יִשְׂרְאֵלִים",
-          "translit": "исраэли́м"
+          "translit": "исраэли́м",
+          "audio": "/audio/nationalities-1-israeli-form-mp.mp3"
         },
         "fp": {
           "he": "ישראליות",
           "niqqud": "יִשְׂרְאֵלִיּוֹת",
-          "translit": "исраэлийо́т"
+          "translit": "исраэлийо́т",
+          "audio": "/audio/nationalities-1-israeli-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-israeli.webp"
+      "image": "/words/nationalities-1-israeli.webp",
+      "audio": "/audio/nationalities-1-israeli.mp3"
     },
     {
       "id": "nationalities-1-russian",
@@ -48,27 +53,32 @@
       "example": {
         "he": "סרט רוסי",
         "translit": "сэрет руси",
-        "ru": "Русский фильм"
+        "ru": "Русский фильм",
+        "audio": "/audio/nationalities-1-russian-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "רוסית",
           "niqqud": "רוּסִית",
-          "translit": "руси́т"
+          "translit": "руси́т",
+          "audio": "/audio/nationalities-1-russian-form-f.mp3"
         },
         "mp": {
           "he": "רוסים",
           "niqqud": "רוּסִים",
-          "translit": "руси́м"
+          "translit": "руси́м",
+          "audio": "/audio/nationalities-1-russian-form-mp.mp3"
         },
         "fp": {
           "he": "רוסיות",
           "niqqud": "רוּסִיּוֹת",
-          "translit": "русийо́т"
+          "translit": "русийо́т",
+          "audio": "/audio/nationalities-1-russian-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-russian.webp"
+      "image": "/words/nationalities-1-russian.webp",
+      "audio": "/audio/nationalities-1-russian.mp3"
     },
     {
       "id": "nationalities-1-ukrainian",
@@ -79,27 +89,32 @@
       "example": {
         "he": "שיר אוקראיני",
         "translit": "шир украини",
-        "ru": "Украинская песня"
+        "ru": "Украинская песня",
+        "audio": "/audio/nationalities-1-ukrainian-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אוקראינית",
           "niqqud": "אוּקְרָאִינִית",
-          "translit": "украи́нит"
+          "translit": "украи́нит",
+          "audio": "/audio/nationalities-1-ukrainian-form-f.mp3"
         },
         "mp": {
           "he": "אוקראינים",
           "niqqud": "אוּקְרָאִינִים",
-          "translit": "украи́ним"
+          "translit": "украи́ним",
+          "audio": "/audio/nationalities-1-ukrainian-form-mp.mp3"
         },
         "fp": {
           "he": "אוקראיניות",
           "niqqud": "אוּקְרָאִינִיּוֹת",
-          "translit": "украинийо́т"
+          "translit": "украинийо́т",
+          "audio": "/audio/nationalities-1-ukrainian-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-ukrainian.webp"
+      "image": "/words/nationalities-1-ukrainian.webp",
+      "audio": "/audio/nationalities-1-ukrainian.mp3"
     },
     {
       "id": "nationalities-1-american",
@@ -110,27 +125,32 @@
       "example": {
         "he": "ספר אמריקאי",
         "translit": "сэфер америкаи",
-        "ru": "Американская книга"
+        "ru": "Американская книга",
+        "audio": "/audio/nationalities-1-american-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אמריקאית",
           "niqqud": "אָמֵרִיקָאִית",
-          "translit": "америка́ит"
+          "translit": "америка́ит",
+          "audio": "/audio/nationalities-1-american-form-f.mp3"
         },
         "mp": {
           "he": "אמריקאים",
           "niqqud": "אָמֵרִיקָאִים",
-          "translit": "америка́им"
+          "translit": "америка́им",
+          "audio": "/audio/nationalities-1-american-form-mp.mp3"
         },
         "fp": {
           "he": "אמריקאיות",
           "niqqud": "אָמֵרִיקָאִיּוֹת",
-          "translit": "америкаийо́т"
+          "translit": "америкаийо́т",
+          "audio": "/audio/nationalities-1-american-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-american.webp"
+      "image": "/words/nationalities-1-american.webp",
+      "audio": "/audio/nationalities-1-american.mp3"
     },
     {
       "id": "nationalities-1-english",
@@ -141,27 +161,32 @@
       "example": {
         "he": "תה אנגלי",
         "translit": "тэ англи",
-        "ru": "Английский чай"
+        "ru": "Английский чай",
+        "audio": "/audio/nationalities-1-english-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אנגלית",
           "niqqud": "אַנְגְּלִית",
-          "translit": "англи́т"
+          "translit": "англи́т",
+          "audio": "/audio/nationalities-1-english-form-f.mp3"
         },
         "mp": {
           "he": "אנגלים",
           "niqqud": "אַנְגְּלִים",
-          "translit": "англи́м"
+          "translit": "англи́м",
+          "audio": "/audio/nationalities-1-english-form-mp.mp3"
         },
         "fp": {
           "he": "אנגליות",
           "niqqud": "אַנְגְּלִיּוֹת",
-          "translit": "английо́т"
+          "translit": "английо́т",
+          "audio": "/audio/nationalities-1-english-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-english.webp"
+      "image": "/words/nationalities-1-english.webp",
+      "audio": "/audio/nationalities-1-english.mp3"
     },
     {
       "id": "nationalities-1-french",
@@ -172,27 +197,32 @@
       "example": {
         "he": "לחם צרפתי",
         "translit": "лехем царфати",
-        "ru": "Французский хлеб"
+        "ru": "Французский хлеб",
+        "audio": "/audio/nationalities-1-french-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "צרפתית",
           "niqqud": "צָרְפָתִית",
-          "translit": "царфати́т"
+          "translit": "царфати́т",
+          "audio": "/audio/nationalities-1-french-form-f.mp3"
         },
         "mp": {
           "he": "צרפתים",
           "niqqud": "צָרְפָתִים",
-          "translit": "царфати́м"
+          "translit": "царфати́м",
+          "audio": "/audio/nationalities-1-french-form-mp.mp3"
         },
         "fp": {
           "he": "צרפתיות",
           "niqqud": "צָרְפָתִיּוֹת",
-          "translit": "царфатийо́т"
+          "translit": "царфатийо́т",
+          "audio": "/audio/nationalities-1-french-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-french.webp"
+      "image": "/words/nationalities-1-french.webp",
+      "audio": "/audio/nationalities-1-french.mp3"
     },
     {
       "id": "nationalities-1-german",
@@ -203,27 +233,32 @@
       "example": {
         "he": "רכב גרמני",
         "translit": "рехев германи",
-        "ru": "Немецкая машина"
+        "ru": "Немецкая машина",
+        "audio": "/audio/nationalities-1-german-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "גרמנית",
           "niqqud": "גֶּרְמָנִית",
-          "translit": "герма́нит"
+          "translit": "герма́нит",
+          "audio": "/audio/nationalities-1-german-form-f.mp3"
         },
         "mp": {
           "he": "גרמנים",
           "niqqud": "גֶּרְמָנִים",
-          "translit": "герма́ним"
+          "translit": "герма́ним",
+          "audio": "/audio/nationalities-1-german-form-mp.mp3"
         },
         "fp": {
           "he": "גרמניות",
           "niqqud": "גֶּרְמָנִיּוֹת",
-          "translit": "германийо́т"
+          "translit": "германийо́т",
+          "audio": "/audio/nationalities-1-german-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-german.webp"
+      "image": "/words/nationalities-1-german.webp",
+      "audio": "/audio/nationalities-1-german.mp3"
     },
     {
       "id": "nationalities-1-italian",
@@ -234,27 +269,32 @@
       "example": {
         "he": "מטבח איטלקי",
         "translit": "митбах италки",
-        "ru": "Итальянская кухня"
+        "ru": "Итальянская кухня",
+        "audio": "/audio/nationalities-1-italian-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "איטלקית",
           "niqqud": "אִיטַלְקִית",
-          "translit": "италки́т"
+          "translit": "италки́т",
+          "audio": "/audio/nationalities-1-italian-form-f.mp3"
         },
         "mp": {
           "he": "איטלקים",
           "niqqud": "אִיטַלְקִים",
-          "translit": "италки́м"
+          "translit": "италки́м",
+          "audio": "/audio/nationalities-1-italian-form-mp.mp3"
         },
         "fp": {
           "he": "איטלקיות",
           "niqqud": "אִיטַלְקִיּוֹת",
-          "translit": "италкийо́т"
+          "translit": "италкийо́т",
+          "audio": "/audio/nationalities-1-italian-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-italian.webp"
+      "image": "/words/nationalities-1-italian.webp",
+      "audio": "/audio/nationalities-1-italian.mp3"
     },
     {
       "id": "nationalities-1-spanish",
@@ -265,27 +305,32 @@
       "example": {
         "he": "ריקוד ספרדי",
         "translit": "рикуд сфаради",
-        "ru": "Испанский танец"
+        "ru": "Испанский танец",
+        "audio": "/audio/nationalities-1-spanish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ספרדית",
           "niqqud": "סְפָרַדִּית",
-          "translit": "сфаради́т"
+          "translit": "сфаради́т",
+          "audio": "/audio/nationalities-1-spanish-form-f.mp3"
         },
         "mp": {
           "he": "ספרדים",
           "niqqud": "סְפָרַדִּים",
-          "translit": "сфаради́м"
+          "translit": "сфаради́м",
+          "audio": "/audio/nationalities-1-spanish-form-mp.mp3"
         },
         "fp": {
           "he": "ספרדיות",
           "niqqud": "סְפָרַדִּיּוֹת",
-          "translit": "сфарадийо́т"
+          "translit": "сфарадийо́т",
+          "audio": "/audio/nationalities-1-spanish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-spanish.webp"
+      "image": "/words/nationalities-1-spanish.webp",
+      "audio": "/audio/nationalities-1-spanish.mp3"
     },
     {
       "id": "nationalities-1-arab",
@@ -296,27 +341,32 @@
       "example": {
         "he": "שוק ערבי",
         "translit": "шук арави",
-        "ru": "Арабский рынок"
+        "ru": "Арабский рынок",
+        "audio": "/audio/nationalities-1-arab-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ערבית",
           "niqqud": "עֲרָבִית",
-          "translit": "арави́т"
+          "translit": "арави́т",
+          "audio": "/audio/nationalities-1-arab-form-f.mp3"
         },
         "mp": {
           "he": "ערבים",
           "niqqud": "עֲרָבִים",
-          "translit": "арави́м"
+          "translit": "арави́м",
+          "audio": "/audio/nationalities-1-arab-form-mp.mp3"
         },
         "fp": {
           "he": "ערביות",
           "niqqud": "עֲרָבִיּוֹת",
-          "translit": "аравийо́т"
+          "translit": "аравийо́т",
+          "audio": "/audio/nationalities-1-arab-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-1-arab.webp"
+      "image": "/words/nationalities-1-arab.webp",
+      "audio": "/audio/nationalities-1-arab.mp3"
     }
   ]
 }
