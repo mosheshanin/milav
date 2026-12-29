@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "study-4",
+  "topicId": "study",
+  "section": "nouns",
+  "topic": "Учёба",
+  "number": 4,
+  "free": false,
+  "title": "Учёба и предметы",
+  "words": [
+    {
+      "id": "study-4-studies",
+      "he": "לימודים",
+      "niqqud": "לִימּוּדִים",
+      "translit": "лимуди́м",
+      "ru": "учёба",
+      "gender": "m",
+      "example": {
+        "he": "הלימודים קשים",
+        "translit": "халимудим кашим",
+        "ru": "Учёба трудная"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-studies.webp"
+    },
+    {
+      "id": "study-4-registration",
+      "he": "הרשמה",
+      "niqqud": "הַרְשָׁמָה",
+      "translit": "харшама́",
+      "ru": "запись, регистрация",
+      "gender": "f",
+      "example": {
+        "he": "ההרשמה פתוחה",
+        "translit": "хахаршама птуха",
+        "ru": "Запись открыта"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-registration.webp"
+    },
+    {
+      "id": "study-4-tuition",
+      "he": "שכר לימוד",
+      "niqqud": "שְׂכַר לִימּוּד",
+      "translit": "схар лиму́д",
+      "ru": "плата за обучение",
+      "gender": "m",
+      "example": {
+        "he": "כמה עולה שכר לימוד",
+        "translit": "кама олэ схар лимуд",
+        "ru": "Сколько стоит обучение"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-tuition.webp"
+    },
+    {
+      "id": "study-4-dorms",
+      "he": "מעונות",
+      "niqqud": "מְעוֹנוֹת",
+      "translit": "меоно́т",
+      "ru": "общежитие",
+      "gender": "m",
+      "example": {
+        "he": "הוא גר במעונות",
+        "translit": "ху гар бамеонот",
+        "ru": "Он живёт в общежитии"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-dorms.webp"
+    },
+    {
+      "id": "study-4-research",
+      "he": "מחקר",
+      "niqqud": "מֶחְקָר",
+      "translit": "мехка́р",
+      "ru": "исследование",
+      "gender": "m",
+      "example": {
+        "he": "זה מחקר חדש",
+        "translit": "зэ мехкар хадаш",
+        "ru": "Это новое исследование"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-research.webp"
+    },
+    {
+      "id": "study-4-math",
+      "he": "מתמטיקה",
+      "niqqud": "מָתֶמָטִיקָה",
+      "translit": "матэма́тика",
+      "ru": "математика",
+      "gender": "f",
+      "example": {
+        "he": "מתמטיקה זה קל",
+        "translit": "матэматика зэ каль",
+        "ru": "Математика это легко"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-math.webp"
+    },
+    {
+      "id": "study-4-history",
+      "he": "היסטוריה",
+      "niqqud": "הִיסְטוֹרִיָה",
+      "translit": "хисто́рия",
+      "ru": "история",
+      "gender": "f",
+      "example": {
+        "he": "שיעור היסטוריה",
+        "translit": "шиур хистория",
+        "ru": "Урок истории"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-history.webp"
+    },
+    {
+      "id": "study-4-science",
+      "he": "מדע",
+      "niqqud": "מַדָּע",
+      "translit": "мада́",
+      "ru": "наука",
+      "gender": "m",
+      "example": {
+        "he": "מדע זה מעניין",
+        "translit": "мада зэ меанйен",
+        "ru": "Наука это интересно"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-science.webp"
+    },
+    {
+      "id": "study-4-grammar",
+      "he": "דקדוק",
+      "niqqud": "דִּקְדּוּק",
+      "translit": "дикду́к",
+      "ru": "грамматика",
+      "gender": "m",
+      "example": {
+        "he": "הדקדוק לא קשה",
+        "translit": "хадикдук ло кашэ",
+        "ru": "Грамматика нетрудная"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-grammar.webp"
+    },
+    {
+      "id": "study-4-translation",
+      "he": "תרגום",
+      "niqqud": "תִּרְגּוּם",
+      "translit": "тиргу́м",
+      "ru": "перевод (на другой язык)",
+      "gender": "m",
+      "example": {
+        "he": "צריך תרגום",
+        "translit": "царих тиргум",
+        "ru": "Нужен перевод"
+      },
+      "reviewed": false,
+      "image": "/words/study-4-translation.webp"
+    }
+  ]
+}

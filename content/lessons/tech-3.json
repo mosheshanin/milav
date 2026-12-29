@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "tech-3",
+  "topicId": "tech",
+  "section": "nouns",
+  "topic": "Техника",
+  "number": 3,
+  "free": false,
+  "title": "Техника дома",
+  "words": [
+    {
+      "id": "tech-3-tv",
+      "he": "טלוויזיה",
+      "niqqud": "טֵלֶוִויזְיָה",
+      "translit": "телеви́зия",
+      "ru": "телевизор",
+      "gender": "f",
+      "example": {
+        "he": "הטלוויזיה בסלון",
+        "translit": "хателевизия басалон",
+        "ru": "Телевизор в гостиной"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-tv.webp"
+    },
+    {
+      "id": "tech-3-aircon",
+      "he": "מזגן",
+      "niqqud": "מַזְגָּן",
+      "translit": "мазга́н",
+      "ru": "кондиционер",
+      "gender": "m",
+      "example": {
+        "he": "המזגן עובד",
+        "translit": "хамазган овэд",
+        "ru": "Кондиционер работает"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-aircon.webp"
+    },
+    {
+      "id": "tech-3-remote",
+      "he": "שלט",
+      "niqqud": "שֶׁלֶט",
+      "translit": "ше́лет",
+      "ru": "пульт, вывеска",
+      "gender": "m",
+      "example": {
+        "he": "איפה השלט",
+        "translit": "эйфо хашелет",
+        "ru": "Где пульт"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-remote.webp"
+    },
+    {
+      "id": "tech-3-washer",
+      "he": "מכונת כביסה",
+      "niqqud": "מְכוֹנַת כְּבִיסָה",
+      "translit": "мехона́т квиса́",
+      "ru": "стиральная машина",
+      "gender": "f",
+      "example": {
+        "he": "יש מכונת כביסה",
+        "translit": "йеш мехонат квиса",
+        "ru": "Есть стиральная машина"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-washer.webp"
+    },
+    {
+      "id": "tech-3-dishwasher",
+      "he": "מדיח",
+      "niqqud": "מֵדִיחַ",
+      "translit": "меди́ах",
+      "ru": "посудомоечная машина",
+      "gender": "m",
+      "example": {
+        "he": "המדיח מלא",
+        "translit": "хамедиах мале",
+        "ru": "Посудомойка полная"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-dishwasher.webp"
+    },
+    {
+      "id": "tech-3-vacuum",
+      "he": "שואב אבק",
+      "niqqud": "שׁוֹאֵב אָבָק",
+      "translit": "шоэ́в ава́к",
+      "ru": "пылесос",
+      "gender": "m",
+      "example": {
+        "he": "יש לנו שואב אבק",
+        "translit": "йеш лану шоэв авак",
+        "ru": "У нас есть пылесос"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-vacuum.webp"
+    },
+    {
+      "id": "tech-3-microwave",
+      "he": "מיקרוגל",
+      "niqqud": "מִיקְרוֹגַל",
+      "translit": "ми́крогаль",
+      "ru": "микроволновка",
+      "gender": "m",
+      "example": {
+        "he": "לחמם במיקרוגל",
+        "translit": "лехамем бамикрогаль",
+        "ru": "Разогреть в микроволновке"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-microwave.webp"
+    },
+    {
+      "id": "tech-3-fan",
+      "he": "מאוורר",
+      "niqqud": "מְאַוְורֵר",
+      "translit": "меавре́р",
+      "ru": "вентилятор",
+      "gender": "m",
+      "example": {
+        "he": "תדליק את המאוורר",
+        "translit": "тадлик эт хамеаврер",
+        "ru": "Включи вентилятор"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-fan.webp"
+    },
+    {
+      "id": "tech-3-iron",
+      "he": "מגהץ",
+      "niqqud": "מַגְהֵץ",
+      "translit": "магхе́ц",
+      "ru": "утюг",
+      "gender": "m",
+      "example": {
+        "he": "המגהץ חם",
+        "translit": "хамагхец хам",
+        "ru": "Утюг горячий"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-iron.webp"
+    },
+    {
+      "id": "tech-3-boiler",
+      "he": "דוד שמש",
+      "niqqud": "דּוּד שֶׁמֶשׁ",
+      "translit": "дуд ше́меш",
+      "ru": "солнечный бойлер",
+      "gender": "m",
+      "example": {
+        "he": "יש לנו דוד שמש",
+        "translit": "йеш лану дуд шемеш",
+        "ru": "У нас солнечный бойлер"
+      },
+      "reviewed": false,
+      "image": "/words/tech-3-boiler.webp"
+    }
+  ]
+}

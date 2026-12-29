@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "gov-4",
+  "topicId": "gov",
+  "section": "nouns",
+  "topic": "Учреждения Израиля",
+  "number": 4,
+  "free": false,
+  "title": "Налоги и права",
+  "words": [
+    {
+      "id": "gov-4-tax",
+      "he": "מס",
+      "niqqud": "מַס",
+      "translit": "мас",
+      "ru": "налог",
+      "gender": "m",
+      "example": {
+        "he": "המס גבוה",
+        "translit": "хамас гавоа",
+        "ru": "Налог высокий"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-tax.webp"
+    },
+    {
+      "id": "gov-4-arnona",
+      "he": "ארנונה",
+      "niqqud": "אַרְנוֹנָה",
+      "translit": "арнона́",
+      "ru": "муниципальный налог на жильё",
+      "gender": "f",
+      "example": {
+        "he": "אנחנו משלמים ארנונה",
+        "translit": "анахну мешальмим арнона",
+        "ru": "Мы платим арнону"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-arnona.webp"
+    },
+    {
+      "id": "gov-4-fine",
+      "he": "קנס",
+      "niqqud": "קְנָס",
+      "translit": "кнас",
+      "ru": "штраф",
+      "gender": "m",
+      "example": {
+        "he": "קיבלתי קנס",
+        "translit": "кибальти кнас",
+        "ru": "Мне пришёл штраф"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-fine.webp"
+    },
+    {
+      "id": "gov-4-appeal",
+      "he": "ערעור",
+      "niqqud": "עִרְעוּר",
+      "translit": "иру́р",
+      "ru": "апелляция",
+      "gender": "m",
+      "example": {
+        "he": "אפשר להגיש ערעור",
+        "translit": "эфшар лехагиш ирур",
+        "ru": "Можно подать апелляцию"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-appeal.webp"
+    },
+    {
+      "id": "gov-4-allowance",
+      "he": "קצבה",
+      "niqqud": "קִצְבָּה",
+      "translit": "кицба́",
+      "ru": "пособие",
+      "gender": "f",
+      "example": {
+        "he": "היא מקבלת קצבה",
+        "translit": "хи мекабелет кицба",
+        "ru": "Она получает пособие"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-allowance.webp"
+    },
+    {
+      "id": "gov-4-grant",
+      "he": "מענק",
+      "niqqud": "מַעֲנָק",
+      "translit": "маана́к",
+      "ru": "грант, разовая выплата",
+      "gender": "m",
+      "example": {
+        "he": "קיבלנו מענק",
+        "translit": "кибальну маанак",
+        "ru": "Мы получили грант"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-grant.webp"
+    },
+    {
+      "id": "gov-4-eligibility",
+      "he": "זכאות",
+      "niqqud": "זַכָּאוּת",
+      "translit": "закау́т",
+      "ru": "право на льготу",
+      "gender": "f",
+      "example": {
+        "he": "יש לך זכאות",
+        "translit": "йеш леха закаут",
+        "ru": "У тебя есть право на льготу"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-eligibility.webp"
+    },
+    {
+      "id": "gov-4-rights",
+      "he": "זכויות",
+      "niqqud": "זְכוּיוֹת",
+      "translit": "зхуйо́т",
+      "ru": "права",
+      "gender": "f",
+      "example": {
+        "he": "אלה זכויות שלך",
+        "translit": "эле зхуйот шельха",
+        "ru": "Это твои права"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-rights.webp"
+    },
+    {
+      "id": "gov-4-law",
+      "he": "חוק",
+      "niqqud": "חוֹק",
+      "translit": "хок",
+      "ru": "закон",
+      "gender": "m",
+      "example": {
+        "he": "זה לפי החוק",
+        "translit": "зэ лефи хахок",
+        "ru": "Это по закону"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-law.webp"
+    },
+    {
+      "id": "gov-4-interior",
+      "he": "משרד הפנים",
+      "niqqud": "מִשְׂרַד הַפְּנִים",
+      "translit": "мисра́д хапни́м",
+      "ru": "министерство внутренних дел",
+      "gender": "m",
+      "example": {
+        "he": "התור במשרד הפנים",
+        "translit": "хатор бемисрад хапним",
+        "ru": "Очередь в министерстве внутренних дел"
+      },
+      "reviewed": false,
+      "image": "/words/gov-4-interior.webp"
+    }
+  ]
+}

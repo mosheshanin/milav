@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "work-6",
+  "topicId": "work",
+  "section": "nouns",
+  "topic": "Работа",
+  "number": 6,
+  "free": false,
+  "title": "Поиск работы",
+  "words": [
+    {
+      "id": "work-6-position",
+      "he": "משרה",
+      "niqqud": "מִשְׂרָה",
+      "translit": "мисра́",
+      "ru": "вакансия",
+      "gender": "f",
+      "example": {
+        "he": "יש משרה פנויה",
+        "translit": "йеш мисра пнуя",
+        "ru": "Есть свободная вакансия"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-position.webp"
+    },
+    {
+      "id": "work-6-candidate",
+      "he": "מועמד",
+      "niqqud": "מוֹעֲמָד",
+      "translit": "моама́д",
+      "ru": "кандидат",
+      "gender": "m",
+      "example": {
+        "he": "הוא מועמד טוב",
+        "translit": "ху моамад тов",
+        "ru": "Он хороший кандидат"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-candidate.webp"
+    },
+    {
+      "id": "work-6-cv",
+      "he": "קורות חיים",
+      "niqqud": "קוֹרוֹת חַיִּים",
+      "translit": "коро́т хайи́м",
+      "ru": "резюме",
+      "gender": "m",
+      "example": {
+        "he": "צריך לשלוח קורות חיים",
+        "translit": "царих лишлоах корот хайим",
+        "ru": "Нужно отправить резюме"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-cv.webp"
+    },
+    {
+      "id": "work-6-role",
+      "he": "תפקיד",
+      "niqqud": "תַּפְקִיד",
+      "translit": "тафки́д",
+      "ru": "должность, роль",
+      "gender": "m",
+      "example": {
+        "he": "זה תפקיד חדש",
+        "translit": "зэ тафкид хадаш",
+        "ru": "Это новая должность"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-role.webp"
+    },
+    {
+      "id": "work-6-agreement",
+      "he": "הסכם",
+      "niqqud": "הֶסְכֵּם",
+      "translit": "хэске́м",
+      "ru": "соглашение",
+      "gender": "m",
+      "example": {
+        "he": "חתמנו על הסכם",
+        "translit": "хатамну аль хэскем",
+        "ru": "Мы подписали соглашение"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-agreement.webp"
+    },
+    {
+      "id": "work-6-internship",
+      "he": "התמחות",
+      "niqqud": "הִתְמַחוּת",
+      "translit": "хитмаху́т",
+      "ru": "стажировка, специализация",
+      "gender": "f",
+      "example": {
+        "he": "יש לה התמחות",
+        "translit": "йеш ла хитмахут",
+        "ru": "У неё стажировка"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-internship.webp"
+    },
+    {
+      "id": "work-6-sick-days",
+      "he": "ימי מחלה",
+      "niqqud": "יְמֵי מַחֲלָה",
+      "translit": "йме махала́",
+      "ru": "больничные дни",
+      "gender": "m",
+      "example": {
+        "he": "יש לי ימי מחלה",
+        "translit": "йеш ли йме махала",
+        "ru": "У меня есть больничные дни"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-sick-days.webp"
+    },
+    {
+      "id": "work-6-reserve",
+      "he": "מילואים",
+      "niqqud": "מִילּוּאִים",
+      "translit": "милуи́м",
+      "ru": "военные сборы резервистов",
+      "gender": "m",
+      "example": {
+        "he": "הוא במילואים",
+        "translit": "ху бемилуим",
+        "ru": "Он на военных сборах"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-reserve.webp"
+    },
+    {
+      "id": "work-6-employee",
+      "he": "שכיר",
+      "niqqud": "שָׂכִיר",
+      "translit": "сахи́р",
+      "ru": "наёмный работник",
+      "gender": "m",
+      "example": {
+        "he": "הוא שכיר",
+        "translit": "ху сахир",
+        "ru": "Он работает по найму"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-employee.webp"
+    },
+    {
+      "id": "work-6-self-employed",
+      "he": "עצמאי",
+      "niqqud": "עַצְמָאִי",
+      "translit": "ацмаи́",
+      "ru": "самозанятый",
+      "gender": "m",
+      "example": {
+        "he": "אח שלי עצמאי",
+        "translit": "ах шели ацмаи",
+        "ru": "Мой брат самозанятый"
+      },
+      "reviewed": false,
+      "image": "/words/work-6-self-employed.webp"
+    }
+  ]
+}

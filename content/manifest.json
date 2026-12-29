@@ -988,6 +988,23 @@
       "v": "e22c81ebec"
     },
     {
+      "id": "gov-4",
+      "topicId": "gov",
+      "section": "nouns",
+      "topic": "Учреждения Израиля",
+      "number": 4,
+      "free": false,
+      "title": "Налоги и права",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "c4ac51e94a"
+    },
+    {
       "id": "hifil-1",
       "topicId": "hifil",
       "section": "verbs",
@@ -1241,6 +1258,23 @@
         "type"
       ],
       "v": "97b4bf2b80"
+    },
+    {
+      "id": "jobs-1",
+      "topicId": "jobs",
+      "section": "verbs",
+      "topic": "Дела на работе",
+      "number": 1,
+      "free": true,
+      "title": "Наём и увольнение",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "12bf46cf1a"
     },
     {
       "id": "kitchen-1",
@@ -2110,6 +2144,23 @@
       "v": "9944424924"
     },
     {
+      "id": "study-4",
+      "topicId": "study",
+      "section": "nouns",
+      "topic": "Учёба",
+      "number": 4,
+      "free": false,
+      "title": "Учёба и предметы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "4bd4cecef3"
+    },
+    {
       "id": "taste-1",
       "topicId": "taste",
       "section": "adjectives",
@@ -2159,6 +2210,23 @@
         "type"
       ],
       "v": "c19bcda687"
+    },
+    {
+      "id": "tech-3",
+      "topicId": "tech",
+      "section": "nouns",
+      "topic": "Техника",
+      "number": 3,
+      "free": false,
+      "title": "Техника дома",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "d85ec2e6ee"
     },
     {
       "id": "time-1",
@@ -2433,6 +2501,23 @@
       "v": "7adf32c758"
     },
     {
+      "id": "work-6",
+      "topicId": "work",
+      "section": "nouns",
+      "topic": "Работа",
+      "number": 6,
+      "free": false,
+      "title": "Поиск работы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "529d5dcd2a"
+    },
+    {
       "id": "yesno-1",
       "topicId": "yesno",
       "section": "basics",
@@ -2468,8 +2553,8 @@
     }
   ],
   "info": {
-    "totalWords": 1370,
-    "totalLessons": 143,
+    "totalWords": 1420,
+    "totalLessons": 148,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2612,7 +2697,8 @@
         "lessonIds": [
           "gov-1",
           "gov-2",
-          "gov-3"
+          "gov-3",
+          "gov-4"
         ]
       },
       {
@@ -2652,6 +2738,13 @@
           "home-4",
           "home-5",
           "home-6"
+        ]
+      },
+      {
+        "id": "jobs",
+        "title": "Дела на работе",
+        "lessonIds": [
+          "jobs-1"
         ]
       },
       {
@@ -2810,7 +2903,8 @@
         "lessonIds": [
           "study-1",
           "study-2",
-          "study-3"
+          "study-3",
+          "study-4"
         ]
       },
       {
@@ -2825,7 +2919,8 @@
         "title": "Техника",
         "lessonIds": [
           "tech-1",
-          "tech-2"
+          "tech-2",
+          "tech-3"
         ]
       },
       {
@@ -2859,7 +2954,8 @@
           "work-2",
           "work-3",
           "work-4",
-          "work-5"
+          "work-5",
+          "work-6"
         ]
       },
       {
