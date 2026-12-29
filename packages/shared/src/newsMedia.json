@@ -515,5 +515,21 @@
       "height": 1688,
       "bytes": 133601
     }
+  ],
+  "2026-12-29-team-lessons": [
+    {
+      "file": "news/2026-12-29-team-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 169401
+    },
+    {
+      "file": "news/2026-12-29-team-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 156148
+    }
   ]
 }
