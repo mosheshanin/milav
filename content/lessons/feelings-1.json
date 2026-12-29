@@ -18,10 +18,12 @@
       "example": {
         "he": "איזו שמחה",
         "translit": "эйзо симха",
-        "ru": "Какая радость"
+        "ru": "Какая радость",
+        "audio": "/audio/feelings-1-joy-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-joy.webp"
+      "image": "/words/feelings-1-joy.webp",
+      "audio": "/audio/feelings-1-joy.mp3"
     },
     {
       "id": "feelings-1-sadness",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זה עצב גדול",
         "translit": "зэ эцев гадоль",
-        "ru": "Это большая грусть"
+        "ru": "Это большая грусть",
+        "audio": "/audio/feelings-1-sadness-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-sadness.webp"
+      "image": "/words/feelings-1-sadness.webp",
+      "audio": "/audio/feelings-1-sadness.mp3"
     },
     {
       "id": "feelings-1-anger",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הכעס עבר",
         "translit": "хакаас авар",
-        "ru": "Злость прошла"
+        "ru": "Злость прошла",
+        "audio": "/audio/feelings-1-anger-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-anger.webp"
+      "image": "/words/feelings-1-anger.webp",
+      "audio": "/audio/feelings-1-anger.mp3"
     },
     {
       "id": "feelings-1-fear",
@@ -63,10 +69,12 @@
       "example": {
         "he": "יש לי פחד גבהים",
         "translit": "йеш ли пахад гвахим",
-        "ru": "У меня страх высоты"
+        "ru": "У меня страх высоты",
+        "audio": "/audio/feelings-1-fear-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-fear.webp"
+      "image": "/words/feelings-1-fear.webp",
+      "audio": "/audio/feelings-1-fear.mp3"
     },
     {
       "id": "feelings-1-hope",
@@ -78,10 +86,12 @@
       "example": {
         "he": "תמיד יש תקווה",
         "translit": "тамид йеш тиква",
-        "ru": "Надежда есть всегда"
+        "ru": "Надежда есть всегда",
+        "audio": "/audio/feelings-1-hope-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-hope.webp"
+      "image": "/words/feelings-1-hope.webp",
+      "audio": "/audio/feelings-1-hope.mp3"
     },
     {
       "id": "feelings-1-surprise",
@@ -93,10 +103,12 @@
       "example": {
         "he": "זו הפתעה טובה",
         "translit": "зо хафтаа това",
-        "ru": "Это приятный сюрприз"
+        "ru": "Это приятный сюрприз",
+        "audio": "/audio/feelings-1-surprise-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-surprise.webp"
+      "image": "/words/feelings-1-surprise.webp",
+      "audio": "/audio/feelings-1-surprise.mp3"
     },
     {
       "id": "feelings-1-pride",
@@ -108,10 +120,12 @@
       "example": {
         "he": "זו גאווה גדולה",
         "translit": "зо гаава гдола",
-        "ru": "Это большая гордость"
+        "ru": "Это большая гордость",
+        "audio": "/audio/feelings-1-pride-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-pride.webp"
+      "image": "/words/feelings-1-pride.webp",
+      "audio": "/audio/feelings-1-pride.mp3"
     },
     {
       "id": "feelings-1-shame",
@@ -123,10 +137,12 @@
       "example": {
         "he": "איזו בושה",
         "translit": "эйзо буша",
-        "ru": "Какой стыд"
+        "ru": "Какой стыд",
+        "audio": "/audio/feelings-1-shame-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-shame.webp"
+      "image": "/words/feelings-1-shame.webp",
+      "audio": "/audio/feelings-1-shame.mp3"
     },
     {
       "id": "feelings-1-letdown",
@@ -138,10 +154,12 @@
       "example": {
         "he": "זו הייתה אכזבה",
         "translit": "зо хайета ахзава",
-        "ru": "Это было разочарование"
+        "ru": "Это было разочарование",
+        "audio": "/audio/feelings-1-letdown-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-letdown.webp"
+      "image": "/words/feelings-1-letdown.webp",
+      "audio": "/audio/feelings-1-letdown.mp3"
     },
     {
       "id": "feelings-1-longing",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש לי געגועים הביתה",
         "translit": "йеш ли гаагуим хабайта",
-        "ru": "Я скучаю по дому"
+        "ru": "Я скучаю по дому",
+        "audio": "/audio/feelings-1-longing-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-1-longing.webp"
+      "image": "/words/feelings-1-longing.webp",
+      "audio": "/audio/feelings-1-longing.mp3"
     }
   ]
 }

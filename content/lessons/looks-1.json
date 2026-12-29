@@ -17,27 +17,32 @@
       "example": {
         "he": "הוא גבוה ורזה",
         "translit": "ху гавоа вэразэ",
-        "ru": "Он высокий и худой"
+        "ru": "Он высокий и худой",
+        "audio": "/audio/looks-1-thin-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "רזה",
           "niqqud": "רָזָה",
-          "translit": "раза́"
+          "translit": "раза́",
+          "audio": "/audio/looks-1-thin-form-f.mp3"
         },
         "mp": {
           "he": "רזים",
           "niqqud": "רָזִים",
-          "translit": "рази́м"
+          "translit": "рази́м",
+          "audio": "/audio/looks-1-thin-form-mp.mp3"
         },
         "fp": {
           "he": "רזות",
           "niqqud": "רָזוֹת",
-          "translit": "разо́т"
+          "translit": "разо́т",
+          "audio": "/audio/looks-1-thin-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-thin.webp"
+      "image": "/words/looks-1-thin.webp",
+      "audio": "/audio/looks-1-thin.mp3"
     },
     {
       "id": "looks-1-cute",
@@ -48,27 +53,32 @@
       "example": {
         "he": "תינוק חמוד",
         "translit": "тинок хамуд",
-        "ru": "Милый малыш"
+        "ru": "Милый малыш",
+        "audio": "/audio/looks-1-cute-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "חמודה",
           "niqqud": "חֲמוּדָה",
-          "translit": "хамуда́"
+          "translit": "хамуда́",
+          "audio": "/audio/looks-1-cute-form-f.mp3"
         },
         "mp": {
           "he": "חמודים",
           "niqqud": "חֲמוּדִים",
-          "translit": "хамуди́м"
+          "translit": "хамуди́м",
+          "audio": "/audio/looks-1-cute-form-mp.mp3"
         },
         "fp": {
           "he": "חמודות",
           "niqqud": "חֲמוּדוֹת",
-          "translit": "хамудо́т"
+          "translit": "хамудо́т",
+          "audio": "/audio/looks-1-cute-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-cute.webp"
+      "image": "/words/looks-1-cute.webp",
+      "audio": "/audio/looks-1-cute.mp3"
     },
     {
       "id": "looks-1-ugly",
@@ -79,27 +89,32 @@
       "example": {
         "he": "בניין מכוער",
         "translit": "биньян мехоар",
-        "ru": "Некрасивое здание"
+        "ru": "Некрасивое здание",
+        "audio": "/audio/looks-1-ugly-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מכוערת",
           "niqqud": "מְכוֹעֶרֶת",
-          "translit": "мехоэ́рет"
+          "translit": "мехоэ́рет",
+          "audio": "/audio/looks-1-ugly-form-f.mp3"
         },
         "mp": {
           "he": "מכוערים",
           "niqqud": "מְכוֹעָרִים",
-          "translit": "мехоари́м"
+          "translit": "мехоари́м",
+          "audio": "/audio/looks-1-ugly-form-mp.mp3"
         },
         "fp": {
           "he": "מכוערות",
           "niqqud": "מְכוֹעָרוֹת",
-          "translit": "мехоаро́т"
+          "translit": "мехоаро́т",
+          "audio": "/audio/looks-1-ugly-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-ugly.webp"
+      "image": "/words/looks-1-ugly.webp",
+      "audio": "/audio/looks-1-ugly.mp3"
     },
     {
       "id": "looks-1-blond",
@@ -110,27 +125,32 @@
       "example": {
         "he": "ילד בלונדיני",
         "translit": "елед блондини",
-        "ru": "Светловолосый мальчик"
+        "ru": "Светловолосый мальчик",
+        "audio": "/audio/looks-1-blond-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "בלונדינית",
           "niqqud": "בְּלוֹנְדִּינִית",
-          "translit": "блонди́нит"
+          "translit": "блонди́нит",
+          "audio": "/audio/looks-1-blond-form-f.mp3"
         },
         "mp": {
           "he": "בלונדינים",
           "niqqud": "בְּלוֹנְדִּינִים",
-          "translit": "блонди́ним"
+          "translit": "блонди́ним",
+          "audio": "/audio/looks-1-blond-form-mp.mp3"
         },
         "fp": {
           "he": "בלונדיניות",
           "niqqud": "בְּלוֹנְדִּינִיּוֹת",
-          "translit": "блондинийо́т"
+          "translit": "блондинийо́т",
+          "audio": "/audio/looks-1-blond-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-blond.webp"
+      "image": "/words/looks-1-blond.webp",
+      "audio": "/audio/looks-1-blond.mp3"
     },
     {
       "id": "looks-1-dark",
@@ -141,27 +161,32 @@
       "example": {
         "he": "בחור שחרחר",
         "translit": "бахур шхархар",
-        "ru": "Смуглый парень"
+        "ru": "Смуглый парень",
+        "audio": "/audio/looks-1-dark-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "שחרחרת",
           "niqqud": "שְׁחַרְחֹרֶת",
-          "translit": "шхархо́рет"
+          "translit": "шхархо́рет",
+          "audio": "/audio/looks-1-dark-form-f.mp3"
         },
         "mp": {
           "he": "שחרחרים",
           "niqqud": "שְׁחַרְחָרִים",
-          "translit": "шхархари́м"
+          "translit": "шхархари́м",
+          "audio": "/audio/looks-1-dark-form-mp.mp3"
         },
         "fp": {
           "he": "שחרחרות",
           "niqqud": "שְׁחַרְחָרוֹת",
-          "translit": "шхархаро́т"
+          "translit": "шхархаро́т",
+          "audio": "/audio/looks-1-dark-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-dark.webp"
+      "image": "/words/looks-1-dark.webp",
+      "audio": "/audio/looks-1-dark.mp3"
     },
     {
       "id": "looks-1-bald",
@@ -172,27 +197,32 @@
       "example": {
         "he": "אבא שלי קירח",
         "translit": "аба шели кэрэах",
-        "ru": "Мой папа лысый"
+        "ru": "Мой папа лысый",
+        "audio": "/audio/looks-1-bald-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "קירחת",
           "niqqud": "קֵירַחַת",
-          "translit": "кэра́хат"
+          "translit": "кэра́хат",
+          "audio": "/audio/looks-1-bald-form-f.mp3"
         },
         "mp": {
           "he": "קירחים",
           "niqqud": "קֵירְחִים",
-          "translit": "кэрхи́м"
+          "translit": "кэрхи́м",
+          "audio": "/audio/looks-1-bald-form-mp.mp3"
         },
         "fp": {
           "he": "קירחות",
           "niqqud": "קֵירְחוֹת",
-          "translit": "кэрхо́т"
+          "translit": "кэрхо́т",
+          "audio": "/audio/looks-1-bald-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-bald.webp"
+      "image": "/words/looks-1-bald.webp",
+      "audio": "/audio/looks-1-bald.mp3"
     },
     {
       "id": "looks-1-curly",
@@ -203,27 +233,32 @@
       "example": {
         "he": "שיער מתולתל",
         "translit": "сэар метульталь",
-        "ru": "Кудрявые волосы"
+        "ru": "Кудрявые волосы",
+        "audio": "/audio/looks-1-curly-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מתולתלת",
           "niqqud": "מְתוּלְתֶּלֶת",
-          "translit": "метульте́лет"
+          "translit": "метульте́лет",
+          "audio": "/audio/looks-1-curly-form-f.mp3"
         },
         "mp": {
           "he": "מתולתלים",
           "niqqud": "מְתוּלְתָּלִים",
-          "translit": "метультали́м"
+          "translit": "метультали́м",
+          "audio": "/audio/looks-1-curly-form-mp.mp3"
         },
         "fp": {
           "he": "מתולתלות",
           "niqqud": "מְתוּלְתָּלוֹת",
-          "translit": "метультало́т"
+          "translit": "метультало́т",
+          "audio": "/audio/looks-1-curly-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-curly.webp"
+      "image": "/words/looks-1-curly.webp",
+      "audio": "/audio/looks-1-curly.mp3"
     },
     {
       "id": "looks-1-old",
@@ -234,27 +269,32 @@
       "example": {
         "he": "כלב זקן",
         "translit": "келев закен",
-        "ru": "Старая собака"
+        "ru": "Старая собака",
+        "audio": "/audio/looks-1-old-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "זקנה",
           "niqqud": "זְקֵנָה",
-          "translit": "зкена́"
+          "translit": "зкена́",
+          "audio": "/audio/looks-1-old-form-f.mp3"
         },
         "mp": {
           "he": "זקנים",
           "niqqud": "זְקֵנִים",
-          "translit": "зкени́м"
+          "translit": "зкени́м",
+          "audio": "/audio/looks-1-old-form-mp.mp3"
         },
         "fp": {
           "he": "זקנות",
           "niqqud": "זְקֵנוֹת",
-          "translit": "зкено́т"
+          "translit": "зкено́т",
+          "audio": "/audio/looks-1-old-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-old.webp"
+      "image": "/words/looks-1-old.webp",
+      "audio": "/audio/looks-1-old.mp3"
     },
     {
       "id": "looks-1-muscular",
@@ -265,27 +305,32 @@
       "example": {
         "he": "הוא מאוד שרירי",
         "translit": "ху меод шрири",
-        "ru": "Он очень мускулистый"
+        "ru": "Он очень мускулистый",
+        "audio": "/audio/looks-1-muscular-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "שרירית",
           "niqqud": "שְׁרִירִית",
-          "translit": "шрири́т"
+          "translit": "шрири́т",
+          "audio": "/audio/looks-1-muscular-form-f.mp3"
         },
         "mp": {
           "he": "שריריים",
           "niqqud": "שְׁרִירִיִּים",
-          "translit": "шририи́м"
+          "translit": "шририи́м",
+          "audio": "/audio/looks-1-muscular-form-mp.mp3"
         },
         "fp": {
           "he": "שריריות",
           "niqqud": "שְׁרִירִיּוֹת",
-          "translit": "шририйо́т"
+          "translit": "шририйо́т",
+          "audio": "/audio/looks-1-muscular-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-muscular.webp"
+      "image": "/words/looks-1-muscular.webp",
+      "audio": "/audio/looks-1-muscular.mp3"
     },
     {
       "id": "looks-1-ginger",
@@ -296,27 +341,32 @@
       "example": {
         "he": "חתול אדמוני",
         "translit": "хатуль адмони",
-        "ru": "Рыжий кот"
+        "ru": "Рыжий кот",
+        "audio": "/audio/looks-1-ginger-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אדמונית",
           "niqqud": "אַדְמוֹנִית",
-          "translit": "адмони́т"
+          "translit": "адмони́т",
+          "audio": "/audio/looks-1-ginger-form-f.mp3"
         },
         "mp": {
           "he": "אדמוניים",
           "niqqud": "אַדְמוֹנִיִּים",
-          "translit": "адмонии́м"
+          "translit": "адмонии́м",
+          "audio": "/audio/looks-1-ginger-form-mp.mp3"
         },
         "fp": {
           "he": "אדמוניות",
           "niqqud": "אַדְמוֹנִיּוֹת",
-          "translit": "адмонийо́т"
+          "translit": "адмонийо́т",
+          "audio": "/audio/looks-1-ginger-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-1-ginger.webp"
+      "image": "/words/looks-1-ginger.webp",
+      "audio": "/audio/looks-1-ginger.mp3"
     }
   ]
 }

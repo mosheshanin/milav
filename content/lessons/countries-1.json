@@ -18,10 +18,12 @@
       "example": {
         "he": "זו מדינה קטנה",
         "translit": "зо медина ктана",
-        "ru": "Это маленькая страна"
+        "ru": "Это маленькая страна",
+        "audio": "/audio/countries-1-state-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-state.webp"
+      "image": "/words/countries-1-state.webp",
+      "audio": "/audio/countries-1-state.mp3"
     },
     {
       "id": "countries-1-language",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זו שפה יפה",
         "translit": "зо сафа яфа",
-        "ru": "Это красивый язык"
+        "ru": "Это красивый язык",
+        "audio": "/audio/countries-1-language-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-language.webp"
+      "image": "/words/countries-1-language.webp",
+      "audio": "/audio/countries-1-language.mp3"
     },
     {
       "id": "countries-1-border",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הגבול סגור",
         "translit": "хагвуль сагур",
-        "ru": "Граница закрыта"
+        "ru": "Граница закрыта",
+        "audio": "/audio/countries-1-border-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-border.webp"
+      "image": "/words/countries-1-border.webp",
+      "audio": "/audio/countries-1-border.mp3"
     },
     {
       "id": "countries-1-russia",
@@ -63,10 +69,12 @@
       "example": {
         "he": "אני מרוסיה",
         "translit": "ани мерусия",
-        "ru": "Я из России"
+        "ru": "Я из России",
+        "audio": "/audio/countries-1-russia-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-russia.webp"
+      "image": "/words/countries-1-russia.webp",
+      "audio": "/audio/countries-1-russia.mp3"
     },
     {
       "id": "countries-1-ukraine",
@@ -78,10 +86,12 @@
       "example": {
         "he": "היא מאוקראינה",
         "translit": "хи меукраина",
-        "ru": "Она из Украины"
+        "ru": "Она из Украины",
+        "audio": "/audio/countries-1-ukraine-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-ukraine.webp"
+      "image": "/words/countries-1-ukraine.webp",
+      "audio": "/audio/countries-1-ukraine.mp3"
     },
     {
       "id": "countries-1-usa",
@@ -93,10 +103,12 @@
       "example": {
         "he": "טיסה לארצות הברית",
         "translit": "тиса леарцот хабрит",
-        "ru": "Рейс в США"
+        "ru": "Рейс в США",
+        "audio": "/audio/countries-1-usa-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-usa.webp"
+      "image": "/words/countries-1-usa.webp",
+      "audio": "/audio/countries-1-usa.mp3"
     },
     {
       "id": "countries-1-england",
@@ -108,10 +120,12 @@
       "example": {
         "he": "לונדון באנגליה",
         "translit": "лондон беанглия",
-        "ru": "Лондон в Англии"
+        "ru": "Лондон в Англии",
+        "audio": "/audio/countries-1-england-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-england.webp"
+      "image": "/words/countries-1-england.webp",
+      "audio": "/audio/countries-1-england.mp3"
     },
     {
       "id": "countries-1-france",
@@ -123,10 +137,12 @@
       "example": {
         "he": "פריז בצרפת",
         "translit": "париз бецарфат",
-        "ru": "Париж во Франции"
+        "ru": "Париж во Франции",
+        "audio": "/audio/countries-1-france-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-france.webp"
+      "image": "/words/countries-1-france.webp",
+      "audio": "/audio/countries-1-france.mp3"
     },
     {
       "id": "countries-1-germany",
@@ -138,10 +154,12 @@
       "example": {
         "he": "הוא גר בגרמניה",
         "translit": "ху гар бегермания",
-        "ru": "Он живёт в Германии"
+        "ru": "Он живёт в Германии",
+        "audio": "/audio/countries-1-germany-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-germany.webp"
+      "image": "/words/countries-1-germany.webp",
+      "audio": "/audio/countries-1-germany.mp3"
     },
     {
       "id": "countries-1-italy",
@@ -153,10 +171,12 @@
       "example": {
         "he": "חופשה באיטליה",
         "translit": "хуфша беиталия",
-        "ru": "Отпуск в Италии"
+        "ru": "Отпуск в Италии",
+        "audio": "/audio/countries-1-italy-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/countries-1-italy.webp"
+      "image": "/words/countries-1-italy.webp",
+      "audio": "/audio/countries-1-italy.mp3"
     }
   ]
 }

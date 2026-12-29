@@ -18,10 +18,12 @@
       "example": {
         "he": "זה יער ירוק",
         "translit": "зэ яар ярок",
-        "ru": "Это зелёный лес"
+        "ru": "Это зелёный лес",
+        "audio": "/audio/nature-3-forest-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-forest.webp"
+      "image": "/words/nature-3-forest.webp",
+      "audio": "/audio/nature-3-forest.mp3"
     },
     {
       "id": "nature-3-desert",
@@ -33,10 +35,12 @@
       "example": {
         "he": "המדבר חם",
         "translit": "хамидбар хам",
-        "ru": "В пустыне жарко"
+        "ru": "В пустыне жарко",
+        "audio": "/audio/nature-3-desert-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-desert.webp"
+      "image": "/words/nature-3-desert.webp",
+      "audio": "/audio/nature-3-desert.mp3"
     },
     {
       "id": "nature-3-star",
@@ -48,10 +52,12 @@
       "example": {
         "he": "יש כוכב בשמיים",
         "translit": "йеш кохав башамаим",
-        "ru": "В небе есть звезда"
+        "ru": "В небе есть звезда",
+        "audio": "/audio/nature-3-star-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-star.webp"
+      "image": "/words/nature-3-star.webp",
+      "audio": "/audio/nature-3-star.mp3"
     },
     {
       "id": "nature-3-moon",
@@ -63,10 +69,12 @@
       "example": {
         "he": "הירח מלא",
         "translit": "хаярэах мале",
-        "ru": "Луна полная"
+        "ru": "Луна полная",
+        "audio": "/audio/nature-3-moon-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-moon.webp"
+      "image": "/words/nature-3-moon.webp",
+      "audio": "/audio/nature-3-moon.mp3"
     },
     {
       "id": "nature-3-soil",
@@ -78,10 +86,12 @@
       "example": {
         "he": "האדמה יבשה",
         "translit": "хаадама йевеша",
-        "ru": "Земля сухая"
+        "ru": "Земля сухая",
+        "audio": "/audio/nature-3-soil-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-soil.webp"
+      "image": "/words/nature-3-soil.webp",
+      "audio": "/audio/nature-3-soil.mp3"
     },
     {
       "id": "nature-3-rock",
@@ -93,10 +103,12 @@
       "example": {
         "he": "זה סלע גדול",
         "translit": "зэ сэла гадоль",
-        "ru": "Это большая скала"
+        "ru": "Это большая скала",
+        "audio": "/audio/nature-3-rock-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-rock.webp"
+      "image": "/words/nature-3-rock.webp",
+      "audio": "/audio/nature-3-rock.mp3"
     },
     {
       "id": "nature-3-hill",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הבית על גבעה",
         "translit": "хабайт аль гива",
-        "ru": "Дом на холме"
+        "ru": "Дом на холме",
+        "audio": "/audio/nature-3-hill-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-hill.webp"
+      "image": "/words/nature-3-hill.webp",
+      "audio": "/audio/nature-3-hill.mp3"
     },
     {
       "id": "nature-3-valley",
@@ -123,10 +137,12 @@
       "example": {
         "he": "העמק יפה מאוד",
         "translit": "хаэмек яфэ меод",
-        "ru": "Долина очень красивая"
+        "ru": "Долина очень красивая",
+        "audio": "/audio/nature-3-valley-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-valley.webp"
+      "image": "/words/nature-3-valley.webp",
+      "audio": "/audio/nature-3-valley.mp3"
     },
     {
       "id": "nature-3-spring",
@@ -138,10 +154,12 @@
       "example": {
         "he": "יש כאן מעיין",
         "translit": "йеш кан мааян",
-        "ru": "Здесь есть родник"
+        "ru": "Здесь есть родник",
+        "audio": "/audio/nature-3-spring-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-spring.webp"
+      "image": "/words/nature-3-spring.webp",
+      "audio": "/audio/nature-3-spring.mp3"
     },
     {
       "id": "nature-3-waterfall",
@@ -153,10 +171,12 @@
       "example": {
         "he": "המפל גבוה",
         "translit": "хамапаль гавоа",
-        "ru": "Водопад высокий"
+        "ru": "Водопад высокий",
+        "audio": "/audio/nature-3-waterfall-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-3-waterfall.webp"
+      "image": "/words/nature-3-waterfall.webp",
+      "audio": "/audio/nature-3-waterfall.mp3"
     }
   ]
 }
