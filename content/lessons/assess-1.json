@@ -17,27 +17,32 @@
       "example": {
         "he": "זה אפשרי",
         "translit": "зэ эфшари",
-        "ru": "Это возможно"
+        "ru": "Это возможно",
+        "audio": "/audio/assess-1-possible-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אפשרית",
           "niqqud": "אֶפְשָׁרִית",
-          "translit": "эфшари́т"
+          "translit": "эфшари́т",
+          "audio": "/audio/assess-1-possible-form-f.mp3"
         },
         "mp": {
           "he": "אפשריים",
           "niqqud": "אֶפְשָׁרִיִּים",
-          "translit": "эфшарии́м"
+          "translit": "эфшарии́м",
+          "audio": "/audio/assess-1-possible-form-mp.mp3"
         },
         "fp": {
           "he": "אפשריות",
           "niqqud": "אֶפְשָׁרִיּוֹת",
-          "translit": "эфшарийо́т"
+          "translit": "эфшарийо́т",
+          "audio": "/audio/assess-1-possible-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-possible.webp"
+      "image": "/words/assess-1-possible.webp",
+      "audio": "/audio/assess-1-possible.mp3"
     },
     {
       "id": "assess-1-dangerous",
@@ -48,27 +53,32 @@
       "example": {
         "he": "כלב מסוכן",
         "translit": "келев месукан",
-        "ru": "Опасная собака"
+        "ru": "Опасная собака",
+        "audio": "/audio/assess-1-dangerous-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מסוכנת",
           "niqqud": "מְסוּכֶּנֶת",
-          "translit": "месуке́нет"
+          "translit": "месуке́нет",
+          "audio": "/audio/assess-1-dangerous-form-f.mp3"
         },
         "mp": {
           "he": "מסוכנים",
           "niqqud": "מְסוּכָּנִים",
-          "translit": "месукани́м"
+          "translit": "месукани́м",
+          "audio": "/audio/assess-1-dangerous-form-mp.mp3"
         },
         "fp": {
           "he": "מסוכנות",
           "niqqud": "מְסוּכָּנוֹת",
-          "translit": "месукано́т"
+          "translit": "месукано́т",
+          "audio": "/audio/assess-1-dangerous-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-dangerous.webp"
+      "image": "/words/assess-1-dangerous.webp",
+      "audio": "/audio/assess-1-dangerous.mp3"
     },
     {
       "id": "assess-1-sure",
@@ -79,27 +89,32 @@
       "example": {
         "he": "מקום בטוח",
         "translit": "маком батуах",
-        "ru": "Безопасное место"
+        "ru": "Безопасное место",
+        "audio": "/audio/assess-1-sure-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "בטוחה",
           "niqqud": "בְּטוּחָה",
-          "translit": "бетуха́"
+          "translit": "бетуха́",
+          "audio": "/audio/assess-1-sure-form-f.mp3"
         },
         "mp": {
           "he": "בטוחים",
           "niqqud": "בְּטוּחִים",
-          "translit": "бетухи́м"
+          "translit": "бетухи́м",
+          "audio": "/audio/assess-1-sure-form-mp.mp3"
         },
         "fp": {
           "he": "בטוחות",
           "niqqud": "בְּטוּחוֹת",
-          "translit": "бетухо́т"
+          "translit": "бетухо́т",
+          "audio": "/audio/assess-1-sure-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-sure.webp"
+      "image": "/words/assess-1-sure.webp",
+      "audio": "/audio/assess-1-sure.mp3"
     },
     {
       "id": "assess-1-clear",
@@ -110,27 +125,32 @@
       "example": {
         "he": "הכל ברור",
         "translit": "аколь барур",
-        "ru": "Всё понятно"
+        "ru": "Всё понятно",
+        "audio": "/audio/assess-1-clear-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ברורה",
           "niqqud": "בְּרוּרָה",
-          "translit": "брура́"
+          "translit": "брура́",
+          "audio": "/audio/assess-1-clear-form-f.mp3"
         },
         "mp": {
           "he": "ברורים",
           "niqqud": "בְּרוּרִים",
-          "translit": "брури́м"
+          "translit": "брури́м",
+          "audio": "/audio/assess-1-clear-form-mp.mp3"
         },
         "fp": {
           "he": "ברורות",
           "niqqud": "בְּרוּרוֹת",
-          "translit": "бруро́т"
+          "translit": "бруро́т",
+          "audio": "/audio/assess-1-clear-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-clear.webp"
+      "image": "/words/assess-1-clear.webp",
+      "audio": "/audio/assess-1-clear.mp3"
     },
     {
       "id": "assess-1-special",
@@ -141,27 +161,32 @@
       "example": {
         "he": "יום מיוחד",
         "translit": "йом меюхад",
-        "ru": "Особенный день"
+        "ru": "Особенный день",
+        "audio": "/audio/assess-1-special-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מיוחדת",
           "niqqud": "מְיוּחֶדֶת",
-          "translit": "меюхе́дет"
+          "translit": "меюхе́дет",
+          "audio": "/audio/assess-1-special-form-f.mp3"
         },
         "mp": {
           "he": "מיוחדים",
           "niqqud": "מְיוּחָדִים",
-          "translit": "меюхади́м"
+          "translit": "меюхади́м",
+          "audio": "/audio/assess-1-special-form-mp.mp3"
         },
         "fp": {
           "he": "מיוחדות",
           "niqqud": "מְיוּחָדוֹת",
-          "translit": "меюхадо́т"
+          "translit": "меюхадо́т",
+          "audio": "/audio/assess-1-special-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-special.webp"
+      "image": "/words/assess-1-special.webp",
+      "audio": "/audio/assess-1-special.mp3"
     },
     {
       "id": "assess-1-regular",
@@ -172,27 +197,32 @@
       "example": {
         "he": "ערב רגיל",
         "translit": "эрев рагиль",
-        "ru": "Обычный вечер"
+        "ru": "Обычный вечер",
+        "audio": "/audio/assess-1-regular-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "רגילה",
           "niqqud": "רְגִילָה",
-          "translit": "регила́"
+          "translit": "регила́",
+          "audio": "/audio/assess-1-regular-form-f.mp3"
         },
         "mp": {
           "he": "רגילים",
           "niqqud": "רְגִילִים",
-          "translit": "регили́м"
+          "translit": "регили́м",
+          "audio": "/audio/assess-1-regular-form-mp.mp3"
         },
         "fp": {
           "he": "רגילות",
           "niqqud": "רְגִילוֹת",
-          "translit": "регило́т"
+          "translit": "регило́т",
+          "audio": "/audio/assess-1-regular-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-regular.webp"
+      "image": "/words/assess-1-regular.webp",
+      "audio": "/audio/assess-1-regular.mp3"
     },
     {
       "id": "assess-1-comfortable",
@@ -203,27 +233,32 @@
       "example": {
         "he": "כיסא נוח",
         "translit": "кисэ ноах",
-        "ru": "Удобный стул"
+        "ru": "Удобный стул",
+        "audio": "/audio/assess-1-comfortable-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "נוחה",
           "niqqud": "נוֹחָה",
-          "translit": "ноха́"
+          "translit": "ноха́",
+          "audio": "/audio/assess-1-comfortable-form-f.mp3"
         },
         "mp": {
           "he": "נוחים",
           "niqqud": "נוֹחִים",
-          "translit": "нохи́м"
+          "translit": "нохи́м",
+          "audio": "/audio/assess-1-comfortable-form-mp.mp3"
         },
         "fp": {
           "he": "נוחות",
           "niqqud": "נוֹחוֹת",
-          "translit": "нохо́т"
+          "translit": "нохо́т",
+          "audio": "/audio/assess-1-comfortable-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-comfortable.webp"
+      "image": "/words/assess-1-comfortable.webp",
+      "audio": "/audio/assess-1-comfortable.mp3"
     },
     {
       "id": "assess-1-suitable",
@@ -234,27 +269,32 @@
       "example": {
         "he": "זמן מתאים",
         "translit": "зман матим",
-        "ru": "Подходящее время"
+        "ru": "Подходящее время",
+        "audio": "/audio/assess-1-suitable-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מתאימה",
           "niqqud": "מַתְאִימָה",
-          "translit": "матима́"
+          "translit": "матима́",
+          "audio": "/audio/assess-1-suitable-form-f.mp3"
         },
         "mp": {
           "he": "מתאימים",
           "niqqud": "מַתְאִימִים",
-          "translit": "матими́м"
+          "translit": "матими́м",
+          "audio": "/audio/assess-1-suitable-form-mp.mp3"
         },
         "fp": {
           "he": "מתאימות",
           "niqqud": "מַתְאִימוֹת",
-          "translit": "матимо́т"
+          "translit": "матимо́т",
+          "audio": "/audio/assess-1-suitable-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-suitable.webp"
+      "image": "/words/assess-1-suitable.webp",
+      "audio": "/audio/assess-1-suitable.mp3"
     },
     {
       "id": "assess-1-strange",
@@ -265,27 +305,32 @@
       "example": {
         "he": "חלום מוזר",
         "translit": "халом музар",
-        "ru": "Странный сон"
+        "ru": "Странный сон",
+        "audio": "/audio/assess-1-strange-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מוזרה",
           "niqqud": "מוּזָרָה",
-          "translit": "музара́"
+          "translit": "музара́",
+          "audio": "/audio/assess-1-strange-form-f.mp3"
         },
         "mp": {
           "he": "מוזרים",
           "niqqud": "מוּזָרִים",
-          "translit": "музари́м"
+          "translit": "музари́м",
+          "audio": "/audio/assess-1-strange-form-mp.mp3"
         },
         "fp": {
           "he": "מוזרות",
           "niqqud": "מוּזָרוֹת",
-          "translit": "музаро́т"
+          "translit": "музаро́т",
+          "audio": "/audio/assess-1-strange-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-strange.webp"
+      "image": "/words/assess-1-strange.webp",
+      "audio": "/audio/assess-1-strange.mp3"
     },
     {
       "id": "assess-1-broken",
@@ -296,27 +341,32 @@
       "example": {
         "he": "טלפון שבור",
         "translit": "телефон шавур",
-        "ru": "Сломанный телефон"
+        "ru": "Сломанный телефон",
+        "audio": "/audio/assess-1-broken-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "שבורה",
           "niqqud": "שְׁבוּרָה",
-          "translit": "швура́"
+          "translit": "швура́",
+          "audio": "/audio/assess-1-broken-form-f.mp3"
         },
         "mp": {
           "he": "שבורים",
           "niqqud": "שְׁבוּרִים",
-          "translit": "швури́м"
+          "translit": "швури́м",
+          "audio": "/audio/assess-1-broken-form-mp.mp3"
         },
         "fp": {
           "he": "שבורות",
           "niqqud": "שְׁבוּרוֹת",
-          "translit": "швуро́т"
+          "translit": "швуро́т",
+          "audio": "/audio/assess-1-broken-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/assess-1-broken.webp"
+      "image": "/words/assess-1-broken.webp",
+      "audio": "/audio/assess-1-broken.mp3"
     }
   ]
 }

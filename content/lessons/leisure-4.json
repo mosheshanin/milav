@@ -18,10 +18,12 @@
       "example": {
         "he": "טיול בצפון",
         "translit": "тиуль бацафон",
-        "ru": "Поездка на север"
+        "ru": "Поездка на север",
+        "audio": "/audio/leisure-4-trip-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-trip.webp"
+      "image": "/words/leisure-4-trip.webp",
+      "audio": "/audio/leisure-4-trip.mp3"
     },
     {
       "id": "leisure-4-hotel",
@@ -33,10 +35,12 @@
       "example": {
         "he": "מלון ליד הים",
         "translit": "малон леяд хаям",
-        "ru": "Гостиница у моря"
+        "ru": "Гостиница у моря",
+        "audio": "/audio/leisure-4-hotel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-hotel.webp"
+      "image": "/words/leisure-4-hotel.webp",
+      "audio": "/audio/leisure-4-hotel.mp3"
     },
     {
       "id": "leisure-4-flight",
@@ -48,10 +52,12 @@
       "example": {
         "he": "טיסה לאילת",
         "translit": "тиса леэйлат",
-        "ru": "Рейс в Эйлат"
+        "ru": "Рейс в Эйлат",
+        "audio": "/audio/leisure-4-flight-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-flight.webp"
+      "image": "/words/leisure-4-flight.webp",
+      "audio": "/audio/leisure-4-flight.mp3"
     },
     {
       "id": "leisure-4-journey",
@@ -63,10 +69,12 @@
       "example": {
         "he": "נסיעה טובה",
         "translit": "несиа това",
-        "ru": "Счастливого пути"
+        "ru": "Счастливого пути",
+        "audio": "/audio/leisure-4-journey-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-journey.webp"
+      "image": "/words/leisure-4-journey.webp",
+      "audio": "/audio/leisure-4-journey.mp3"
     },
     {
       "id": "leisure-4-suitcase",
@@ -78,10 +86,12 @@
       "example": {
         "he": "מזוודה כבדה",
         "translit": "мизвада кведа",
-        "ru": "Тяжёлый чемодан"
+        "ru": "Тяжёлый чемодан",
+        "audio": "/audio/leisure-4-suitcase-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-suitcase.webp"
+      "image": "/words/leisure-4-suitcase.webp",
+      "audio": "/audio/leisure-4-suitcase.mp3"
     },
     {
       "id": "leisure-4-backpack",
@@ -93,10 +103,12 @@
       "example": {
         "he": "תרמיל קטן",
         "translit": "тармиль катан",
-        "ru": "Маленький рюкзак"
+        "ru": "Маленький рюкзак",
+        "audio": "/audio/leisure-4-backpack-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-backpack.webp"
+      "image": "/words/leisure-4-backpack.webp",
+      "audio": "/audio/leisure-4-backpack.mp3"
     },
     {
       "id": "leisure-4-tourist",
@@ -108,10 +120,12 @@
       "example": {
         "he": "תייר מצרפת",
         "translit": "таяр мицарфат",
-        "ru": "Турист из Франции"
+        "ru": "Турист из Франции",
+        "audio": "/audio/leisure-4-tourist-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-tourist.webp"
+      "image": "/words/leisure-4-tourist.webp",
+      "audio": "/audio/leisure-4-tourist.mp3"
     },
     {
       "id": "leisure-4-guide",
@@ -123,10 +137,12 @@
       "example": {
         "he": "המדריך שלנו",
         "translit": "хамадрих шеляну",
-        "ru": "Наш гид"
+        "ru": "Наш гид",
+        "audio": "/audio/leisure-4-guide-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-guide.webp"
+      "image": "/words/leisure-4-guide.webp",
+      "audio": "/audio/leisure-4-guide.mp3"
     },
     {
       "id": "leisure-4-ticket",
@@ -138,10 +154,12 @@
       "example": {
         "he": "כרטיס לרכבת",
         "translit": "картис ларакэвет",
-        "ru": "Билет на поезд"
+        "ru": "Билет на поезд",
+        "audio": "/audio/leisure-4-ticket-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-ticket.webp"
+      "image": "/words/leisure-4-ticket.webp",
+      "audio": "/audio/leisure-4-ticket.mp3"
     },
     {
       "id": "leisure-4-view",
@@ -153,10 +171,12 @@
       "example": {
         "he": "נוף יפה",
         "translit": "ноф яфэ",
-        "ru": "Красивый вид"
+        "ru": "Красивый вид",
+        "audio": "/audio/leisure-4-view-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-4-view.webp"
+      "image": "/words/leisure-4-view.webp",
+      "audio": "/audio/leisure-4-view.mp3"
     }
   ]
 }

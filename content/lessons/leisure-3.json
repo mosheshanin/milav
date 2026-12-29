@@ -18,10 +18,12 @@
       "example": {
         "he": "סרט טוב",
         "translit": "сэрэт тов",
-        "ru": "Хороший фильм"
+        "ru": "Хороший фильм",
+        "audio": "/audio/leisure-3-film-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-film.webp"
+      "image": "/words/leisure-3-film.webp",
+      "audio": "/audio/leisure-3-film.mp3"
     },
     {
       "id": "leisure-3-series",
@@ -33,10 +35,12 @@
       "example": {
         "he": "סדרה ארוכה",
         "translit": "сидра арука",
-        "ru": "Длинный сериал"
+        "ru": "Длинный сериал",
+        "audio": "/audio/leisure-3-series-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-series.webp"
+      "image": "/words/leisure-3-series.webp",
+      "audio": "/audio/leisure-3-series.mp3"
     },
     {
       "id": "leisure-3-music",
@@ -48,10 +52,12 @@
       "example": {
         "he": "מוזיקה שקטה",
         "translit": "музика шкета",
-        "ru": "Тихая музыка"
+        "ru": "Тихая музыка",
+        "audio": "/audio/leisure-3-music-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-music.webp"
+      "image": "/words/leisure-3-music.webp",
+      "audio": "/audio/leisure-3-music.mp3"
     },
     {
       "id": "leisure-3-song",
@@ -63,10 +69,12 @@
       "example": {
         "he": "שיר ישן",
         "translit": "шир яшан",
-        "ru": "Старая песня"
+        "ru": "Старая песня",
+        "audio": "/audio/leisure-3-song-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-song.webp"
+      "image": "/words/leisure-3-song.webp",
+      "audio": "/audio/leisure-3-song.mp3"
     },
     {
       "id": "leisure-3-singer",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זמר מפורסם",
         "translit": "замар мефурсам",
-        "ru": "Известный певец"
+        "ru": "Известный певец",
+        "audio": "/audio/leisure-3-singer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-singer.webp"
+      "image": "/words/leisure-3-singer.webp",
+      "audio": "/audio/leisure-3-singer.mp3"
     },
     {
       "id": "leisure-3-band",
@@ -93,10 +103,12 @@
       "example": {
         "he": "להקה חדשה",
         "translit": "лаака хадаша",
-        "ru": "Новая группа"
+        "ru": "Новая группа",
+        "audio": "/audio/leisure-3-band-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-band.webp"
+      "image": "/words/leisure-3-band.webp",
+      "audio": "/audio/leisure-3-band.mp3"
     },
     {
       "id": "leisure-3-show",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הופעה בערב",
         "translit": "хофаа баэрев",
-        "ru": "Выступление вечером"
+        "ru": "Выступление вечером",
+        "audio": "/audio/leisure-3-show-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-show.webp"
+      "image": "/words/leisure-3-show.webp",
+      "audio": "/audio/leisure-3-show.mp3"
     },
     {
       "id": "leisure-3-stage",
@@ -123,10 +137,12 @@
       "example": {
         "he": "על הבמה",
         "translit": "аль хабама",
-        "ru": "На сцене"
+        "ru": "На сцене",
+        "audio": "/audio/leisure-3-stage-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-stage.webp"
+      "image": "/words/leisure-3-stage.webp",
+      "audio": "/audio/leisure-3-stage.mp3"
     },
     {
       "id": "leisure-3-audience",
@@ -138,10 +154,12 @@
       "example": {
         "he": "קהל גדול",
         "translit": "кахаль гадоль",
-        "ru": "Большая публика"
+        "ru": "Большая публика",
+        "audio": "/audio/leisure-3-audience-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-audience.webp"
+      "image": "/words/leisure-3-audience.webp",
+      "audio": "/audio/leisure-3-audience.mp3"
     },
     {
       "id": "leisure-3-guitar",
@@ -153,10 +171,12 @@
       "example": {
         "he": "גיטרה חדשה",
         "translit": "гитара хадаша",
-        "ru": "Новая гитара"
+        "ru": "Новая гитара",
+        "audio": "/audio/leisure-3-guitar-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-3-guitar.webp"
+      "image": "/words/leisure-3-guitar.webp",
+      "audio": "/audio/leisure-3-guitar.mp3"
     }
   ]
 }

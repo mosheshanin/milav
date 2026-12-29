@@ -18,10 +18,12 @@
       "example": {
         "he": "ספורט זה בריא",
         "translit": "спорт зэ бари",
-        "ru": "Спорт — это полезно"
+        "ru": "Спорт — это полезно",
+        "audio": "/audio/leisure-2-sport-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-sport.webp"
+      "image": "/words/leisure-2-sport.webp",
+      "audio": "/audio/leisure-2-sport.mp3"
     },
     {
       "id": "leisure-2-football",
@@ -33,10 +35,12 @@
       "example": {
         "he": "משחק כדורגל",
         "translit": "мисхак кадурэгель",
-        "ru": "Футбольный матч"
+        "ru": "Футбольный матч",
+        "audio": "/audio/leisure-2-football-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-football.webp"
+      "image": "/words/leisure-2-football.webp",
+      "audio": "/audio/leisure-2-football.mp3"
     },
     {
       "id": "leisure-2-basketball",
@@ -48,10 +52,12 @@
       "example": {
         "he": "כדורסל בבית הספר",
         "translit": "кадурсаль бевет хасефер",
-        "ru": "Баскетбол в школе"
+        "ru": "Баскетбол в школе",
+        "audio": "/audio/leisure-2-basketball-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-basketball.webp"
+      "image": "/words/leisure-2-basketball.webp",
+      "audio": "/audio/leisure-2-basketball.mp3"
     },
     {
       "id": "leisure-2-swimming",
@@ -63,10 +69,12 @@
       "example": {
         "he": "שיעור שחייה",
         "translit": "шиур схия",
-        "ru": "Урок плавания"
+        "ru": "Урок плавания",
+        "audio": "/audio/leisure-2-swimming-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-swimming.webp"
+      "image": "/words/leisure-2-swimming.webp",
+      "audio": "/audio/leisure-2-swimming.mp3"
     },
     {
       "id": "leisure-2-running",
@@ -78,10 +86,12 @@
       "example": {
         "he": "ריצה בבוקר",
         "translit": "рица бабокер",
-        "ru": "Пробежка утром"
+        "ru": "Пробежка утром",
+        "audio": "/audio/leisure-2-running-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-running.webp"
+      "image": "/words/leisure-2-running.webp",
+      "audio": "/audio/leisure-2-running.mp3"
     },
     {
       "id": "leisure-2-training",
@@ -93,10 +103,12 @@
       "example": {
         "he": "אימון קשה",
         "translit": "имун каше",
-        "ru": "Тяжёлая тренировка"
+        "ru": "Тяжёлая тренировка",
+        "audio": "/audio/leisure-2-training-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-training.webp"
+      "image": "/words/leisure-2-training.webp",
+      "audio": "/audio/leisure-2-training.mp3"
     },
     {
       "id": "leisure-2-team",
@@ -108,10 +120,12 @@
       "example": {
         "he": "קבוצה טובה",
         "translit": "квуца това",
-        "ru": "Хорошая команда"
+        "ru": "Хорошая команда",
+        "audio": "/audio/leisure-2-team-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-team.webp"
+      "image": "/words/leisure-2-team.webp",
+      "audio": "/audio/leisure-2-team.mp3"
     },
     {
       "id": "leisure-2-player",
@@ -123,10 +137,12 @@
       "example": {
         "he": "שחקן צעיר",
         "translit": "сахкан цаир",
-        "ru": "Молодой игрок"
+        "ru": "Молодой игрок",
+        "audio": "/audio/leisure-2-player-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-player.webp"
+      "image": "/words/leisure-2-player.webp",
+      "audio": "/audio/leisure-2-player.mp3"
     },
     {
       "id": "leisure-2-coach",
@@ -138,10 +154,12 @@
       "example": {
         "he": "המאמן שלנו",
         "translit": "хамеамен шеляну",
-        "ru": "Наш тренер"
+        "ru": "Наш тренер",
+        "audio": "/audio/leisure-2-coach-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-coach.webp"
+      "image": "/words/leisure-2-coach.webp",
+      "audio": "/audio/leisure-2-coach.mp3"
     },
     {
       "id": "leisure-2-victory",
@@ -153,10 +171,12 @@
       "example": {
         "he": "ניצחון גדול",
         "translit": "ницахон гадоль",
-        "ru": "Большая победа"
+        "ru": "Большая победа",
+        "audio": "/audio/leisure-2-victory-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-2-victory.webp"
+      "image": "/words/leisure-2-victory.webp",
+      "audio": "/audio/leisure-2-victory.mp3"
     }
   ]
 }

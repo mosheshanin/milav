@@ -18,10 +18,12 @@
       "example": {
         "he": "יש לי תחביב",
         "translit": "еш ли тахбив",
-        "ru": "У меня есть хобби"
+        "ru": "У меня есть хобби",
+        "audio": "/audio/leisure-1-hobby-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-hobby.webp"
+      "image": "/words/leisure-1-hobby.webp",
+      "audio": "/audio/leisure-1-hobby.mp3"
     },
     {
       "id": "leisure-1-reading",
@@ -33,10 +35,12 @@
       "example": {
         "he": "קריאה בלילה",
         "translit": "крия балайла",
-        "ru": "Чтение ночью"
+        "ru": "Чтение ночью",
+        "audio": "/audio/leisure-1-reading-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-reading.webp"
+      "image": "/words/leisure-1-reading.webp",
+      "audio": "/audio/leisure-1-reading.mp3"
     },
     {
       "id": "leisure-1-drawing",
@@ -48,10 +52,12 @@
       "example": {
         "he": "ציור יפה",
         "translit": "циур яфэ",
-        "ru": "Красивый рисунок"
+        "ru": "Красивый рисунок",
+        "audio": "/audio/leisure-1-drawing-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-drawing.webp"
+      "image": "/words/leisure-1-drawing.webp",
+      "audio": "/audio/leisure-1-drawing.mp3"
     },
     {
       "id": "leisure-1-photo",
@@ -63,10 +69,12 @@
       "example": {
         "he": "קורס צילום",
         "translit": "курс цилум",
-        "ru": "Курс фотографии"
+        "ru": "Курс фотографии",
+        "audio": "/audio/leisure-1-photo-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-photo.webp"
+      "image": "/words/leisure-1-photo.webp",
+      "audio": "/audio/leisure-1-photo.mp3"
     },
     {
       "id": "leisure-1-dance",
@@ -78,10 +86,12 @@
       "example": {
         "he": "ריקוד מהיר",
         "translit": "рикуд маир",
-        "ru": "Быстрый танец"
+        "ru": "Быстрый танец",
+        "audio": "/audio/leisure-1-dance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-dance.webp"
+      "image": "/words/leisure-1-dance.webp",
+      "audio": "/audio/leisure-1-dance.mp3"
     },
     {
       "id": "leisure-1-cooking",
@@ -93,10 +103,12 @@
       "example": {
         "he": "בישול בבית",
         "translit": "бишуль бабайит",
-        "ru": "Готовка дома"
+        "ru": "Готовка дома",
+        "audio": "/audio/leisure-1-cooking-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-cooking.webp"
+      "image": "/words/leisure-1-cooking.webp",
+      "audio": "/audio/leisure-1-cooking.mp3"
     },
     {
       "id": "leisure-1-game",
@@ -108,10 +120,12 @@
       "example": {
         "he": "משחק חדש",
         "translit": "мисхак хадаш",
-        "ru": "Новая игра"
+        "ru": "Новая игра",
+        "audio": "/audio/leisure-1-game-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-game.webp"
+      "image": "/words/leisure-1-game.webp",
+      "audio": "/audio/leisure-1-game.mp3"
     },
     {
       "id": "leisure-1-chess",
@@ -123,10 +137,12 @@
       "example": {
         "he": "לוח שחמט",
         "translit": "луах шахмат",
-        "ru": "Шахматная доска"
+        "ru": "Шахматная доска",
+        "audio": "/audio/leisure-1-chess-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-chess.webp"
+      "image": "/words/leisure-1-chess.webp",
+      "audio": "/audio/leisure-1-chess.mp3"
     },
     {
       "id": "leisure-1-gardening",
@@ -138,10 +154,12 @@
       "example": {
         "he": "גינון זה כיף",
         "translit": "гинун зэ кеф",
-        "ru": "Садоводство — это здорово"
+        "ru": "Садоводство — это здорово",
+        "audio": "/audio/leisure-1-gardening-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-gardening.webp"
+      "image": "/words/leisure-1-gardening.webp",
+      "audio": "/audio/leisure-1-gardening.mp3"
     },
     {
       "id": "leisure-1-fishing",
@@ -153,10 +171,12 @@
       "example": {
         "he": "דיג בים",
         "translit": "дайиг баям",
-        "ru": "Рыбалка на море"
+        "ru": "Рыбалка на море",
+        "audio": "/audio/leisure-1-fishing-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/leisure-1-fishing.webp"
+      "image": "/words/leisure-1-fishing.webp",
+      "audio": "/audio/leisure-1-fishing.mp3"
     }
   ]
 }
