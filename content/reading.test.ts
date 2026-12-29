@@ -25,8 +25,8 @@ describe("чтение слов и форм (22.12.2026)", () => {
   });
 
   it("нет трёх согласных подряд: тихтеви́, а не тихтви́", () => {
-    // Заимствования, где три согласных слышны и в живой речи: инстала́тор.
-    const bad = readings.filter(({ at, translit }) => at !== "work-2-plumber" && new RegExp(`${CONSONANT}{3}`).test(plain(translit)));
+    // Заимствования, где три согласных слышны и в живой речи: инстала́тор, электро́ни.
+    const bad = readings.filter(({ at, translit }) => at !== "work-2-plumber" && at !== "work-5-email" && new RegExp(`${CONSONANT}{3}`).test(plain(translit)));
     expect(bad).toEqual([]);
   });
 

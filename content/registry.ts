@@ -39,6 +39,7 @@ import lesson_comms_1 from "./lessons/comms-1.json";
 import lesson_connectors_1 from "./lessons/connectors-1.json";
 import lesson_connectors_2 from "./lessons/connectors-2.json";
 import lesson_connectors_3 from "./lessons/connectors-3.json";
+import lesson_connectors_4 from "./lessons/connectors-4.json";
 import lesson_family_1 from "./lessons/family-1.json";
 import lesson_family_2 from "./lessons/family-2.json";
 import lesson_family_3 from "./lessons/family-3.json";
@@ -115,12 +116,15 @@ import lesson_shops_1 from "./lessons/shops-1.json";
 import lesson_shops_2 from "./lessons/shops-2.json";
 import lesson_shops_3 from "./lessons/shops-3.json";
 import lesson_shops_4 from "./lessons/shops-4.json";
+import lesson_slang_1 from "./lessons/slang-1.json";
 import lesson_speech_1 from "./lessons/speech-1.json";
+import lesson_speech_2 from "./lessons/speech-2.json";
 import lesson_study_1 from "./lessons/study-1.json";
 import lesson_study_2 from "./lessons/study-2.json";
 import lesson_study_3 from "./lessons/study-3.json";
 import lesson_taste_1 from "./lessons/taste-1.json";
 import lesson_tech_1 from "./lessons/tech-1.json";
+import lesson_tech_2 from "./lessons/tech-2.json";
 import lesson_time_1 from "./lessons/time-1.json";
 import lesson_time_2 from "./lessons/time-2.json";
 import lesson_time_3 from "./lessons/time-3.json";
@@ -136,6 +140,7 @@ import lesson_work_1 from "./lessons/work-1.json";
 import lesson_work_2 from "./lessons/work-2.json";
 import lesson_work_3 from "./lessons/work-3.json";
 import lesson_work_4 from "./lessons/work-4.json";
+import lesson_work_5 from "./lessons/work-5.json";
 import lesson_yesno_1 from "./lessons/yesno-1.json";
 import lesson_yesno_2 from "./lessons/yesno-2.json";
 
@@ -179,6 +184,7 @@ export const lessonFiles: unknown[] = [
   lesson_connectors_1,
   lesson_connectors_2,
   lesson_connectors_3,
+  lesson_connectors_4,
   lesson_family_1,
   lesson_family_2,
   lesson_family_3,
@@ -255,12 +261,15 @@ export const lessonFiles: unknown[] = [
   lesson_shops_2,
   lesson_shops_3,
   lesson_shops_4,
+  lesson_slang_1,
   lesson_speech_1,
+  lesson_speech_2,
   lesson_study_1,
   lesson_study_2,
   lesson_study_3,
   lesson_taste_1,
   lesson_tech_1,
+  lesson_tech_2,
   lesson_time_1,
   lesson_time_2,
   lesson_time_3,
@@ -276,6 +285,7 @@ export const lessonFiles: unknown[] = [
   lesson_work_2,
   lesson_work_3,
   lesson_work_4,
+  lesson_work_5,
   lesson_yesno_1,
   lesson_yesno_2,
 ];

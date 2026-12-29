@@ -699,6 +699,23 @@
       "v": "74cadf6243"
     },
     {
+      "id": "connectors-4",
+      "topicId": "connectors",
+      "section": "basics",
+      "topic": "Связки и предлоги",
+      "number": 4,
+      "free": false,
+      "title": "Меня, у меня, со мной",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "bf755f6c5a"
+    },
+    {
       "id": "family-1",
       "topicId": "family",
       "section": "nouns",
@@ -1991,6 +2008,23 @@
       "v": "376a80de2f"
     },
     {
+      "id": "slang-1",
+      "topicId": "slang",
+      "section": "basics",
+      "topic": "Разговорная речь",
+      "number": 1,
+      "free": true,
+      "title": "Разговорные слова",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "64d13bf6c5"
+    },
+    {
       "id": "speech-1",
       "topicId": "speech",
       "section": "verbs",
@@ -2006,6 +2040,23 @@
         "type"
       ],
       "v": "2f41178e4b"
+    },
+    {
+      "id": "speech-2",
+      "topicId": "speech",
+      "section": "verbs",
+      "topic": "Речь и мысли",
+      "number": 2,
+      "free": false,
+      "title": "Думать и решать",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "62f2c9281f"
     },
     {
       "id": "study-1",
@@ -2091,6 +2142,23 @@
         "type"
       ],
       "v": "9f5a38ba4a"
+    },
+    {
+      "id": "tech-2",
+      "topicId": "tech",
+      "section": "nouns",
+      "topic": "Техника",
+      "number": 2,
+      "free": false,
+      "title": "Компьютер и интернет",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "8873205d95"
     },
     {
       "id": "time-1",
@@ -2348,6 +2416,23 @@
       "v": "aee1715b27"
     },
     {
+      "id": "work-5",
+      "topicId": "work",
+      "section": "nouns",
+      "topic": "Работа",
+      "number": 5,
+      "free": false,
+      "title": "Документы и заказы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "e404364a32"
+    },
+    {
       "id": "yesno-1",
       "topicId": "yesno",
       "section": "basics",
@@ -2383,8 +2468,8 @@
     }
   ],
   "info": {
-    "totalWords": 1320,
-    "totalLessons": 138,
+    "totalWords": 1370,
+    "totalLessons": 143,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2492,7 +2577,8 @@
         "lessonIds": [
           "connectors-1",
           "connectors-2",
-          "connectors-3"
+          "connectors-3",
+          "connectors-4"
         ]
       },
       {
@@ -2704,10 +2790,18 @@
         ]
       },
       {
+        "id": "slang",
+        "title": "Разговорная речь",
+        "lessonIds": [
+          "slang-1"
+        ]
+      },
+      {
         "id": "speech",
         "title": "Речь и мысли",
         "lessonIds": [
-          "speech-1"
+          "speech-1",
+          "speech-2"
         ]
       },
       {
@@ -2730,7 +2824,8 @@
         "id": "tech",
         "title": "Техника",
         "lessonIds": [
-          "tech-1"
+          "tech-1",
+          "tech-2"
         ]
       },
       {
@@ -2763,7 +2858,8 @@
           "work-1",
           "work-2",
           "work-3",
-          "work-4"
+          "work-4",
+          "work-5"
         ]
       },
       {

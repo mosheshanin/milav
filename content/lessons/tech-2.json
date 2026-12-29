@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "id": "tech-2",
+  "topicId": "tech",
+  "section": "nouns",
+  "topic": "Техника",
+  "number": 2,
+  "free": false,
+  "title": "Компьютер и интернет",
+  "words": [
+    {
+      "id": "tech-2-keyboard",
+      "he": "מקלדת",
+      "niqqud": "מִקְלֶדֶת",
+      "translit": "микле́дет",
+      "ru": "клавиатура",
+      "gender": "f",
+      "example": {
+        "he": "המקלדת חדשה",
+        "translit": "хамикледет хадаша",
+        "ru": "Клавиатура новая"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-camera",
+      "he": "מצלמה",
+      "niqqud": "מַצְלֵמָה",
+      "translit": "мацлема́",
+      "ru": "камера, фотоаппарат",
+      "gender": "f",
+      "example": {
+        "he": "יש מצלמה בטלפון",
+        "translit": "йеш мацлема бателефон",
+        "ru": "В телефоне есть камера"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-speaker",
+      "he": "רמקול",
+      "niqqud": "רַמְקוֹל",
+      "translit": "рамко́ль",
+      "ru": "динамик, колонка",
+      "gender": "m",
+      "example": {
+        "he": "הרמקול חזק",
+        "translit": "харамколь хазак",
+        "ru": "Динамик громкий"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-cable",
+      "he": "כבל",
+      "niqqud": "כֶּבֶל",
+      "translit": "ке́вель",
+      "ru": "кабель",
+      "gender": "m",
+      "example": {
+        "he": "איפה הכבל",
+        "translit": "эйфо хакевель",
+        "ru": "Где кабель"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-socket",
+      "he": "שקע",
+      "niqqud": "שֶׁקַע",
+      "translit": "ше́ка",
+      "ru": "розетка",
+      "gender": "m",
+      "example": {
+        "he": "יש שקע ליד המיטה",
+        "translit": "йеш шека лейяд хамита",
+        "ru": "Возле кровати есть розетка"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-software",
+      "he": "תוכנה",
+      "niqqud": "תּוֹכְנָה",
+      "translit": "тохна́",
+      "ru": "программа",
+      "gender": "f",
+      "example": {
+        "he": "התוכנה לא עובדת",
+        "translit": "хатохна ло овэдет",
+        "ru": "Программа не работает"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-site",
+      "he": "אתר",
+      "niqqud": "אֲתָר",
+      "translit": "ата́р",
+      "ru": "сайт",
+      "gender": "m",
+      "example": {
+        "he": "יש לנו אתר",
+        "translit": "йеш лану атар",
+        "ru": "У нас есть сайт"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-link",
+      "he": "קישור",
+      "niqqud": "קִישּׁוּר",
+      "translit": "кишу́р",
+      "ru": "ссылка",
+      "gender": "m",
+      "example": {
+        "he": "שלח לי קישור",
+        "translit": "шлах ли кишур",
+        "ru": "Пришли мне ссылку"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-network",
+      "he": "רשת",
+      "niqqud": "רֶשֶׁת",
+      "translit": "ре́шет",
+      "ru": "сеть",
+      "gender": "f",
+      "example": {
+        "he": "אין רשת",
+        "translit": "эйн решет",
+        "ru": "Нет сети"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "tech-2-update",
+      "he": "עדכון",
+      "niqqud": "עִדְכּוּן",
+      "translit": "идку́н",
+      "ru": "обновление",
+      "gender": "m",
+      "example": {
+        "he": "יש עדכון חדש",
+        "translit": "йеш идкун хадаш",
+        "ru": "Вышло новое обновление"
+      },
+      "reviewed": false
+    }
+  ]
+}

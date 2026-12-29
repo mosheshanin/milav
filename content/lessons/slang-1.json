@@ -1,0 +1,142 @@
+{
+  "$schema": "../schema.json",
+  "id": "slang-1",
+  "topicId": "slang",
+  "section": "basics",
+  "topic": "Разговорная речь",
+  "number": 1,
+  "free": true,
+  "title": "Разговорные слова",
+  "words": [
+    {
+      "id": "slang-1-sababa",
+      "he": "סבבה",
+      "niqqud": "סַבָּבָה",
+      "translit": "саба́ба",
+      "ru": "окей, отлично",
+      "example": {
+        "he": "אצלי הכל סבבה",
+        "translit": "эцли хаколь сабаба",
+        "ru": "У меня всё окей"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-ahla",
+      "he": "אחלה",
+      "niqqud": "אַחְלָה",
+      "translit": "ахла́",
+      "ru": "классный, отличный",
+      "example": {
+        "he": "אחלה יום",
+        "translit": "ахла йом",
+        "ru": "Отличный день"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-yalla",
+      "he": "יאללה",
+      "niqqud": "יָאלְלָה",
+      "translit": "я́лла",
+      "ru": "давай, пошли",
+      "example": {
+        "he": "יאללה הולכים",
+        "translit": "ялла холхим",
+        "ru": "Давай, пошли"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-walla",
+      "he": "וואלה",
+      "niqqud": "וָואלָה",
+      "translit": "ва́лла",
+      "ru": "да ну, правда",
+      "example": {
+        "he": "וואלה זה נכון",
+        "translit": "валла зэ нахон",
+        "ru": "Да ну, это правда"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-bekef",
+      "he": "בכיף",
+      "niqqud": "בְּכֵיף",
+      "translit": "беке́йф",
+      "ru": "с удовольствием",
+      "example": {
+        "he": "אעזור לך בכיף",
+        "translit": "ээзор леха бекейф",
+        "ru": "С удовольствием тебе помогу"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-tahles",
+      "he": "תכלס",
+      "niqqud": "תַּכְלֶס",
+      "translit": "та́хлес",
+      "ru": "по сути, по правде",
+      "example": {
+        "he": "תכלס הוא צודק",
+        "translit": "тахлес ху цодэк",
+        "ru": "По сути он прав"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-stam",
+      "he": "סתם",
+      "niqqud": "סְתָם",
+      "translit": "стам",
+      "ru": "просто так",
+      "example": {
+        "he": "סתם שאלה",
+        "translit": "стам шэела",
+        "ru": "Просто вопрос"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-keilu",
+      "he": "כאילו",
+      "niqqud": "כְּאִילוּ",
+      "translit": "кеи́лу",
+      "ru": "типа, как будто",
+      "example": {
+        "he": "זה כאילו חינם",
+        "translit": "зэ кеилу хинам",
+        "ru": "Это типа бесплатно"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-no-way",
+      "he": "אין מצב",
+      "niqqud": "אֵין מַצָּב",
+      "translit": "эйн маца́в",
+      "ru": "не может быть, ни за что",
+      "example": {
+        "he": "אין מצב שהוא בא",
+        "translit": "эйн мацав шеху ба",
+        "ru": "Не может быть чтобы он пришёл"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "slang-1-amazing",
+      "he": "חבל על הזמן",
+      "niqqud": "חֲבָל עַל הַזְּמַן",
+      "translit": "хава́ль аль хазма́н",
+      "ru": "обалденно",
+      "example": {
+        "he": "היה חבל על הזמן",
+        "translit": "хая хаваль аль хазман",
+        "ru": "Было обалденно"
+      },
+      "reviewed": false
+    }
+  ]
+}

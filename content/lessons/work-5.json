@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "id": "work-5",
+  "topicId": "work",
+  "section": "nouns",
+  "topic": "Работа",
+  "number": 5,
+  "free": false,
+  "title": "Документы и заказы",
+  "words": [
+    {
+      "id": "work-5-folder",
+      "he": "תיקייה",
+      "niqqud": "תִּיקִיָּיה",
+      "translit": "тикия́",
+      "ru": "папка",
+      "gender": "f",
+      "example": {
+        "he": "הקובץ בתיקייה",
+        "translit": "хаковэц батикия",
+        "ru": "Файл в папке"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-presentation",
+      "he": "מצגת",
+      "niqqud": "מַצֶּגֶת",
+      "translit": "маце́гет",
+      "ru": "презентация",
+      "gender": "f",
+      "example": {
+        "he": "המצגת מוכנה",
+        "translit": "хамацегет мухана",
+        "ru": "Презентация готова"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-table",
+      "he": "טבלה",
+      "niqqud": "טַבְלָה",
+      "translit": "тавла́",
+      "ru": "таблица",
+      "gender": "f",
+      "example": {
+        "he": "יש טבלה בדוח",
+        "translit": "йеш тавла бадох",
+        "ru": "В отчёте есть таблица"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-copy",
+      "he": "העתק",
+      "niqqud": "הֶעְתֵּק",
+      "translit": "хэтэ́к",
+      "ru": "копия",
+      "gender": "m",
+      "example": {
+        "he": "צריך העתק",
+        "translit": "царих хэтэк",
+        "ru": "Нужна копия"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-printout",
+      "he": "תדפיס",
+      "niqqud": "תַּדְפִּיס",
+      "translit": "тадпи́с",
+      "ru": "распечатка, выписка",
+      "gender": "m",
+      "example": {
+        "he": "זה תדפיס מהבנק",
+        "translit": "зэ тадпис мехабанк",
+        "ru": "Это выписка из банка"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-attachment",
+      "he": "נספח",
+      "niqqud": "נִסְפָּח",
+      "translit": "ниспа́х",
+      "ru": "приложение (к письму, договору)",
+      "gender": "m",
+      "example": {
+        "he": "יש נספח למייל",
+        "translit": "йеш ниспах ламейл",
+        "ru": "К письму есть приложение"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-invoice",
+      "he": "חשבונית",
+      "niqqud": "חֶשְׁבּוֹנִית",
+      "translit": "хешбони́т",
+      "ru": "счёт-фактура",
+      "gender": "f",
+      "example": {
+        "he": "קיבלנו חשבונית",
+        "translit": "кибальну хешбонит",
+        "ru": "Нам пришла счёт-фактура"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-supplier",
+      "he": "ספק",
+      "niqqud": "סַפָּק",
+      "translit": "сапа́к",
+      "ru": "поставщик",
+      "gender": "m",
+      "example": {
+        "he": "הספק מאחר",
+        "translit": "хасапак меахэр",
+        "ru": "Поставщик опаздывает"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-schedule",
+      "he": "לוח זמנים",
+      "niqqud": "לוּחַ זְמַנִּים",
+      "translit": "лу́ах змани́м",
+      "ru": "график, расписание",
+      "gender": "m",
+      "example": {
+        "he": "יש לוח זמנים חדש",
+        "translit": "йеш луах зманим хадаш",
+        "ru": "Есть новый график"
+      },
+      "reviewed": false
+    },
+    {
+      "id": "work-5-email",
+      "he": "דואר אלקטרוני",
+      "niqqud": "דּוֹאַר אֶלֶקְטְרוֹנִי",
+      "translit": "до́ар электро́ни",
+      "ru": "электронная почта",
+      "gender": "m",
+      "example": {
+        "he": "שלחו בדואר אלקטרוני",
+        "translit": "шильху бедоар электрони",
+        "ru": "Отправьте по электронной почте"
+      },
+      "reviewed": false
+    }
+  ]
+}
