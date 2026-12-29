@@ -137,6 +137,8 @@ const EMOJI_ICON: Record<string, Icon3DName> = {
   "💼": "briefcase",
   "📱": "phone",
   "✨": "sparkles",
+  "🏦": "columns",
+  "📝": "pencil",
   "▶️": "play",
   "📌": "pushpin",
   "🎭": "masks",

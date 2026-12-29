@@ -954,6 +954,23 @@
       "v": "8a278ea468"
     },
     {
+      "id": "gov-3",
+      "topicId": "gov",
+      "section": "nouns",
+      "topic": "Учреждения Израиля",
+      "number": 3,
+      "free": false,
+      "title": "Банк и почта",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "948e04c776"
+    },
+    {
       "id": "hifil-1",
       "topicId": "hifil",
       "section": "verbs",
@@ -1617,6 +1634,23 @@
       "v": "59ed8438ce"
     },
     {
+      "id": "phone-1",
+      "topicId": "phone",
+      "section": "basics",
+      "topic": "По телефону",
+      "number": 1,
+      "free": true,
+      "title": "Разговор по телефону",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "4b3cf1a94d"
+    },
+    {
       "id": "phrases-1",
       "topicId": "phrases",
       "section": "basics",
@@ -1957,6 +1991,23 @@
       "v": "376a80de2f"
     },
     {
+      "id": "speech-1",
+      "topicId": "speech",
+      "section": "verbs",
+      "topic": "Речь и мысли",
+      "number": 1,
+      "free": true,
+      "title": "Отвечать и убеждать",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "af66075371"
+    },
+    {
       "id": "study-1",
       "topicId": "study",
       "section": "nouns",
@@ -1989,6 +2040,23 @@
         "type"
       ],
       "v": "f7446f486f"
+    },
+    {
+      "id": "study-3",
+      "topicId": "study",
+      "section": "nouns",
+      "topic": "Учёба",
+      "number": 3,
+      "free": false,
+      "title": "Экзамены и задания",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "c360d9a51b"
     },
     {
       "id": "taste-1",
@@ -2263,6 +2331,23 @@
       "v": "83ec2ae4e3"
     },
     {
+      "id": "work-4",
+      "topicId": "work",
+      "section": "nouns",
+      "topic": "Работа",
+      "number": 4,
+      "free": false,
+      "title": "Зарплата и договор",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "64b9d41ff0"
+    },
+    {
       "id": "yesno-1",
       "topicId": "yesno",
       "section": "basics",
@@ -2298,8 +2383,8 @@
     }
   ],
   "info": {
-    "totalWords": 1270,
-    "totalLessons": 133,
+    "totalWords": 1320,
+    "totalLessons": 138,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2440,7 +2525,8 @@
         "title": "Учреждения Израиля",
         "lessonIds": [
           "gov-1",
-          "gov-2"
+          "gov-2",
+          "gov-3"
         ]
       },
       {
@@ -2561,6 +2647,13 @@
         ]
       },
       {
+        "id": "phone",
+        "title": "По телефону",
+        "lessonIds": [
+          "phone-1"
+        ]
+      },
+      {
         "id": "phrases",
         "title": "Знакомство и вежливость",
         "lessonIds": [
@@ -2611,11 +2704,19 @@
         ]
       },
       {
+        "id": "speech",
+        "title": "Речь и мысли",
+        "lessonIds": [
+          "speech-1"
+        ]
+      },
+      {
         "id": "study",
         "title": "Учёба",
         "lessonIds": [
           "study-1",
-          "study-2"
+          "study-2",
+          "study-3"
         ]
       },
       {
@@ -2661,7 +2762,8 @@
         "lessonIds": [
           "work-1",
           "work-2",
-          "work-3"
+          "work-3",
+          "work-4"
         ]
       },
       {

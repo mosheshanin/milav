@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "gov-3",
+  "topicId": "gov",
+  "section": "nouns",
+  "topic": "Учреждения Израиля",
+  "number": 3,
+  "free": false,
+  "title": "Банк и почта",
+  "words": [
+    {
+      "id": "gov-3-bank",
+      "he": "בנק",
+      "niqqud": "בַּנְק",
+      "translit": "банк",
+      "ru": "банк",
+      "gender": "m",
+      "example": {
+        "he": "הבנק סגור",
+        "translit": "хабанк сагур",
+        "ru": "Банк закрыт"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-bank.webp"
+    },
+    {
+      "id": "gov-3-branch",
+      "he": "סניף",
+      "niqqud": "סְנִיף",
+      "translit": "сниф",
+      "ru": "отделение",
+      "gender": "m",
+      "example": {
+        "he": "איפה הסניף",
+        "translit": "эйфо хасниф",
+        "ru": "Где отделение?"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-branch.webp"
+    },
+    {
+      "id": "gov-3-clerk",
+      "he": "פקיד",
+      "niqqud": "פָּקִיד",
+      "translit": "паки́д",
+      "ru": "служащий, клерк",
+      "gender": "m",
+      "example": {
+        "he": "הפקיד עוזר לי",
+        "translit": "хапакид озер ли",
+        "ru": "Служащий мне помогает"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-clerk.webp"
+    },
+    {
+      "id": "gov-3-atm",
+      "he": "כספומט",
+      "niqqud": "כַּסְפּוֹמָט",
+      "translit": "каспома́т",
+      "ru": "банкомат",
+      "gender": "m",
+      "example": {
+        "he": "יש כאן כספומט",
+        "translit": "йеш кан каспомат",
+        "ru": "Здесь есть банкомат"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-atm.webp"
+    },
+    {
+      "id": "gov-3-loan",
+      "he": "הלוואה",
+      "niqqud": "הַלְוָואָה",
+      "translit": "хальваа́",
+      "ru": "ссуда, кредит",
+      "gender": "f",
+      "example": {
+        "he": "יש לנו הלוואה",
+        "translit": "йеш лану хальваа",
+        "ru": "У нас ссуда"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-loan.webp"
+    },
+    {
+      "id": "gov-3-fee",
+      "he": "עמלה",
+      "niqqud": "עֲמָלָה",
+      "translit": "амала́",
+      "ru": "комиссия",
+      "gender": "f",
+      "example": {
+        "he": "יש עמלה",
+        "translit": "йеш амала",
+        "ru": "Берут комиссию"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-fee.webp"
+    },
+    {
+      "id": "gov-3-post",
+      "he": "דואר",
+      "niqqud": "דּוֹאַר",
+      "translit": "до́ар",
+      "ru": "почта",
+      "gender": "m",
+      "example": {
+        "he": "הדואר קרוב",
+        "translit": "хадоар каров",
+        "ru": "Почта рядом"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-post.webp"
+    },
+    {
+      "id": "gov-3-parcel",
+      "he": "חבילה",
+      "niqqud": "חֲבִילָה",
+      "translit": "хавила́",
+      "ru": "посылка",
+      "gender": "f",
+      "example": {
+        "he": "הגיעה חבילה",
+        "translit": "хигиа хавила",
+        "ru": "Пришла посылка"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-parcel.webp"
+    },
+    {
+      "id": "gov-3-envelope",
+      "he": "מעטפה",
+      "niqqud": "מַעֲטָפָה",
+      "translit": "маатафа́",
+      "ru": "конверт",
+      "gender": "f",
+      "example": {
+        "he": "צריך מעטפה",
+        "translit": "царих маатафа",
+        "ru": "Нужен конверт"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-envelope.webp"
+    },
+    {
+      "id": "gov-3-postmark",
+      "he": "בול",
+      "niqqud": "בּוּל",
+      "translit": "буль",
+      "ru": "почтовая марка",
+      "gender": "m",
+      "example": {
+        "he": "צריך בול",
+        "translit": "царих буль",
+        "ru": "Нужна марка"
+      },
+      "reviewed": false,
+      "image": "/words/gov-3-postmark.webp"
+    }
+  ]
+}

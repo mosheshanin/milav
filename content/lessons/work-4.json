@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "work-4",
+  "topicId": "work",
+  "section": "nouns",
+  "topic": "Работа",
+  "number": 4,
+  "free": false,
+  "title": "Зарплата и договор",
+  "words": [
+    {
+      "id": "work-4-wage",
+      "he": "שכר",
+      "niqqud": "שָׂכָר",
+      "translit": "саха́р",
+      "ru": "оплата труда",
+      "gender": "m",
+      "example": {
+        "he": "השכר טוב",
+        "translit": "хасахар тов",
+        "ru": "Платят хорошо"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-wage.webp"
+    },
+    {
+      "id": "work-4-payslip",
+      "he": "תלוש",
+      "niqqud": "תְּלוּשׁ",
+      "translit": "тлуш",
+      "ru": "расчётный листок",
+      "gender": "m",
+      "example": {
+        "he": "קיבלתי תלוש",
+        "translit": "кибальти тлуш",
+        "ru": "Мне пришёл расчётный листок"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-payslip.webp"
+    },
+    {
+      "id": "work-4-bonus",
+      "he": "בונוס",
+      "niqqud": "בּוֹנוּס",
+      "translit": "бо́нус",
+      "ru": "премия, бонус",
+      "gender": "m",
+      "example": {
+        "he": "יש בונוס בחג",
+        "translit": "йеш бонус бахаг",
+        "ru": "В праздник дают премию"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-bonus.webp"
+    },
+    {
+      "id": "work-4-insurance",
+      "he": "ביטוח",
+      "niqqud": "בִּיטוּחַ",
+      "translit": "биту́ах",
+      "ru": "страховка",
+      "gender": "m",
+      "example": {
+        "he": "יש לי ביטוח",
+        "translit": "йеш ли битуах",
+        "ru": "У меня есть страховка"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-insurance.webp"
+    },
+    {
+      "id": "work-4-pension",
+      "he": "פנסיה",
+      "niqqud": "פֶּנְסִיָה",
+      "translit": "пе́нсия",
+      "ru": "пенсия",
+      "gender": "f",
+      "example": {
+        "he": "אבא בפנסיה",
+        "translit": "аба бапенсия",
+        "ru": "Папа на пенсии"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-pension.webp"
+    },
+    {
+      "id": "work-4-employer",
+      "he": "מעסיק",
+      "niqqud": "מַעֲסִיק",
+      "translit": "мааси́к",
+      "ru": "работодатель",
+      "gender": "m",
+      "example": {
+        "he": "המעסיק משלם",
+        "translit": "хамаасик мешалем",
+        "ru": "Работодатель платит"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-employer.webp"
+    },
+    {
+      "id": "work-4-seniority",
+      "he": "ותק",
+      "niqqud": "וֶתֶק",
+      "translit": "ве́тек",
+      "ru": "стаж",
+      "gender": "m",
+      "example": {
+        "he": "יש לי ותק",
+        "translit": "йеш ли ветек",
+        "ru": "У меня есть стаж"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-seniority.webp"
+    },
+    {
+      "id": "work-4-promotion",
+      "he": "קידום",
+      "niqqud": "קִידּוּם",
+      "translit": "киду́м",
+      "ru": "повышение",
+      "gender": "m",
+      "example": {
+        "he": "קיבלתי קידום",
+        "translit": "кибальти кидум",
+        "ru": "Меня повысили"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-promotion.webp"
+    },
+    {
+      "id": "work-4-dismissal",
+      "he": "פיטורים",
+      "niqqud": "פִּיטּוּרִים",
+      "translit": "питури́м",
+      "ru": "увольнение",
+      "gender": "m",
+      "example": {
+        "he": "אין פיטורים",
+        "translit": "эйн питурим",
+        "ru": "Увольнений нет"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-dismissal.webp"
+    },
+    {
+      "id": "work-4-severance",
+      "he": "פיצויים",
+      "niqqud": "פִּיצוּיִים",
+      "translit": "пицуи́м",
+      "ru": "компенсация",
+      "gender": "m",
+      "example": {
+        "he": "מגיעים לך פיצויים",
+        "translit": "магиим леха пицуим",
+        "ru": "Тебе положена компенсация"
+      },
+      "reviewed": false,
+      "image": "/words/work-4-severance.webp"
+    }
+  ]
+}

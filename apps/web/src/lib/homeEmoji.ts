@@ -65,6 +65,8 @@ export const TOPIC_EMOJI: Record<string, string> = {
   motion: "🏃",
   tech: "📱",
   comms: "📱",
+  phone: "📱",
+  speech: "💬",
 };
 
 /** По id урока. */
@@ -196,6 +198,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "study-2": "🎓",
   "tech-1": "📱",
   "comms-1": "📱",
+  "work-4": "💰",
+  "study-3": "📝",
+  "gov-3": "🏦",
+  "phone-1": "📱",
+  "speech-1": "💬",
   "around-2": "🛍️",
   "shops-4": "🛒",
   "city-6": "🏛️",

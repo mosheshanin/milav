@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "id": "phone-1",
+  "topicId": "phone",
+  "section": "basics",
+  "topic": "По телефону",
+  "number": 1,
+  "free": true,
+  "title": "Разговор по телефону",
+  "words": [
+    {
+      "id": "phone-1-hello",
+      "he": "הלו",
+      "niqqud": "הָלוֹ",
+      "translit": "ха́ло",
+      "ru": "алло",
+      "example": {
+        "he": "הלו שלום",
+        "translit": "хало шалом",
+        "ru": "Алло, здравствуйте"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-hello.webp"
+    },
+    {
+      "id": "phone-1-who",
+      "he": "מי מדבר",
+      "niqqud": "מִי מְדַבֵּר",
+      "translit": "ми медабе́р",
+      "ru": "кто говорит?",
+      "example": {
+        "he": "סליחה מי מדבר",
+        "translit": "слиха ми медабер",
+        "ru": "Простите, кто говорит?"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-who.webp"
+    },
+    {
+      "id": "phone-1-hear-me",
+      "he": "אתה שומע אותי",
+      "niqqud": "אַתָּה שׁוֹמֵעַ אוֹתִי",
+      "translit": "ата́ шомэ́а оти́",
+      "ru": "ты меня слышишь? (мужчине)",
+      "example": {
+        "he": "הלו אתה שומע אותי",
+        "translit": "хало ата шомэа оти",
+        "ru": "Алло, ты меня слышишь?"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-hear-me.webp"
+    },
+    {
+      "id": "phone-1-bad-line",
+      "he": "לא שומעים טוב",
+      "niqqud": "לֹא שׁוֹמְעִים טוֹב",
+      "translit": "ло шоми́м тов",
+      "ru": "плохо слышно",
+      "example": {
+        "he": "סליחה לא שומעים טוב",
+        "translit": "слиха ло шомим тов",
+        "ru": "Простите, плохо слышно"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-bad-line.webp"
+    },
+    {
+      "id": "phone-1-moment",
+      "he": "רגע בבקשה",
+      "niqqud": "רֶגַע בְּבַקָּשָׁה",
+      "translit": "ре́га бевакаша́",
+      "ru": "минутку, пожалуйста",
+      "example": {
+        "he": "רגע בבקשה אל תנתק",
+        "translit": "рега бевакаша аль тенатэк",
+        "ru": "Минутку, не вешайте трубку"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-moment.webp"
+    },
+    {
+      "id": "phone-1-busy",
+      "he": "הקו תפוס",
+      "niqqud": "הַקַּו תָּפוּס",
+      "translit": "хака́в тафу́с",
+      "ru": "линия занята",
+      "example": {
+        "he": "שוב הקו תפוס",
+        "translit": "шув хакав тафус",
+        "ru": "Опять занято"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-busy.webp"
+    },
+    {
+      "id": "phone-1-wrong-number",
+      "he": "טעות במספר",
+      "niqqud": "טָעוּת בַּמִּסְפָּר",
+      "translit": "тау́т бамиспа́р",
+      "ru": "ошиблись номером",
+      "example": {
+        "he": "סליחה טעות במספר",
+        "translit": "слиха таут бамиспар",
+        "ru": "Простите, вы ошиблись номером"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-wrong-number.webp"
+    },
+    {
+      "id": "phone-1-call-back",
+      "he": "אני אחזור אליך",
+      "niqqud": "אֲנִי אֶחְזוֹר אֵלֶיךָ",
+      "translit": "ани́ эхзо́р эле́ха",
+      "ru": "я тебе перезвоню (мужчине)",
+      "example": {
+        "he": "אני אחזור אליך בערב",
+        "translit": "ани эхзор элеха баэрэв",
+        "ru": "Я перезвоню тебе вечером"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-call-back.webp"
+    },
+    {
+      "id": "phone-1-later",
+      "he": "תתקשר אחר כך",
+      "niqqud": "תִּתְקַשֵּׁר אַחַר כָּךְ",
+      "translit": "титкаше́р аха́р ках",
+      "ru": "позвони потом (мужчине)",
+      "example": {
+        "he": "עכשיו לא נוח תתקשר אחר כך",
+        "translit": "ахшав ло ноах титкашер ахар ках",
+        "ru": "Сейчас неудобно, позвони потом"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-later.webp"
+    },
+    {
+      "id": "phone-1-leave-message",
+      "he": "תשאיר הודעה",
+      "niqqud": "תַּשְׁאִיר הוֹדָעָה",
+      "translit": "таши́р ходаа́",
+      "ru": "оставь сообщение (мужчине)",
+      "example": {
+        "he": "אם אין תשובה תשאיר הודעה",
+        "translit": "им эйн тшува ташир ходаа",
+        "ru": "Если не отвечают, оставь сообщение"
+      },
+      "reviewed": false,
+      "image": "/words/phone-1-leave-message.webp"
+    }
+  ]
+}

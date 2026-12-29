@@ -54,6 +54,7 @@ import lesson_food_7 from "./lessons/food-7.json";
 import lesson_food_8 from "./lessons/food-8.json";
 import lesson_gov_1 from "./lessons/gov-1.json";
 import lesson_gov_2 from "./lessons/gov-2.json";
+import lesson_gov_3 from "./lessons/gov-3.json";
 import lesson_hifil_1 from "./lessons/hifil-1.json";
 import lesson_hifil_2 from "./lessons/hifil-2.json";
 import lesson_hifil_3 from "./lessons/hifil-3.json";
@@ -93,6 +94,7 @@ import lesson_paal_3 from "./lessons/paal-3.json";
 import lesson_paal_4 from "./lessons/paal-4.json";
 import lesson_paal_5 from "./lessons/paal-5.json";
 import lesson_paal_6 from "./lessons/paal-6.json";
+import lesson_phone_1 from "./lessons/phone-1.json";
 import lesson_phrases_1 from "./lessons/phrases-1.json";
 import lesson_phrases_2 from "./lessons/phrases-2.json";
 import lesson_phrases_3 from "./lessons/phrases-3.json";
@@ -113,8 +115,10 @@ import lesson_shops_1 from "./lessons/shops-1.json";
 import lesson_shops_2 from "./lessons/shops-2.json";
 import lesson_shops_3 from "./lessons/shops-3.json";
 import lesson_shops_4 from "./lessons/shops-4.json";
+import lesson_speech_1 from "./lessons/speech-1.json";
 import lesson_study_1 from "./lessons/study-1.json";
 import lesson_study_2 from "./lessons/study-2.json";
+import lesson_study_3 from "./lessons/study-3.json";
 import lesson_taste_1 from "./lessons/taste-1.json";
 import lesson_tech_1 from "./lessons/tech-1.json";
 import lesson_time_1 from "./lessons/time-1.json";
@@ -131,6 +135,7 @@ import lesson_weak_6 from "./lessons/weak-6.json";
 import lesson_work_1 from "./lessons/work-1.json";
 import lesson_work_2 from "./lessons/work-2.json";
 import lesson_work_3 from "./lessons/work-3.json";
+import lesson_work_4 from "./lessons/work-4.json";
 import lesson_yesno_1 from "./lessons/yesno-1.json";
 import lesson_yesno_2 from "./lessons/yesno-2.json";
 
@@ -189,6 +194,7 @@ export const lessonFiles: unknown[] = [
   lesson_food_8,
   lesson_gov_1,
   lesson_gov_2,
+  lesson_gov_3,
   lesson_hifil_1,
   lesson_hifil_2,
   lesson_hifil_3,
@@ -228,6 +234,7 @@ export const lessonFiles: unknown[] = [
   lesson_paal_4,
   lesson_paal_5,
   lesson_paal_6,
+  lesson_phone_1,
   lesson_phrases_1,
   lesson_phrases_2,
   lesson_phrases_3,
@@ -248,8 +255,10 @@ export const lessonFiles: unknown[] = [
   lesson_shops_2,
   lesson_shops_3,
   lesson_shops_4,
+  lesson_speech_1,
   lesson_study_1,
   lesson_study_2,
+  lesson_study_3,
   lesson_taste_1,
   lesson_tech_1,
   lesson_time_1,
@@ -266,6 +275,7 @@ export const lessonFiles: unknown[] = [
   lesson_work_1,
   lesson_work_2,
   lesson_work_3,
+  lesson_work_4,
   lesson_yesno_1,
   lesson_yesno_2,
 ];

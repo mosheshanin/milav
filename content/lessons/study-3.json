@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "study-3",
+  "topicId": "study",
+  "section": "nouns",
+  "topic": "Учёба",
+  "number": 3,
+  "free": false,
+  "title": "Экзамены и задания",
+  "words": [
+    {
+      "id": "study-3-exam",
+      "he": "בחינה",
+      "niqqud": "בְּחִינָה",
+      "translit": "бхина́",
+      "ru": "экзамен",
+      "gender": "f",
+      "example": {
+        "he": "יש לי בחינה",
+        "translit": "йеш ли бхина",
+        "ru": "У меня экзамен"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-exam.webp"
+    },
+    {
+      "id": "study-3-date",
+      "he": "מועד",
+      "niqqud": "מוֹעֵד",
+      "translit": "моэ́д",
+      "ru": "срок, назначенная дата",
+      "gender": "m",
+      "example": {
+        "he": "זה המועד האחרון",
+        "translit": "зэ хамоэд хаахарон",
+        "ru": "Это крайний срок"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-date.webp"
+    },
+    {
+      "id": "study-3-material",
+      "he": "חומר",
+      "niqqud": "חוֹמֶר",
+      "translit": "хо́мер",
+      "ru": "материал",
+      "gender": "m",
+      "example": {
+        "he": "יש הרבה חומר",
+        "translit": "йеш харбэ хомер",
+        "ru": "Материала много"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-material.webp"
+    },
+    {
+      "id": "study-3-summary",
+      "he": "סיכום",
+      "niqqud": "סִיכּוּם",
+      "translit": "сику́м",
+      "ru": "конспект",
+      "gender": "m",
+      "example": {
+        "he": "יש לך סיכום",
+        "translit": "йеш леха сикум",
+        "ru": "У тебя есть конспект?"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-summary.webp"
+    },
+    {
+      "id": "study-3-article",
+      "he": "מאמר",
+      "niqqud": "מַאֲמָר",
+      "translit": "маама́р",
+      "ru": "статья",
+      "gender": "m",
+      "example": {
+        "he": "זה מאמר מעניין",
+        "translit": "зэ маамар меаньен",
+        "ru": "Это интересная статья"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-article.webp"
+    },
+    {
+      "id": "study-3-experiment",
+      "he": "ניסוי",
+      "niqqud": "נִיסּוּי",
+      "translit": "нису́й",
+      "ru": "опыт, эксперимент",
+      "gender": "m",
+      "example": {
+        "he": "עושים ניסוי",
+        "translit": "осим нисуй",
+        "ru": "Проводят эксперимент"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-experiment.webp"
+    },
+    {
+      "id": "study-3-project",
+      "he": "פרויקט",
+      "niqqud": "פְּרוֹיֶקְט",
+      "translit": "пройе́кт",
+      "ru": "проект",
+      "gender": "m",
+      "example": {
+        "he": "הפרויקט כמעט מוכן",
+        "translit": "хапройект кимат мухан",
+        "ru": "Проект почти готов"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-project.webp"
+    },
+    {
+      "id": "study-3-submission",
+      "he": "הגשה",
+      "niqqud": "הַגָּשָׁה",
+      "translit": "хагаша́",
+      "ru": "сдача работы",
+      "gender": "f",
+      "example": {
+        "he": "ההגשה מחר",
+        "translit": "хахагаша махар",
+        "ru": "Сдавать завтра"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-submission.webp"
+    },
+    {
+      "id": "study-3-semester",
+      "he": "סמסטר",
+      "niqqud": "סֶמֶסְטֶר",
+      "translit": "семе́стер",
+      "ru": "семестр",
+      "gender": "m",
+      "example": {
+        "he": "הסמסטר קצר",
+        "translit": "хасеместер кацар",
+        "ru": "Семестр короткий"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-semester.webp"
+    },
+    {
+      "id": "study-3-scholarship",
+      "he": "מלגה",
+      "niqqud": "מִלְגָה",
+      "translit": "милга́",
+      "ru": "стипендия",
+      "gender": "f",
+      "example": {
+        "he": "היא קיבלה מלגה",
+        "translit": "хи кибла милга",
+        "ru": "Она получила стипендию"
+      },
+      "reviewed": false,
+      "image": "/words/study-3-scholarship.webp"
+    }
+  ]
+}
