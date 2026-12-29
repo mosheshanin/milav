@@ -18,10 +18,12 @@
       "example": {
         "he": "הבנק סגור",
         "translit": "хабанк сагур",
-        "ru": "Банк закрыт"
+        "ru": "Банк закрыт",
+        "audio": "/audio/gov-3-bank-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-bank.webp"
+      "image": "/words/gov-3-bank.webp",
+      "audio": "/audio/gov-3-bank.mp3"
     },
     {
       "id": "gov-3-branch",
@@ -33,10 +35,12 @@
       "example": {
         "he": "איפה הסניף",
         "translit": "эйфо хасниф",
-        "ru": "Где отделение?"
+        "ru": "Где отделение?",
+        "audio": "/audio/gov-3-branch-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-branch.webp"
+      "image": "/words/gov-3-branch.webp",
+      "audio": "/audio/gov-3-branch.mp3"
     },
     {
       "id": "gov-3-clerk",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הפקיד עוזר לי",
         "translit": "хапакид озер ли",
-        "ru": "Служащий мне помогает"
+        "ru": "Служащий мне помогает",
+        "audio": "/audio/gov-3-clerk-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-clerk.webp"
+      "image": "/words/gov-3-clerk.webp",
+      "audio": "/audio/gov-3-clerk.mp3"
     },
     {
       "id": "gov-3-atm",
@@ -63,10 +69,12 @@
       "example": {
         "he": "יש כאן כספומט",
         "translit": "йеш кан каспомат",
-        "ru": "Здесь есть банкомат"
+        "ru": "Здесь есть банкомат",
+        "audio": "/audio/gov-3-atm-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-atm.webp"
+      "image": "/words/gov-3-atm.webp",
+      "audio": "/audio/gov-3-atm.mp3"
     },
     {
       "id": "gov-3-loan",
@@ -78,10 +86,12 @@
       "example": {
         "he": "יש לנו הלוואה",
         "translit": "йеш лану хальваа",
-        "ru": "У нас ссуда"
+        "ru": "У нас ссуда",
+        "audio": "/audio/gov-3-loan-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-loan.webp"
+      "image": "/words/gov-3-loan.webp",
+      "audio": "/audio/gov-3-loan.mp3"
     },
     {
       "id": "gov-3-fee",
@@ -93,10 +103,12 @@
       "example": {
         "he": "יש עמלה",
         "translit": "йеш амала",
-        "ru": "Берут комиссию"
+        "ru": "Берут комиссию",
+        "audio": "/audio/gov-3-fee-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-fee.webp"
+      "image": "/words/gov-3-fee.webp",
+      "audio": "/audio/gov-3-fee.mp3"
     },
     {
       "id": "gov-3-post",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הדואר קרוב",
         "translit": "хадоар каров",
-        "ru": "Почта рядом"
+        "ru": "Почта рядом",
+        "audio": "/audio/gov-3-post-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-post.webp"
+      "image": "/words/gov-3-post.webp",
+      "audio": "/audio/gov-3-post.mp3"
     },
     {
       "id": "gov-3-parcel",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הגיעה חבילה",
         "translit": "хигиа хавила",
-        "ru": "Пришла посылка"
+        "ru": "Пришла посылка",
+        "audio": "/audio/gov-3-parcel-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-parcel.webp"
+      "image": "/words/gov-3-parcel.webp",
+      "audio": "/audio/gov-3-parcel.mp3"
     },
     {
       "id": "gov-3-envelope",
@@ -138,10 +154,12 @@
       "example": {
         "he": "צריך מעטפה",
         "translit": "царих маатафа",
-        "ru": "Нужен конверт"
+        "ru": "Нужен конверт",
+        "audio": "/audio/gov-3-envelope-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-envelope.webp"
+      "image": "/words/gov-3-envelope.webp",
+      "audio": "/audio/gov-3-envelope.mp3"
     },
     {
       "id": "gov-3-postmark",
@@ -153,10 +171,12 @@
       "example": {
         "he": "צריך בול",
         "translit": "царих буль",
-        "ru": "Нужна марка"
+        "ru": "Нужна марка",
+        "audio": "/audio/gov-3-postmark-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-3-postmark.webp"
+      "image": "/words/gov-3-postmark.webp",
+      "audio": "/audio/gov-3-postmark.mp3"
     }
   ]
 }

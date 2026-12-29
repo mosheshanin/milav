@@ -18,10 +18,12 @@
       "example": {
         "he": "השכר טוב",
         "translit": "хасахар тов",
-        "ru": "Платят хорошо"
+        "ru": "Платят хорошо",
+        "audio": "/audio/work-4-wage-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-wage.webp"
+      "image": "/words/work-4-wage.webp",
+      "audio": "/audio/work-4-wage.mp3"
     },
     {
       "id": "work-4-payslip",
@@ -33,10 +35,12 @@
       "example": {
         "he": "קיבלתי תלוש",
         "translit": "кибальти тлуш",
-        "ru": "Мне пришёл расчётный листок"
+        "ru": "Мне пришёл расчётный листок",
+        "audio": "/audio/work-4-payslip-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-payslip.webp"
+      "image": "/words/work-4-payslip.webp",
+      "audio": "/audio/work-4-payslip.mp3"
     },
     {
       "id": "work-4-bonus",
@@ -48,10 +52,12 @@
       "example": {
         "he": "יש בונוס בחג",
         "translit": "йеш бонус бахаг",
-        "ru": "В праздник дают премию"
+        "ru": "В праздник дают премию",
+        "audio": "/audio/work-4-bonus-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-bonus.webp"
+      "image": "/words/work-4-bonus.webp",
+      "audio": "/audio/work-4-bonus.mp3"
     },
     {
       "id": "work-4-insurance",
@@ -63,10 +69,12 @@
       "example": {
         "he": "יש לי ביטוח",
         "translit": "йеш ли битуах",
-        "ru": "У меня есть страховка"
+        "ru": "У меня есть страховка",
+        "audio": "/audio/work-4-insurance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-insurance.webp"
+      "image": "/words/work-4-insurance.webp",
+      "audio": "/audio/work-4-insurance.mp3"
     },
     {
       "id": "work-4-pension",
@@ -78,10 +86,12 @@
       "example": {
         "he": "אבא בפנסיה",
         "translit": "аба бапенсия",
-        "ru": "Папа на пенсии"
+        "ru": "Папа на пенсии",
+        "audio": "/audio/work-4-pension-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-pension.webp"
+      "image": "/words/work-4-pension.webp",
+      "audio": "/audio/work-4-pension.mp3"
     },
     {
       "id": "work-4-employer",
@@ -93,10 +103,12 @@
       "example": {
         "he": "המעסיק משלם",
         "translit": "хамаасик мешалем",
-        "ru": "Работодатель платит"
+        "ru": "Работодатель платит",
+        "audio": "/audio/work-4-employer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-employer.webp"
+      "image": "/words/work-4-employer.webp",
+      "audio": "/audio/work-4-employer.mp3"
     },
     {
       "id": "work-4-seniority",
@@ -108,10 +120,12 @@
       "example": {
         "he": "יש לי ותק",
         "translit": "йеш ли ветек",
-        "ru": "У меня есть стаж"
+        "ru": "У меня есть стаж",
+        "audio": "/audio/work-4-seniority-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-seniority.webp"
+      "image": "/words/work-4-seniority.webp",
+      "audio": "/audio/work-4-seniority.mp3"
     },
     {
       "id": "work-4-promotion",
@@ -123,10 +137,12 @@
       "example": {
         "he": "קיבלתי קידום",
         "translit": "кибальти кидум",
-        "ru": "Меня повысили"
+        "ru": "Меня повысили",
+        "audio": "/audio/work-4-promotion-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-promotion.webp"
+      "image": "/words/work-4-promotion.webp",
+      "audio": "/audio/work-4-promotion.mp3"
     },
     {
       "id": "work-4-dismissal",
@@ -138,10 +154,12 @@
       "example": {
         "he": "אין פיטורים",
         "translit": "эйн питурим",
-        "ru": "Увольнений нет"
+        "ru": "Увольнений нет",
+        "audio": "/audio/work-4-dismissal-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-dismissal.webp"
+      "image": "/words/work-4-dismissal.webp",
+      "audio": "/audio/work-4-dismissal.mp3"
     },
     {
       "id": "work-4-severance",
@@ -153,10 +171,12 @@
       "example": {
         "he": "מגיעים לך פיצויים",
         "translit": "магиим леха пицуим",
-        "ru": "Тебе положена компенсация"
+        "ru": "Тебе положена компенсация",
+        "audio": "/audio/work-4-severance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-4-severance.webp"
+      "image": "/words/work-4-severance.webp",
+      "audio": "/audio/work-4-severance.mp3"
     }
   ]
 }

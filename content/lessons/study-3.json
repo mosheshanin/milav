@@ -18,10 +18,12 @@
       "example": {
         "he": "יש לי בחינה",
         "translit": "йеш ли бхина",
-        "ru": "У меня экзамен"
+        "ru": "У меня экзамен",
+        "audio": "/audio/study-3-exam-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-exam.webp"
+      "image": "/words/study-3-exam.webp",
+      "audio": "/audio/study-3-exam.mp3"
     },
     {
       "id": "study-3-date",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זה המועד האחרון",
         "translit": "зэ хамоэд хаахарон",
-        "ru": "Это крайний срок"
+        "ru": "Это крайний срок",
+        "audio": "/audio/study-3-date-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-date.webp"
+      "image": "/words/study-3-date.webp",
+      "audio": "/audio/study-3-date.mp3"
     },
     {
       "id": "study-3-material",
@@ -48,10 +52,12 @@
       "example": {
         "he": "יש הרבה חומר",
         "translit": "йеш харбэ хомер",
-        "ru": "Материала много"
+        "ru": "Материала много",
+        "audio": "/audio/study-3-material-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-material.webp"
+      "image": "/words/study-3-material.webp",
+      "audio": "/audio/study-3-material.mp3"
     },
     {
       "id": "study-3-summary",
@@ -63,10 +69,12 @@
       "example": {
         "he": "יש לך סיכום",
         "translit": "йеш леха сикум",
-        "ru": "У тебя есть конспект?"
+        "ru": "У тебя есть конспект?",
+        "audio": "/audio/study-3-summary-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-summary.webp"
+      "image": "/words/study-3-summary.webp",
+      "audio": "/audio/study-3-summary.mp3"
     },
     {
       "id": "study-3-article",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זה מאמר מעניין",
         "translit": "зэ маамар меаньен",
-        "ru": "Это интересная статья"
+        "ru": "Это интересная статья",
+        "audio": "/audio/study-3-article-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-article.webp"
+      "image": "/words/study-3-article.webp",
+      "audio": "/audio/study-3-article.mp3"
     },
     {
       "id": "study-3-experiment",
@@ -93,10 +103,12 @@
       "example": {
         "he": "עושים ניסוי",
         "translit": "осим нисуй",
-        "ru": "Проводят эксперимент"
+        "ru": "Проводят эксперимент",
+        "audio": "/audio/study-3-experiment-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-experiment.webp"
+      "image": "/words/study-3-experiment.webp",
+      "audio": "/audio/study-3-experiment.mp3"
     },
     {
       "id": "study-3-project",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הפרויקט כמעט מוכן",
         "translit": "хапройект кимат мухан",
-        "ru": "Проект почти готов"
+        "ru": "Проект почти готов",
+        "audio": "/audio/study-3-project-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-project.webp"
+      "image": "/words/study-3-project.webp",
+      "audio": "/audio/study-3-project.mp3"
     },
     {
       "id": "study-3-submission",
@@ -123,10 +137,12 @@
       "example": {
         "he": "ההגשה מחר",
         "translit": "хахагаша махар",
-        "ru": "Сдавать завтра"
+        "ru": "Сдавать завтра",
+        "audio": "/audio/study-3-submission-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-submission.webp"
+      "image": "/words/study-3-submission.webp",
+      "audio": "/audio/study-3-submission.mp3"
     },
     {
       "id": "study-3-semester",
@@ -138,10 +154,12 @@
       "example": {
         "he": "הסמסטר קצר",
         "translit": "хасеместер кацар",
-        "ru": "Семестр короткий"
+        "ru": "Семестр короткий",
+        "audio": "/audio/study-3-semester-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-semester.webp"
+      "image": "/words/study-3-semester.webp",
+      "audio": "/audio/study-3-semester.mp3"
     },
     {
       "id": "study-3-scholarship",
@@ -153,10 +171,12 @@
       "example": {
         "he": "היא קיבלה מלגה",
         "translit": "хи кибла милга",
-        "ru": "Она получила стипендию"
+        "ru": "Она получила стипендию",
+        "audio": "/audio/study-3-scholarship-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-3-scholarship.webp"
+      "image": "/words/study-3-scholarship.webp",
+      "audio": "/audio/study-3-scholarship.mp3"
     }
   ]
 }
