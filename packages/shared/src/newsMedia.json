@@ -467,5 +467,21 @@
       "height": 1688,
       "bytes": 156912
     }
+  ],
+  "2026-12-29-bank-lessons": [
+    {
+      "file": "news/2026-12-29-bank-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 169216
+    },
+    {
+      "file": "news/2026-12-29-bank-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 139432
+    }
   ]
 }
