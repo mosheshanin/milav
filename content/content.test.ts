@@ -12,6 +12,8 @@ const REGULAR_FORMS_OF_FINALS = "כמנפצ";
 /** Заимствования, которые на иврите пишут с обычной буквой в конце: звук «п», а не «ф». */
 const PLAIN_ENDING_LOANS = new Set(["טיפ", "קטשופ"]);
 
+const MOVED_VERB_ID = /^(weak-[1-6]|(comms|emotions|jobs|kitchen|money|morning|motion)-1|speech-[12])-/;
+
 describe("уроки", () => {
   it("есть хотя бы один урок", () => {
     expect(lessons.length).toBeGreaterThan(0);
@@ -44,7 +46,11 @@ describe("уроки", () => {
       });
 
       it("id слов начинаются с id урока", () => {
-        for (const w of lesson.words) expect(w.id.startsWith(`${lesson.id}-`), w.id).toBe(true);
+        for (const w of lesson.words) {
+          // Глаголы, переехавшие в темы биньянов (30.12.2026), сохранили прежние id: на них держатся прогресс, озвучка и картинки.
+          if (lesson.section === "verbs" && MOVED_VERB_ID.test(w.id)) continue;
+          expect(w.id.startsWith(`${lesson.id}-`), w.id).toBe(true);
+        }
       });
 
       for (const word of lesson.words) {

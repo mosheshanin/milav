@@ -1,12 +1,12 @@
 {
   "$schema": "../schema.json",
-  "id": "weak-3",
-  "topicId": "weak",
+  "id": "paal-9",
+  "topicId": "paal",
   "section": "verbs",
-  "topic": "Слабые корни",
-  "number": 3,
+  "topic": "Пааль",
+  "number": 9,
   "free": false,
-  "title": "Движение и жизнь",
+  "title": "Бежать, ехать, петь",
   "words": [
     {
       "id": "weak-3-descend",

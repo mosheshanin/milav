@@ -602,11 +602,11 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.open();
     await kit.home();
     await kit.revealLesson("taste-1");
-    await kit.revealLesson("morning-1");
-    await kit.scrollTo('[data-testid="lesson-morning-1"]', 0.4);
+    await kit.revealLesson("hitpael-5");
+    await kit.scrollTo('[data-testid="lesson-hitpael-5"]', 0.4);
     await kit.wait(700);
     await kit.shot("topics");
-    await kit.openLesson("morning-1");
+    await kit.openLesson("hitpael-5");
     await kit.wait(700);
     await kit.shot("card");
   },
@@ -810,6 +810,18 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(700);
     await kit.shot("topics");
     await kit.openLesson("leisure-3");
+    await kit.wait(700);
+    await kit.shot("card");
+  },
+  "2026-12-30-verbs-by-binyan": async (kit) => {
+    someProgress();
+    await kit.open();
+    await kit.home();
+    await kit.revealLesson("hitpael-5");
+    await kit.scrollTo('[data-testid="lesson-hitpael-5"]', 0.7);
+    await kit.wait(700);
+    await kit.shot("topics");
+    await kit.openLesson("hitpael-5");
     await kit.wait(700);
     await kit.shot("card");
   },

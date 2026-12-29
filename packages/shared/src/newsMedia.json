@@ -627,5 +627,21 @@
       "height": 1688,
       "bytes": 129796
     }
+  ],
+  "2026-12-30-verbs-by-binyan": [
+    {
+      "file": "news/2026-12-30-verbs-by-binyan/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 155194
+    },
+    {
+      "file": "news/2026-12-30-verbs-by-binyan/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 176082
+    }
   ]
 }

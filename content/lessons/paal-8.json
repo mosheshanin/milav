@@ -1,12 +1,12 @@
 {
   "$schema": "../schema.json",
-  "id": "weak-2",
-  "topicId": "weak",
+  "id": "paal-8",
+  "topicId": "paal",
   "section": "verbs",
-  "topic": "Слабые корни",
-  "number": 2,
+  "topic": "Пааль",
+  "number": 8,
   "free": false,
-  "title": "Каждый день",
+  "title": "Делать, видеть, читать",
   "words": [
     {
       "id": "weak-2-do",

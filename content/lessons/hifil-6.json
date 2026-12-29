@@ -1,12 +1,12 @@
 {
   "$schema": "../schema.json",
-  "id": "comms-1",
-  "topicId": "comms",
+  "id": "hifil-6",
+  "topicId": "hifil",
   "section": "verbs",
-  "topic": "Техника и связь",
-  "number": 1,
-  "free": true,
-  "title": "Работаем с телефоном",
+  "topic": "Хифъиль",
+  "number": 6,
+  "free": false,
+  "title": "Техника и кухня",
   "words": [
     {
       "id": "comms-1-type",
@@ -1001,989 +1001,876 @@
       "audio": "/audio/comms-1-install.mp3"
     },
     {
-      "id": "comms-1-update",
-      "he": "לעדכן",
-      "niqqud": "לְעַדְכֵּן",
-      "translit": "леадке́н",
-      "ru": "обновлять",
+      "id": "kitchen-1-boil",
+      "he": "להרתיח",
+      "niqqud": "לְהַרְתִּיחַ",
+      "translit": "лехарти́ах",
+      "ru": "кипятить",
       "example": {
-        "he": "אני מעדכן את האפליקציה",
-        "translit": "ани меадкен эт хаапликацья",
-        "ru": "Я обновляю приложение",
+        "he": "אני מרתיח מים",
+        "translit": "ани мартиах маим",
+        "ru": "Я кипячу воду",
         "speaker": "m",
         "female": {
-          "he": "אני מעדכנת את האפליקציה",
-          "translit": "ани меадкенет эт хаапликацья",
-          "ru": "Я обновляю приложение",
-          "audio": "/audio/comms-1-update-phrase-f.mp3"
+          "he": "אני מרתיחה מים",
+          "translit": "ани мартиха маим",
+          "ru": "Я кипячу воду",
+          "audio": "/audio/kitchen-1-boil-phrase-f.mp3"
         },
-        "audio": "/audio/comms-1-update-phrase-m.mp3"
+        "audio": "/audio/kitchen-1-boil-phrase-m.mp3"
       },
       "verb": {
-        "binyan": "piel",
-        "root": "עדכנ",
+        "binyan": "hifil",
+        "root": "רתח",
         "present": {
           "ms": {
-            "he": "מעדכן",
-            "niqqud": "מְעַדְכֵּן",
-            "translit": "меадке́н",
-            "audio": "/audio/comms-1-update-form-present-ms.mp3"
+            "he": "מרתיח",
+            "niqqud": "מַרְתִּיחַ",
+            "translit": "марти́ах",
+            "audio": "/audio/kitchen-1-boil-form-present-ms.mp3"
           },
           "fs": {
-            "he": "מעדכנת",
-            "niqqud": "מְעַדְכֶּנֶת",
-            "translit": "меадке́нет",
-            "audio": "/audio/comms-1-update-form-present-fs.mp3"
+            "he": "מרתיחה",
+            "niqqud": "מַרְתִּיחָה",
+            "translit": "мартиха́",
+            "audio": "/audio/kitchen-1-boil-form-present-fs.mp3"
           },
           "mp": {
-            "he": "מעדכנים",
-            "niqqud": "מְעַדְכְּנִים",
-            "translit": "меадкени́м",
-            "audio": "/audio/comms-1-update-form-present-mp.mp3"
+            "he": "מרתיחים",
+            "niqqud": "מַרְתִּיחִים",
+            "translit": "мартихи́м",
+            "audio": "/audio/kitchen-1-boil-form-present-mp.mp3"
           },
           "fp": {
-            "he": "מעדכנות",
-            "niqqud": "מְעַדְכְּנוֹת",
-            "translit": "меадкено́т",
-            "audio": "/audio/comms-1-update-form-present-fp.mp3"
+            "he": "מרתיחות",
+            "niqqud": "מַרְתִּיחוֹת",
+            "translit": "мартихо́т",
+            "audio": "/audio/kitchen-1-boil-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
-            "he": "עדכנתי",
-            "niqqud": "עִדְכַּנְתִּי",
-            "translit": "идка́нти",
-            "audio": "/audio/comms-1-update-form-past-1s.mp3"
+            "he": "הרתחתי",
+            "niqqud": "הִרְתַּחְתִּי",
+            "translit": "хирта́хти",
+            "audio": "/audio/kitchen-1-boil-form-past-1s.mp3"
           },
           "2ms": {
-            "he": "עדכנת",
-            "niqqud": "עִדְכַּנְתָּ",
-            "translit": "идка́нта",
-            "audio": "/audio/comms-1-update-form-past-2ms.mp3"
+            "he": "הרתחת",
+            "niqqud": "הִרְתַּחְתָּ",
+            "translit": "хирта́хта",
+            "audio": "/audio/kitchen-1-boil-form-past-2ms.mp3"
           },
           "2fs": {
-            "he": "עדכנת",
-            "niqqud": "עִדְכַּנְתְּ",
-            "translit": "идка́нт",
-            "audio": "/audio/comms-1-update-form-past-2fs.mp3"
+            "he": "הרתחת",
+            "niqqud": "הִרְתַּחַתְּ",
+            "translit": "хирта́хат",
+            "audio": "/audio/kitchen-1-boil-form-past-2fs.mp3"
           },
           "3ms": {
-            "he": "עדכן",
-            "niqqud": "עִדְכֵּן",
-            "translit": "идке́н",
-            "audio": "/audio/comms-1-update-form-past-3ms.mp3"
+            "he": "הרתיח",
+            "niqqud": "הִרְתִּיחַ",
+            "translit": "хирти́ах",
+            "audio": "/audio/kitchen-1-boil-form-past-3ms.mp3"
           },
           "3fs": {
-            "he": "עדכנה",
-            "niqqud": "עִדְכְּנָה",
-            "translit": "идкена́",
-            "audio": "/audio/comms-1-update-form-past-3fs.mp3"
+            "he": "הרתיחה",
+            "niqqud": "הִרְתִּיחָה",
+            "translit": "хирти́ха",
+            "audio": "/audio/kitchen-1-boil-form-past-3fs.mp3"
           },
           "1p": {
-            "he": "עדכנו",
-            "niqqud": "עִדְכַּנּוּ",
-            "translit": "идка́ну",
-            "audio": "/audio/comms-1-update-form-past-1p.mp3"
+            "he": "הרתחנו",
+            "niqqud": "הִרְתַּחְנוּ",
+            "translit": "хирта́хну",
+            "audio": "/audio/kitchen-1-boil-form-past-1p.mp3"
           },
           "2mp": {
-            "he": "עדכנתם",
-            "niqqud": "עִדְכַּנְתֶּם",
-            "translit": "идканте́м",
-            "audio": "/audio/comms-1-update-form-past-2mp.mp3"
+            "he": "הרתחתם",
+            "niqqud": "הִרְתַּחְתֶּם",
+            "translit": "хиртахте́м",
+            "audio": "/audio/kitchen-1-boil-form-past-2mp.mp3"
           },
           "2fp": {
-            "he": "עדכנתן",
-            "niqqud": "עִדְכַּנְתֶּן",
-            "translit": "идканте́н",
-            "audio": "/audio/comms-1-update-form-past-2fp.mp3"
+            "he": "הרתחתן",
+            "niqqud": "הִרְתַּחְתֶּן",
+            "translit": "хиртахте́н",
+            "audio": "/audio/kitchen-1-boil-form-past-2fp.mp3"
           },
           "3p": {
-            "he": "עדכנו",
-            "niqqud": "עִדְכְּנוּ",
-            "translit": "идкену́",
-            "audio": "/audio/comms-1-update-form-past-3p.mp3"
+            "he": "הרתיחו",
+            "niqqud": "הִרְתִּיחוּ",
+            "translit": "хирти́ху",
+            "audio": "/audio/kitchen-1-boil-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
-            "he": "אעדכן",
-            "niqqud": "אֲעַדְכֵּן",
-            "translit": "аадке́н",
-            "audio": "/audio/comms-1-update-form-future-1s.mp3"
+            "he": "ארתיח",
+            "niqqud": "אַרְתִּיחַ",
+            "translit": "арти́ах",
+            "audio": "/audio/kitchen-1-boil-form-future-1s.mp3"
           },
           "2ms": {
-            "he": "תעדכן",
-            "niqqud": "תְּעַדְכֵּן",
-            "translit": "теадке́н",
-            "audio": "/audio/comms-1-update-form-future-2ms.mp3"
+            "he": "תרתיח",
+            "niqqud": "תַּרְתִּיחַ",
+            "translit": "тарти́ах",
+            "audio": "/audio/kitchen-1-boil-form-future-2ms.mp3"
           },
           "2fs": {
-            "he": "תעדכני",
-            "niqqud": "תְּעַדְכְּנִי",
-            "translit": "теадкени́",
-            "audio": "/audio/comms-1-update-form-future-2fs.mp3"
+            "he": "תרתיחי",
+            "niqqud": "תַּרְתִּיחִי",
+            "translit": "тарти́хи",
+            "audio": "/audio/kitchen-1-boil-form-future-2fs.mp3"
           },
           "3ms": {
-            "he": "יעדכן",
-            "niqqud": "יְעַדְכֵּן",
-            "translit": "еадке́н",
-            "audio": "/audio/comms-1-update-form-future-3ms.mp3"
+            "he": "ירתיח",
+            "niqqud": "יַרְתִּיחַ",
+            "translit": "ярти́ах",
+            "audio": "/audio/kitchen-1-boil-form-future-3ms.mp3"
           },
           "3fs": {
-            "he": "תעדכן",
-            "niqqud": "תְּעַדְכֵּן",
-            "translit": "теадке́н",
-            "audio": "/audio/comms-1-update-form-future-3fs.mp3"
+            "he": "תרתיח",
+            "niqqud": "תַּרְתִּיחַ",
+            "translit": "тарти́ах",
+            "audio": "/audio/kitchen-1-boil-form-future-3fs.mp3"
           },
           "1p": {
-            "he": "נעדכן",
-            "niqqud": "נְעַדְכֵּן",
-            "translit": "неадке́н",
-            "audio": "/audio/comms-1-update-form-future-1p.mp3"
+            "he": "נרתיח",
+            "niqqud": "נַרְתִּיחַ",
+            "translit": "нарти́ах",
+            "audio": "/audio/kitchen-1-boil-form-future-1p.mp3"
           },
           "2mp": {
-            "he": "תעדכנו",
-            "niqqud": "תְּעַדְכְּנוּ",
-            "translit": "теадкену́",
-            "audio": "/audio/comms-1-update-form-future-2mp.mp3"
+            "he": "תרתיחו",
+            "niqqud": "תַּרְתִּיחוּ",
+            "translit": "тарти́ху",
+            "audio": "/audio/kitchen-1-boil-form-future-2mp.mp3"
           },
           "2fp": {
-            "he": "תעדכנה",
-            "niqqud": "תְּעַדְכֵּנָּה",
-            "translit": "теадке́на",
-            "audio": "/audio/comms-1-update-form-future-2fp.mp3"
+            "he": "תרתחנה",
+            "niqqud": "תַּרְתַּחְנָה",
+            "translit": "тарта́хна",
+            "audio": "/audio/kitchen-1-boil-form-future-2fp.mp3"
           },
           "3mp": {
-            "he": "יעדכנו",
-            "niqqud": "יְעַדְכְּנוּ",
-            "translit": "еадкену́",
-            "audio": "/audio/comms-1-update-form-future-3mp.mp3"
+            "he": "ירתיחו",
+            "niqqud": "יַרְתִּיחוּ",
+            "translit": "ярти́ху",
+            "audio": "/audio/kitchen-1-boil-form-future-3mp.mp3"
           },
           "3fp": {
-            "he": "יעדכנה",
-            "niqqud": "יְעַדְכֵּנָּה",
-            "translit": "еадке́на",
-            "audio": "/audio/comms-1-update-form-future-3fp.mp3"
+            "he": "תרתחנה",
+            "niqqud": "תַּרְתַּחְנָה",
+            "translit": "тарта́хна",
+            "audio": "/audio/kitchen-1-boil-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
-            "he": "עדכן",
-            "niqqud": "עַדְכֵּן",
-            "translit": "адке́н",
-            "audio": "/audio/comms-1-update-form-imperative-ms.mp3"
+            "he": "הרתח",
+            "niqqud": "הַרְתַּח",
+            "translit": "харта́х",
+            "audio": "/audio/kitchen-1-boil-form-imperative-ms.mp3"
           },
           "fs": {
-            "he": "עדכני",
-            "niqqud": "עַדְכְּנִי",
-            "translit": "адкени́",
-            "audio": "/audio/comms-1-update-form-imperative-fs.mp3"
+            "he": "הרתיחי",
+            "niqqud": "הַרְתִּיחִי",
+            "translit": "харти́хи",
+            "audio": "/audio/kitchen-1-boil-form-imperative-fs.mp3"
           },
           "mp": {
-            "he": "עדכנו",
-            "niqqud": "עַדְכְּנוּ",
-            "translit": "адкену́",
-            "audio": "/audio/comms-1-update-form-imperative-mp.mp3"
+            "he": "הרתיחו",
+            "niqqud": "הַרְתִּיחוּ",
+            "translit": "харти́ху",
+            "audio": "/audio/kitchen-1-boil-form-imperative-mp.mp3"
           },
           "fp": {
-            "he": "עדכנה",
-            "niqqud": "עַדְכֵּנָּה",
-            "translit": "адке́на",
-            "audio": "/audio/comms-1-update-form-imperative-fp.mp3"
+            "he": "הרתחנה",
+            "niqqud": "הַרְתַּחְנָה",
+            "translit": "харта́хна",
+            "audio": "/audio/kitchen-1-boil-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/comms-1-update.webp",
-      "audio": "/audio/comms-1-update.mp3"
+      "image": "/words/kitchen-1-boil.webp",
+      "audio": "/audio/kitchen-1-boil.mp3"
     },
     {
-      "id": "comms-1-connect",
-      "he": "לחבר",
-      "niqqud": "לְחַבֵּר",
-      "translit": "лехабе́р",
-      "ru": "подключать, соединять",
+      "id": "hifil-6-operate",
+      "he": "להפעיל",
+      "niqqud": "לְהַפְעִיל",
+      "translit": "лехафи́л",
+      "ru": "включать, запускать",
       "example": {
-        "he": "אני מחבר את המטען",
-        "translit": "ани мехабер эт хаматэн",
-        "ru": "Я подключаю зарядку",
+        "he": "אני מפעיל את המזגן",
+        "translit": "ани мафил эт хамазган",
+        "ru": "Я включаю кондиционер",
         "speaker": "m",
         "female": {
-          "he": "אני מחברת את המטען",
-          "translit": "ани мехаберет эт хаматэн",
-          "ru": "Я подключаю зарядку",
-          "audio": "/audio/comms-1-connect-phrase-f.mp3"
-        },
-        "audio": "/audio/comms-1-connect-phrase-m.mp3"
+          "he": "אני מפעילה את המזגן",
+          "translit": "ани мафила эт хамазган",
+          "ru": "Я включаю кондиционер"
+        }
       },
       "verb": {
-        "binyan": "piel",
-        "root": "חבר",
+        "binyan": "hifil",
+        "root": "פעל",
         "present": {
           "ms": {
-            "he": "מחבר",
-            "niqqud": "מְחַבֵּר",
-            "translit": "мехабе́р",
-            "audio": "/audio/comms-1-connect-form-present-ms.mp3"
+            "he": "מפעיל",
+            "niqqud": "מַפְעִיל",
+            "translit": "мафи́л"
           },
           "fs": {
-            "he": "מחברת",
-            "niqqud": "מְחַבֶּרֶת",
-            "translit": "мехабе́рет",
-            "audio": "/audio/comms-1-connect-form-present-fs.mp3"
+            "he": "מפעילה",
+            "niqqud": "מַפְעִילָה",
+            "translit": "мафила́"
           },
           "mp": {
-            "he": "מחברים",
-            "niqqud": "מְחַבְּרִים",
-            "translit": "мехабри́м",
-            "audio": "/audio/comms-1-connect-form-present-mp.mp3"
+            "he": "מפעילים",
+            "niqqud": "מַפְעִילִים",
+            "translit": "мафили́м"
           },
           "fp": {
-            "he": "מחברות",
-            "niqqud": "מְחַבְּרוֹת",
-            "translit": "мехабро́т",
-            "audio": "/audio/comms-1-connect-form-present-fp.mp3"
+            "he": "מפעילות",
+            "niqqud": "מַפְעִילוֹת",
+            "translit": "мафило́т"
           }
         },
         "past": {
           "1s": {
-            "he": "חיברתי",
-            "niqqud": "חִיבַּרְתִּי",
-            "translit": "хиба́рти",
-            "audio": "/audio/comms-1-connect-form-past-1s.mp3"
+            "he": "הפעלתי",
+            "niqqud": "הִפְעַלְתִּי",
+            "translit": "хифа́лти"
           },
           "2ms": {
-            "he": "חיברת",
-            "niqqud": "חִיבַּרְתָּ",
-            "translit": "хиба́рта",
-            "audio": "/audio/comms-1-connect-form-past-2ms.mp3"
+            "he": "הפעלת",
+            "niqqud": "הִפְעַלְתָּ",
+            "translit": "хифа́лта"
           },
           "2fs": {
-            "he": "חיברת",
-            "niqqud": "חִיבַּרְתְּ",
-            "translit": "хиба́рт",
-            "audio": "/audio/comms-1-connect-form-past-2fs.mp3"
+            "he": "הפעלת",
+            "niqqud": "הִפְעַלְתְּ",
+            "translit": "хифа́лт"
           },
           "3ms": {
-            "he": "חיבר",
-            "niqqud": "חִיבֵּר",
-            "translit": "хибе́р",
-            "audio": "/audio/comms-1-connect-form-past-3ms.mp3"
+            "he": "הפעיל",
+            "niqqud": "הִפְעִיל",
+            "translit": "хифи́л"
           },
           "3fs": {
-            "he": "חיברה",
-            "niqqud": "חִיבְּרָה",
-            "translit": "хибра́",
-            "audio": "/audio/comms-1-connect-form-past-3fs.mp3"
+            "he": "הפעילה",
+            "niqqud": "הִפְעִילָה",
+            "translit": "хифи́ла"
           },
           "1p": {
-            "he": "חיברנו",
-            "niqqud": "חִיבַּרְנוּ",
-            "translit": "хиба́рну",
-            "audio": "/audio/comms-1-connect-form-past-1p.mp3"
+            "he": "הפעלנו",
+            "niqqud": "הִפְעַלְנוּ",
+            "translit": "хифа́лну"
           },
           "2mp": {
-            "he": "חיברתם",
-            "niqqud": "חִיבַּרְתֶּם",
-            "translit": "хибарте́м",
-            "audio": "/audio/comms-1-connect-form-past-2mp.mp3"
+            "he": "הפעלתם",
+            "niqqud": "הִפְעַלְתֶּם",
+            "translit": "хифалте́м"
           },
           "2fp": {
-            "he": "חיברתן",
-            "niqqud": "חִיבַּרְתֶּן",
-            "translit": "хибарте́н",
-            "audio": "/audio/comms-1-connect-form-past-2fp.mp3"
+            "he": "הפעלתן",
+            "niqqud": "הִפְעַלְתֶּן",
+            "translit": "хифалте́н"
           },
           "3p": {
-            "he": "חיברו",
-            "niqqud": "חִיבְּרוּ",
-            "translit": "хибру́",
-            "audio": "/audio/comms-1-connect-form-past-3p.mp3"
+            "he": "הפעילו",
+            "niqqud": "הִפְעִילוּ",
+            "translit": "хифи́лу"
           }
         },
         "future": {
           "1s": {
-            "he": "אחבר",
-            "niqqud": "אֲחַבֵּר",
-            "translit": "ахабе́р",
-            "audio": "/audio/comms-1-connect-form-future-1s.mp3"
+            "he": "אפעיל",
+            "niqqud": "אַפְעִיל",
+            "translit": "афи́л"
           },
           "2ms": {
-            "he": "תחבר",
-            "niqqud": "תְּחַבֵּר",
-            "translit": "техабе́р",
-            "audio": "/audio/comms-1-connect-form-future-2ms.mp3"
+            "he": "תפעיל",
+            "niqqud": "תַּפְעִיל",
+            "translit": "тафи́л"
           },
           "2fs": {
-            "he": "תחברי",
-            "niqqud": "תְּחַבְּרִי",
-            "translit": "техабри́",
-            "audio": "/audio/comms-1-connect-form-future-2fs.mp3"
+            "he": "תפעילי",
+            "niqqud": "תַּפְעִילִי",
+            "translit": "тафи́ли"
           },
           "3ms": {
-            "he": "יחבר",
-            "niqqud": "יְחַבֵּר",
-            "translit": "ехабе́р",
-            "audio": "/audio/comms-1-connect-form-future-3ms.mp3"
+            "he": "יפעיל",
+            "niqqud": "יַפְעִיל",
+            "translit": "яфи́л"
           },
           "3fs": {
-            "he": "תחבר",
-            "niqqud": "תְּחַבֵּר",
-            "translit": "техабе́р",
-            "audio": "/audio/comms-1-connect-form-future-3fs.mp3"
+            "he": "תפעיל",
+            "niqqud": "תַּפְעִיל",
+            "translit": "тафи́л"
           },
           "1p": {
-            "he": "נחבר",
-            "niqqud": "נְחַבֵּר",
-            "translit": "нехабе́р",
-            "audio": "/audio/comms-1-connect-form-future-1p.mp3"
+            "he": "נפעיל",
+            "niqqud": "נַפְעִיל",
+            "translit": "нафи́л"
           },
           "2mp": {
-            "he": "תחברו",
-            "niqqud": "תְּחַבְּרוּ",
-            "translit": "техабру́",
-            "audio": "/audio/comms-1-connect-form-future-2mp.mp3"
+            "he": "תפעילו",
+            "niqqud": "תַּפְעִילוּ",
+            "translit": "тафи́лу"
           },
           "2fp": {
-            "he": "תחברנה",
-            "niqqud": "תְּחַבֵּרְנָה",
-            "translit": "техабе́рна",
-            "audio": "/audio/comms-1-connect-form-future-2fp.mp3"
+            "he": "תפעלנה",
+            "niqqud": "תַּפְעֵלְנָה",
+            "translit": "тафе́лна"
           },
           "3mp": {
-            "he": "יחברו",
-            "niqqud": "יְחַבְּרוּ",
-            "translit": "ехабру́",
-            "audio": "/audio/comms-1-connect-form-future-3mp.mp3"
+            "he": "יפעילו",
+            "niqqud": "יַפְעִילוּ",
+            "translit": "яфи́лу"
           },
           "3fp": {
-            "he": "יחברנה",
-            "niqqud": "יְחַבֵּרְנָה",
-            "translit": "ехабе́рна",
-            "audio": "/audio/comms-1-connect-form-future-3fp.mp3"
+            "he": "יפעלנה",
+            "niqqud": "יַפְעֵלְנָה",
+            "translit": "яфе́лна"
           }
         },
         "imperative": {
           "ms": {
-            "he": "חבר",
-            "niqqud": "חַבֵּר",
-            "translit": "хабе́р",
-            "audio": "/audio/comms-1-connect-form-imperative-ms.mp3"
+            "he": "הפעל",
+            "niqqud": "הַפְעֵל",
+            "translit": "хафе́л"
           },
           "fs": {
-            "he": "חברי",
-            "niqqud": "חַבְּרִי",
-            "translit": "хабри́",
-            "audio": "/audio/comms-1-connect-form-imperative-fs.mp3"
+            "he": "הפעילי",
+            "niqqud": "הַפְעִילִי",
+            "translit": "хафи́ли"
           },
           "mp": {
-            "he": "חברו",
-            "niqqud": "חַבְּרוּ",
-            "translit": "хабру́",
-            "audio": "/audio/comms-1-connect-form-imperative-mp.mp3"
+            "he": "הפעילו",
+            "niqqud": "הַפְעִילוּ",
+            "translit": "хафи́лу"
           },
           "fp": {
-            "he": "חברנה",
-            "niqqud": "חַבֵּרְנָה",
-            "translit": "хабе́рна",
-            "audio": "/audio/comms-1-connect-form-imperative-fp.mp3"
+            "he": "הפעלנה",
+            "niqqud": "הַפְעֵלְנָה",
+            "translit": "хафе́лна"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/comms-1-connect.webp",
-      "audio": "/audio/comms-1-connect.mp3"
+      "image": "/words/hifil-6-operate.webp"
     },
     {
-      "id": "comms-1-disconnect",
-      "he": "לנתק",
-      "niqqud": "לְנַתֵּק",
-      "translit": "ленате́к",
-      "ru": "отключать",
+      "id": "hifil-6-rent",
+      "he": "להשכיר",
+      "niqqud": "לְהַשְׂכִּיר",
+      "translit": "лехаски́р",
+      "ru": "сдавать в аренду",
       "example": {
-        "he": "אני מנתק את הטלפון",
-        "translit": "ани менатек эт хателефон",
-        "ru": "Я отключаю телефон",
+        "he": "אני משכיר דירה",
+        "translit": "ани маскир дира",
+        "ru": "Я сдаю квартиру",
         "speaker": "m",
         "female": {
-          "he": "אני מנתקת את הטלפון",
-          "translit": "ани менатекет эт хателефон",
-          "ru": "Я отключаю телефон",
-          "audio": "/audio/comms-1-disconnect-phrase-f.mp3"
-        },
-        "audio": "/audio/comms-1-disconnect-phrase-m.mp3"
+          "he": "אני משכירה דירה",
+          "translit": "ани маскира дира",
+          "ru": "Я сдаю квартиру"
+        }
       },
       "verb": {
-        "binyan": "piel",
-        "root": "נתק",
+        "binyan": "hifil",
+        "root": "שכר",
         "present": {
           "ms": {
-            "he": "מנתק",
-            "niqqud": "מְנַתֵּק",
-            "translit": "менате́к",
-            "audio": "/audio/comms-1-disconnect-form-present-ms.mp3"
+            "he": "משכיר",
+            "niqqud": "מַשְׂכִּיר",
+            "translit": "маски́р"
           },
           "fs": {
-            "he": "מנתקת",
-            "niqqud": "מְנַתֶּקֶת",
-            "translit": "менате́кет",
-            "audio": "/audio/comms-1-disconnect-form-present-fs.mp3"
+            "he": "משכירה",
+            "niqqud": "מַשְׂכִּירָה",
+            "translit": "маскира́"
           },
           "mp": {
-            "he": "מנתקים",
-            "niqqud": "מְנַתְּקִים",
-            "translit": "менатки́м",
-            "audio": "/audio/comms-1-disconnect-form-present-mp.mp3"
+            "he": "משכירים",
+            "niqqud": "מַשְׂכִּירִים",
+            "translit": "маскири́м"
           },
           "fp": {
-            "he": "מנתקות",
-            "niqqud": "מְנַתְּקוֹת",
-            "translit": "менатко́т",
-            "audio": "/audio/comms-1-disconnect-form-present-fp.mp3"
+            "he": "משכירות",
+            "niqqud": "מַשְׂכִּירוֹת",
+            "translit": "маскиро́т"
           }
         },
         "past": {
           "1s": {
-            "he": "ניתקתי",
-            "niqqud": "נִיתַּקְתִּי",
-            "translit": "нита́кти",
-            "audio": "/audio/comms-1-disconnect-form-past-1s.mp3"
+            "he": "השכרתי",
+            "niqqud": "הִשְׂכַּרְתִּי",
+            "translit": "хиска́рти"
           },
           "2ms": {
-            "he": "ניתקת",
-            "niqqud": "נִיתַּקְתָּ",
-            "translit": "нита́кта",
-            "audio": "/audio/comms-1-disconnect-form-past-2ms.mp3"
+            "he": "השכרת",
+            "niqqud": "הִשְׂכַּרְתָּ",
+            "translit": "хиска́рта"
           },
           "2fs": {
-            "he": "ניתקת",
-            "niqqud": "נִיתַּקְתְּ",
-            "translit": "нита́кт",
-            "audio": "/audio/comms-1-disconnect-form-past-2fs.mp3"
+            "he": "השכרת",
+            "niqqud": "הִשְׂכַּרְתְּ",
+            "translit": "хиска́рт"
           },
           "3ms": {
-            "he": "ניתק",
-            "niqqud": "נִיתֵּק",
-            "translit": "ните́к",
-            "audio": "/audio/comms-1-disconnect-form-past-3ms.mp3"
+            "he": "השכיר",
+            "niqqud": "הִשְׂכִּיר",
+            "translit": "хиски́р"
           },
           "3fs": {
-            "he": "ניתקה",
-            "niqqud": "נִיתְּקָה",
-            "translit": "нитка́",
-            "audio": "/audio/comms-1-disconnect-form-past-3fs.mp3"
+            "he": "השכירה",
+            "niqqud": "הִשְׂכִּירָה",
+            "translit": "хиски́ра"
           },
           "1p": {
-            "he": "ניתקנו",
-            "niqqud": "נִיתַּקְנוּ",
-            "translit": "нита́кну",
-            "audio": "/audio/comms-1-disconnect-form-past-1p.mp3"
+            "he": "השכרנו",
+            "niqqud": "הִשְׂכַּרְנוּ",
+            "translit": "хиска́рну"
           },
           "2mp": {
-            "he": "ניתקתם",
-            "niqqud": "נִיתַּקְתֶּם",
-            "translit": "нитакте́м",
-            "audio": "/audio/comms-1-disconnect-form-past-2mp.mp3"
+            "he": "השכרתם",
+            "niqqud": "הִשְׂכַּרְתֶּם",
+            "translit": "хискарте́м"
           },
           "2fp": {
-            "he": "ניתקתן",
-            "niqqud": "נִיתַּקְתֶּן",
-            "translit": "нитакте́н",
-            "audio": "/audio/comms-1-disconnect-form-past-2fp.mp3"
+            "he": "השכרתן",
+            "niqqud": "הִשְׂכַּרְתֶּן",
+            "translit": "хискарте́н"
           },
           "3p": {
-            "he": "ניתקו",
-            "niqqud": "נִיתְּקוּ",
-            "translit": "нитку́",
-            "audio": "/audio/comms-1-disconnect-form-past-3p.mp3"
+            "he": "השכירו",
+            "niqqud": "הִשְׂכִּירוּ",
+            "translit": "хиски́ру"
           }
         },
         "future": {
           "1s": {
-            "he": "אנתק",
-            "niqqud": "אֲנַתֵּק",
-            "translit": "анате́к",
-            "audio": "/audio/comms-1-disconnect-form-future-1s.mp3"
+            "he": "אשכיר",
+            "niqqud": "אַשְׂכִּיר",
+            "translit": "аски́р"
           },
           "2ms": {
-            "he": "תנתק",
-            "niqqud": "תְּנַתֵּק",
-            "translit": "тенате́к",
-            "audio": "/audio/comms-1-disconnect-form-future-2ms.mp3"
+            "he": "תשכיר",
+            "niqqud": "תַּשְׂכִּיר",
+            "translit": "таски́р"
           },
           "2fs": {
-            "he": "תנתקי",
-            "niqqud": "תְּנַתְּקִי",
-            "translit": "тенатки́",
-            "audio": "/audio/comms-1-disconnect-form-future-2fs.mp3"
+            "he": "תשכירי",
+            "niqqud": "תַּשְׂכִּירִי",
+            "translit": "таски́ри"
           },
           "3ms": {
-            "he": "ינתק",
-            "niqqud": "יְנַתֵּק",
-            "translit": "енате́к",
-            "audio": "/audio/comms-1-disconnect-form-future-3ms.mp3"
+            "he": "ישכיר",
+            "niqqud": "יַשְׂכִּיר",
+            "translit": "яски́р"
           },
           "3fs": {
-            "he": "תנתק",
-            "niqqud": "תְּנַתֵּק",
-            "translit": "тенате́к",
-            "audio": "/audio/comms-1-disconnect-form-future-3fs.mp3"
+            "he": "תשכיר",
+            "niqqud": "תַּשְׂכִּיר",
+            "translit": "таски́р"
           },
           "1p": {
-            "he": "ננתק",
-            "niqqud": "נְנַתֵּק",
-            "translit": "ненате́к",
-            "audio": "/audio/comms-1-disconnect-form-future-1p.mp3"
+            "he": "נשכיר",
+            "niqqud": "נַשְׂכִּיר",
+            "translit": "наски́р"
           },
           "2mp": {
-            "he": "תנתקו",
-            "niqqud": "תְּנַתְּקוּ",
-            "translit": "тенатку́",
-            "audio": "/audio/comms-1-disconnect-form-future-2mp.mp3"
+            "he": "תשכירו",
+            "niqqud": "תַּשְׂכִּירוּ",
+            "translit": "таски́ру"
           },
           "2fp": {
-            "he": "תנתקנה",
-            "niqqud": "תְּנַתֵּקְנָה",
-            "translit": "тенате́кна",
-            "audio": "/audio/comms-1-disconnect-form-future-2fp.mp3"
+            "he": "תשכרנה",
+            "niqqud": "תַּשְׂכֵּרְנָה",
+            "translit": "таске́рна"
           },
           "3mp": {
-            "he": "ינתקו",
-            "niqqud": "יְנַתְּקוּ",
-            "translit": "енатку́",
-            "audio": "/audio/comms-1-disconnect-form-future-3mp.mp3"
+            "he": "ישכירו",
+            "niqqud": "יַשְׂכִּירוּ",
+            "translit": "яски́ру"
           },
           "3fp": {
-            "he": "ינתקנה",
-            "niqqud": "יְנַתֵּקְנָה",
-            "translit": "енате́кна",
-            "audio": "/audio/comms-1-disconnect-form-future-3fp.mp3"
+            "he": "תשכרנה",
+            "niqqud": "תַּשְׂכֵּרְנָה",
+            "translit": "таске́рна"
           }
         },
         "imperative": {
           "ms": {
-            "he": "נתק",
-            "niqqud": "נַתֵּק",
-            "translit": "нате́к",
-            "audio": "/audio/comms-1-disconnect-form-imperative-ms.mp3"
+            "he": "השכר",
+            "niqqud": "הַשְׂכֵּר",
+            "translit": "хаске́р"
           },
           "fs": {
-            "he": "נתקי",
-            "niqqud": "נַתְּקִי",
-            "translit": "натки́",
-            "audio": "/audio/comms-1-disconnect-form-imperative-fs.mp3"
+            "he": "השכירי",
+            "niqqud": "הַשְׂכִּירִי",
+            "translit": "хаски́ри"
           },
           "mp": {
-            "he": "נתקו",
-            "niqqud": "נַתְּקוּ",
-            "translit": "натку́",
-            "audio": "/audio/comms-1-disconnect-form-imperative-mp.mp3"
+            "he": "השכירו",
+            "niqqud": "הַשְׂכִּירוּ",
+            "translit": "хаски́ру"
           },
           "fp": {
-            "he": "נתקנה",
-            "niqqud": "נַתֵּקְנָה",
-            "translit": "нате́кна",
-            "audio": "/audio/comms-1-disconnect-form-imperative-fp.mp3"
+            "he": "השכרנה",
+            "niqqud": "הַשְׂכֵּרְנָה",
+            "translit": "хаске́рна"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/comms-1-disconnect.webp",
-      "audio": "/audio/comms-1-disconnect.mp3"
+      "image": "/words/hifil-6-rent.webp"
     },
     {
-      "id": "comms-1-share",
-      "he": "לשתף",
-      "niqqud": "לְשַׁתֵּף",
-      "translit": "лешате́ф",
-      "ru": "делиться",
+      "id": "hifil-6-feed",
+      "he": "להאכיל",
+      "niqqud": "לְהַאֲכִיל",
+      "translit": "лехаахи́ль",
+      "ru": "кормить",
       "example": {
-        "he": "אני משתף את התמונה",
-        "translit": "ани мешатеф эт хатмуна",
-        "ru": "Я делюсь фотографией",
+        "he": "אני מאכיל את החתול",
+        "translit": "ани маахиль эт хахатуль",
+        "ru": "Я кормлю кота",
         "speaker": "m",
         "female": {
-          "he": "אני משתפת את התמונה",
-          "translit": "ани мешатефет эт хатмуна",
-          "ru": "Я делюсь фотографией",
-          "audio": "/audio/comms-1-share-phrase-f.mp3"
-        },
-        "audio": "/audio/comms-1-share-phrase-m.mp3"
+          "he": "אני מאכילה את החתול",
+          "translit": "ани маахила эт хахатуль",
+          "ru": "Я кормлю кота"
+        }
       },
       "verb": {
-        "binyan": "piel",
-        "root": "שתפ",
+        "binyan": "hifil",
+        "root": "אכל",
+        "gizra": [
+          "pe_alef"
+        ],
         "present": {
           "ms": {
-            "he": "משתף",
-            "niqqud": "מְשַׁתֵּף",
-            "translit": "мешате́ф",
-            "audio": "/audio/comms-1-share-form-present-ms.mp3"
+            "he": "מאכיל",
+            "niqqud": "מַאֲכִיל",
+            "translit": "маахи́ль"
           },
           "fs": {
-            "he": "משתפת",
-            "niqqud": "מְשַׁתֶּפֶת",
-            "translit": "мешате́фет",
-            "audio": "/audio/comms-1-share-form-present-fs.mp3"
+            "he": "מאכילה",
+            "niqqud": "מַאֲכִילָה",
+            "translit": "маахила́"
           },
           "mp": {
-            "he": "משתפים",
-            "niqqud": "מְשַׁתְּפִים",
-            "translit": "мешатфи́м",
-            "audio": "/audio/comms-1-share-form-present-mp.mp3"
+            "he": "מאכילים",
+            "niqqud": "מַאֲכִילִים",
+            "translit": "маахили́м"
           },
           "fp": {
-            "he": "משתפות",
-            "niqqud": "מְשַׁתְּפוֹת",
-            "translit": "мешатфо́т",
-            "audio": "/audio/comms-1-share-form-present-fp.mp3"
+            "he": "מאכילות",
+            "niqqud": "מַאֲכִילוֹת",
+            "translit": "маахило́т"
           }
         },
         "past": {
           "1s": {
-            "he": "שיתפתי",
-            "niqqud": "שִׁיתַּפְתִּי",
-            "translit": "шита́фти",
-            "audio": "/audio/comms-1-share-form-past-1s.mp3"
+            "he": "האכלתי",
+            "niqqud": "הֶאֱכַלְתִּי",
+            "translit": "хээха́льти"
           },
           "2ms": {
-            "he": "שיתפת",
-            "niqqud": "שִׁיתַּפְתָּ",
-            "translit": "шита́фта",
-            "audio": "/audio/comms-1-share-form-past-2ms.mp3"
+            "he": "האכלת",
+            "niqqud": "הֶאֱכַלְתָּ",
+            "translit": "хээха́льта"
           },
           "2fs": {
-            "he": "שיתפת",
-            "niqqud": "שִׁיתַּפְתְּ",
-            "translit": "шита́фт",
-            "audio": "/audio/comms-1-share-form-past-2fs.mp3"
+            "he": "האכלת",
+            "niqqud": "הֶאֱכַלְתְּ",
+            "translit": "хээха́льт"
           },
           "3ms": {
-            "he": "שיתף",
-            "niqqud": "שִׁיתֵּף",
-            "translit": "шите́ф",
-            "audio": "/audio/comms-1-share-form-past-3ms.mp3"
+            "he": "האכיל",
+            "niqqud": "הֶאֱכִיל",
+            "translit": "хээхи́ль"
           },
           "3fs": {
-            "he": "שיתפה",
-            "niqqud": "שִׁיתְּפָה",
-            "translit": "шитфа́",
-            "audio": "/audio/comms-1-share-form-past-3fs.mp3"
+            "he": "האכילה",
+            "niqqud": "הֶאֱכִילָה",
+            "translit": "хээхи́ла"
           },
           "1p": {
-            "he": "שיתפנו",
-            "niqqud": "שִׁיתַּפְנוּ",
-            "translit": "шита́фну",
-            "audio": "/audio/comms-1-share-form-past-1p.mp3"
+            "he": "האכלנו",
+            "niqqud": "הֶאֱכַלְנוּ",
+            "translit": "хээха́льну"
           },
           "2mp": {
-            "he": "שיתפתם",
-            "niqqud": "שִׁיתַּפְתֶּם",
-            "translit": "шитафте́м",
-            "audio": "/audio/comms-1-share-form-past-2mp.mp3"
+            "he": "האכלתם",
+            "niqqud": "הֶאֱכַלְתֶּם",
+            "translit": "хээхальте́м"
           },
           "2fp": {
-            "he": "שיתפתן",
-            "niqqud": "שִׁיתַּפְתֶּן",
-            "translit": "шитафте́н",
-            "audio": "/audio/comms-1-share-form-past-2fp.mp3"
+            "he": "האכלתן",
+            "niqqud": "הֶאֱכַלְתֶּן",
+            "translit": "хээхальте́н"
           },
           "3p": {
-            "he": "שיתפו",
-            "niqqud": "שִׁיתְּפוּ",
-            "translit": "шитфу́",
-            "audio": "/audio/comms-1-share-form-past-3p.mp3"
+            "he": "האכילו",
+            "niqqud": "הֶאֱכִילוּ",
+            "translit": "хээхи́лу"
           }
         },
         "future": {
           "1s": {
-            "he": "אשתף",
-            "niqqud": "אֲשַׁתֵּף",
-            "translit": "ашате́ф",
-            "audio": "/audio/comms-1-share-form-future-1s.mp3"
+            "he": "אאכיל",
+            "niqqud": "אַאֲכִיל",
+            "translit": "аахи́ль"
           },
           "2ms": {
-            "he": "תשתף",
-            "niqqud": "תְּשַׁתֵּף",
-            "translit": "тешате́ф",
-            "audio": "/audio/comms-1-share-form-future-2ms.mp3"
+            "he": "תאכיל",
+            "niqqud": "תַּאֲכִיל",
+            "translit": "таахи́ль"
           },
           "2fs": {
-            "he": "תשתפי",
-            "niqqud": "תְּשַׁתְּפִי",
-            "translit": "тешатфи́",
-            "audio": "/audio/comms-1-share-form-future-2fs.mp3"
+            "he": "תאכילי",
+            "niqqud": "תַּאֲכִילִי",
+            "translit": "таахи́ли"
           },
           "3ms": {
-            "he": "ישתף",
-            "niqqud": "יְשַׁתֵּף",
-            "translit": "ешате́ф",
-            "audio": "/audio/comms-1-share-form-future-3ms.mp3"
+            "he": "יאכיל",
+            "niqqud": "יַאֲכִיל",
+            "translit": "яахи́ль"
           },
           "3fs": {
-            "he": "תשתף",
-            "niqqud": "תְּשַׁתֵּף",
-            "translit": "тешате́ф",
-            "audio": "/audio/comms-1-share-form-future-3fs.mp3"
+            "he": "תאכיל",
+            "niqqud": "תַּאֲכִיל",
+            "translit": "таахи́ль"
           },
           "1p": {
-            "he": "נשתף",
-            "niqqud": "נְשַׁתֵּף",
-            "translit": "нешате́ф",
-            "audio": "/audio/comms-1-share-form-future-1p.mp3"
+            "he": "נאכיל",
+            "niqqud": "נַאֲכִיל",
+            "translit": "наахи́ль"
           },
           "2mp": {
-            "he": "תשתפו",
-            "niqqud": "תְּשַׁתְּפוּ",
-            "translit": "тешатфу́",
-            "audio": "/audio/comms-1-share-form-future-2mp.mp3"
+            "he": "תאכילו",
+            "niqqud": "תַּאֲכִילוּ",
+            "translit": "таахи́лу"
           },
           "2fp": {
-            "he": "תשתפנה",
-            "niqqud": "תְּשַׁתֵּפְנָה",
-            "translit": "тешате́фна",
-            "audio": "/audio/comms-1-share-form-future-2fp.mp3"
+            "he": "תאכלנה",
+            "niqqud": "תַּאֲכֵלְנָה",
+            "translit": "таахе́льна"
           },
           "3mp": {
-            "he": "ישתפו",
-            "niqqud": "יְשַׁתְּפוּ",
-            "translit": "ешатфу́",
-            "audio": "/audio/comms-1-share-form-future-3mp.mp3"
+            "he": "יאכילו",
+            "niqqud": "יַאֲכִילוּ",
+            "translit": "яахи́лу"
           },
           "3fp": {
-            "he": "ישתפנה",
-            "niqqud": "יְשַׁתֵּפְנָה",
-            "translit": "ешате́фна",
-            "audio": "/audio/comms-1-share-form-future-3fp.mp3"
+            "he": "תאכלנה",
+            "niqqud": "תַּאֲכֵלְנָה",
+            "translit": "таахе́льна"
           }
         },
         "imperative": {
           "ms": {
-            "he": "שתף",
-            "niqqud": "שַׁתֵּף",
-            "translit": "шате́ф",
-            "audio": "/audio/comms-1-share-form-imperative-ms.mp3"
+            "he": "האכל",
+            "niqqud": "הַאֲכֵל",
+            "translit": "хаахе́ль"
           },
           "fs": {
-            "he": "שתפי",
-            "niqqud": "שַׁתְּפִי",
-            "translit": "шатфи́",
-            "audio": "/audio/comms-1-share-form-imperative-fs.mp3"
+            "he": "האכילי",
+            "niqqud": "הַאֲכִילִי",
+            "translit": "хаахи́ли"
           },
           "mp": {
-            "he": "שתפו",
-            "niqqud": "שַׁתְּפוּ",
-            "translit": "шатфу́",
-            "audio": "/audio/comms-1-share-form-imperative-mp.mp3"
+            "he": "האכילו",
+            "niqqud": "הַאֲכִילוּ",
+            "translit": "хаахи́лу"
           },
           "fp": {
-            "he": "שתפנה",
-            "niqqud": "שַׁתֵּפְנָה",
-            "translit": "шате́фна",
-            "audio": "/audio/comms-1-share-form-imperative-fp.mp3"
+            "he": "האכלנה",
+            "niqqud": "הַאֲכֵלְנָה",
+            "translit": "хаахе́льна"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/comms-1-share.webp",
-      "audio": "/audio/comms-1-share.mp3"
+      "image": "/words/hifil-6-feed.webp"
     },
     {
-      "id": "comms-1-attach",
-      "he": "לצרף",
-      "niqqud": "לְצָרֵף",
-      "translit": "лецарэ́ф",
-      "ru": "прикреплять (файл)",
+      "id": "hifil-6-water",
+      "he": "להשקות",
+      "niqqud": "לְהַשְׁקוֹת",
+      "translit": "лехашко́т",
+      "ru": "поливать; поить",
       "example": {
-        "he": "אני מצרף קובץ",
-        "translit": "ани мецарэф ковец",
-        "ru": "Я прикрепляю файл",
+        "he": "אני משקה את הפרחים",
+        "translit": "ани машкэ эт хапрахим",
+        "ru": "Я поливаю цветы",
         "speaker": "m",
         "female": {
-          "he": "אני מצרפת קובץ",
-          "translit": "ани мецарэфет ковец",
-          "ru": "Я прикрепляю файл",
-          "audio": "/audio/comms-1-attach-phrase-f.mp3"
-        },
-        "audio": "/audio/comms-1-attach-phrase-m.mp3"
+          "he": "אני משקה את הפרחים",
+          "niqqud": "אני מַשְׁקָה את הפרחים",
+          "translit": "ани машка эт хапрахим",
+          "ru": "Я поливаю цветы"
+        }
       },
       "verb": {
-        "binyan": "piel",
-        "root": "צרפ",
+        "binyan": "hifil",
+        "root": "שקה",
+        "gizra": [
+          "lamed_he"
+        ],
         "present": {
           "ms": {
-            "he": "מצרף",
-            "niqqud": "מְצָרֵף",
-            "translit": "мецарэ́ф",
-            "audio": "/audio/comms-1-attach-form-present-ms.mp3"
+            "he": "משקה",
+            "niqqud": "מַשְׁקֶה",
+            "translit": "машкэ́"
           },
           "fs": {
-            "he": "מצרפת",
-            "niqqud": "מְצָרֶפֶת",
-            "translit": "мецарэ́фет",
-            "audio": "/audio/comms-1-attach-form-present-fs.mp3"
+            "he": "משקה",
+            "niqqud": "מַשְׁקָה",
+            "translit": "машка́"
           },
           "mp": {
-            "he": "מצרפים",
-            "niqqud": "מְצָרְפִים",
-            "translit": "мецарфи́м",
-            "audio": "/audio/comms-1-attach-form-present-mp.mp3"
+            "he": "משקים",
+            "niqqud": "מַשְׁקִים",
+            "translit": "машки́м"
           },
           "fp": {
-            "he": "מצרפות",
-            "niqqud": "מְצָרְפוֹת",
-            "translit": "мецарфо́т",
-            "audio": "/audio/comms-1-attach-form-present-fp.mp3"
+            "he": "משקות",
+            "niqqud": "מַשְׁקוֹת",
+            "translit": "машко́т"
           }
         },
         "past": {
           "1s": {
-            "he": "צירפתי",
-            "niqqud": "צֵירַפְתִּי",
-            "translit": "цера́фти",
-            "audio": "/audio/comms-1-attach-form-past-1s.mp3"
+            "he": "השקיתי",
+            "niqqud": "הִשְׁקֵיתִי",
+            "translit": "хишке́ти"
           },
           "2ms": {
-            "he": "צירפת",
-            "niqqud": "צֵירַפְתָּ",
-            "translit": "цера́фта",
-            "audio": "/audio/comms-1-attach-form-past-2ms.mp3"
+            "he": "השקית",
+            "niqqud": "הִשְׁקֵיתָ",
+            "translit": "хишке́та"
           },
           "2fs": {
-            "he": "צירפת",
-            "niqqud": "צֵירַפְתְּ",
-            "translit": "цера́фт",
-            "audio": "/audio/comms-1-attach-form-past-2fs.mp3"
+            "he": "השקית",
+            "niqqud": "הִשְׁקֵית",
+            "translit": "хишке́т"
           },
           "3ms": {
-            "he": "צירף",
-            "niqqud": "צֵירֵף",
-            "translit": "цере́ф",
-            "audio": "/audio/comms-1-attach-form-past-3ms.mp3"
+            "he": "השקה",
+            "niqqud": "הִשְׁקָה",
+            "translit": "хишка́"
           },
           "3fs": {
-            "he": "צירפה",
-            "niqqud": "צֵירְפָה",
-            "translit": "церфа́",
-            "audio": "/audio/comms-1-attach-form-past-3fs.mp3"
+            "he": "השקתה",
+            "niqqud": "הִשְׁקְתָה",
+            "translit": "хишкета́"
           },
           "1p": {
-            "he": "צירפנו",
-            "niqqud": "צֵירַפְנוּ",
-            "translit": "цера́фну",
-            "audio": "/audio/comms-1-attach-form-past-1p.mp3"
+            "he": "השקינו",
+            "niqqud": "הִשְׁקֵינוּ",
+            "translit": "хишке́ну"
           },
           "2mp": {
-            "he": "צירפתם",
-            "niqqud": "צֵירַפְתֶּם",
-            "translit": "церафте́м",
-            "audio": "/audio/comms-1-attach-form-past-2mp.mp3"
+            "he": "השקיתם",
+            "niqqud": "הִשְׁקֵיתֶם",
+            "translit": "хишкете́м"
           },
           "2fp": {
-            "he": "צירפתן",
-            "niqqud": "צֵירַפְתֶּן",
-            "translit": "церафте́н",
-            "audio": "/audio/comms-1-attach-form-past-2fp.mp3"
+            "he": "השקיתן",
+            "niqqud": "הִשְׁקֵיתֶן",
+            "translit": "хишкете́н"
           },
           "3p": {
-            "he": "צירפו",
-            "niqqud": "צֵירְפוּ",
-            "translit": "церфу́",
-            "audio": "/audio/comms-1-attach-form-past-3p.mp3"
+            "he": "השקו",
+            "niqqud": "הִשְׁקוּ",
+            "translit": "хишку́"
           }
         },
         "future": {
           "1s": {
-            "he": "אצרף",
-            "niqqud": "אֲצָרֵף",
-            "translit": "ацарэ́ф",
-            "audio": "/audio/comms-1-attach-form-future-1s.mp3"
+            "he": "אשקה",
+            "niqqud": "אַשְׁקֶה",
+            "translit": "ашкэ́"
           },
           "2ms": {
-            "he": "תצרף",
-            "niqqud": "תְּצָרֵף",
-            "translit": "тецарэ́ф",
-            "audio": "/audio/comms-1-attach-form-future-2ms.mp3"
+            "he": "תשקה",
+            "niqqud": "תַּשְׁקֶה",
+            "translit": "ташкэ́"
           },
           "2fs": {
-            "he": "תצרפי",
-            "niqqud": "תְּצָרְפִי",
-            "translit": "тецарфи́",
-            "audio": "/audio/comms-1-attach-form-future-2fs.mp3"
+            "he": "תשקי",
+            "niqqud": "תַּשְׁקִי",
+            "translit": "ташки́"
           },
           "3ms": {
-            "he": "יצרף",
-            "niqqud": "יְצָרֵף",
-            "translit": "ецарэ́ф",
-            "audio": "/audio/comms-1-attach-form-future-3ms.mp3"
+            "he": "ישקה",
+            "niqqud": "יַשְׁקֶה",
+            "translit": "яшкэ́"
           },
           "3fs": {
-            "he": "תצרף",
-            "niqqud": "תְּצָרֵף",
-            "translit": "тецарэ́ф",
-            "audio": "/audio/comms-1-attach-form-future-3fs.mp3"
+            "he": "תשקה",
+            "niqqud": "תַּשְׁקֶה",
+            "translit": "ташкэ́"
           },
           "1p": {
-            "he": "נצרף",
-            "niqqud": "נְצָרֵף",
-            "translit": "нецарэ́ф",
-            "audio": "/audio/comms-1-attach-form-future-1p.mp3"
+            "he": "נשקה",
+            "niqqud": "נַשְׁקֶה",
+            "translit": "нашкэ́"
           },
           "2mp": {
-            "he": "תצרפו",
-            "niqqud": "תְּצָרְפוּ",
-            "translit": "тецарфу́",
-            "audio": "/audio/comms-1-attach-form-future-2mp.mp3"
+            "he": "תשקו",
+            "niqqud": "תַּשְׁקוּ",
+            "translit": "ташку́"
           },
           "2fp": {
-            "he": "תצרפנה",
-            "niqqud": "תְּצָרֵפְנָה",
-            "translit": "тецарэ́фна",
-            "audio": "/audio/comms-1-attach-form-future-2fp.mp3"
+            "he": "תשקינה",
+            "niqqud": "תַּשְׁקֶינָה",
+            "translit": "ташкэ́на"
           },
           "3mp": {
-            "he": "יצרפו",
-            "niqqud": "יְצָרְפוּ",
-            "translit": "ецарфу́",
-            "audio": "/audio/comms-1-attach-form-future-3mp.mp3"
+            "he": "ישקו",
+            "niqqud": "יַשְׁקוּ",
+            "translit": "яшку́"
           },
           "3fp": {
-            "he": "יצרפנה",
-            "niqqud": "יְצָרֵפְנָה",
-            "translit": "ецарэ́фна",
-            "audio": "/audio/comms-1-attach-form-future-3fp.mp3"
+            "he": "תשקינה",
+            "niqqud": "תַּשְׁקֶינָה",
+            "translit": "ташкэ́на"
           }
         },
         "imperative": {
           "ms": {
-            "he": "צרף",
-            "niqqud": "צָרֵף",
-            "translit": "царэ́ф",
-            "audio": "/audio/comms-1-attach-form-imperative-ms.mp3"
+            "he": "השקה",
+            "niqqud": "הַשְׁקֵה",
+            "translit": "хашке́"
           },
           "fs": {
-            "he": "צרפי",
-            "niqqud": "צָרְפִי",
-            "translit": "царфи́",
-            "audio": "/audio/comms-1-attach-form-imperative-fs.mp3"
+            "he": "השקי",
+            "niqqud": "הַשְׁקִי",
+            "translit": "хашки́"
           },
           "mp": {
-            "he": "צרפו",
-            "niqqud": "צָרְפוּ",
-            "translit": "царфу́",
-            "audio": "/audio/comms-1-attach-form-imperative-mp.mp3"
+            "he": "השקו",
+            "niqqud": "הַשְׁקוּ",
+            "translit": "хашку́"
           },
           "fp": {
-            "he": "צרפנה",
-            "niqqud": "צָרֵפְנָה",
-            "translit": "царэ́фна",
-            "audio": "/audio/comms-1-attach-form-imperative-fp.mp3"
+            "he": "השקינה",
+            "niqqud": "הַשְׁקֶינָה",
+            "translit": "хашкэ́на"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/comms-1-attach.webp",
-      "audio": "/audio/comms-1-attach.mp3"
+      "image": "/words/hifil-6-water.webp"
     }
   ]
 }

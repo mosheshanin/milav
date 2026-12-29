@@ -40,14 +40,12 @@ import lesson_clothes_3 from "./lessons/clothes-3.json";
 import lesson_colors_1 from "./lessons/colors-1.json";
 import lesson_colors_2 from "./lessons/colors-2.json";
 import lesson_colors_3 from "./lessons/colors-3.json";
-import lesson_comms_1 from "./lessons/comms-1.json";
 import lesson_connectors_1 from "./lessons/connectors-1.json";
 import lesson_connectors_2 from "./lessons/connectors-2.json";
 import lesson_connectors_3 from "./lessons/connectors-3.json";
 import lesson_connectors_4 from "./lessons/connectors-4.json";
 import lesson_countries_1 from "./lessons/countries-1.json";
 import lesson_countries_2 from "./lessons/countries-2.json";
-import lesson_emotions_1 from "./lessons/emotions-1.json";
 import lesson_family_1 from "./lessons/family-1.json";
 import lesson_family_2 from "./lessons/family-2.json";
 import lesson_family_3 from "./lessons/family-3.json";
@@ -72,10 +70,17 @@ import lesson_hifil_1 from "./lessons/hifil-1.json";
 import lesson_hifil_2 from "./lessons/hifil-2.json";
 import lesson_hifil_3 from "./lessons/hifil-3.json";
 import lesson_hifil_4 from "./lessons/hifil-4.json";
+import lesson_hifil_5 from "./lessons/hifil-5.json";
+import lesson_hifil_6 from "./lessons/hifil-6.json";
+import lesson_hifil_7 from "./lessons/hifil-7.json";
+import lesson_hifil_8 from "./lessons/hifil-8.json";
 import lesson_hitpael_1 from "./lessons/hitpael-1.json";
 import lesson_hitpael_2 from "./lessons/hitpael-2.json";
 import lesson_hitpael_3 from "./lessons/hitpael-3.json";
 import lesson_hitpael_4 from "./lessons/hitpael-4.json";
+import lesson_hitpael_5 from "./lessons/hitpael-5.json";
+import lesson_hitpael_6 from "./lessons/hitpael-6.json";
+import lesson_hitpael_7 from "./lessons/hitpael-7.json";
 import lesson_holidays_1 from "./lessons/holidays-1.json";
 import lesson_holidays_2 from "./lessons/holidays-2.json";
 import lesson_holidays_3 from "./lessons/holidays-3.json";
@@ -85,21 +90,16 @@ import lesson_home_3 from "./lessons/home-3.json";
 import lesson_home_4 from "./lessons/home-4.json";
 import lesson_home_5 from "./lessons/home-5.json";
 import lesson_home_6 from "./lessons/home-6.json";
-import lesson_jobs_1 from "./lessons/jobs-1.json";
-import lesson_kitchen_1 from "./lessons/kitchen-1.json";
 import lesson_leisure_1 from "./lessons/leisure-1.json";
 import lesson_leisure_2 from "./lessons/leisure-2.json";
 import lesson_leisure_3 from "./lessons/leisure-3.json";
 import lesson_leisure_4 from "./lessons/leisure-4.json";
 import lesson_looks_1 from "./lessons/looks-1.json";
 import lesson_looks_2 from "./lessons/looks-2.json";
-import lesson_money_1 from "./lessons/money-1.json";
 import lesson_mood_1 from "./lessons/mood-1.json";
 import lesson_mood_2 from "./lessons/mood-2.json";
 import lesson_mood_3 from "./lessons/mood-3.json";
 import lesson_mood_4 from "./lessons/mood-4.json";
-import lesson_morning_1 from "./lessons/morning-1.json";
-import lesson_motion_1 from "./lessons/motion-1.json";
 import lesson_nationalities_1 from "./lessons/nationalities-1.json";
 import lesson_nationalities_2 from "./lessons/nationalities-2.json";
 import lesson_nature_1 from "./lessons/nature-1.json";
@@ -110,6 +110,8 @@ import lesson_nature_5 from "./lessons/nature-5.json";
 import lesson_nifal_1 from "./lessons/nifal-1.json";
 import lesson_nifal_2 from "./lessons/nifal-2.json";
 import lesson_nifal_3 from "./lessons/nifal-3.json";
+import lesson_nifal_4 from "./lessons/nifal-4.json";
+import lesson_nifal_5 from "./lessons/nifal-5.json";
 import lesson_numbers_1 from "./lessons/numbers-1.json";
 import lesson_numbers_2 from "./lessons/numbers-2.json";
 import lesson_numbers_3 from "./lessons/numbers-3.json";
@@ -123,6 +125,12 @@ import lesson_paal_3 from "./lessons/paal-3.json";
 import lesson_paal_4 from "./lessons/paal-4.json";
 import lesson_paal_5 from "./lessons/paal-5.json";
 import lesson_paal_6 from "./lessons/paal-6.json";
+import lesson_paal_7 from "./lessons/paal-7.json";
+import lesson_paal_8 from "./lessons/paal-8.json";
+import lesson_paal_9 from "./lessons/paal-9.json";
+import lesson_paal_10 from "./lessons/paal-10.json";
+import lesson_paal_11 from "./lessons/paal-11.json";
+import lesson_paal_12 from "./lessons/paal-12.json";
 import lesson_phone_1 from "./lessons/phone-1.json";
 import lesson_phrases_1 from "./lessons/phrases-1.json";
 import lesson_phrases_2 from "./lessons/phrases-2.json";
@@ -132,6 +140,10 @@ import lesson_piel_2 from "./lessons/piel-2.json";
 import lesson_piel_3 from "./lessons/piel-3.json";
 import lesson_piel_4 from "./lessons/piel-4.json";
 import lesson_piel_5 from "./lessons/piel-5.json";
+import lesson_piel_6 from "./lessons/piel-6.json";
+import lesson_piel_7 from "./lessons/piel-7.json";
+import lesson_piel_8 from "./lessons/piel-8.json";
+import lesson_piel_9 from "./lessons/piel-9.json";
 import lesson_pronouns_1 from "./lessons/pronouns-1.json";
 import lesson_pronouns_2 from "./lessons/pronouns-2.json";
 import lesson_pronouns_3 from "./lessons/pronouns-3.json";
@@ -147,8 +159,6 @@ import lesson_shops_3 from "./lessons/shops-3.json";
 import lesson_shops_4 from "./lessons/shops-4.json";
 import lesson_slang_1 from "./lessons/slang-1.json";
 import lesson_slang_2 from "./lessons/slang-2.json";
-import lesson_speech_1 from "./lessons/speech-1.json";
-import lesson_speech_2 from "./lessons/speech-2.json";
 import lesson_study_1 from "./lessons/study-1.json";
 import lesson_study_2 from "./lessons/study-2.json";
 import lesson_study_3 from "./lessons/study-3.json";
@@ -163,12 +173,6 @@ import lesson_time_2 from "./lessons/time-2.json";
 import lesson_time_3 from "./lessons/time-3.json";
 import lesson_time_4 from "./lessons/time-4.json";
 import lesson_time_5 from "./lessons/time-5.json";
-import lesson_weak_1 from "./lessons/weak-1.json";
-import lesson_weak_2 from "./lessons/weak-2.json";
-import lesson_weak_3 from "./lessons/weak-3.json";
-import lesson_weak_4 from "./lessons/weak-4.json";
-import lesson_weak_5 from "./lessons/weak-5.json";
-import lesson_weak_6 from "./lessons/weak-6.json";
 import lesson_work_1 from "./lessons/work-1.json";
 import lesson_work_2 from "./lessons/work-2.json";
 import lesson_work_3 from "./lessons/work-3.json";
@@ -220,14 +224,12 @@ export const lessonFiles: unknown[] = [
   lesson_colors_1,
   lesson_colors_2,
   lesson_colors_3,
-  lesson_comms_1,
   lesson_connectors_1,
   lesson_connectors_2,
   lesson_connectors_3,
   lesson_connectors_4,
   lesson_countries_1,
   lesson_countries_2,
-  lesson_emotions_1,
   lesson_family_1,
   lesson_family_2,
   lesson_family_3,
@@ -252,10 +254,17 @@ export const lessonFiles: unknown[] = [
   lesson_hifil_2,
   lesson_hifil_3,
   lesson_hifil_4,
+  lesson_hifil_5,
+  lesson_hifil_6,
+  lesson_hifil_7,
+  lesson_hifil_8,
   lesson_hitpael_1,
   lesson_hitpael_2,
   lesson_hitpael_3,
   lesson_hitpael_4,
+  lesson_hitpael_5,
+  lesson_hitpael_6,
+  lesson_hitpael_7,
   lesson_holidays_1,
   lesson_holidays_2,
   lesson_holidays_3,
@@ -265,21 +274,16 @@ export const lessonFiles: unknown[] = [
   lesson_home_4,
   lesson_home_5,
   lesson_home_6,
-  lesson_jobs_1,
-  lesson_kitchen_1,
   lesson_leisure_1,
   lesson_leisure_2,
   lesson_leisure_3,
   lesson_leisure_4,
   lesson_looks_1,
   lesson_looks_2,
-  lesson_money_1,
   lesson_mood_1,
   lesson_mood_2,
   lesson_mood_3,
   lesson_mood_4,
-  lesson_morning_1,
-  lesson_motion_1,
   lesson_nationalities_1,
   lesson_nationalities_2,
   lesson_nature_1,
@@ -290,6 +294,8 @@ export const lessonFiles: unknown[] = [
   lesson_nifal_1,
   lesson_nifal_2,
   lesson_nifal_3,
+  lesson_nifal_4,
+  lesson_nifal_5,
   lesson_numbers_1,
   lesson_numbers_2,
   lesson_numbers_3,
@@ -303,6 +309,12 @@ export const lessonFiles: unknown[] = [
   lesson_paal_4,
   lesson_paal_5,
   lesson_paal_6,
+  lesson_paal_7,
+  lesson_paal_8,
+  lesson_paal_9,
+  lesson_paal_10,
+  lesson_paal_11,
+  lesson_paal_12,
   lesson_phone_1,
   lesson_phrases_1,
   lesson_phrases_2,
@@ -312,6 +324,10 @@ export const lessonFiles: unknown[] = [
   lesson_piel_3,
   lesson_piel_4,
   lesson_piel_5,
+  lesson_piel_6,
+  lesson_piel_7,
+  lesson_piel_8,
+  lesson_piel_9,
   lesson_pronouns_1,
   lesson_pronouns_2,
   lesson_pronouns_3,
@@ -327,8 +343,6 @@ export const lessonFiles: unknown[] = [
   lesson_shops_4,
   lesson_slang_1,
   lesson_slang_2,
-  lesson_speech_1,
-  lesson_speech_2,
   lesson_study_1,
   lesson_study_2,
   lesson_study_3,
@@ -343,12 +357,6 @@ export const lessonFiles: unknown[] = [
   lesson_time_3,
   lesson_time_4,
   lesson_time_5,
-  lesson_weak_1,
-  lesson_weak_2,
-  lesson_weak_3,
-  lesson_weak_4,
-  lesson_weak_5,
-  lesson_weak_6,
   lesson_work_1,
   lesson_work_2,
   lesson_work_3,

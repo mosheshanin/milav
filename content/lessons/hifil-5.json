@@ -1,12 +1,12 @@
 {
   "$schema": "../schema.json",
-  "id": "weak-4",
-  "topicId": "weak",
+  "id": "hifil-5",
+  "topicId": "hifil",
   "section": "verbs",
-  "topic": "Слабые корни",
-  "number": 4,
+  "topic": "Хифъиль",
+  "number": 5,
   "free": false,
-  "title": "Хифъиль: самые нужные",
+  "title": "Приносить, понимать, говорить",
   "words": [
     {
       "id": "weak-4-bring",

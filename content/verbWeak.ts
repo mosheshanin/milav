@@ -62,7 +62,7 @@ function formSet<K extends string>(keys: readonly K[], forms: readonly F[]): Rec
 /** Уроки 1–3: слабые корни в пааль (часть 1). */
 const WEAK_LESSONS_PART1: WeakLessonSpec[] = [
   {
-    title: "Самые нужные",
+    title: "Идти, есть, хотеть",
     verbs: [
       {
         key: "go",
@@ -485,7 +485,7 @@ const WEAK_LESSONS_PART1: WeakLessonSpec[] = [
     ],
   },
   {
-    title: "Каждый день",
+    title: "Делать, видеть, читать",
     verbs: [
       {
         key: "do",
@@ -908,7 +908,7 @@ const WEAK_LESSONS_PART1: WeakLessonSpec[] = [
     ],
   },
   {
-    title: "Движение и жизнь",
+    title: "Бежать, ехать, петь",
     verbs: [
       {
         key: "descend",
@@ -1335,19 +1335,33 @@ const WEAK_LESSONS_PART1: WeakLessonSpec[] = [
 /** Все уроки темы `weak` по порядку: 1–3 пааль (часть 1), 4–6 хифъиль, пиэль, нифъаль (часть 2, `verbWeak2.ts`). */
 export const WEAK_LESSONS: WeakLessonSpec[] = [...WEAK_LESSONS_PART1, ...WEAK_LESSONS_PART2];
 
-/** Объект урока темы `weak` в порядке полей, как в остальных файлах глаголов. */
-export function buildWeakLesson(number: number): Record<string, unknown> {
+/**
+ * Где лежат эти шесть уроков с 30.12.2026 (глаголы разложены по темам биньянов): id урока и название темы.
+ * Id слов остаются прежними (`weak-1-go`): на них держатся прогресс, озвучка и картинки.
+ */
+const WEAK_PLACES = [
+  { topicId: "paal", topic: "Пааль", number: 7 },
+  { topicId: "paal", topic: "Пааль", number: 8 },
+  { topicId: "paal", topic: "Пааль", number: 9 },
+  { topicId: "hifil", topic: "Хифъиль", number: 5 },
+  { topicId: "piel", topic: "Пиэль", number: 6 },
+  { topicId: "nifal", topic: "Нифъаль", number: 4 },
+] as const;
+
+/** Объект урока в порядке полей, как в остальных файлах глаголов; `number` от 1 до 6, как раньше в теме «Слабые корни». */
+export function buildWeakLesson(number: number): Record<string, unknown> & { id: string } {
   const spec = WEAK_LESSONS[number - 1];
-  const id = `${WEAK_ROOTS_TOPIC_ID}-${number}`;
-  if (!spec) throw new Error(`урока ${id} нет в списке`);
+  const place = WEAK_PLACES[number - 1];
+  const prefix = `${WEAK_ROOTS_TOPIC_ID}-${number}`;
+  if (!spec || !place) throw new Error(`урока ${prefix} нет в списке`);
   return {
     $schema: "../schema.json",
-    id,
-    topicId: WEAK_ROOTS_TOPIC_ID,
+    id: `${place.topicId}-${place.number}`,
+    topicId: place.topicId,
     section: "verbs",
-    topic: "Слабые корни",
-    number,
-    free: number <= FREE_LESSONS_PER_TOPIC,
+    topic: place.topic,
+    number: place.number,
+    free: place.number <= FREE_LESSONS_PER_TOPIC,
     title: spec.title,
     words: spec.verbs.map((v) => {
       const inf = toForm(v.inf);
@@ -1362,7 +1376,7 @@ export function buildWeakLesson(number: number): Record<string, unknown> {
       };
       if (v.imperative) verb.imperative = formSet(IMPERATIVE_KEYS, v.imperative);
       return {
-        id: `${id}-${v.key}`,
+        id: `${prefix}-${v.key}`,
         he: inf.he,
         niqqud: inf.niqqud,
         translit: inf.translit,

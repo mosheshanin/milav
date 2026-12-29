@@ -449,7 +449,7 @@ await page.context().close();
 {
   const D = 3103;
   resetUser(D);
-  const weak = JSON.parse(readFileSync(new URL("../content/lessons/weak-1.json", import.meta.url), "utf8"));
+  const weak = JSON.parse(readFileSync(new URL("../content/lessons/paal-7.json", import.meta.url), "utf8"));
   const go = weak.words[0];
   const p = await openPage(D);
   await p.click('header [data-testid="open-settings"]');

@@ -716,23 +716,6 @@
       "v": "11c6fbfa98"
     },
     {
-      "id": "comms-1",
-      "topicId": "comms",
-      "section": "verbs",
-      "topic": "Техника и связь",
-      "number": 1,
-      "free": true,
-      "title": "Работаем с телефоном",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "f86dc9144d"
-    },
-    {
       "id": "connectors-1",
       "topicId": "connectors",
       "section": "basics",
@@ -833,23 +816,6 @@
         "type"
       ],
       "v": "6f5aa8193b"
-    },
-    {
-      "id": "emotions-1",
-      "topicId": "emotions",
-      "section": "verbs",
-      "topic": "Эмоции",
-      "number": 1,
-      "free": true,
-      "title": "Что мы чувствуем",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "5a14eadff7"
     },
     {
       "id": "family-1",
@@ -1260,6 +1226,74 @@
       "v": "57d48c7731"
     },
     {
+      "id": "hifil-5",
+      "topicId": "hifil",
+      "section": "verbs",
+      "topic": "Хифъиль",
+      "number": 5,
+      "free": false,
+      "title": "Приносить, понимать, говорить",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "5147eec63b"
+    },
+    {
+      "id": "hifil-6",
+      "topicId": "hifil",
+      "section": "verbs",
+      "topic": "Хифъиль",
+      "number": 6,
+      "free": false,
+      "title": "Техника и кухня",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "5e812fa27a"
+    },
+    {
+      "id": "hifil-7",
+      "topicId": "hifil",
+      "section": "verbs",
+      "topic": "Хифъиль",
+      "number": 7,
+      "free": false,
+      "title": "Деньги и работа",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "731aa5c0f5"
+    },
+    {
+      "id": "hifil-8",
+      "topicId": "hifil",
+      "section": "verbs",
+      "topic": "Хифъиль",
+      "number": 8,
+      "free": false,
+      "title": "Мысли и обещания",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "e505a7bd50"
+    },
+    {
       "id": "hitpael-1",
       "topicId": "hitpael",
       "section": "verbs",
@@ -1326,6 +1360,57 @@
         "type"
       ],
       "v": "36a8bf965e"
+    },
+    {
+      "id": "hitpael-5",
+      "topicId": "hitpael",
+      "section": "verbs",
+      "topic": "Хитпаэль",
+      "number": 5,
+      "free": false,
+      "title": "Доброе утро",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "afdc80d3bc"
+    },
+    {
+      "id": "hitpael-6",
+      "topicId": "hitpael",
+      "section": "verbs",
+      "topic": "Хитпаэль",
+      "number": 6,
+      "free": false,
+      "title": "Сильные эмоции",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "deb60d73a7"
+    },
+    {
+      "id": "hitpael-7",
+      "topicId": "hitpael",
+      "section": "verbs",
+      "topic": "Хитпаэль",
+      "number": 7,
+      "free": false,
+      "title": "Работа и споры",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "0fa33369b7"
     },
     {
       "id": "holidays-1",
@@ -1481,40 +1566,6 @@
       "v": "97b4bf2b80"
     },
     {
-      "id": "jobs-1",
-      "topicId": "jobs",
-      "section": "verbs",
-      "topic": "Дела на работе",
-      "number": 1,
-      "free": true,
-      "title": "Наём и увольнение",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "36add034df"
-    },
-    {
-      "id": "kitchen-1",
-      "topicId": "kitchen",
-      "section": "verbs",
-      "topic": "На кухне",
-      "number": 1,
-      "free": true,
-      "title": "Готовим",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "40c8563602"
-    },
-    {
       "id": "leisure-1",
       "topicId": "leisure",
       "section": "nouns",
@@ -1617,23 +1668,6 @@
       "v": "da81dbaf74"
     },
     {
-      "id": "money-1",
-      "topicId": "money",
-      "section": "verbs",
-      "topic": "Деньги и вещи",
-      "number": 1,
-      "free": true,
-      "title": "Купить, вернуть, обменять",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "a4cfb2aa1a"
-    },
-    {
       "id": "mood-1",
       "topicId": "mood",
       "section": "adjectives",
@@ -1700,40 +1734,6 @@
         "type"
       ],
       "v": "d0badecff5"
-    },
-    {
-      "id": "morning-1",
-      "topicId": "morning",
-      "section": "verbs",
-      "topic": "Мой день",
-      "number": 1,
-      "free": true,
-      "title": "Утренние сборы",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "6687b8b43c"
-    },
-    {
-      "id": "motion-1",
-      "topicId": "motion",
-      "section": "verbs",
-      "topic": "Движение",
-      "number": 1,
-      "free": true,
-      "title": "Как мы двигаемся",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "2a04c4df13"
     },
     {
       "id": "nationalities-1",
@@ -1904,6 +1904,40 @@
         "type"
       ],
       "v": "730d274ae3"
+    },
+    {
+      "id": "nifal-4",
+      "topicId": "nifal",
+      "section": "verbs",
+      "topic": "Нифъаль",
+      "number": 4,
+      "free": false,
+      "title": "Находиться, называться, рождаться",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "7e0c3abd84"
+    },
+    {
+      "id": "nifal-5",
+      "topicId": "nifal",
+      "section": "verbs",
+      "topic": "Нифъаль",
+      "number": 5,
+      "free": false,
+      "title": "Что с нами случается",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "435fb9b53f"
     },
     {
       "id": "numbers-1",
@@ -2127,6 +2161,108 @@
       "v": "59ed8438ce"
     },
     {
+      "id": "paal-7",
+      "topicId": "paal",
+      "section": "verbs",
+      "topic": "Пааль",
+      "number": 7,
+      "free": false,
+      "title": "Идти, есть, хотеть",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "4222d742ba"
+    },
+    {
+      "id": "paal-8",
+      "topicId": "paal",
+      "section": "verbs",
+      "topic": "Пааль",
+      "number": 8,
+      "free": false,
+      "title": "Делать, видеть, читать",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "8b0fa311cf"
+    },
+    {
+      "id": "paal-9",
+      "topicId": "paal",
+      "section": "verbs",
+      "topic": "Пааль",
+      "number": 9,
+      "free": false,
+      "title": "Бежать, ехать, петь",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "b281fc27ef"
+    },
+    {
+      "id": "paal-10",
+      "topicId": "paal",
+      "section": "verbs",
+      "topic": "Пааль",
+      "number": 10,
+      "free": false,
+      "title": "Кухня и покупки",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "1af89318b0"
+    },
+    {
+      "id": "paal-11",
+      "topicId": "paal",
+      "section": "verbs",
+      "topic": "Пааль",
+      "number": 11,
+      "free": false,
+      "title": "В пути",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "7d4ffaf756"
+    },
+    {
+      "id": "paal-12",
+      "topicId": "paal",
+      "section": "verbs",
+      "topic": "Пааль",
+      "number": 12,
+      "free": false,
+      "title": "Радости и ссоры",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "4716d7bb67"
+    },
+    {
       "id": "phone-1",
       "topicId": "phone",
       "section": "basics",
@@ -2278,6 +2414,74 @@
         "type"
       ],
       "v": "e1fa2373fb"
+    },
+    {
+      "id": "piel-6",
+      "topicId": "piel",
+      "section": "verbs",
+      "topic": "Пиэль",
+      "number": 6,
+      "free": false,
+      "title": "Ждать, открывать, пробовать",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "bb7dd0b077"
+    },
+    {
+      "id": "piel-7",
+      "topicId": "piel",
+      "section": "verbs",
+      "topic": "Пиэль",
+      "number": 7,
+      "free": false,
+      "title": "Телефон и новости",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "fd211e540e"
+    },
+    {
+      "id": "piel-8",
+      "topicId": "piel",
+      "section": "verbs",
+      "topic": "Пиэль",
+      "number": 8,
+      "free": false,
+      "title": "Дом и быт",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "f7fd72fb88"
+    },
+    {
+      "id": "piel-9",
+      "topicId": "piel",
+      "section": "verbs",
+      "topic": "Пиэль",
+      "number": 9,
+      "free": false,
+      "title": "Разговор и планы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "932a5c63b6"
     },
     {
       "id": "pronouns-1",
@@ -2535,40 +2739,6 @@
       "v": "643dbda3f8"
     },
     {
-      "id": "speech-1",
-      "topicId": "speech",
-      "section": "verbs",
-      "topic": "Речь и мысли",
-      "number": 1,
-      "free": true,
-      "title": "Отвечать и убеждать",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "2f41178e4b"
-    },
-    {
-      "id": "speech-2",
-      "topicId": "speech",
-      "section": "verbs",
-      "topic": "Речь и мысли",
-      "number": 2,
-      "free": false,
-      "title": "Думать и решать",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "fba2cfb061"
-    },
-    {
       "id": "study-1",
       "topicId": "study",
       "section": "nouns",
@@ -2807,108 +2977,6 @@
       "v": "ffbb91b444"
     },
     {
-      "id": "weak-1",
-      "topicId": "weak",
-      "section": "verbs",
-      "topic": "Слабые корни",
-      "number": 1,
-      "free": true,
-      "title": "Самые нужные",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "375b09f660"
-    },
-    {
-      "id": "weak-2",
-      "topicId": "weak",
-      "section": "verbs",
-      "topic": "Слабые корни",
-      "number": 2,
-      "free": false,
-      "title": "Каждый день",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "e303ed942f"
-    },
-    {
-      "id": "weak-3",
-      "topicId": "weak",
-      "section": "verbs",
-      "topic": "Слабые корни",
-      "number": 3,
-      "free": false,
-      "title": "Движение и жизнь",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "fc701316e7"
-    },
-    {
-      "id": "weak-4",
-      "topicId": "weak",
-      "section": "verbs",
-      "topic": "Слабые корни",
-      "number": 4,
-      "free": false,
-      "title": "Хифъиль: самые нужные",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "83715657ab"
-    },
-    {
-      "id": "weak-5",
-      "topicId": "weak",
-      "section": "verbs",
-      "topic": "Слабые корни",
-      "number": 5,
-      "free": false,
-      "title": "Пиэль: самые нужные",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "63c4f36675"
-    },
-    {
-      "id": "weak-6",
-      "topicId": "weak",
-      "section": "verbs",
-      "topic": "Слабые корни",
-      "number": 6,
-      "free": false,
-      "title": "Нифъаль: самые нужные",
-      "count": 10,
-      "stages": [
-        "listen",
-        "speak",
-        "write",
-        "type"
-      ],
-      "v": "0fba243b9a"
-    },
-    {
       "id": "work-1",
       "topicId": "work",
       "section": "nouns",
@@ -3063,8 +3131,8 @@
     }
   ],
   "info": {
-    "totalWords": 1720,
-    "totalLessons": 178,
+    "totalWords": 1760,
+    "totalLessons": 182,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -3171,13 +3239,6 @@
         ]
       },
       {
-        "id": "comms",
-        "title": "Техника и связь",
-        "lessonIds": [
-          "comms-1"
-        ]
-      },
-      {
         "id": "connectors",
         "title": "Связки и предлоги",
         "lessonIds": [
@@ -3193,13 +3254,6 @@
         "lessonIds": [
           "countries-1",
           "countries-2"
-        ]
-      },
-      {
-        "id": "emotions",
-        "title": "Эмоции",
-        "lessonIds": [
-          "emotions-1"
         ]
       },
       {
@@ -3253,7 +3307,11 @@
           "hifil-1",
           "hifil-2",
           "hifil-3",
-          "hifil-4"
+          "hifil-4",
+          "hifil-5",
+          "hifil-6",
+          "hifil-7",
+          "hifil-8"
         ]
       },
       {
@@ -3263,7 +3321,10 @@
           "hitpael-1",
           "hitpael-2",
           "hitpael-3",
-          "hitpael-4"
+          "hitpael-4",
+          "hitpael-5",
+          "hitpael-6",
+          "hitpael-7"
         ]
       },
       {
@@ -3288,20 +3349,6 @@
         ]
       },
       {
-        "id": "jobs",
-        "title": "Дела на работе",
-        "lessonIds": [
-          "jobs-1"
-        ]
-      },
-      {
-        "id": "kitchen",
-        "title": "На кухне",
-        "lessonIds": [
-          "kitchen-1"
-        ]
-      },
-      {
         "id": "leisure",
         "title": "Отдых и спорт",
         "lessonIds": [
@@ -3320,13 +3367,6 @@
         ]
       },
       {
-        "id": "money",
-        "title": "Деньги и вещи",
-        "lessonIds": [
-          "money-1"
-        ]
-      },
-      {
         "id": "mood",
         "title": "Люди: характер и чувства",
         "lessonIds": [
@@ -3334,20 +3374,6 @@
           "mood-2",
           "mood-3",
           "mood-4"
-        ]
-      },
-      {
-        "id": "morning",
-        "title": "Мой день",
-        "lessonIds": [
-          "morning-1"
-        ]
-      },
-      {
-        "id": "motion",
-        "title": "Движение",
-        "lessonIds": [
-          "motion-1"
         ]
       },
       {
@@ -3375,7 +3401,9 @@
         "lessonIds": [
           "nifal-1",
           "nifal-2",
-          "nifal-3"
+          "nifal-3",
+          "nifal-4",
+          "nifal-5"
         ]
       },
       {
@@ -3400,7 +3428,13 @@
           "paal-3",
           "paal-4",
           "paal-5",
-          "paal-6"
+          "paal-6",
+          "paal-7",
+          "paal-8",
+          "paal-9",
+          "paal-10",
+          "paal-11",
+          "paal-12"
         ]
       },
       {
@@ -3427,7 +3461,11 @@
           "piel-2",
           "piel-3",
           "piel-4",
-          "piel-5"
+          "piel-5",
+          "piel-6",
+          "piel-7",
+          "piel-8",
+          "piel-9"
         ]
       },
       {
@@ -3470,14 +3508,6 @@
         ]
       },
       {
-        "id": "speech",
-        "title": "Речь и мысли",
-        "lessonIds": [
-          "speech-1",
-          "speech-2"
-        ]
-      },
-      {
         "id": "study",
         "title": "Учёба",
         "lessonIds": [
@@ -3513,18 +3543,6 @@
           "time-3",
           "time-4",
           "time-5"
-        ]
-      },
-      {
-        "id": "weak",
-        "title": "Слабые корни",
-        "lessonIds": [
-          "weak-1",
-          "weak-2",
-          "weak-3",
-          "weak-4",
-          "weak-5",
-          "weak-6"
         ]
       },
       {

@@ -151,7 +151,7 @@ describe("миграции очков", () => {
     run(db, (f) => f < "0026");
     db.exec("INSERT INTO users (id, first_name) VALUES (1, 'Все'), (2, 'Начал')");
     const all = catalog.badges.map((b) => b.id);
-    const raised = ["words-250", "days-30", "topic-body", "topic-family", "topic-food", "topic-numbers", "topic-paal", "topic-time", "topic-weak"];
+    const raised = ["words-250", "days-30", "topic-body", "topic-family", "topic-food", "topic-numbers", "topic-paal", "topic-time"];
     // До миграции: 30 очков за каждый из бейджей, что стали эпическими.
     const before = badgePointsOf(all) - 70 * raised.length;
     db.exec(`INSERT INTO user_stats (user_id, created_at, badge_points, lb_week_points) VALUES (1, 0, ${before}, 5), (2, 0, 10, 5)`);
@@ -166,5 +166,38 @@ describe("миграции очков", () => {
       { badge_points: 10, lb_week_points: 5 },
     ]);
     expect((db.prepare("SELECT COUNT(*) AS n FROM board_snapshots").get() as { n: number }).n).toBe(0);
+  });
+
+  it("0034: прогресс переезжает в темы биньянов, отметки за прежние тематические уроки остаются, бейджи новых длинных тем по 100", () => {
+    const db = new DatabaseSync(":memory:");
+    run(db, (f) => f < "0034");
+    db.exec("INSERT INTO users (id, first_name) VALUES (1, 'Ученик')");
+    db.exec("INSERT INTO user_stats (user_id, created_at, badge_points, lb_week_points) VALUES (1, 0, 90, 5)");
+    db.exec("INSERT INTO user_badges (user_id, badge_id, earned_at) VALUES (1, 'topic-hifil', 0), (1, 'topic-nifal', 0), (1, 'first-word', 0)");
+    db.exec(
+      "INSERT INTO word_progress (user_id, word_id, lesson_id, stage_listen) VALUES (1, 'weak-1-go', 'weak-1', 1), (1, 'kitchen-1-bake', 'kitchen-1', 1), (1, 'animals-1-dog', 'animals-1', 1)",
+    );
+    db.exec("INSERT INTO lesson_passed (user_id, lesson_id) VALUES (1, 'weak-1'), (1, 'kitchen-1')");
+
+    run(db, (f) => f.startsWith("0034"));
+
+    expect(db.prepare("SELECT word_id, lesson_id FROM word_progress ORDER BY word_id").all()).toEqual([
+      { word_id: "animals-1-dog", lesson_id: "animals-1" },
+      { word_id: "kitchen-1-bake", lesson_id: "paal-10" },
+      { word_id: "weak-1-go", lesson_id: "paal-7" },
+    ]);
+    expect(db.prepare("SELECT lesson_id FROM lesson_passed ORDER BY lesson_id").all()).toEqual([{ lesson_id: "kitchen-1" }, { lesson_id: "paal-7" }]);
+    expect(db.prepare("SELECT badge_points, lb_week_points FROM user_stats").get()).toEqual({ badge_points: 230, lb_week_points: 5 });
+  });
+
+  it("0034: каждый переехавший глагол попадает в урок, где он теперь лежит", () => {
+    const sql = readFileSync(new URL("0034_verbs_by_binyan.sql", dir), "utf8");
+    const moves = [...sql.matchAll(/^UPDATE word_progress SET lesson_id = '([^']+)' WHERE word_id IN \(([^)]+)\);$/gm)];
+    const moved = moves.flatMap(([, lessonId, ids]) => [...ids!.matchAll(/'([^']+)'/g)].map(([, id]) => ({ id: id!, lessonId: lessonId! })));
+    expect(moved).toHaveLength(90);
+    for (const { id, lessonId } of moved) {
+      const words = (JSON.parse(readFileSync(new URL(`../content/lessons/${lessonId}.json`, dir), "utf8")) as { words: { id: string }[] }).words;
+      expect(words.map((w) => w.id), id).toContain(id);
+    }
   });
 });

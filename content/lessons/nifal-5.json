@@ -1,0 +1,1616 @@
+{
+  "$schema": "../schema.json",
+  "id": "nifal-5",
+  "topicId": "nifal",
+  "section": "verbs",
+  "topic": "Нифъаль",
+  "number": 5,
+  "free": false,
+  "title": "Что с нами случается",
+  "words": [
+    {
+      "id": "emotions-1-calm",
+      "he": "להירגע",
+      "niqqud": "לְהֵירָגַע",
+      "translit": "лехерага́",
+      "ru": "успокаиваться",
+      "example": {
+        "he": "אני נרגע בים",
+        "translit": "ани нирга баям",
+        "ru": "Я успокаиваюсь у моря",
+        "speaker": "m",
+        "female": {
+          "he": "אני נרגעת בים",
+          "translit": "ани ниргаат баям",
+          "ru": "Я успокаиваюсь у моря",
+          "audio": "/audio/emotions-1-calm-phrase-f.mp3"
+        },
+        "audio": "/audio/emotions-1-calm-phrase-m.mp3"
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "רגע",
+        "present": {
+          "ms": {
+            "he": "נרגע",
+            "niqqud": "נִרְגָּע",
+            "translit": "нирга́",
+            "audio": "/audio/emotions-1-calm-form-present-ms.mp3"
+          },
+          "fs": {
+            "he": "נרגעת",
+            "niqqud": "נִרְגַּעַת",
+            "translit": "нирга́ат",
+            "audio": "/audio/emotions-1-calm-form-present-fs.mp3"
+          },
+          "mp": {
+            "he": "נרגעים",
+            "niqqud": "נִרְגָּעִים",
+            "translit": "ниргаи́м",
+            "audio": "/audio/emotions-1-calm-form-present-mp.mp3"
+          },
+          "fp": {
+            "he": "נרגעות",
+            "niqqud": "נִרְגָּעוֹת",
+            "translit": "ниргао́т",
+            "audio": "/audio/emotions-1-calm-form-present-fp.mp3"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נרגעתי",
+            "niqqud": "נִרְגַּעְתִּי",
+            "translit": "нирга́ти",
+            "audio": "/audio/emotions-1-calm-form-past-1s.mp3"
+          },
+          "2ms": {
+            "he": "נרגעת",
+            "niqqud": "נִרְגַּעְתָּ",
+            "translit": "нирга́та",
+            "audio": "/audio/emotions-1-calm-form-past-2ms.mp3"
+          },
+          "2fs": {
+            "he": "נרגעת",
+            "niqqud": "נִרְגַּעַתְּ",
+            "translit": "нирга́ат",
+            "audio": "/audio/emotions-1-calm-form-past-2fs.mp3"
+          },
+          "3ms": {
+            "he": "נרגע",
+            "niqqud": "נִרְגַּע",
+            "translit": "нирга́",
+            "audio": "/audio/emotions-1-calm-form-past-3ms.mp3"
+          },
+          "3fs": {
+            "he": "נרגעה",
+            "niqqud": "נִרְגְּעָה",
+            "translit": "ниргеа́",
+            "audio": "/audio/emotions-1-calm-form-past-3fs.mp3"
+          },
+          "1p": {
+            "he": "נרגענו",
+            "niqqud": "נִרְגַּעְנוּ",
+            "translit": "нирга́ну",
+            "audio": "/audio/emotions-1-calm-form-past-1p.mp3"
+          },
+          "2mp": {
+            "he": "נרגעתם",
+            "niqqud": "נִרְגַּעְתֶּם",
+            "translit": "ниргате́м",
+            "audio": "/audio/emotions-1-calm-form-past-2mp.mp3"
+          },
+          "2fp": {
+            "he": "נרגעתן",
+            "niqqud": "נִרְגַּעְתֶּן",
+            "translit": "ниргате́н",
+            "audio": "/audio/emotions-1-calm-form-past-2fp.mp3"
+          },
+          "3p": {
+            "he": "נרגעו",
+            "niqqud": "נִרְגְּעוּ",
+            "translit": "ниргеу́",
+            "audio": "/audio/emotions-1-calm-form-past-3p.mp3"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אירגע",
+            "niqqud": "אֵירָגַע",
+            "translit": "эрага́",
+            "audio": "/audio/emotions-1-calm-form-future-1s.mp3"
+          },
+          "2ms": {
+            "he": "תירגע",
+            "niqqud": "תֵּירָגַע",
+            "translit": "терага́",
+            "audio": "/audio/emotions-1-calm-form-future-2ms.mp3"
+          },
+          "2fs": {
+            "he": "תירגעי",
+            "niqqud": "תֵּירָגְעִי",
+            "translit": "тераге́и",
+            "audio": "/audio/emotions-1-calm-form-future-2fs.mp3"
+          },
+          "3ms": {
+            "he": "יירגע",
+            "niqqud": "יֵירָגַע",
+            "translit": "ерага́",
+            "audio": "/audio/emotions-1-calm-form-future-3ms.mp3"
+          },
+          "3fs": {
+            "he": "תירגע",
+            "niqqud": "תֵּירָגַע",
+            "translit": "терага́",
+            "audio": "/audio/emotions-1-calm-form-future-3fs.mp3"
+          },
+          "1p": {
+            "he": "נירגע",
+            "niqqud": "נֵירָגַע",
+            "translit": "нерага́",
+            "audio": "/audio/emotions-1-calm-form-future-1p.mp3"
+          },
+          "2mp": {
+            "he": "תירגעו",
+            "niqqud": "תֵּירָגְעוּ",
+            "translit": "тераге́у",
+            "audio": "/audio/emotions-1-calm-form-future-2mp.mp3"
+          },
+          "2fp": {
+            "he": "תירגענה",
+            "niqqud": "תֵּירָגַעְנָה",
+            "translit": "терага́на",
+            "audio": "/audio/emotions-1-calm-form-future-2fp.mp3"
+          },
+          "3mp": {
+            "he": "יירגעו",
+            "niqqud": "יֵירָגְעוּ",
+            "translit": "ераге́у",
+            "audio": "/audio/emotions-1-calm-form-future-3mp.mp3"
+          },
+          "3fp": {
+            "he": "יירגענה",
+            "niqqud": "יֵירָגַעְנָה",
+            "translit": "ерага́на",
+            "audio": "/audio/emotions-1-calm-form-future-3fp.mp3"
+          }
+        },
+        "imperative": {
+          "ms": {
+            "he": "הירגע",
+            "niqqud": "הֵירָגַע",
+            "translit": "херага́",
+            "audio": "/audio/emotions-1-calm-form-imperative-ms.mp3"
+          },
+          "fs": {
+            "he": "הירגעי",
+            "niqqud": "הֵירָגְעִי",
+            "translit": "хераге́и",
+            "audio": "/audio/emotions-1-calm-form-imperative-fs.mp3"
+          },
+          "mp": {
+            "he": "הירגעו",
+            "niqqud": "הֵירָגְעוּ",
+            "translit": "хераге́у",
+            "audio": "/audio/emotions-1-calm-form-imperative-mp.mp3"
+          },
+          "fp": {
+            "he": "הירגענה",
+            "niqqud": "הֵירָגַעְנָה",
+            "translit": "херага́на",
+            "audio": "/audio/emotions-1-calm-form-imperative-fp.mp3"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/emotions-1-calm.webp",
+      "audio": "/audio/emotions-1-calm.mp3"
+    },
+    {
+      "id": "nifal-5-fallasleep",
+      "he": "להירדם",
+      "niqqud": "לְהֵירָדֵם",
+      "translit": "лехераде́м",
+      "ru": "засыпать",
+      "example": {
+        "he": "אני נרדם מהר",
+        "translit": "ани нирдам махер",
+        "ru": "Я быстро засыпаю",
+        "speaker": "m",
+        "female": {
+          "he": "אני נרדמת מהר",
+          "translit": "ани нирдэмет махер",
+          "ru": "Я быстро засыпаю"
+        }
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "רדמ",
+        "present": {
+          "ms": {
+            "he": "נרדם",
+            "niqqud": "נִרְדָּם",
+            "translit": "нирда́м"
+          },
+          "fs": {
+            "he": "נרדמת",
+            "niqqud": "נִרְדֶּמֶת",
+            "translit": "нирдэ́мет"
+          },
+          "mp": {
+            "he": "נרדמים",
+            "niqqud": "נִרְדָּמִים",
+            "translit": "нирдами́м"
+          },
+          "fp": {
+            "he": "נרדמות",
+            "niqqud": "נִרְדָּמוֹת",
+            "translit": "нирдамо́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נרדמתי",
+            "niqqud": "נִרְדַּמְתִּי",
+            "translit": "нирда́мти"
+          },
+          "2ms": {
+            "he": "נרדמת",
+            "niqqud": "נִרְדַּמְתָּ",
+            "translit": "нирда́мта"
+          },
+          "2fs": {
+            "he": "נרדמת",
+            "niqqud": "נִרְדַּמְתְּ",
+            "translit": "нирда́мт"
+          },
+          "3ms": {
+            "he": "נרדם",
+            "niqqud": "נִרְדַּם",
+            "translit": "нирда́м"
+          },
+          "3fs": {
+            "he": "נרדמה",
+            "niqqud": "נִרְדְּמָה",
+            "translit": "нирдема́"
+          },
+          "1p": {
+            "he": "נרדמנו",
+            "niqqud": "נִרְדַּמְנוּ",
+            "translit": "нирда́мну"
+          },
+          "2mp": {
+            "he": "נרדמתם",
+            "niqqud": "נִרְדַּמְתֶּם",
+            "translit": "нирдамте́м"
+          },
+          "2fp": {
+            "he": "נרדמתן",
+            "niqqud": "נִרְדַּמְתֶּן",
+            "translit": "нирдамте́н"
+          },
+          "3p": {
+            "he": "נרדמו",
+            "niqqud": "נִרְדְּמוּ",
+            "translit": "нирдему́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "ארדם",
+            "niqqud": "אֵרָדֵם",
+            "translit": "эраде́м"
+          },
+          "2ms": {
+            "he": "תירדם",
+            "niqqud": "תֵּירָדֵם",
+            "translit": "тераде́м"
+          },
+          "2fs": {
+            "he": "תירדמי",
+            "niqqud": "תֵּירָדְמִי",
+            "translit": "терадеми́"
+          },
+          "3ms": {
+            "he": "יירדם",
+            "niqqud": "יֵירָדֵם",
+            "translit": "йераде́м"
+          },
+          "3fs": {
+            "he": "תירדם",
+            "niqqud": "תֵּירָדֵם",
+            "translit": "тераде́м"
+          },
+          "1p": {
+            "he": "נירדם",
+            "niqqud": "נֵירָדֵם",
+            "translit": "нераде́м"
+          },
+          "2mp": {
+            "he": "תירדמו",
+            "niqqud": "תֵּירָדְמוּ",
+            "translit": "терадему́"
+          },
+          "2fp": {
+            "he": "תירדמנה",
+            "niqqud": "תֵּירָדַמְנָה",
+            "translit": "терада́мна"
+          },
+          "3mp": {
+            "he": "יירדמו",
+            "niqqud": "יֵירָדְמוּ",
+            "translit": "йерадему́"
+          },
+          "3fp": {
+            "he": "תירדמנה",
+            "niqqud": "תֵּירָדַמְנָה",
+            "translit": "терада́мна"
+          }
+        },
+        "imperative": {
+          "ms": {
+            "he": "הירדם",
+            "niqqud": "הֵירָדֵם",
+            "translit": "хераде́м"
+          },
+          "fs": {
+            "he": "הירדמי",
+            "niqqud": "הֵירָדְמִי",
+            "translit": "херадеми́"
+          },
+          "mp": {
+            "he": "הירדמו",
+            "niqqud": "הֵירָדְמוּ",
+            "translit": "херадему́"
+          },
+          "fp": {
+            "he": "הירדמנה",
+            "niqqud": "הֵירָדַמְנָה",
+            "translit": "херада́мна"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-fallasleep.webp"
+    },
+    {
+      "id": "nifal-5-vanish",
+      "he": "להיעלם",
+      "niqqud": "לְהֵיעָלֵם",
+      "translit": "лехеале́м",
+      "ru": "исчезать",
+      "example": {
+        "he": "השמש נעלמת מאחורי ההר",
+        "translit": "хашемеш неэлэмет меахорей хахар",
+        "ru": "Солнце исчезает за горой"
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "עלמ",
+        "present": {
+          "ms": {
+            "he": "נעלם",
+            "niqqud": "נֶעֱלָם",
+            "translit": "неэла́м"
+          },
+          "fs": {
+            "he": "נעלמת",
+            "niqqud": "נֶעֱלֶמֶת",
+            "translit": "неэлэ́мет"
+          },
+          "mp": {
+            "he": "נעלמים",
+            "niqqud": "נֶעֱלָמִים",
+            "translit": "неэлами́м"
+          },
+          "fp": {
+            "he": "נעלמות",
+            "niqqud": "נֶעֱלָמוֹת",
+            "translit": "неэламо́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נעלמתי",
+            "niqqud": "נֶעֱלַמְתִּי",
+            "translit": "неэла́мти"
+          },
+          "2ms": {
+            "he": "נעלמת",
+            "niqqud": "נֶעֱלַמְתָּ",
+            "translit": "неэла́мта"
+          },
+          "2fs": {
+            "he": "נעלמת",
+            "niqqud": "נֶעֱלַמְתְּ",
+            "translit": "неэла́мт"
+          },
+          "3ms": {
+            "he": "נעלם",
+            "niqqud": "נֶעֱלַם",
+            "translit": "неэла́м"
+          },
+          "3fs": {
+            "he": "נעלמה",
+            "niqqud": "נֶעֶלְמָה",
+            "translit": "неэльма́"
+          },
+          "1p": {
+            "he": "נעלמנו",
+            "niqqud": "נֶעֱלַמְנוּ",
+            "translit": "неэла́мну"
+          },
+          "2mp": {
+            "he": "נעלמתם",
+            "niqqud": "נֶעֱלַמְתֶּם",
+            "translit": "неэламте́м"
+          },
+          "2fp": {
+            "he": "נעלמתן",
+            "niqqud": "נֶעֱלַמְתֶּן",
+            "translit": "неэламте́н"
+          },
+          "3p": {
+            "he": "נעלמו",
+            "niqqud": "נֶעֶלְמוּ",
+            "translit": "неэльму́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אעלם",
+            "niqqud": "אֵעָלֵם",
+            "translit": "эале́м"
+          },
+          "2ms": {
+            "he": "תיעלם",
+            "niqqud": "תֵּיעָלֵם",
+            "translit": "теале́м"
+          },
+          "2fs": {
+            "he": "תיעלמי",
+            "niqqud": "תֵּיעָלְמִי",
+            "translit": "теальми́"
+          },
+          "3ms": {
+            "he": "ייעלם",
+            "niqqud": "יֵיעָלֵם",
+            "translit": "йеале́м"
+          },
+          "3fs": {
+            "he": "תיעלם",
+            "niqqud": "תֵּיעָלֵם",
+            "translit": "теале́м"
+          },
+          "1p": {
+            "he": "ניעלם",
+            "niqqud": "נֵיעָלֵם",
+            "translit": "неале́м"
+          },
+          "2mp": {
+            "he": "תיעלמו",
+            "niqqud": "תֵּיעָלְמוּ",
+            "translit": "теальму́"
+          },
+          "2fp": {
+            "he": "תיעלמנה",
+            "niqqud": "תֵּיעָלַמְנָה",
+            "translit": "теала́мна"
+          },
+          "3mp": {
+            "he": "ייעלמו",
+            "niqqud": "יֵיעָלְמוּ",
+            "translit": "йеальму́"
+          },
+          "3fp": {
+            "he": "תיעלמנה",
+            "niqqud": "תֵּיעָלַמְנָה",
+            "translit": "теала́мна"
+          }
+        },
+        "imperative": {
+          "ms": {
+            "he": "היעלם",
+            "niqqud": "הֵיעָלֵם",
+            "translit": "хеале́м"
+          },
+          "fs": {
+            "he": "היעלמי",
+            "niqqud": "הֵיעָלְמִי",
+            "translit": "хеальми́"
+          },
+          "mp": {
+            "he": "היעלמו",
+            "niqqud": "הֵיעָלְמוּ",
+            "translit": "хеальму́"
+          },
+          "fp": {
+            "he": "היעלמנה",
+            "niqqud": "הֵיעָלַמְנָה",
+            "translit": "хеала́мна"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-vanish.webp"
+    },
+    {
+      "id": "nifal-5-offended",
+      "he": "להיעלב",
+      "niqqud": "לְהֵיעָלֵב",
+      "translit": "лехеале́в",
+      "ru": "обижаться",
+      "example": {
+        "he": "אני לא נעלב",
+        "translit": "ани ло неэлав",
+        "ru": "Я не обижаюсь",
+        "speaker": "m",
+        "female": {
+          "he": "אני לא נעלבת",
+          "translit": "ани ло неэлэвет",
+          "ru": "Я не обижаюсь"
+        }
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "עלב",
+        "present": {
+          "ms": {
+            "he": "נעלב",
+            "niqqud": "נֶעֱלָב",
+            "translit": "неэла́в"
+          },
+          "fs": {
+            "he": "נעלבת",
+            "niqqud": "נֶעֱלֶבֶת",
+            "translit": "неэлэ́вет"
+          },
+          "mp": {
+            "he": "נעלבים",
+            "niqqud": "נֶעֱלָבִים",
+            "translit": "неэлави́м"
+          },
+          "fp": {
+            "he": "נעלבות",
+            "niqqud": "נֶעֱלָבוֹת",
+            "translit": "неэлаво́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נעלבתי",
+            "niqqud": "נֶעֱלַבְתִּי",
+            "translit": "неэла́вти"
+          },
+          "2ms": {
+            "he": "נעלבת",
+            "niqqud": "נֶעֱלַבְתָּ",
+            "translit": "неэла́вта"
+          },
+          "2fs": {
+            "he": "נעלבת",
+            "niqqud": "נֶעֱלַבְתְּ",
+            "translit": "неэла́вт"
+          },
+          "3ms": {
+            "he": "נעלב",
+            "niqqud": "נֶעֱלַב",
+            "translit": "неэла́в"
+          },
+          "3fs": {
+            "he": "נעלבה",
+            "niqqud": "נֶעֶלְבָה",
+            "translit": "неэльва́"
+          },
+          "1p": {
+            "he": "נעלבנו",
+            "niqqud": "נֶעֱלַבְנוּ",
+            "translit": "неэла́вну"
+          },
+          "2mp": {
+            "he": "נעלבתם",
+            "niqqud": "נֶעֱלַבְתֶּם",
+            "translit": "неэлавте́м"
+          },
+          "2fp": {
+            "he": "נעלבתן",
+            "niqqud": "נֶעֱלַבְתֶּן",
+            "translit": "неэлавте́н"
+          },
+          "3p": {
+            "he": "נעלבו",
+            "niqqud": "נֶעֶלְבוּ",
+            "translit": "неэльву́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אעלב",
+            "niqqud": "אֵעָלֵב",
+            "translit": "эале́в"
+          },
+          "2ms": {
+            "he": "תיעלב",
+            "niqqud": "תֵּיעָלֵב",
+            "translit": "теале́в"
+          },
+          "2fs": {
+            "he": "תיעלבי",
+            "niqqud": "תֵּיעָלְבִי",
+            "translit": "теальви́"
+          },
+          "3ms": {
+            "he": "ייעלב",
+            "niqqud": "יֵיעָלֵב",
+            "translit": "йеале́в"
+          },
+          "3fs": {
+            "he": "תיעלב",
+            "niqqud": "תֵּיעָלֵב",
+            "translit": "теале́в"
+          },
+          "1p": {
+            "he": "ניעלב",
+            "niqqud": "נֵיעָלֵב",
+            "translit": "неале́в"
+          },
+          "2mp": {
+            "he": "תיעלבו",
+            "niqqud": "תֵּיעָלְבוּ",
+            "translit": "теальву́"
+          },
+          "2fp": {
+            "he": "תיעלבנה",
+            "niqqud": "תֵּיעָלַבְנָה",
+            "translit": "теала́вна"
+          },
+          "3mp": {
+            "he": "ייעלבו",
+            "niqqud": "יֵיעָלְבוּ",
+            "translit": "йеальву́"
+          },
+          "3fp": {
+            "he": "תיעלבנה",
+            "niqqud": "תֵּיעָלַבְנָה",
+            "translit": "теала́вна"
+          }
+        },
+        "imperative": {
+          "ms": {
+            "he": "היעלב",
+            "niqqud": "הֵיעָלֵב",
+            "translit": "хеале́в"
+          },
+          "fs": {
+            "he": "היעלבי",
+            "niqqud": "הֵיעָלְבִי",
+            "translit": "хеальви́"
+          },
+          "mp": {
+            "he": "היעלבו",
+            "niqqud": "הֵיעָלְבוּ",
+            "translit": "хеальву́"
+          },
+          "fp": {
+            "he": "היעלבנה",
+            "niqqud": "הֵיעָלַבְנָה",
+            "translit": "хеала́вна"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-offended.webp"
+    },
+    {
+      "id": "nifal-5-stuck",
+      "he": "להיתקע",
+      "niqqud": "לְהִיתָּקַע",
+      "translit": "лехитака́",
+      "ru": "застревать",
+      "example": {
+        "he": "המעלית נתקעת לפעמים",
+        "translit": "хамаалит ниткаат лифамим",
+        "ru": "Лифт иногда застревает"
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "תקע",
+        "present": {
+          "ms": {
+            "he": "נתקע",
+            "niqqud": "נִתְקָע",
+            "translit": "нитка́"
+          },
+          "fs": {
+            "he": "נתקעת",
+            "niqqud": "נִתְקַעַת",
+            "translit": "нитка́ат"
+          },
+          "mp": {
+            "he": "נתקעים",
+            "niqqud": "נִתְקָעִים",
+            "translit": "ниткаи́м"
+          },
+          "fp": {
+            "he": "נתקעות",
+            "niqqud": "נִתְקָעוֹת",
+            "translit": "ниткао́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נתקעתי",
+            "niqqud": "נִתְקַעְתִּי",
+            "translit": "нитка́ти"
+          },
+          "2ms": {
+            "he": "נתקעת",
+            "niqqud": "נִתְקַעְתָּ",
+            "translit": "нитка́та"
+          },
+          "2fs": {
+            "he": "נתקעת",
+            "niqqud": "נִתְקַעַתְּ",
+            "translit": "нитка́ат"
+          },
+          "3ms": {
+            "he": "נתקע",
+            "niqqud": "נִתְקַע",
+            "translit": "нитка́"
+          },
+          "3fs": {
+            "he": "נתקעה",
+            "niqqud": "נִתְקְעָה",
+            "translit": "ниткеа́"
+          },
+          "1p": {
+            "he": "נתקענו",
+            "niqqud": "נִתְקַעְנוּ",
+            "translit": "нитка́ну"
+          },
+          "2mp": {
+            "he": "נתקעתם",
+            "niqqud": "נִתְקַעְתֶּם",
+            "translit": "ниткате́м"
+          },
+          "2fp": {
+            "he": "נתקעתן",
+            "niqqud": "נִתְקַעְתֶּן",
+            "translit": "ниткате́н"
+          },
+          "3p": {
+            "he": "נתקעו",
+            "niqqud": "נִתְקְעוּ",
+            "translit": "ниткеу́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אתקע",
+            "niqqud": "אֶתָּקַע",
+            "translit": "этака́"
+          },
+          "2ms": {
+            "he": "תיתקע",
+            "niqqud": "תִּיתָּקַע",
+            "translit": "титака́"
+          },
+          "2fs": {
+            "he": "תיתקעי",
+            "niqqud": "תִּיתָּקְעִי",
+            "translit": "титаки́"
+          },
+          "3ms": {
+            "he": "ייתקע",
+            "niqqud": "יִיתָּקַע",
+            "translit": "итака́"
+          },
+          "3fs": {
+            "he": "תיתקע",
+            "niqqud": "תִּיתָּקַע",
+            "translit": "титака́"
+          },
+          "1p": {
+            "he": "ניתקע",
+            "niqqud": "נִיתָּקַע",
+            "translit": "нитака́"
+          },
+          "2mp": {
+            "he": "תיתקעו",
+            "niqqud": "תִּיתָּקְעוּ",
+            "translit": "титаку́"
+          },
+          "2fp": {
+            "he": "תיתקענה",
+            "niqqud": "תִּיתָּקַעְנָה",
+            "translit": "титака́на"
+          },
+          "3mp": {
+            "he": "ייתקעו",
+            "niqqud": "יִיתָּקְעוּ",
+            "translit": "итаку́"
+          },
+          "3fp": {
+            "he": "ייתקענה",
+            "niqqud": "יִיתָּקַעְנָה",
+            "translit": "итака́на"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-stuck.webp"
+    },
+    {
+      "id": "nifal-5-hurt",
+      "he": "להיפצע",
+      "niqqud": "לְהִיפָּצַע",
+      "translit": "лехипаца́",
+      "ru": "получить ранение",
+      "example": {
+        "he": "שחקן נפצע במגרש",
+        "translit": "сахкан нифца бамиграш",
+        "ru": "Игрок получает травму на поле"
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "פצע",
+        "present": {
+          "ms": {
+            "he": "נפצע",
+            "niqqud": "נִפְצָע",
+            "translit": "нифца́"
+          },
+          "fs": {
+            "he": "נפצעת",
+            "niqqud": "נִפְצַעַת",
+            "translit": "нифца́ат"
+          },
+          "mp": {
+            "he": "נפצעים",
+            "niqqud": "נִפְצָעִים",
+            "translit": "нифцаи́м"
+          },
+          "fp": {
+            "he": "נפצעות",
+            "niqqud": "נִפְצָעוֹת",
+            "translit": "нифцао́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נפצעתי",
+            "niqqud": "נִפְצַעְתִּי",
+            "translit": "нифца́ти"
+          },
+          "2ms": {
+            "he": "נפצעת",
+            "niqqud": "נִפְצַעְתָּ",
+            "translit": "нифца́та"
+          },
+          "2fs": {
+            "he": "נפצעת",
+            "niqqud": "נִפְצַעַתְּ",
+            "translit": "нифца́ат"
+          },
+          "3ms": {
+            "he": "נפצע",
+            "niqqud": "נִפְצַע",
+            "translit": "нифца́"
+          },
+          "3fs": {
+            "he": "נפצעה",
+            "niqqud": "נִפְצְעָה",
+            "translit": "нифцеа́"
+          },
+          "1p": {
+            "he": "נפצענו",
+            "niqqud": "נִפְצַעְנוּ",
+            "translit": "нифца́ну"
+          },
+          "2mp": {
+            "he": "נפצעתם",
+            "niqqud": "נִפְצַעְתֶּם",
+            "translit": "нифцате́м"
+          },
+          "2fp": {
+            "he": "נפצעתן",
+            "niqqud": "נִפְצַעְתֶּן",
+            "translit": "нифцате́н"
+          },
+          "3p": {
+            "he": "נפצעו",
+            "niqqud": "נִפְצְעוּ",
+            "translit": "нифцеу́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אפצע",
+            "niqqud": "אֶפָּצַע",
+            "translit": "эпаца́"
+          },
+          "2ms": {
+            "he": "תיפצע",
+            "niqqud": "תִּיפָּצַע",
+            "translit": "типаца́"
+          },
+          "2fs": {
+            "he": "תיפצעי",
+            "niqqud": "תִּיפָּצְעִי",
+            "translit": "типаци́"
+          },
+          "3ms": {
+            "he": "ייפצע",
+            "niqqud": "יִיפָּצַע",
+            "translit": "ипаца́"
+          },
+          "3fs": {
+            "he": "תיפצע",
+            "niqqud": "תִּיפָּצַע",
+            "translit": "типаца́"
+          },
+          "1p": {
+            "he": "ניפצע",
+            "niqqud": "נִיפָּצַע",
+            "translit": "нипаца́"
+          },
+          "2mp": {
+            "he": "תיפצעו",
+            "niqqud": "תִּיפָּצְעוּ",
+            "translit": "типацу́"
+          },
+          "2fp": {
+            "he": "תיפצענה",
+            "niqqud": "תִּיפָּצַעְנָה",
+            "translit": "типаца́на"
+          },
+          "3mp": {
+            "he": "ייפצעו",
+            "niqqud": "יִיפָּצְעוּ",
+            "translit": "ипацу́"
+          },
+          "3fp": {
+            "he": "ייפצענה",
+            "niqqud": "יִיפָּצַעְנָה",
+            "translit": "ипаца́на"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-hurt.webp"
+    },
+    {
+      "id": "nifal-5-halt",
+      "he": "להיעצר",
+      "niqqud": "לְהֵיעָצֵר",
+      "translit": "лехеаце́р",
+      "ru": "останавливаться",
+      "example": {
+        "he": "האוטובוס נעצר כאן",
+        "translit": "хаотобус неэцар кан",
+        "ru": "Автобус останавливается здесь"
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "עצר",
+        "present": {
+          "ms": {
+            "he": "נעצר",
+            "niqqud": "נֶעֱצָר",
+            "translit": "неэца́р"
+          },
+          "fs": {
+            "he": "נעצרת",
+            "niqqud": "נֶעֱצֶרֶת",
+            "translit": "неэцэ́рет"
+          },
+          "mp": {
+            "he": "נעצרים",
+            "niqqud": "נֶעֱצָרִים",
+            "translit": "неэцари́м"
+          },
+          "fp": {
+            "he": "נעצרות",
+            "niqqud": "נֶעֱצָרוֹת",
+            "translit": "неэцаро́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נעצרתי",
+            "niqqud": "נֶעֱצַרְתִּי",
+            "translit": "неэца́рти"
+          },
+          "2ms": {
+            "he": "נעצרת",
+            "niqqud": "נֶעֱצַרְתָּ",
+            "translit": "неэца́рта"
+          },
+          "2fs": {
+            "he": "נעצרת",
+            "niqqud": "נֶעֱצַרְתְּ",
+            "translit": "неэца́рт"
+          },
+          "3ms": {
+            "he": "נעצר",
+            "niqqud": "נֶעֱצַר",
+            "translit": "неэца́р"
+          },
+          "3fs": {
+            "he": "נעצרה",
+            "niqqud": "נֶעֶצְרָה",
+            "translit": "неэцра́"
+          },
+          "1p": {
+            "he": "נעצרנו",
+            "niqqud": "נֶעֱצַרְנוּ",
+            "translit": "неэца́рну"
+          },
+          "2mp": {
+            "he": "נעצרתם",
+            "niqqud": "נֶעֱצַרְתֶּם",
+            "translit": "неэцарте́м"
+          },
+          "2fp": {
+            "he": "נעצרתן",
+            "niqqud": "נֶעֱצַרְתֶּן",
+            "translit": "неэцарте́н"
+          },
+          "3p": {
+            "he": "נעצרו",
+            "niqqud": "נֶעֶצְרוּ",
+            "translit": "неэцру́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אעצר",
+            "niqqud": "אֵעָצֵר",
+            "translit": "эаце́р"
+          },
+          "2ms": {
+            "he": "תיעצר",
+            "niqqud": "תֵּיעָצֵר",
+            "translit": "теаце́р"
+          },
+          "2fs": {
+            "he": "תיעצרי",
+            "niqqud": "תֵּיעָצְרִי",
+            "translit": "теацри́"
+          },
+          "3ms": {
+            "he": "ייעצר",
+            "niqqud": "יֵיעָצֵר",
+            "translit": "йеаце́р"
+          },
+          "3fs": {
+            "he": "תיעצר",
+            "niqqud": "תֵּיעָצֵר",
+            "translit": "теаце́р"
+          },
+          "1p": {
+            "he": "ניעצר",
+            "niqqud": "נֵיעָצֵר",
+            "translit": "неаце́р"
+          },
+          "2mp": {
+            "he": "תיעצרו",
+            "niqqud": "תֵּיעָצְרוּ",
+            "translit": "теацру́"
+          },
+          "2fp": {
+            "he": "תיעצרנה",
+            "niqqud": "תֵּיעָצַרְנָה",
+            "translit": "теаца́рна"
+          },
+          "3mp": {
+            "he": "ייעצרו",
+            "niqqud": "יֵיעָצְרוּ",
+            "translit": "йеацру́"
+          },
+          "3fp": {
+            "he": "תיעצרנה",
+            "niqqud": "תֵּיעָצַרְנָה",
+            "translit": "теаца́рна"
+          }
+        },
+        "imperative": {
+          "ms": {
+            "he": "היעצר",
+            "niqqud": "הֵיעָצֵר",
+            "translit": "хеаце́р"
+          },
+          "fs": {
+            "he": "היעצרי",
+            "niqqud": "הֵיעָצְרִי",
+            "translit": "хеацри́"
+          },
+          "mp": {
+            "he": "היעצרו",
+            "niqqud": "הֵיעָצְרוּ",
+            "translit": "хеацру́"
+          },
+          "fp": {
+            "he": "היעצרנה",
+            "niqqud": "הֵיעָצַרְנָה",
+            "translit": "хеаца́рна"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-halt.webp"
+    },
+    {
+      "id": "nifal-5-enroll",
+      "he": "להירשם",
+      "niqqud": "לְהֵירָשֵׁם",
+      "translit": "лехераше́м",
+      "ru": "записываться",
+      "example": {
+        "he": "אני נרשם לקורס",
+        "translit": "ани ниршам лекурс",
+        "ru": "Я записываюсь на курс",
+        "speaker": "m",
+        "female": {
+          "he": "אני נרשמת לקורס",
+          "translit": "ани ниршэмет лекурс",
+          "ru": "Я записываюсь на курс"
+        }
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "רשמ",
+        "present": {
+          "ms": {
+            "he": "נרשם",
+            "niqqud": "נִרְשָׁם",
+            "translit": "нирша́м"
+          },
+          "fs": {
+            "he": "נרשמת",
+            "niqqud": "נִרְשֶׁמֶת",
+            "translit": "ниршэ́мет"
+          },
+          "mp": {
+            "he": "נרשמים",
+            "niqqud": "נִרְשָׁמִים",
+            "translit": "ниршами́м"
+          },
+          "fp": {
+            "he": "נרשמות",
+            "niqqud": "נִרְשָׁמוֹת",
+            "translit": "ниршамо́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נרשמתי",
+            "niqqud": "נִרְשַׁמְתִּי",
+            "translit": "нирша́мти"
+          },
+          "2ms": {
+            "he": "נרשמת",
+            "niqqud": "נִרְשַׁמְתָּ",
+            "translit": "нирша́мта"
+          },
+          "2fs": {
+            "he": "נרשמת",
+            "niqqud": "נִרְשַׁמְתְּ",
+            "translit": "нирша́мт"
+          },
+          "3ms": {
+            "he": "נרשם",
+            "niqqud": "נִרְשַׁם",
+            "translit": "нирша́м"
+          },
+          "3fs": {
+            "he": "נרשמה",
+            "niqqud": "נִרְשְׁמָה",
+            "translit": "ниршема́"
+          },
+          "1p": {
+            "he": "נרשמנו",
+            "niqqud": "נִרְשַׁמְנוּ",
+            "translit": "нирша́мну"
+          },
+          "2mp": {
+            "he": "נרשמתם",
+            "niqqud": "נִרְשַׁמְתֶּם",
+            "translit": "ниршамте́м"
+          },
+          "2fp": {
+            "he": "נרשמתן",
+            "niqqud": "נִרְשַׁמְתֶּן",
+            "translit": "ниршамте́н"
+          },
+          "3p": {
+            "he": "נרשמו",
+            "niqqud": "נִרְשְׁמוּ",
+            "translit": "ниршему́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "ארשם",
+            "niqqud": "אֵרָשֵׁם",
+            "translit": "эраше́м"
+          },
+          "2ms": {
+            "he": "תירשם",
+            "niqqud": "תֵּירָשֵׁם",
+            "translit": "тераше́м"
+          },
+          "2fs": {
+            "he": "תירשמי",
+            "niqqud": "תֵּירָשְׁמִי",
+            "translit": "терашеми́"
+          },
+          "3ms": {
+            "he": "יירשם",
+            "niqqud": "יֵירָשֵׁם",
+            "translit": "йераше́м"
+          },
+          "3fs": {
+            "he": "תירשם",
+            "niqqud": "תֵּירָשֵׁם",
+            "translit": "тераше́м"
+          },
+          "1p": {
+            "he": "נירשם",
+            "niqqud": "נֵירָשֵׁם",
+            "translit": "нераше́м"
+          },
+          "2mp": {
+            "he": "תירשמו",
+            "niqqud": "תֵּירָשְׁמוּ",
+            "translit": "терашему́"
+          },
+          "2fp": {
+            "he": "תירשמנה",
+            "niqqud": "תֵּירָשַׁמְנָה",
+            "translit": "тераша́мна"
+          },
+          "3mp": {
+            "he": "יירשמו",
+            "niqqud": "יֵירָשְׁמוּ",
+            "translit": "йерашему́"
+          },
+          "3fp": {
+            "he": "תירשמנה",
+            "niqqud": "תֵּירָשַׁמְנָה",
+            "translit": "тераша́мна"
+          }
+        },
+        "imperative": {
+          "ms": {
+            "he": "הירשם",
+            "niqqud": "הֵירָשֵׁם",
+            "translit": "хераше́м"
+          },
+          "fs": {
+            "he": "הירשמי",
+            "niqqud": "הֵירָשְׁמִי",
+            "translit": "херашеми́"
+          },
+          "mp": {
+            "he": "הירשמו",
+            "niqqud": "הֵירָשְׁמוּ",
+            "translit": "херашему́"
+          },
+          "fp": {
+            "he": "הירשמנה",
+            "niqqud": "הֵירָשַׁמְנָה",
+            "translit": "хераша́мна"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-enroll.webp"
+    },
+    {
+      "id": "nifal-5-surrender",
+      "he": "להיכנע",
+      "niqqud": "לְהִיכָּנַע",
+      "translit": "лехикана́",
+      "ru": "сдаваться",
+      "example": {
+        "he": "אני לא נכנע",
+        "translit": "ани ло нихна",
+        "ru": "Я не сдаюсь",
+        "speaker": "m",
+        "female": {
+          "he": "אני לא נכנעת",
+          "translit": "ани ло нихнаат",
+          "ru": "Я не сдаюсь"
+        }
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "כנע",
+        "present": {
+          "ms": {
+            "he": "נכנע",
+            "niqqud": "נִכְנָע",
+            "translit": "нихна́"
+          },
+          "fs": {
+            "he": "נכנעת",
+            "niqqud": "נִכְנַעַת",
+            "translit": "нихна́ат"
+          },
+          "mp": {
+            "he": "נכנעים",
+            "niqqud": "נִכְנָעִים",
+            "translit": "нихнаи́м"
+          },
+          "fp": {
+            "he": "נכנעות",
+            "niqqud": "נִכְנָעוֹת",
+            "translit": "нихнао́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נכנעתי",
+            "niqqud": "נִכְנַעְתִּי",
+            "translit": "нихна́ти"
+          },
+          "2ms": {
+            "he": "נכנעת",
+            "niqqud": "נִכְנַעְתָּ",
+            "translit": "нихна́та"
+          },
+          "2fs": {
+            "he": "נכנעת",
+            "niqqud": "נִכְנַעַתְּ",
+            "translit": "нихна́ат"
+          },
+          "3ms": {
+            "he": "נכנע",
+            "niqqud": "נִכְנַע",
+            "translit": "нихна́"
+          },
+          "3fs": {
+            "he": "נכנעה",
+            "niqqud": "נִכְנְעָה",
+            "translit": "нихнеа́"
+          },
+          "1p": {
+            "he": "נכנענו",
+            "niqqud": "נִכְנַעְנוּ",
+            "translit": "нихна́ну"
+          },
+          "2mp": {
+            "he": "נכנעתם",
+            "niqqud": "נִכְנַעְתֶּם",
+            "translit": "нихнате́м"
+          },
+          "2fp": {
+            "he": "נכנעתן",
+            "niqqud": "נִכְנַעְתֶּן",
+            "translit": "нихнате́н"
+          },
+          "3p": {
+            "he": "נכנעו",
+            "niqqud": "נִכְנְעוּ",
+            "translit": "нихнеу́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אכנע",
+            "niqqud": "אֶכָּנַע",
+            "translit": "экана́"
+          },
+          "2ms": {
+            "he": "תיכנע",
+            "niqqud": "תִּיכָּנַע",
+            "translit": "тикана́"
+          },
+          "2fs": {
+            "he": "תיכנעי",
+            "niqqud": "תִּיכָּנְעִי",
+            "translit": "тикани́"
+          },
+          "3ms": {
+            "he": "ייכנע",
+            "niqqud": "יִיכָּנַע",
+            "translit": "икана́"
+          },
+          "3fs": {
+            "he": "תיכנע",
+            "niqqud": "תִּיכָּנַע",
+            "translit": "тикана́"
+          },
+          "1p": {
+            "he": "ניכנע",
+            "niqqud": "נִיכָּנַע",
+            "translit": "никана́"
+          },
+          "2mp": {
+            "he": "תיכנעו",
+            "niqqud": "תִּיכָּנְעוּ",
+            "translit": "тикану́"
+          },
+          "2fp": {
+            "he": "תיכנענה",
+            "niqqud": "תִּיכָּנַעְנָה",
+            "translit": "тикана́на"
+          },
+          "3mp": {
+            "he": "ייכנעו",
+            "niqqud": "יִיכָּנְעוּ",
+            "translit": "икану́"
+          },
+          "3fp": {
+            "he": "ייכנענה",
+            "niqqud": "יִיכָּנַעְנָה",
+            "translit": "икана́на"
+          }
+        },
+        "imperative": {
+          "ms": {
+            "he": "היכנע",
+            "niqqud": "הִיכָּנַע",
+            "translit": "хикана́"
+          },
+          "fs": {
+            "he": "היכנעי",
+            "niqqud": "הִיכָּנְעִי",
+            "translit": "хикани́"
+          },
+          "mp": {
+            "he": "היכנעו",
+            "niqqud": "הִיכָּנְעוּ",
+            "translit": "хикану́"
+          },
+          "fp": {
+            "he": "היכנענה",
+            "niqqud": "הִיכָּנַעְנָה",
+            "translit": "хикана́на"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-surrender.webp"
+    },
+    {
+      "id": "nifal-5-caught",
+      "he": "להיתפס",
+      "niqqud": "לְהִיתָּפֵס",
+      "translit": "лехитафе́с",
+      "ru": "попадаться, быть пойманным",
+      "example": {
+        "he": "הגנב תמיד נתפס",
+        "translit": "хаганав тамид нитпас",
+        "ru": "Вор всегда попадается"
+      },
+      "verb": {
+        "binyan": "nifal",
+        "root": "תפס",
+        "present": {
+          "ms": {
+            "he": "נתפס",
+            "niqqud": "נִתְפָּס",
+            "translit": "нитпа́с"
+          },
+          "fs": {
+            "he": "נתפסת",
+            "niqqud": "נִתְפֶּסֶת",
+            "translit": "нитпе́сет"
+          },
+          "mp": {
+            "he": "נתפסים",
+            "niqqud": "נִתְפָּסִים",
+            "translit": "нитпаси́м"
+          },
+          "fp": {
+            "he": "נתפסות",
+            "niqqud": "נִתְפָּסוֹת",
+            "translit": "нитпасо́т"
+          }
+        },
+        "past": {
+          "1s": {
+            "he": "נתפסתי",
+            "niqqud": "נִתְפַּסְתִּי",
+            "translit": "нитпа́сти"
+          },
+          "2ms": {
+            "he": "נתפסת",
+            "niqqud": "נִתְפַּסְתָּ",
+            "translit": "нитпа́ста"
+          },
+          "2fs": {
+            "he": "נתפסת",
+            "niqqud": "נִתְפַּסְתְּ",
+            "translit": "нитпа́ст"
+          },
+          "3ms": {
+            "he": "נתפס",
+            "niqqud": "נִתְפַּס",
+            "translit": "нитпа́с"
+          },
+          "3fs": {
+            "he": "נתפסה",
+            "niqqud": "נִתְפְּסָה",
+            "translit": "нитпеса́"
+          },
+          "1p": {
+            "he": "נתפסנו",
+            "niqqud": "נִתְפַּסְנוּ",
+            "translit": "нитпа́сну"
+          },
+          "2mp": {
+            "he": "נתפסתם",
+            "niqqud": "נִתְפַּסְתֶּם",
+            "translit": "нитпасте́м"
+          },
+          "2fp": {
+            "he": "נתפסתן",
+            "niqqud": "נִתְפַּסְתֶּן",
+            "translit": "нитпасте́н"
+          },
+          "3p": {
+            "he": "נתפסו",
+            "niqqud": "נִתְפְּסוּ",
+            "translit": "нитпесу́"
+          }
+        },
+        "future": {
+          "1s": {
+            "he": "אתפס",
+            "niqqud": "אֶתָּפֵס",
+            "translit": "этафе́с"
+          },
+          "2ms": {
+            "he": "תיתפס",
+            "niqqud": "תִּיתָּפֵס",
+            "translit": "титафе́с"
+          },
+          "2fs": {
+            "he": "תיתפסי",
+            "niqqud": "תִּיתָּפְסִי",
+            "translit": "титафси́"
+          },
+          "3ms": {
+            "he": "ייתפס",
+            "niqqud": "יִיתָּפֵס",
+            "translit": "итафе́с"
+          },
+          "3fs": {
+            "he": "תיתפס",
+            "niqqud": "תִּיתָּפֵס",
+            "translit": "титафе́с"
+          },
+          "1p": {
+            "he": "ניתפס",
+            "niqqud": "נִיתָּפֵס",
+            "translit": "нитафе́с"
+          },
+          "2mp": {
+            "he": "תיתפסו",
+            "niqqud": "תִּיתָּפְסוּ",
+            "translit": "титафсу́"
+          },
+          "2fp": {
+            "he": "תיתפסנה",
+            "niqqud": "תִּיתָּפַסְנָה",
+            "translit": "титафа́сна"
+          },
+          "3mp": {
+            "he": "ייתפסו",
+            "niqqud": "יִיתָּפְסוּ",
+            "translit": "итафсу́"
+          },
+          "3fp": {
+            "he": "ייתפסנה",
+            "niqqud": "יִיתָּפַסְנָה",
+            "translit": "итафа́сна"
+          }
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nifal-5-caught.webp"
+    }
+  ]
+}

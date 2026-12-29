@@ -235,12 +235,15 @@ const BINYAN_OPTIONAL: Partial<Record<string, Partial<Record<string, readonly { 
     pe_yod: [{ position: 0, where: EVERYWHERE }],
     lamed_he: [{ position: 2, where: EVERYWHERE }],
   },
+  hitpael: {
+    lamed_he: [{ position: 2, where: EVERYWHERE }],
+  },
 };
 
 /**
  * Номера букв корня (с 0), которые в этой форме можно не писать. У сильного корня (нет `gizra`) таких нет.
- * Пааль (и глагол без бинъяна) идёт по прежнему правилу `paalOptionalPositions`, хифъиль, пиэль и нифъаль по таблице
- * `BINYAN_OPTIONAL`, у остальных бинъянов пропусков нет.
+ * Пааль (и глагол без бинъяна) идёт по прежнему правилу `paalOptionalPositions`, хифъиль, пиэль, нифъаль и хитпаэль по таблице
+ * `BINYAN_OPTIONAL`.
  */
 export function gizraOptionalPositions(verb: Pick<VerbData, "root" | "gizra"> & { binyan?: VerbData["binyan"] }, slot: VerbSlot, key?: string): Set<number> {
   if (verb.binyan === undefined || verb.binyan === "paal") return paalOptionalPositions(verb, slot, key);

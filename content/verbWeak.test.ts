@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { GIZRA_KEYS, WEAK_ROOTS_TOPIC_ID, buildPractice, formSound, isBookForm, spokenVerbForms, verbForms, type Gizra, type Lesson, type VerbData, type Word } from "@milav/shared";
 import { gizraOptionalPositions, gizraProblems, paalOptionalPositions, setProblems, verbProblems } from "./rules";
@@ -16,9 +17,9 @@ const BINYAN_OF_LESSON = ["paal", "paal", "paal", "hifil", "piel", "nifal"] as c
 
 describe("слабые корни: состав уроков", () => {
   it("6 уроков по 10 глаголов, у каждого есть gizra, бинъян урока один, всё не проверено носителем", () => {
-    expect(lessons.map((l) => l.id)).toEqual(["weak-1", "weak-2", "weak-3", "weak-4", "weak-5", "weak-6"]);
+    expect(lessons.map((l) => l.id)).toEqual(["paal-7", "paal-8", "paal-9", "hifil-5", "piel-6", "nifal-4"]);
     lessons.forEach((lesson, i) => {
-      expect(lesson.topicId).toBe(WEAK_ROOTS_TOPIC_ID);
+      expect(lesson.topicId).toBe(BINYAN_OF_LESSON[i]);
       expect(lesson.section).toBe("verbs");
       expect(lesson.words).toHaveLength(10);
       for (const word of lesson.words) expect(word.verb?.binyan, word.id).toBe(BINYAN_OF_LESSON[i]);
@@ -29,8 +30,12 @@ describe("слабые корни: состав уроков", () => {
     }
   });
 
-  it("бесплатен только первый урок темы (решение владельца 18.10)", () => {
-    expect(lessons.map((l) => l.free)).toEqual([true, false, false, false, false, false]);
+  it("id слов прежние: на них держатся прогресс, озвучка и картинки", () => {
+    lessons.forEach((l, i) => l.words.forEach((w) => expect(w.id.startsWith(`${WEAK_ROOTS_TOPIC_ID}-${i + 1}-`), w.id).toBe(true)));
+  });
+
+  it("первые уроки тем биньянов лежат не здесь, поэтому все шесть не бесплатные", () => {
+    expect(lessons.map((l) => l.free)).toEqual([false, false, false, false, false, false]);
   });
 
   it("60 разных глаголов: инфинитивы, id и переводы не повторяются, корень не повторяется внутри бинъяна", () => {
@@ -50,8 +55,11 @@ describe("слабые корни: состав уроков", () => {
     for (const g of ["pe_nun", "pe_yod", "lamed_he", "lamed_alef"] as const) expect(gizraOf(6).has(g), `weak-6 ${g}`).toBe(true);
   });
 
-  it("весь набор проходит правила набора, включая правило темы weak", () => {
-    expect(setProblems(lessons)).toEqual([]);
+  it("файлы уроков совпадают с таблицами по составу", () => {
+    for (const l of lessons) {
+      const file = JSON.parse(readFileSync(new URL(`./lessons/${l.id}.json`, import.meta.url), "utf8")) as Lesson;
+      expect([file.title, file.topicId, ...file.words.map((w) => w.id)]).toEqual([l.title, l.topicId, ...l.words.map((w) => w.id)]);
+    }
   });
 
   it("каждый глагол проходит проверку форм, корня и транскрипции", () => {
@@ -446,7 +454,9 @@ describe("слабые корни: поле gizra и проверка корня
   it("правило темы weak: нужен раздел «Глаголы» и gizra у каждого глагола", () => {
     const broken = structuredClone(lessons) as Lesson[];
     delete (broken[0]!.words[0]!.verb as VerbData).gizra;
-    expect(setProblems(broken).join("\n")).toMatch(/gizra/);
+    // Правило действует для темы с ключом weak: сами уроки с 30.12.2026 лежат в темах биньянов.
+    const asTopic = { ...broken[0]!, id: "weak-1", topicId: WEAK_ROOTS_TOPIC_ID, topic: "Слабые корни", number: 1, free: true };
+    expect(setProblems([asTopic]).join("\n")).toMatch(/gizra/);
   });
 });
 

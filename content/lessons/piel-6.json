@@ -1,12 +1,12 @@
 {
   "$schema": "../schema.json",
-  "id": "weak-5",
-  "topicId": "weak",
+  "id": "piel-6",
+  "topicId": "piel",
   "section": "verbs",
-  "topic": "Слабые корни",
-  "number": 5,
+  "topic": "Пиэль",
+  "number": 6,
   "free": false,
-  "title": "Пиэль: самые нужные",
+  "title": "Ждать, открывать, пробовать",
   "words": [
     {
       "id": "weak-5-wait",

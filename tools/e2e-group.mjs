@@ -25,8 +25,8 @@ export const GROUPS = {
   "lessons-c": [lesson("piel-1"), lesson("hifil-1")],
   // Глаголы нифъаль, хитпаэль (~4,5 мин).
   "lessons-d": [lesson("nifal-1"), lesson("hitpael-1")],
-  // Слабые корни пааль и хифъиль (~4,5 мин).
-  "lessons-e": [lesson("weak-1"), lesson("weak-4")],
+  // Слабые корни пааль и хифъиль, бывшая тема weak (~4,5 мин).
+  "lessons-e": [lesson("paal-7"), lesson("hifil-5")],
   // Алфавит 1–5 (в 2 буквы ו и י, в 3 конечные ך ם, в 4–5 конечные ן ף ץ), звуки с гереш, общая викторина (~3,5 мин).
   alphabet: [
     alphabet("alphabet-1"),

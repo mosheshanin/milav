@@ -1,12 +1,12 @@
 {
   "$schema": "../schema.json",
-  "id": "weak-1",
-  "topicId": "weak",
+  "id": "paal-7",
+  "topicId": "paal",
   "section": "verbs",
-  "topic": "Слабые корни",
-  "number": 1,
-  "free": true,
-  "title": "Самые нужные",
+  "topic": "Пааль",
+  "number": 7,
+  "free": false,
+  "title": "Идти, есть, хотеть",
   "words": [
     {
       "id": "weak-1-go",

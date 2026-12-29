@@ -1,12 +1,12 @@
 {
   "$schema": "../schema.json",
-  "id": "weak-6",
-  "topicId": "weak",
+  "id": "nifal-4",
+  "topicId": "nifal",
   "section": "verbs",
-  "topic": "Слабые корни",
-  "number": 6,
+  "topic": "Нифъаль",
+  "number": 4,
   "free": false,
-  "title": "Нифъаль: самые нужные",
+  "title": "Находиться, называться, рождаться",
   "words": [
     {
       "id": "weak-6-befound",
