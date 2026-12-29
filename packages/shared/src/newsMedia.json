@@ -435,5 +435,21 @@
       "height": 1688,
       "bytes": 128049
     }
+  ],
+  "2026-12-29-work-lessons": [
+    {
+      "file": "news/2026-12-29-work-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 169680
+    },
+    {
+      "file": "news/2026-12-29-work-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 126006
+    }
   ]
 }
