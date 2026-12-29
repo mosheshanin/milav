@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "leisure-4",
+  "topicId": "leisure",
+  "section": "nouns",
+  "topic": "Отдых и спорт",
+  "number": 4,
+  "free": false,
+  "title": "Путешествия и гостиница",
+  "words": [
+    {
+      "id": "leisure-4-trip",
+      "he": "טיול",
+      "niqqud": "טִיּוּל",
+      "translit": "тиу́ль",
+      "ru": "прогулка, поездка на природу",
+      "gender": "m",
+      "example": {
+        "he": "טיול בצפון",
+        "translit": "тиуль бацафон",
+        "ru": "Поездка на север"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-trip.webp"
+    },
+    {
+      "id": "leisure-4-hotel",
+      "he": "מלון",
+      "niqqud": "מָלוֹן",
+      "translit": "мало́н",
+      "ru": "гостиница",
+      "gender": "m",
+      "example": {
+        "he": "מלון ליד הים",
+        "translit": "малон леяд хаям",
+        "ru": "Гостиница у моря"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-hotel.webp"
+    },
+    {
+      "id": "leisure-4-flight",
+      "he": "טיסה",
+      "niqqud": "טִיסָה",
+      "translit": "тиса́",
+      "ru": "полёт, рейс",
+      "gender": "f",
+      "example": {
+        "he": "טיסה לאילת",
+        "translit": "тиса леэйлат",
+        "ru": "Рейс в Эйлат"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-flight.webp"
+    },
+    {
+      "id": "leisure-4-journey",
+      "he": "נסיעה",
+      "niqqud": "נְסִיעָה",
+      "translit": "несиа́",
+      "ru": "поездка",
+      "gender": "f",
+      "example": {
+        "he": "נסיעה טובה",
+        "translit": "несиа това",
+        "ru": "Счастливого пути"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-journey.webp"
+    },
+    {
+      "id": "leisure-4-suitcase",
+      "he": "מזוודה",
+      "niqqud": "מִזְוָודָה",
+      "translit": "мизвада́",
+      "ru": "чемодан",
+      "gender": "f",
+      "example": {
+        "he": "מזוודה כבדה",
+        "translit": "мизвада кведа",
+        "ru": "Тяжёлый чемодан"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-suitcase.webp"
+    },
+    {
+      "id": "leisure-4-backpack",
+      "he": "תרמיל",
+      "niqqud": "תַּרְמִיל",
+      "translit": "тарми́ль",
+      "ru": "рюкзак",
+      "gender": "m",
+      "example": {
+        "he": "תרמיל קטן",
+        "translit": "тармиль катан",
+        "ru": "Маленький рюкзак"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-backpack.webp"
+    },
+    {
+      "id": "leisure-4-tourist",
+      "he": "תייר",
+      "niqqud": "תַּיָּיר",
+      "translit": "тая́р",
+      "ru": "турист",
+      "gender": "m",
+      "example": {
+        "he": "תייר מצרפת",
+        "translit": "таяр мицарфат",
+        "ru": "Турист из Франции"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-tourist.webp"
+    },
+    {
+      "id": "leisure-4-guide",
+      "he": "מדריך",
+      "niqqud": "מַדְרִיךְ",
+      "translit": "мадри́х",
+      "ru": "гид",
+      "gender": "m",
+      "example": {
+        "he": "המדריך שלנו",
+        "translit": "хамадрих шеляну",
+        "ru": "Наш гид"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-guide.webp"
+    },
+    {
+      "id": "leisure-4-ticket",
+      "he": "כרטיס",
+      "niqqud": "כַּרְטִיס",
+      "translit": "карти́с",
+      "ru": "билет, карточка",
+      "gender": "m",
+      "example": {
+        "he": "כרטיס לרכבת",
+        "translit": "картис ларакэвет",
+        "ru": "Билет на поезд"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-ticket.webp"
+    },
+    {
+      "id": "leisure-4-view",
+      "he": "נוף",
+      "niqqud": "נוֹף",
+      "translit": "ноф",
+      "ru": "вид, пейзаж",
+      "gender": "m",
+      "example": {
+        "he": "נוף יפה",
+        "translit": "ноф яфэ",
+        "ru": "Красивый вид"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-4-view.webp"
+    }
+  ]
+}

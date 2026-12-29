@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "assess-1",
+  "topicId": "assess",
+  "section": "adjectives",
+  "topic": "Оценка и состояние",
+  "number": 1,
+  "free": true,
+  "title": "Оцениваем",
+  "words": [
+    {
+      "id": "assess-1-possible",
+      "he": "אפשרי",
+      "niqqud": "אֶפְשָׁרִי",
+      "translit": "эфшари́",
+      "ru": "возможный",
+      "example": {
+        "he": "זה אפשרי",
+        "translit": "зэ эфшари",
+        "ru": "Это возможно"
+      },
+      "forms": {
+        "f": {
+          "he": "אפשרית",
+          "niqqud": "אֶפְשָׁרִית",
+          "translit": "эфшари́т"
+        },
+        "mp": {
+          "he": "אפשריים",
+          "niqqud": "אֶפְשָׁרִיִּים",
+          "translit": "эфшарии́м"
+        },
+        "fp": {
+          "he": "אפשריות",
+          "niqqud": "אֶפְשָׁרִיּוֹת",
+          "translit": "эфшарийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-possible.webp"
+    },
+    {
+      "id": "assess-1-dangerous",
+      "he": "מסוכן",
+      "niqqud": "מְסוּכָּן",
+      "translit": "месука́н",
+      "ru": "опасный",
+      "example": {
+        "he": "כלב מסוכן",
+        "translit": "келев месукан",
+        "ru": "Опасная собака"
+      },
+      "forms": {
+        "f": {
+          "he": "מסוכנת",
+          "niqqud": "מְסוּכֶּנֶת",
+          "translit": "месуке́нет"
+        },
+        "mp": {
+          "he": "מסוכנים",
+          "niqqud": "מְסוּכָּנִים",
+          "translit": "месукани́м"
+        },
+        "fp": {
+          "he": "מסוכנות",
+          "niqqud": "מְסוּכָּנוֹת",
+          "translit": "месукано́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-dangerous.webp"
+    },
+    {
+      "id": "assess-1-sure",
+      "he": "בטוח",
+      "niqqud": "בָּטוּחַ",
+      "translit": "бату́ах",
+      "ru": "уверенный, безопасный",
+      "example": {
+        "he": "מקום בטוח",
+        "translit": "маком батуах",
+        "ru": "Безопасное место"
+      },
+      "forms": {
+        "f": {
+          "he": "בטוחה",
+          "niqqud": "בְּטוּחָה",
+          "translit": "бетуха́"
+        },
+        "mp": {
+          "he": "בטוחים",
+          "niqqud": "בְּטוּחִים",
+          "translit": "бетухи́м"
+        },
+        "fp": {
+          "he": "בטוחות",
+          "niqqud": "בְּטוּחוֹת",
+          "translit": "бетухо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-sure.webp"
+    },
+    {
+      "id": "assess-1-clear",
+      "he": "ברור",
+      "niqqud": "בָּרוּר",
+      "translit": "бару́р",
+      "ru": "ясный, понятный",
+      "example": {
+        "he": "הכל ברור",
+        "translit": "аколь барур",
+        "ru": "Всё понятно"
+      },
+      "forms": {
+        "f": {
+          "he": "ברורה",
+          "niqqud": "בְּרוּרָה",
+          "translit": "брура́"
+        },
+        "mp": {
+          "he": "ברורים",
+          "niqqud": "בְּרוּרִים",
+          "translit": "брури́м"
+        },
+        "fp": {
+          "he": "ברורות",
+          "niqqud": "בְּרוּרוֹת",
+          "translit": "бруро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-clear.webp"
+    },
+    {
+      "id": "assess-1-special",
+      "he": "מיוחד",
+      "niqqud": "מְיוּחָד",
+      "translit": "меюха́д",
+      "ru": "особенный",
+      "example": {
+        "he": "יום מיוחד",
+        "translit": "йом меюхад",
+        "ru": "Особенный день"
+      },
+      "forms": {
+        "f": {
+          "he": "מיוחדת",
+          "niqqud": "מְיוּחֶדֶת",
+          "translit": "меюхе́дет"
+        },
+        "mp": {
+          "he": "מיוחדים",
+          "niqqud": "מְיוּחָדִים",
+          "translit": "меюхади́м"
+        },
+        "fp": {
+          "he": "מיוחדות",
+          "niqqud": "מְיוּחָדוֹת",
+          "translit": "меюхадо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-special.webp"
+    },
+    {
+      "id": "assess-1-regular",
+      "he": "רגיל",
+      "niqqud": "רָגִיל",
+      "translit": "раги́ль",
+      "ru": "обычный",
+      "example": {
+        "he": "ערב רגיל",
+        "translit": "эрев рагиль",
+        "ru": "Обычный вечер"
+      },
+      "forms": {
+        "f": {
+          "he": "רגילה",
+          "niqqud": "רְגִילָה",
+          "translit": "регила́"
+        },
+        "mp": {
+          "he": "רגילים",
+          "niqqud": "רְגִילִים",
+          "translit": "регили́м"
+        },
+        "fp": {
+          "he": "רגילות",
+          "niqqud": "רְגִילוֹת",
+          "translit": "регило́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-regular.webp"
+    },
+    {
+      "id": "assess-1-comfortable",
+      "he": "נוח",
+      "niqqud": "נוֹחַ",
+      "translit": "но́ах",
+      "ru": "удобный",
+      "example": {
+        "he": "כיסא נוח",
+        "translit": "кисэ ноах",
+        "ru": "Удобный стул"
+      },
+      "forms": {
+        "f": {
+          "he": "נוחה",
+          "niqqud": "נוֹחָה",
+          "translit": "ноха́"
+        },
+        "mp": {
+          "he": "נוחים",
+          "niqqud": "נוֹחִים",
+          "translit": "нохи́м"
+        },
+        "fp": {
+          "he": "נוחות",
+          "niqqud": "נוֹחוֹת",
+          "translit": "нохо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-comfortable.webp"
+    },
+    {
+      "id": "assess-1-suitable",
+      "he": "מתאים",
+      "niqqud": "מַתְאִים",
+      "translit": "мати́м",
+      "ru": "подходящий",
+      "example": {
+        "he": "זמן מתאים",
+        "translit": "зман матим",
+        "ru": "Подходящее время"
+      },
+      "forms": {
+        "f": {
+          "he": "מתאימה",
+          "niqqud": "מַתְאִימָה",
+          "translit": "матима́"
+        },
+        "mp": {
+          "he": "מתאימים",
+          "niqqud": "מַתְאִימִים",
+          "translit": "матими́м"
+        },
+        "fp": {
+          "he": "מתאימות",
+          "niqqud": "מַתְאִימוֹת",
+          "translit": "матимо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-suitable.webp"
+    },
+    {
+      "id": "assess-1-strange",
+      "he": "מוזר",
+      "niqqud": "מוּזָר",
+      "translit": "муза́р",
+      "ru": "странный",
+      "example": {
+        "he": "חלום מוזר",
+        "translit": "халом музар",
+        "ru": "Странный сон"
+      },
+      "forms": {
+        "f": {
+          "he": "מוזרה",
+          "niqqud": "מוּזָרָה",
+          "translit": "музара́"
+        },
+        "mp": {
+          "he": "מוזרים",
+          "niqqud": "מוּזָרִים",
+          "translit": "музари́м"
+        },
+        "fp": {
+          "he": "מוזרות",
+          "niqqud": "מוּזָרוֹת",
+          "translit": "музаро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-strange.webp"
+    },
+    {
+      "id": "assess-1-broken",
+      "he": "שבור",
+      "niqqud": "שָׁבוּר",
+      "translit": "шаву́р",
+      "ru": "сломанный",
+      "example": {
+        "he": "טלפון שבור",
+        "translit": "телефон шавур",
+        "ru": "Сломанный телефон"
+      },
+      "forms": {
+        "f": {
+          "he": "שבורה",
+          "niqqud": "שְׁבוּרָה",
+          "translit": "швура́"
+        },
+        "mp": {
+          "he": "שבורים",
+          "niqqud": "שְׁבוּרִים",
+          "translit": "швури́м"
+        },
+        "fp": {
+          "he": "שבורות",
+          "niqqud": "שְׁבוּרוֹת",
+          "translit": "швуро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/assess-1-broken.webp"
+    }
+  ]
+}

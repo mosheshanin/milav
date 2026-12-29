@@ -376,6 +376,23 @@
       "v": "e50effff84"
     },
     {
+      "id": "assess-1",
+      "topicId": "assess",
+      "section": "adjectives",
+      "topic": "Оценка и состояние",
+      "number": 1,
+      "free": true,
+      "title": "Оцениваем",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "e917082c70"
+    },
+    {
       "id": "body-1",
       "topicId": "body",
       "section": "nouns",
@@ -1496,6 +1513,74 @@
         "type"
       ],
       "v": "40c8563602"
+    },
+    {
+      "id": "leisure-1",
+      "topicId": "leisure",
+      "section": "nouns",
+      "topic": "Отдых и спорт",
+      "number": 1,
+      "free": true,
+      "title": "Хобби",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "6b156f280e"
+    },
+    {
+      "id": "leisure-2",
+      "topicId": "leisure",
+      "section": "nouns",
+      "topic": "Отдых и спорт",
+      "number": 2,
+      "free": false,
+      "title": "Спорт",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "4fdd88dbb6"
+    },
+    {
+      "id": "leisure-3",
+      "topicId": "leisure",
+      "section": "nouns",
+      "topic": "Отдых и спорт",
+      "number": 3,
+      "free": false,
+      "title": "Кино и музыка",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "d7d44ba16c"
+    },
+    {
+      "id": "leisure-4",
+      "topicId": "leisure",
+      "section": "nouns",
+      "topic": "Отдых и спорт",
+      "number": 4,
+      "free": false,
+      "title": "Путешествия и гостиница",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "d92eee8491"
     },
     {
       "id": "looks-1",
@@ -2978,8 +3063,8 @@
     }
   ],
   "info": {
-    "totalWords": 1670,
-    "totalLessons": 173,
+    "totalWords": 1720,
+    "totalLessons": 178,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -3027,6 +3112,13 @@
           "around-2",
           "around-3",
           "around-4"
+        ]
+      },
+      {
+        "id": "assess",
+        "title": "Оценка и состояние",
+        "lessonIds": [
+          "assess-1"
         ]
       },
       {
@@ -3207,6 +3299,16 @@
         "title": "На кухне",
         "lessonIds": [
           "kitchen-1"
+        ]
+      },
+      {
+        "id": "leisure",
+        "title": "Отдых и спорт",
+        "lessonIds": [
+          "leisure-1",
+          "leisure-2",
+          "leisure-3",
+          "leisure-4"
         ]
       },
       {

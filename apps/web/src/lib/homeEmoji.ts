@@ -74,6 +74,8 @@ export const TOPIC_EMOJI: Record<string, string> = {
   countries: "🏁",
   emotions: "🎭",
   nationalities: "🏁",
+  leisure: "🧩",
+  assess: "⚖️",
 };
 
 /** По id урока. */
@@ -251,6 +253,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "mood-4": "🤝",
   "colors-2": "🎨",
   "hitpael-4": "🙏",
+  "leisure-1": "🎨",
+  "leisure-2": "🏃",
+  "leisure-3": "🎭",
+  "leisure-4": "🧭",
+  "assess-1": "⚖️",
 };
 
 export function sectionEmoji(section: Section): string {

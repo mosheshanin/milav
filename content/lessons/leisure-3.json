@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "leisure-3",
+  "topicId": "leisure",
+  "section": "nouns",
+  "topic": "Отдых и спорт",
+  "number": 3,
+  "free": false,
+  "title": "Кино и музыка",
+  "words": [
+    {
+      "id": "leisure-3-film",
+      "he": "סרט",
+      "niqqud": "סֶרֶט",
+      "translit": "сэ́рэт",
+      "ru": "фильм",
+      "gender": "m",
+      "example": {
+        "he": "סרט טוב",
+        "translit": "сэрэт тов",
+        "ru": "Хороший фильм"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-film.webp"
+    },
+    {
+      "id": "leisure-3-series",
+      "he": "סדרה",
+      "niqqud": "סִדְרָה",
+      "translit": "сидра́",
+      "ru": "сериал",
+      "gender": "f",
+      "example": {
+        "he": "סדרה ארוכה",
+        "translit": "сидра арука",
+        "ru": "Длинный сериал"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-series.webp"
+    },
+    {
+      "id": "leisure-3-music",
+      "he": "מוזיקה",
+      "niqqud": "מוּזִיקָה",
+      "translit": "му́зика",
+      "ru": "музыка",
+      "gender": "f",
+      "example": {
+        "he": "מוזיקה שקטה",
+        "translit": "музика шкета",
+        "ru": "Тихая музыка"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-music.webp"
+    },
+    {
+      "id": "leisure-3-song",
+      "he": "שיר",
+      "niqqud": "שִׁיר",
+      "translit": "шир",
+      "ru": "песня",
+      "gender": "m",
+      "example": {
+        "he": "שיר ישן",
+        "translit": "шир яшан",
+        "ru": "Старая песня"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-song.webp"
+    },
+    {
+      "id": "leisure-3-singer",
+      "he": "זמר",
+      "niqqud": "זַמָּר",
+      "translit": "зама́р",
+      "ru": "певец",
+      "gender": "m",
+      "example": {
+        "he": "זמר מפורסם",
+        "translit": "замар мефурсам",
+        "ru": "Известный певец"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-singer.webp"
+    },
+    {
+      "id": "leisure-3-band",
+      "he": "להקה",
+      "niqqud": "לַהֲקָה",
+      "translit": "лаака́",
+      "ru": "музыкальная группа",
+      "gender": "f",
+      "example": {
+        "he": "להקה חדשה",
+        "translit": "лаака хадаша",
+        "ru": "Новая группа"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-band.webp"
+    },
+    {
+      "id": "leisure-3-show",
+      "he": "הופעה",
+      "niqqud": "הוֹפָעָה",
+      "translit": "хофаа́",
+      "ru": "выступление, концерт",
+      "gender": "f",
+      "example": {
+        "he": "הופעה בערב",
+        "translit": "хофаа баэрев",
+        "ru": "Выступление вечером"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-show.webp"
+    },
+    {
+      "id": "leisure-3-stage",
+      "he": "במה",
+      "niqqud": "בָּמָה",
+      "translit": "бама́",
+      "ru": "сцена",
+      "gender": "f",
+      "example": {
+        "he": "על הבמה",
+        "translit": "аль хабама",
+        "ru": "На сцене"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-stage.webp"
+    },
+    {
+      "id": "leisure-3-audience",
+      "he": "קהל",
+      "niqqud": "קָהָל",
+      "translit": "каха́ль",
+      "ru": "публика",
+      "gender": "m",
+      "example": {
+        "he": "קהל גדול",
+        "translit": "кахаль гадоль",
+        "ru": "Большая публика"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-audience.webp"
+    },
+    {
+      "id": "leisure-3-guitar",
+      "he": "גיטרה",
+      "niqqud": "גִּיטָרָה",
+      "translit": "гита́ра",
+      "ru": "гитара",
+      "gender": "f",
+      "example": {
+        "he": "גיטרה חדשה",
+        "translit": "гитара хадаша",
+        "ru": "Новая гитара"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-3-guitar.webp"
+    }
+  ]
+}

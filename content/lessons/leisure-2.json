@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "leisure-2",
+  "topicId": "leisure",
+  "section": "nouns",
+  "topic": "Отдых и спорт",
+  "number": 2,
+  "free": false,
+  "title": "Спорт",
+  "words": [
+    {
+      "id": "leisure-2-sport",
+      "he": "ספורט",
+      "niqqud": "סְפּוֹרְט",
+      "translit": "спорт",
+      "ru": "спорт",
+      "gender": "m",
+      "example": {
+        "he": "ספורט זה בריא",
+        "translit": "спорт зэ бари",
+        "ru": "Спорт — это полезно"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-sport.webp"
+    },
+    {
+      "id": "leisure-2-football",
+      "he": "כדורגל",
+      "niqqud": "כַּדּוּרֶגֶל",
+      "translit": "кадурэ́гель",
+      "ru": "футбол",
+      "gender": "m",
+      "example": {
+        "he": "משחק כדורגל",
+        "translit": "мисхак кадурэгель",
+        "ru": "Футбольный матч"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-football.webp"
+    },
+    {
+      "id": "leisure-2-basketball",
+      "he": "כדורסל",
+      "niqqud": "כַּדּוּרְסַל",
+      "translit": "кадурса́ль",
+      "ru": "баскетбол",
+      "gender": "m",
+      "example": {
+        "he": "כדורסל בבית הספר",
+        "translit": "кадурсаль бевет хасефер",
+        "ru": "Баскетбол в школе"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-basketball.webp"
+    },
+    {
+      "id": "leisure-2-swimming",
+      "he": "שחייה",
+      "niqqud": "שְׂחִיָּיה",
+      "translit": "схия́",
+      "ru": "плавание",
+      "gender": "f",
+      "example": {
+        "he": "שיעור שחייה",
+        "translit": "шиур схия",
+        "ru": "Урок плавания"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-swimming.webp"
+    },
+    {
+      "id": "leisure-2-running",
+      "he": "ריצה",
+      "niqqud": "רִיצָה",
+      "translit": "рица́",
+      "ru": "бег",
+      "gender": "f",
+      "example": {
+        "he": "ריצה בבוקר",
+        "translit": "рица бабокер",
+        "ru": "Пробежка утром"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-running.webp"
+    },
+    {
+      "id": "leisure-2-training",
+      "he": "אימון",
+      "niqqud": "אִימּוּן",
+      "translit": "иму́н",
+      "ru": "тренировка",
+      "gender": "m",
+      "example": {
+        "he": "אימון קשה",
+        "translit": "имун каше",
+        "ru": "Тяжёлая тренировка"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-training.webp"
+    },
+    {
+      "id": "leisure-2-team",
+      "he": "קבוצה",
+      "niqqud": "קְבוּצָה",
+      "translit": "квуца́",
+      "ru": "команда",
+      "gender": "f",
+      "example": {
+        "he": "קבוצה טובה",
+        "translit": "квуца това",
+        "ru": "Хорошая команда"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-team.webp"
+    },
+    {
+      "id": "leisure-2-player",
+      "he": "שחקן",
+      "niqqud": "שַׂחְקָן",
+      "translit": "сахка́н",
+      "ru": "игрок, актёр",
+      "gender": "m",
+      "example": {
+        "he": "שחקן צעיר",
+        "translit": "сахкан цаир",
+        "ru": "Молодой игрок"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-player.webp"
+    },
+    {
+      "id": "leisure-2-coach",
+      "he": "מאמן",
+      "niqqud": "מְאַמֵּן",
+      "translit": "меаме́н",
+      "ru": "тренер",
+      "gender": "m",
+      "example": {
+        "he": "המאמן שלנו",
+        "translit": "хамеамен шеляну",
+        "ru": "Наш тренер"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-coach.webp"
+    },
+    {
+      "id": "leisure-2-victory",
+      "he": "ניצחון",
+      "niqqud": "נִיצָּחוֹן",
+      "translit": "ницахо́н",
+      "ru": "победа",
+      "gender": "m",
+      "example": {
+        "he": "ניצחון גדול",
+        "translit": "ницахон гадоль",
+        "ru": "Большая победа"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-2-victory.webp"
+    }
+  ]
+}

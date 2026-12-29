@@ -20,6 +20,7 @@ import lesson_around_1 from "./lessons/around-1.json";
 import lesson_around_2 from "./lessons/around-2.json";
 import lesson_around_3 from "./lessons/around-3.json";
 import lesson_around_4 from "./lessons/around-4.json";
+import lesson_assess_1 from "./lessons/assess-1.json";
 import lesson_body_1 from "./lessons/body-1.json";
 import lesson_body_2 from "./lessons/body-2.json";
 import lesson_body_3 from "./lessons/body-3.json";
@@ -86,6 +87,10 @@ import lesson_home_5 from "./lessons/home-5.json";
 import lesson_home_6 from "./lessons/home-6.json";
 import lesson_jobs_1 from "./lessons/jobs-1.json";
 import lesson_kitchen_1 from "./lessons/kitchen-1.json";
+import lesson_leisure_1 from "./lessons/leisure-1.json";
+import lesson_leisure_2 from "./lessons/leisure-2.json";
+import lesson_leisure_3 from "./lessons/leisure-3.json";
+import lesson_leisure_4 from "./lessons/leisure-4.json";
 import lesson_looks_1 from "./lessons/looks-1.json";
 import lesson_looks_2 from "./lessons/looks-2.json";
 import lesson_money_1 from "./lessons/money-1.json";
@@ -195,6 +200,7 @@ export const lessonFiles: unknown[] = [
   lesson_around_2,
   lesson_around_3,
   lesson_around_4,
+  lesson_assess_1,
   lesson_body_1,
   lesson_body_2,
   lesson_body_3,
@@ -261,6 +267,10 @@ export const lessonFiles: unknown[] = [
   lesson_home_6,
   lesson_jobs_1,
   lesson_kitchen_1,
+  lesson_leisure_1,
+  lesson_leisure_2,
+  lesson_leisure_3,
+  lesson_leisure_4,
   lesson_looks_1,
   lesson_looks_2,
   lesson_money_1,

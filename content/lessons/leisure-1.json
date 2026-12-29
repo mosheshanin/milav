@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "leisure-1",
+  "topicId": "leisure",
+  "section": "nouns",
+  "topic": "Отдых и спорт",
+  "number": 1,
+  "free": true,
+  "title": "Хобби",
+  "words": [
+    {
+      "id": "leisure-1-hobby",
+      "he": "תחביב",
+      "niqqud": "תַּחְבִּיב",
+      "translit": "тахби́в",
+      "ru": "хобби",
+      "gender": "m",
+      "example": {
+        "he": "יש לי תחביב",
+        "translit": "еш ли тахбив",
+        "ru": "У меня есть хобби"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-hobby.webp"
+    },
+    {
+      "id": "leisure-1-reading",
+      "he": "קריאה",
+      "niqqud": "קְרִיאָה",
+      "translit": "крия́",
+      "ru": "чтение",
+      "gender": "f",
+      "example": {
+        "he": "קריאה בלילה",
+        "translit": "крия балайла",
+        "ru": "Чтение ночью"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-reading.webp"
+    },
+    {
+      "id": "leisure-1-drawing",
+      "he": "ציור",
+      "niqqud": "צִיּוּר",
+      "translit": "циу́р",
+      "ru": "рисование, рисунок",
+      "gender": "m",
+      "example": {
+        "he": "ציור יפה",
+        "translit": "циур яфэ",
+        "ru": "Красивый рисунок"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-drawing.webp"
+    },
+    {
+      "id": "leisure-1-photo",
+      "he": "צילום",
+      "niqqud": "צִילּוּם",
+      "translit": "цилу́м",
+      "ru": "фотосъёмка",
+      "gender": "m",
+      "example": {
+        "he": "קורס צילום",
+        "translit": "курс цилум",
+        "ru": "Курс фотографии"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-photo.webp"
+    },
+    {
+      "id": "leisure-1-dance",
+      "he": "ריקוד",
+      "niqqud": "רִיקּוּד",
+      "translit": "рику́д",
+      "ru": "танец",
+      "gender": "m",
+      "example": {
+        "he": "ריקוד מהיר",
+        "translit": "рикуд маир",
+        "ru": "Быстрый танец"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-dance.webp"
+    },
+    {
+      "id": "leisure-1-cooking",
+      "he": "בישול",
+      "niqqud": "בִּישּׁוּל",
+      "translit": "бишу́ль",
+      "ru": "готовка",
+      "gender": "m",
+      "example": {
+        "he": "בישול בבית",
+        "translit": "бишуль бабайит",
+        "ru": "Готовка дома"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-cooking.webp"
+    },
+    {
+      "id": "leisure-1-game",
+      "he": "משחק",
+      "niqqud": "מִשְׂחָק",
+      "translit": "мисха́к",
+      "ru": "игра",
+      "gender": "m",
+      "example": {
+        "he": "משחק חדש",
+        "translit": "мисхак хадаш",
+        "ru": "Новая игра"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-game.webp"
+    },
+    {
+      "id": "leisure-1-chess",
+      "he": "שחמט",
+      "niqqud": "שַׁחְמָט",
+      "translit": "шахма́т",
+      "ru": "шахматы",
+      "gender": "m",
+      "example": {
+        "he": "לוח שחמט",
+        "translit": "луах шахмат",
+        "ru": "Шахматная доска"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-chess.webp"
+    },
+    {
+      "id": "leisure-1-gardening",
+      "he": "גינון",
+      "niqqud": "גִּינּוּן",
+      "translit": "гину́н",
+      "ru": "садоводство",
+      "gender": "m",
+      "example": {
+        "he": "גינון זה כיף",
+        "translit": "гинун зэ кеф",
+        "ru": "Садоводство — это здорово"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-gardening.webp"
+    },
+    {
+      "id": "leisure-1-fishing",
+      "he": "דיג",
+      "niqqud": "דַּיִג",
+      "translit": "да́йиг",
+      "ru": "рыбалка",
+      "gender": "m",
+      "example": {
+        "he": "דיג בים",
+        "translit": "дайиг баям",
+        "ru": "Рыбалка на море"
+      },
+      "reviewed": false,
+      "image": "/words/leisure-1-fishing.webp"
+    }
+  ]
+}
