@@ -52,6 +52,10 @@ export interface Stats {
   /** Повторение слов: сколько раз вспомнил и сколько слов дошло до последней коробки. */
   repeatsDone: number;
   wordsMastered: number;
+  /** Сколько раз занял первое, второе и третье место по итогам недели (weekAwards.ts). */
+  weekGold: number;
+  weekSilver: number;
+  weekBronze: number;
   /** Верных ответов в повторении за всё время: за каждые 10 один балл (миграция 0018, `creditPoints`). */
   repeatCredit: number;
   /** Уроки, выученные целиком (все слова или буквы; миграция 0022, отметки в lesson_learned). */
@@ -90,6 +94,9 @@ interface StatsRow {
   sections_mask: number;
   repeats_done: number;
   words_mastered: number;
+  week_gold?: number | null;
+  week_silver?: number | null;
+  week_bronze?: number | null;
   repeat_credit?: number | null;
   lessons_learned?: number | null;
   badge_points?: number | null;
@@ -136,6 +143,9 @@ function fromRow(r: StatsRow): Stats {
     sectionsMask: r.sections_mask,
     repeatsDone: r.repeats_done ?? 0,
     wordsMastered: r.words_mastered ?? 0,
+    weekGold: r.week_gold ?? 0,
+    weekSilver: r.week_silver ?? 0,
+    weekBronze: r.week_bronze ?? 0,
     repeatCredit: r.repeat_credit ?? 0,
     lessonsLearned: r.lessons_learned ?? 0,
     badgePoints: r.badge_points ?? 0,
@@ -188,6 +198,9 @@ export function metricsOf(s: Stats): Metrics {
     goalDays: s.play.goalDays,
     returns: s.play.returns,
     repeats: s.repeatsDone,
+    weekGold: s.weekGold,
+    weekSilver: s.weekSilver,
+    weekBronze: s.weekBronze,
     mastered: s.wordsMastered,
   };
 }
@@ -332,6 +345,10 @@ async function recount(db: D1Database, userId: number, tz: string, now: number):
     passedLessons: passed.size,
     alphabetLessons,
     alphabetAll: timelines.alphabetAll.length > 0 ? 1 : 0,
+    // Призовые места не пересчитываются из прогресса: строки ещё нет, значит и наград не было.
+    weekGold: 0,
+    weekSilver: 0,
+    weekBronze: 0,
     perfectQuizzes,
     topicsClosed: closedTopics(INFO, passed).size,
     sectionsMask,

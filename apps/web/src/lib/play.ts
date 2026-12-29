@@ -18,6 +18,8 @@ export interface BadgeView {
   /** Поздравление ещё не показано. */
   fresh: boolean;
   earnedAt: number | null;
+  /** Сколько раз получен (у призовых бейджей недели растёт с каждой победой; у остальных 1). */
+  times: number;
   /** Прогресс к порогу: счётчик или сданные уроки темы; null у полученных и пока данные не загружены. */
   progress: { value: number; target: number } | null;
 }
@@ -42,6 +44,7 @@ export function groupBadges(catalog: Catalog, data: AchievementsResponse | null)
         return {
           def,
           earned: !!got,
+          times: got && def.category === "week" ? Math.max(value, 1) : 1,
           retro: got?.retro ?? false,
           fresh: !!got && !got.seen,
           earnedAt: got?.earnedAt ?? null,

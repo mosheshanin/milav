@@ -99,7 +99,7 @@ export function Leaderboard({ onBack, onSettings }: { onBack: () => void; onSett
           <>
             {data.board === "week" && data.weekEndsOn && (
               <p className="text-sm text-ink-soft" data-testid="board-ends">
-                Неделя заканчивается в субботу, {dayText(data.weekEndsOn)}, в 24:00 по Иерусалиму. Очки недели считаются с воскресенья.
+                Неделя заканчивается в субботу, {dayText(data.weekEndsOn)}, в 24:00 по Иерусалиму. Очки недели считаются с воскресенья. Первые три места получают бейдж.
               </p>
             )}
             {data.top.length === 0 ? (

@@ -14,6 +14,7 @@ export const USER_TABLES = [
   "lesson_learned",
   "quiz_sessions",
   "user_badges",
+  "week_results",
   "repeat_state",
   "camera_finds",
   "speech_fails",

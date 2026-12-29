@@ -451,5 +451,21 @@
       "height": 1688,
       "bytes": 126006
     }
+  ],
+  "2026-12-29-week-medals": [
+    {
+      "file": "news/2026-12-29-week-medals/01-medals.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 183528
+    },
+    {
+      "file": "news/2026-12-29-week-medals/02-gold.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 156912
+    }
   ]
 }

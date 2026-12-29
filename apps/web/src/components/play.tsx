@@ -18,7 +18,7 @@ import { api } from "../api";
 import { BADGE_ICON_MODEL } from "../lib/icons3d";
 import { haptic } from "../lib/haptic";
 import { catalog } from "../lib/lessons";
-import { RARITY_CLASSES, badgeTitle, formatEarnedDate, statusPathText, statusRangeText, weekdayLabels, type BadgeView } from "../lib/play";
+import { plural, RARITY_CLASSES, badgeTitle, formatEarnedDate, statusPathText, statusRangeText, weekdayLabels, type BadgeView } from "../lib/play";
 import { shareText } from "../lib/share";
 import { Icon3D, statusIcon } from "./Icon3D";
 import { Button, Card } from "./ui";
@@ -48,6 +48,11 @@ export function BadgeTile({ view, onOpen }: { view: BadgeView; onOpen: (badge: B
       {!earned && view.progress && (
         <span className="text-xs text-ink-soft">
           {view.progress.value} из {view.progress.target}
+        </span>
+      )}
+      {view.times > 1 && (
+        <span className="absolute left-1.5 top-1 text-xs font-bold text-ink" data-testid="badge-times">
+          ×{view.times}
         </span>
       )}
       {view.fresh && (
@@ -110,6 +115,16 @@ export function BadgeDetails({ view, tz, onClose }: { view: BadgeView; tz?: stri
           <p className="text-sm text-success">
             Получен {formatEarnedDate(view.earnedAt, tz)}
             {view.retro ? " (найден при пересчёте)" : ""}
+          </p>
+        )}
+        {view.times > 1 && (
+          <p className="text-sm font-semibold" data-testid="badge-times-text">
+            Получен {view.times} {plural(view.times, "раз", "раза", "раз")}
+          </p>
+        )}
+        {def.category === "week" && (
+          <p className="text-sm text-ink-soft" data-testid="badge-week-note">
+            Итоги подводятся после конца недели таблицы. Очки дают за первое получение, они идут в «Всё время».
           </p>
         )}
         {!earned && view.progress && (

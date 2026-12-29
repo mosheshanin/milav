@@ -11,6 +11,7 @@ import type { Bindings } from "./env";
 import { FETCH_BUDGET, runNewsBroadcast } from "./newsBroadcast";
 import { runDueReminders } from "./reminders";
 import { describeError, logError, logEvent } from "./telemetry";
+import { finalizeWeeks } from "./weekAwards";
 
 /** Шаг таймера. Время напоминаний кратно 5 минутам, так что опоздание не больше 10 минут. */
 export const TICK_MS = 10 * 60_000;
@@ -37,6 +38,13 @@ export class ReminderScheduler extends DurableObject<Bindings> {
     const origin = (await this.ctx.storage.get<string>("origin")) ?? "";
     let fetches = 0;
     let newsAt: number | null = null;
+    try {
+      // Призёры прошлой недели таблицы: раз в неделю, в остальные запуски ничего не делает.
+      const awarded = await finalizeWeeks(this.env.DB, Math.floor(Date.now() / 1000));
+      if (awarded > 0) logEvent("week_awards", { awarded });
+    } catch (err) {
+      logError("week_awards_error", describeError(err));
+    }
     try {
       const summary = await runDueReminders(this.env, Date.now(), `${origin}/`);
       if (summary.due > 0) logEvent("reminder_run", { ...summary });

@@ -675,4 +675,22 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(700);
     await kit.shot("card");
   },
+  "2026-12-29-week-medals": async (kit) => {
+    someProgress();
+    badge("week-gold");
+    badge("week-bronze");
+    sql(`UPDATE user_stats SET week_gold = 2, week_bronze = 1 WHERE user_id = ${DEMO.id};`);
+    boardPoints(120);
+    await kit.open();
+    await kit.home();
+    await kit.tap('[data-testid="open-achievements"]');
+    await kit.page.waitForSelector('[data-testid="badge-group-week"]');
+    await kit.scrollTo('[data-testid="badge-group-week"]', 0.3);
+    await kit.wait(700);
+    await kit.shot("medals");
+    await kit.tap('[data-testid="badge-week-gold"]');
+    await kit.page.waitForSelector('[data-testid="badge-week-note"]');
+    await kit.wait(500);
+    await kit.shot("gold");
+  },
 };

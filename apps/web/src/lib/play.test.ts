@@ -101,3 +101,20 @@ describe("подписи", () => {
     expect(cohortText({ level: "week", size: 25, p25: 2, p50: 5, p75: 9, mine: 4 })).toContain("от 2 до 9");
   });
 });
+
+describe("сколько раз получен призовой бейдж", () => {
+  const view = (weekGold: number) =>
+    groupBadges(catalog, {
+      earned: [{ id: "week-gold", earnedAt: 1, seen: true, retro: false }],
+      counters: { ...ZERO_METRICS, weekGold },
+      topics: {},
+      catalogVersion: catalog.version,
+    })
+      .flatMap((g) => g.badges)
+      .find((b) => b.def.id === "week-gold")!;
+
+  it("со второй победы есть «×N», с одной — нет", () => {
+    expect(view(3).times).toBe(3);
+    expect(view(1).times).toBe(1);
+  });
+});

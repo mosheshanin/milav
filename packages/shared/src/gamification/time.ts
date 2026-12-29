@@ -52,6 +52,11 @@ export function parseDbTime(value: string): number {
   return Date.parse(`${value.replace(" ", "T")}Z`);
 }
 
+/** Номер дня по дате `YYYY-MM-DD`. */
+export function isoToEpochDay(iso: string): number {
+  return Math.floor(Date.parse(`${iso}T00:00:00Z`) / MS_PER_DAY);
+}
+
 /** Номер недели: целое число, растёт на 1 с началом каждой недели (первый день недели задаёт WEEK_START_DAY). */
 export function weekIndex(epochDay: number): number {
   // 1.01.1970 был четвергом (4). Сдвигаем так, чтобы первый день недели давал остаток 0.

@@ -11,12 +11,13 @@ export const RARITY_TITLES: Record<Rarity, string> = {
   legendary: "Легендарный",
 };
 
-export type BadgeCategory = "start" | "milestones" | "alphabet" | "topics" | "quality" | "regularity" | "memory" | "variety" | "return";
+export type BadgeCategory = "start" | "milestones" | "alphabet" | "topics" | "week" | "quality" | "regularity" | "memory" | "variety" | "return";
 
 /** Порядок и названия разделов на экране «Достижения». */
 export const BADGE_CATEGORIES: { key: BadgeCategory; title: string }[] = [
   { key: "start", title: "Первые шаги" },
   { key: "milestones", title: "Вехи" },
+  { key: "week", title: "Призёры недели" },
   { key: "alphabet", title: "Алфавит" },
   { key: "topics", title: "Темы" },
   { key: "quality", title: "Качество" },
@@ -32,6 +33,7 @@ export const BADGE_ICONS = [
   "Languages", "Award", "Shield", "Gem", "Sparkles", "CalendarDays",
   "CalendarCheck", "Calendar", "Waves", "Goal", "Shuffle", "Network", "LayoutGrid", "Handshake",
   "RefreshCw", "History", "Brain", "Anchor", "GraduationCap",
+  "MedalGold", "MedalSilver", "MedalBronze",
 ] as const;
 export type BadgeIcon = (typeof BADGE_ICONS)[number];
 
@@ -51,6 +53,9 @@ export const METRICS = [
   "returns",
   "repeats",
   "mastered",
+  "weekGold",
+  "weekSilver",
+  "weekBronze",
 ] as const;
 export type Metric = (typeof METRICS)[number];
 export type Metrics = Record<Metric, number>;
@@ -70,6 +75,9 @@ export const ZERO_METRICS: Metrics = {
   returns: 0,
   repeats: 0,
   mastered: 0,
+  weekGold: 0,
+  weekSilver: 0,
+  weekBronze: 0,
 };
 
 export interface BadgeDef {
@@ -160,6 +168,10 @@ export function buildCatalog(info: ContentInfo): Catalog {
     spec("lessons-25", "milestones", "epic", "Trophy", "Турнирный игрок", "Сдайте 25 разных уроков", "lessons", 25, lessonsAtLeast(25)),
     spec("lessons-50", "milestones", "epic", "Trophy", "Чемпион клуба", "Сдайте 50 разных уроков", "lessons", 50, lessonsAtLeast(50)),
     spec("lessons-75", "milestones", "legendary", "Crown", "Чемпион турнира", "Сдайте 75 разных уроков", "lessons", 75, lessonsAtLeast(75)),
+    // Призёры недели (29.12.2026): выдаются, когда неделя таблицы закончилась (apps/api/src/weekAwards.ts)
+    spec("week-gold", "week", "legendary", "MedalGold", "Первое место недели", "Займите первое место по очкам за неделю", "weekGold", 1),
+    spec("week-silver", "week", "epic", "MedalSilver", "Второе место недели", "Займите второе место по очкам за неделю", "weekSilver", 1),
+    spec("week-bronze", "week", "epic", "MedalBronze", "Третье место недели", "Займите третье место по очкам за неделю", "weekBronze", 1),
     // Алфавит
     spec("alphabet-letters", "alphabet", "rare", "Languages", `Все ${info.alphabetLetters} форм`, `Пройдите все этапы всех ${info.alphabetLetters} форм букв`, "letters", info.alphabetLetters, (i) => i.alphabetLetters > 0),
     spec("alphabet-passed", "alphabet", "rare", "Award", "Алфавит покорён", "Сдайте все уроки алфавита", "alphabetLessons", info.alphabetLessons, (i) => i.alphabetLessons > 0),

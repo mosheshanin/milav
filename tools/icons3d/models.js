@@ -243,32 +243,32 @@ const THEMES = {
     bishop: () => bishop(pl("#22b873"), pl("#17402c", { roughness: 0.3 })), rook: () => rook(pl("#2c7bf5")),
     queen: () => queen(pl("#9340ee"), mt("#ffd24a", { roughness: 0.2 })), king: () => king(mt("#ffc93a", { roughness: 0.16 }), pl("#e0402f")),
     gear: () => gear(mt("#aab6c9", { roughness: 0.28 }), pl("#4f93ff")), star: () => star(pl("#ffb300", { roughness: 0.22 })),
-    trophy: () => trophy(mt("#ffc93a", { roughness: 0.18 }), pl("#6a4a2f")), medal: () => medal(mt("#ffc93a", { roughness: 0.2 }), pl("#e0402f"), pl("#3f7be8"), mt("#ffd869", { roughness: 0.3 })),
+    trophy: () => trophy(mt("#ffc93a", { roughness: 0.18 }), pl("#6a4a2f")), medalgold: () => medal(pl("#ffc21f"), pl("#e0402f"), pl("#3f7be8"), pl("#ffd95a")), medalsilver: () => medal(pl("#c3cddc"), pl("#e0402f"), pl("#3f7be8"), pl("#e6ecf5")), medalbronze: () => medal(pl("#d9813c"), pl("#e0402f"), pl("#3f7be8"), pl("#eca45f")), medal: () => medal(mt("#ffc93a", { roughness: 0.2 }), pl("#e0402f"), pl("#3f7be8"), mt("#ffd869", { roughness: 0.3 })),
     gem: () => gem(pl("#17b0e8", { roughness: 0.06, ...GEMO })) } },
   stickers: { tone: "none", exp: 1, env: 0.5, key: 1.5, rim: 0.5, rimColor: 0xffffff, outline: 0.05, spec: {
     pawn: () => pawn(tt(S, N)), knight: () => knight(tt(G, GD), plain(K)), bishop: () => bishop(tt(Y, O), plain(K)), rook: () => rook(tt(O, R)),
     queen: () => queen(tt(R, Y), plain(Y)), king: () => king(tt(Y, O), plain(R)), gear: () => gear(tt(S, N), plain(Y)), star: () => star(tt(Y, O)),
-    trophy: () => trophy(tt(Y, O), plain(N)), medal: () => medal(tt(Y, O), plain(R), plain(S), plain(O)),
+    trophy: () => trophy(tt(Y, O), plain(N)), medalgold: () => medal(plain("#ffc22e"), plain(R), plain(S), plain("#ffc22e")), medalsilver: () => medal(plain("#b7c4d6"), plain(R), plain(S), plain("#b7c4d6")), medalbronze: () => medal(plain("#c97a3d"), plain(R), plain(S), plain("#c97a3d")), medal: () => medal(tt(Y, O), plain(R), plain(S), plain(O)),
     gem: () => gem(tt(S, N, [0.6, 1, 0.4], -0.05, { ...GEMO, roughness: 0.15 })) } },
   chrome: { tone: "aces", exp: 1.0, env: 1.35, key: 1.1, rim: 1.2, rimColor: 0xdfeaff, outline: 0, spec: {
     pawn: () => pawn(cr("#5b6575")), knight: () => knight(cr("#3b73b0"), pl("#0f1a2a", { roughness: 0.2 })),
     bishop: () => bishop(cr("#a9bdd3"), pl("#1f2a38", { roughness: 0.3 })), rook: () => rook(cr("#eef2f7")),
     queen: () => queen(cr("#eef2f7"), cr("#2f6197")), king: () => king(cr("#e9b93c", { roughness: 0.14 }), cr("#2f6197")),
     gear: () => gear(cr("#d3dae4"), cr("#2f6197")), star: () => star(cr("#e9b93c", { roughness: 0.14 })),
-    trophy: () => trophy(cr("#e9b93c", { roughness: 0.14 }), cr("#5b6575")), medal: () => medal(cr("#e9b93c", { roughness: 0.14 }), cr("#2f6197"), cr("#a9bdd3"), cr("#f1d67a")),
+    trophy: () => trophy(cr("#e9b93c", { roughness: 0.14 }), cr("#5b6575")), medalgold: () => medal(cr("#ffc22e", { roughness: 0.14 }), cr("#2f6197"), cr("#a9bdd3"), cr("#ffc22e")), medalsilver: () => medal(cr("#b7c4d6", { roughness: 0.14 }), cr("#2f6197"), cr("#a9bdd3"), cr("#b7c4d6")), medalbronze: () => medal(cr("#c97a3d", { roughness: 0.14 }), cr("#2f6197"), cr("#a9bdd3"), cr("#c97a3d")), medal: () => medal(cr("#e9b93c", { roughness: 0.14 }), cr("#2f6197"), cr("#a9bdd3"), cr("#f1d67a")),
     gem: () => gem(cr("#7fb4e6", { roughness: 0.08, ...GEMO })) } },
   frost: { tone: "aces", exp: 1.0, env: 1.1, key: 1.7, rim: 1.3, rimColor: 0xffffff, outline: 0, transmission: true, spec: {
     pawn: () => pawn(glass("#a9d6f5")), knight: () => knight(glass("#5fb4ee"), pl("#0d2236", { roughness: 0.2 })),
     bishop: () => bishop(glass("#3ec9e0"), pl("#0d2236", { roughness: 0.3 })), rook: () => rook(glass("#2f84dc")),
     queen: () => queen(glass("#6f74ee"), glass("#ffe08a")), king: () => king(glass("#ffc233"), glass("#2f84dc")),
     gear: () => gear(glass("#a9d3f2"), glass("#1f6aa5")), star: () => star(glass("#ffc233")),
-    trophy: () => trophy(glass("#ffc233"), glass("#2f84dc")), medal: () => medal(glass("#ffc233"), glass("#2f84dc"), glass("#a9d3f2"), glass("#ffe7a8")),
+    trophy: () => trophy(glass("#ffc233"), glass("#2f84dc")), medalgold: () => medal(glass("#ffc22e"), glass("#2f84dc"), glass("#a9d3f2"), glass("#ffc22e")), medalsilver: () => medal(glass("#b7c4d6"), glass("#2f84dc"), glass("#a9d3f2"), glass("#b7c4d6")), medalbronze: () => medal(glass("#c97a3d"), glass("#2f84dc"), glass("#a9d3f2"), glass("#c97a3d")), medal: () => medal(glass("#ffc233"), glass("#2f84dc"), glass("#a9d3f2"), glass("#ffe7a8")),
     gem: () => gem(glass("#6fc3f5", { ...GEMO, roughness: 0.15 })) } },
   zefir: { tone: "aces", exp: 0.8, env: 0.55, key: 1.2, rim: 0.6, rimColor: 0xfff0ff, outline: 0, spec: {
     pawn: () => pawn(sf("#b7a4f4")), knight: () => knight(sf("#ff9a76"), sf("#3a2a55")), bishop: () => bishop(sf("#7fdcae"), sf("#2f5a45")),
     rook: () => rook(sf("#7cb9ff")), queen: () => queen(sf("#ff93c8"), sf("#ffe083")), king: () => king(sf("#ffd25e"), sf("#ff9a76")),
     gear: () => gear(sf("#c3b3f7"), sf("#ff9a76")), star: () => star(sf("#ffd25e")), trophy: () => trophy(sf("#ffd25e"), sf("#c3b3f7")),
-    medal: () => medal(sf("#ffd25e"), sf("#ff9a76"), sf("#7cb9ff"), sf("#ffe083")), gem: () => gem(sf("#8fd3ff", GEMO)) } },
+    medalgold: () => medal(sf("#ffc22e"), sf("#ff9a76"), sf("#7cb9ff"), sf("#ffc22e")), medalsilver: () => medal(sf("#b7c4d6"), sf("#ff9a76"), sf("#7cb9ff"), sf("#b7c4d6")), medalbronze: () => medal(sf("#c97a3d"), sf("#ff9a76"), sf("#7cb9ff"), sf("#c97a3d")), medal: () => medal(sf("#ffd25e"), sf("#ff9a76"), sf("#7cb9ff"), sf("#ffe083")), gem: () => gem(sf("#8fd3ff", GEMO)) } },
 };
 
 // Цвета по ролям: модель просит роль («red»), схема выдаёт материал. Так одна модель рисуется во всех схемах.
@@ -285,7 +285,7 @@ const COLOR_MAKERS = {
 const HOME = makeHome({ THREE, V2, lathe, mesh, sphere, torus, rb, shapeExt, RoundedBoxGeometry, mergeVertices, alef, dice, clock, paw, apple, house, palette, heart, city, person, bricks, box, bolt, rainbow, book, gem, medal, trophy, star });
 window.homeNames = Object.keys(HOME);
 
-const YAW = { pawn: -0.5, rook: -0.5, bishop: -0.5, queen: -0.5, king: -0.5, knight: -0.55, trophy: -0.5, gear: 0, star: 0, medal: 0, gem: 0 };
+const YAW = { pawn: -0.5, rook: -0.5, bishop: -0.5, queen: -0.5, king: -0.5, knight: -0.55, trophy: -0.5, gear: 0, star: 0, medal: 0, medalgold: 0, medalsilver: 0, medalbronze: 0, gem: 0 };
 
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
 renderer.setSize(512, 512); renderer.setPixelRatio(1);
@@ -313,5 +313,5 @@ window.render = (theme, name, bg) => {
   return renderer.domElement.toDataURL("image/png");
 };
 window.names2 = ["alef","dice","clock","paw","apple","house","palette","heart","city","person","bricks","box","bolt","rainbow","book"];
-window.names = ["pawn","knight","bishop","rook","queen","king","gear","star","trophy","medal","gem"];
+window.names = ["pawn","knight","bishop","rook","queen","king","gear","star","trophy","medal","medalgold","medalsilver","medalbronze","gem"];
 window.themes = Object.keys(THEMES);

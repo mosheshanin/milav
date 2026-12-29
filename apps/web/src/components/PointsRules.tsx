@@ -115,6 +115,10 @@ export function PointsRules({ features, onClose }: { features: PlayInfo["feature
               </li>
             ))}
           </ul>
+          <p className="text-sm text-ink-soft" data-testid="points-rules-week">
+            За первые три места по итогам недели дают бейджи: золото, серебро и бронзу. Очки за каждый — один раз, и только во
+            «Всё время».
+          </p>
         </section>
 
         <p className="rounded-control border border-line p-3 text-sm" data-testid="points-rules-example">
