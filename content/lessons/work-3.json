@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "work-3",
+  "topicId": "work",
+  "section": "nouns",
+  "topic": "Работа",
+  "number": 3,
+  "free": false,
+  "title": "В офисе",
+  "words": [
+    {
+      "id": "work-3-secretary",
+      "he": "מזכירה",
+      "niqqud": "מַזְכִּירָה",
+      "translit": "мазкира́",
+      "ru": "секретарь (женщина)",
+      "gender": "f",
+      "example": {
+        "he": "המזכירה עונה לטלפון",
+        "translit": "хамазкира она лателефон",
+        "ru": "Секретарь отвечает на звонки"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-secretary.webp"
+    },
+    {
+      "id": "work-3-meeting",
+      "he": "ישיבה",
+      "niqqud": "יְשִׁיבָה",
+      "translit": "ешива́",
+      "ru": "совещание",
+      "gender": "f",
+      "example": {
+        "he": "יש ישיבה בעשר",
+        "translit": "йеш ешива беэсер",
+        "ru": "В десять совещание"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-meeting.webp"
+    },
+    {
+      "id": "work-3-break",
+      "he": "הפסקה",
+      "niqqud": "הַפְסָקָה",
+      "translit": "хафсака́",
+      "ru": "перерыв",
+      "gender": "f",
+      "example": {
+        "he": "עכשיו יש הפסקה",
+        "translit": "ахшав йеш хафсака",
+        "ru": "Сейчас перерыв"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-break.webp"
+    },
+    {
+      "id": "work-3-task",
+      "he": "משימה",
+      "niqqud": "מְשִׂימָה",
+      "translit": "месима́",
+      "ru": "задание, задача",
+      "gender": "f",
+      "example": {
+        "he": "זאת משימה קשה",
+        "translit": "зот месима каша",
+        "ru": "Это трудная задача"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-task.webp"
+    },
+    {
+      "id": "work-3-report",
+      "he": "דוח",
+      "niqqud": "דּוֹחַ",
+      "translit": "до́ах",
+      "ru": "отчёт",
+      "gender": "m",
+      "example": {
+        "he": "הדוח מוכן",
+        "translit": "хадоах мухан",
+        "ru": "Отчёт готов"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-report.webp"
+    },
+    {
+      "id": "work-3-overtime",
+      "he": "שעות נוספות",
+      "niqqud": "שָׁעוֹת נוֹסָפוֹת",
+      "translit": "шао́т носафо́т",
+      "ru": "сверхурочные",
+      "gender": "f",
+      "example": {
+        "he": "יש לי שעות נוספות",
+        "translit": "йеш ли шаот носафот",
+        "ru": "У меня сверхурочные"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-overtime.webp"
+    },
+    {
+      "id": "work-3-printer",
+      "he": "מדפסת",
+      "niqqud": "מַדְפֶּסֶת",
+      "translit": "мадпе́сет",
+      "ru": "принтер",
+      "gender": "f",
+      "example": {
+        "he": "המדפסת לא עובדת",
+        "translit": "хамадпесет ло оведет",
+        "ru": "Принтер не работает"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-printer.webp"
+    },
+    {
+      "id": "work-3-file",
+      "he": "קובץ",
+      "niqqud": "קוֹבֶץ",
+      "translit": "ко́вец",
+      "ru": "файл",
+      "gender": "m",
+      "example": {
+        "he": "איפה הקובץ",
+        "translit": "эйфо хаковец",
+        "ru": "Где файл?"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-file.webp"
+    },
+    {
+      "id": "work-3-binder",
+      "he": "קלסר",
+      "niqqud": "קְלָסֵר",
+      "translit": "класэ́р",
+      "ru": "папка-скоросшиватель",
+      "gender": "m",
+      "example": {
+        "he": "הדפים בקלסר",
+        "translit": "хадапим бакласэр",
+        "ru": "Листы в папке"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-binder.webp"
+    },
+    {
+      "id": "work-3-stamp",
+      "he": "חותמת",
+      "niqqud": "חוֹתֶמֶת",
+      "translit": "хоте́мет",
+      "ru": "печать, штамп",
+      "gender": "f",
+      "example": {
+        "he": "צריך כאן חותמת",
+        "translit": "царих кан хотемет",
+        "ru": "Здесь нужна печать"
+      },
+      "reviewed": false,
+      "image": "/words/work-3-stamp.webp"
+    }
+  ]
+}

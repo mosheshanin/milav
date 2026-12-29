@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "work-2",
+  "topicId": "work",
+  "section": "nouns",
+  "topic": "Работа",
+  "number": 2,
+  "free": false,
+  "title": "Профессии",
+  "words": [
+    {
+      "id": "work-2-engineer",
+      "he": "מהנדס",
+      "niqqud": "מְהַנְדֵּס",
+      "translit": "механдэ́с",
+      "ru": "инженер",
+      "gender": "m",
+      "example": {
+        "he": "הוא מהנדס טוב",
+        "translit": "ху механдэс тов",
+        "ru": "Он хороший инженер"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-engineer.webp"
+    },
+    {
+      "id": "work-2-lawyer",
+      "he": "עורך דין",
+      "niqqud": "עוֹרֵךְ דִּין",
+      "translit": "орэ́х дин",
+      "ru": "адвокат",
+      "gender": "m",
+      "example": {
+        "he": "יש לי עורך דין",
+        "translit": "йеш ли орэх дин",
+        "ru": "У меня есть адвокат"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-lawyer.webp"
+    },
+    {
+      "id": "work-2-accountant",
+      "he": "רואה חשבון",
+      "niqqud": "רוֹאֵה חֶשְׁבּוֹן",
+      "translit": "роэ́ хешбо́н",
+      "ru": "бухгалтер",
+      "gender": "m",
+      "example": {
+        "he": "הוא רואה חשבון",
+        "translit": "ху роэ хешбон",
+        "ru": "Он бухгалтер"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-accountant.webp"
+    },
+    {
+      "id": "work-2-programmer",
+      "he": "מתכנת",
+      "niqqud": "מְתַכְנֵת",
+      "translit": "метахнэ́т",
+      "ru": "программист",
+      "gender": "m",
+      "example": {
+        "he": "הבן שלי מתכנת",
+        "translit": "хабэн шели метахнэт",
+        "ru": "Мой сын программист"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-programmer.webp"
+    },
+    {
+      "id": "work-2-cook",
+      "he": "טבח",
+      "niqqud": "טַבָּח",
+      "translit": "таба́х",
+      "ru": "повар",
+      "gender": "m",
+      "example": {
+        "he": "הטבח במטבח",
+        "translit": "хатабах бамитбах",
+        "ru": "Повар на кухне"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-cook.webp"
+    },
+    {
+      "id": "work-2-electrician",
+      "he": "חשמלאי",
+      "niqqud": "חַשְׁמַלַּאי",
+      "translit": "хашмала́й",
+      "ru": "электрик",
+      "gender": "m",
+      "example": {
+        "he": "צריך חשמלאי היום",
+        "translit": "царих хашмалай хайом",
+        "ru": "Сегодня нужен электрик"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-electrician.webp"
+    },
+    {
+      "id": "work-2-plumber",
+      "he": "אינסטלטור",
+      "niqqud": "אִינְסְטָלָטוֹר",
+      "translit": "инстала́тор",
+      "ru": "сантехник",
+      "gender": "m",
+      "example": {
+        "he": "האינסטלטור בא מחר",
+        "translit": "хаинсталатор ба махар",
+        "ru": "Сантехник придёт завтра"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-plumber.webp"
+    },
+    {
+      "id": "work-2-carpenter",
+      "he": "נגר",
+      "niqqud": "נַגָּר",
+      "translit": "нага́р",
+      "ru": "столяр",
+      "gender": "m",
+      "example": {
+        "he": "הנגר תיקן את הדלת",
+        "translit": "ханагар тикен эт хадэлет",
+        "ru": "Столяр починил дверь"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-carpenter.webp"
+    },
+    {
+      "id": "work-2-caregiver",
+      "he": "מטפלת",
+      "niqqud": "מְטַפֶּלֶת",
+      "translit": "метапе́лет",
+      "ru": "сиделка, няня",
+      "gender": "f",
+      "example": {
+        "he": "לסבתא יש מטפלת",
+        "translit": "лесавта йеш метапелет",
+        "ru": "У бабушки есть сиделка"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-caregiver.webp"
+    },
+    {
+      "id": "work-2-guard",
+      "he": "שומר",
+      "niqqud": "שׁוֹמֵר",
+      "translit": "шомэ́р",
+      "ru": "охранник",
+      "gender": "m",
+      "example": {
+        "he": "השומר בכניסה",
+        "translit": "хашомэр бакниса",
+        "ru": "Охранник у входа"
+      },
+      "reviewed": false,
+      "image": "/words/work-2-guard.webp"
+    }
+  ]
+}

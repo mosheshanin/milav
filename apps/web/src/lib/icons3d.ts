@@ -5,7 +5,7 @@ import type { BadgeIcon } from "@milav/shared";
 import type { Palette } from "./theme";
 
 export const ICON3D_NAMES = [
-  "abacus", "alarm", "alef", "ambulance", "anchor", "apple", "arrows", "autumnleaf", "award", "baby", "bags", "baguette", "basket", "biceps", "bishop", "body", "bolt", "book", "box", "brain", "bricks", "briefcase", "bus", "calendar", "calendarcheck", "calendardays", "car", "cart", "castle", "chain", "chart", "check", "city", "clock", "cloudsun", "columns", "compass", "couple", "crown", "cry", "crystal", "cup", "dice", "dog", "door", "dress", "elephant", "eye", "eyes", "family", "flag", "footprints", "gear", "gem", "gift", "goal", "gradcap", "grid", "hand", "handshake", "heart", "hearteyes", "history", "honey", "hospital", "hourglass", "house", "key", "king", "knight", "languages", "layers", "leaf", "loveletter", "mall", "masks", "medal", "moneybag", "network", "num10", "num100", "num123", "office", "oldkey", "openbook", "palette", "pants", "passport", "paw", "pawn", "peach", "pencil", "person", "pill", "pin", "plate", "play", "pray", "pushpin", "puzzle", "queen", "question", "rainbow", "raincloud", "raisedhands", "redball", "refresh", "ring", "rocket", "rook", "ruler", "scales", "shield", "shirttie", "shuffle", "smile", "sneaker", "sofa", "sparkles", "speakhead", "speech", "sprout", "star", "store", "sun", "sunrise", "target", "telescope", "thermometer", "thought", "thumb", "trafficlight", "triangle", "trophy", "tshirt", "tulip", "turtle", "twohearts", "watermelon", "wave", "waves"
+  "abacus", "alarm", "alef", "ambulance", "anchor", "apple", "arrows", "autumnleaf", "award", "baby", "bags", "baguette", "basket", "biceps", "bishop", "body", "bolt", "book", "box", "brain", "bricks", "briefcase", "bus", "calendar", "calendarcheck", "calendardays", "car", "cart", "castle", "chain", "chart", "check", "city", "clock", "cloudsun", "columns", "compass", "couple", "crown", "cry", "crystal", "cup", "dice", "dog", "door", "dress", "elephant", "eye", "eyes", "family", "flag", "footprints", "gear", "gem", "gift", "goal", "gradcap", "grid", "hand", "handshake", "heart", "hearteyes", "history", "honey", "hospital", "hourglass", "house", "key", "king", "knight", "languages", "layers", "leaf", "loveletter", "mall", "masks", "medal", "moneybag", "network", "num10", "num100", "num123", "office", "phone", "oldkey", "openbook", "palette", "pants", "passport", "paw", "pawn", "peach", "pencil", "person", "pill", "pin", "plate", "play", "pray", "pushpin", "puzzle", "queen", "question", "rainbow", "raincloud", "raisedhands", "redball", "refresh", "ring", "rocket", "rook", "ruler", "scales", "shield", "shirttie", "shuffle", "smile", "sneaker", "sofa", "sparkles", "speakhead", "speech", "sprout", "star", "store", "sun", "sunrise", "target", "telescope", "thermometer", "thought", "thumb", "trafficlight", "triangle", "trophy", "tshirt", "tulip", "turtle", "twohearts", "watermelon", "wave", "waves"
 ] as const;
 export type Icon3DName = (typeof ICON3D_NAMES)[number];
 
@@ -132,6 +132,7 @@ const EMOJI_ICON: Record<string, Icon3DName> = {
   "🗝️": "oldkey",
   "🔮": "crystal",
   "💼": "briefcase",
+  "📱": "phone",
   "✨": "sparkles",
   "▶️": "play",
   "📌": "pushpin",

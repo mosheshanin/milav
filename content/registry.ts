@@ -35,6 +35,7 @@ import lesson_clothes_1 from "./lessons/clothes-1.json";
 import lesson_clothes_2 from "./lessons/clothes-2.json";
 import lesson_clothes_3 from "./lessons/clothes-3.json";
 import lesson_colors_1 from "./lessons/colors-1.json";
+import lesson_comms_1 from "./lessons/comms-1.json";
 import lesson_connectors_1 from "./lessons/connectors-1.json";
 import lesson_connectors_2 from "./lessons/connectors-2.json";
 import lesson_connectors_3 from "./lessons/connectors-3.json";
@@ -113,7 +114,9 @@ import lesson_shops_2 from "./lessons/shops-2.json";
 import lesson_shops_3 from "./lessons/shops-3.json";
 import lesson_shops_4 from "./lessons/shops-4.json";
 import lesson_study_1 from "./lessons/study-1.json";
+import lesson_study_2 from "./lessons/study-2.json";
 import lesson_taste_1 from "./lessons/taste-1.json";
+import lesson_tech_1 from "./lessons/tech-1.json";
 import lesson_time_1 from "./lessons/time-1.json";
 import lesson_time_2 from "./lessons/time-2.json";
 import lesson_time_3 from "./lessons/time-3.json";
@@ -126,6 +129,8 @@ import lesson_weak_4 from "./lessons/weak-4.json";
 import lesson_weak_5 from "./lessons/weak-5.json";
 import lesson_weak_6 from "./lessons/weak-6.json";
 import lesson_work_1 from "./lessons/work-1.json";
+import lesson_work_2 from "./lessons/work-2.json";
+import lesson_work_3 from "./lessons/work-3.json";
 import lesson_yesno_1 from "./lessons/yesno-1.json";
 import lesson_yesno_2 from "./lessons/yesno-2.json";
 
@@ -165,6 +170,7 @@ export const lessonFiles: unknown[] = [
   lesson_clothes_2,
   lesson_clothes_3,
   lesson_colors_1,
+  lesson_comms_1,
   lesson_connectors_1,
   lesson_connectors_2,
   lesson_connectors_3,
@@ -243,7 +249,9 @@ export const lessonFiles: unknown[] = [
   lesson_shops_3,
   lesson_shops_4,
   lesson_study_1,
+  lesson_study_2,
   lesson_taste_1,
+  lesson_tech_1,
   lesson_time_1,
   lesson_time_2,
   lesson_time_3,
@@ -256,6 +264,8 @@ export const lessonFiles: unknown[] = [
   lesson_weak_5,
   lesson_weak_6,
   lesson_work_1,
+  lesson_work_2,
+  lesson_work_3,
   lesson_yesno_1,
   lesson_yesno_2,
 ];

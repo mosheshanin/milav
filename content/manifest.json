@@ -631,6 +631,23 @@
       "v": "2cf1a85391"
     },
     {
+      "id": "comms-1",
+      "topicId": "comms",
+      "section": "verbs",
+      "topic": "Техника и связь",
+      "number": 1,
+      "free": true,
+      "title": "Работаем с телефоном",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "261540391d"
+    },
+    {
       "id": "connectors-1",
       "topicId": "connectors",
       "section": "basics",
@@ -1957,6 +1974,23 @@
       "v": "71fd4993bf"
     },
     {
+      "id": "study-2",
+      "topicId": "study",
+      "section": "nouns",
+      "topic": "Учёба",
+      "number": 2,
+      "free": false,
+      "title": "Университет и курсы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "6dbd2e9a0b"
+    },
+    {
       "id": "taste-1",
       "topicId": "taste",
       "section": "adjectives",
@@ -1972,6 +2006,23 @@
         "type"
       ],
       "v": "fa63c9b3e3"
+    },
+    {
+      "id": "tech-1",
+      "topicId": "tech",
+      "section": "nouns",
+      "topic": "Техника",
+      "number": 1,
+      "free": true,
+      "title": "Телефон и интернет",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "c36d1c60ff"
     },
     {
       "id": "time-1",
@@ -2178,6 +2229,40 @@
       "v": "13431977ba"
     },
     {
+      "id": "work-2",
+      "topicId": "work",
+      "section": "nouns",
+      "topic": "Работа",
+      "number": 2,
+      "free": false,
+      "title": "Профессии",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "3b3c50e5c0"
+    },
+    {
+      "id": "work-3",
+      "topicId": "work",
+      "section": "nouns",
+      "topic": "Работа",
+      "number": 3,
+      "free": false,
+      "title": "В офисе",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "36efecbb4f"
+    },
+    {
       "id": "yesno-1",
       "topicId": "yesno",
       "section": "basics",
@@ -2213,8 +2298,8 @@
     }
   ],
   "info": {
-    "totalWords": 1220,
-    "totalLessons": 128,
+    "totalWords": 1270,
+    "totalLessons": 133,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2307,6 +2392,13 @@
         "title": "Цвета",
         "lessonIds": [
           "colors-1"
+        ]
+      },
+      {
+        "id": "comms",
+        "title": "Техника и связь",
+        "lessonIds": [
+          "comms-1"
         ]
       },
       {
@@ -2522,7 +2614,8 @@
         "id": "study",
         "title": "Учёба",
         "lessonIds": [
-          "study-1"
+          "study-1",
+          "study-2"
         ]
       },
       {
@@ -2530,6 +2623,13 @@
         "title": "Вкус и свежесть",
         "lessonIds": [
           "taste-1"
+        ]
+      },
+      {
+        "id": "tech",
+        "title": "Техника",
+        "lessonIds": [
+          "tech-1"
         ]
       },
       {
@@ -2559,7 +2659,9 @@
         "id": "work",
         "title": "Работа",
         "lessonIds": [
-          "work-1"
+          "work-1",
+          "work-2",
+          "work-3"
         ]
       },
       {

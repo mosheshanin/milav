@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "tech-1",
+  "topicId": "tech",
+  "section": "nouns",
+  "topic": "Техника",
+  "number": 1,
+  "free": true,
+  "title": "Телефон и интернет",
+  "words": [
+    {
+      "id": "tech-1-mobile",
+      "he": "נייד",
+      "niqqud": "נַיָּיד",
+      "translit": "на́яд",
+      "ru": "мобильный телефон",
+      "gender": "m",
+      "example": {
+        "he": "איפה הנייד שלי",
+        "translit": "эйфо ханаяд шели",
+        "ru": "Где мой мобильный?"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-mobile.webp"
+    },
+    {
+      "id": "tech-1-charger",
+      "he": "מטען",
+      "niqqud": "מַטְעֵן",
+      "translit": "матэ́н",
+      "ru": "зарядное устройство",
+      "gender": "m",
+      "example": {
+        "he": "יש לך מטען",
+        "translit": "йеш леха матэн",
+        "ru": "У тебя есть зарядка?"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-charger.webp"
+    },
+    {
+      "id": "tech-1-battery",
+      "he": "סוללה",
+      "niqqud": "סוֹלְלָה",
+      "translit": "солеля́",
+      "ru": "батарея, аккумулятор",
+      "gender": "f",
+      "example": {
+        "he": "הסוללה כמעט ריקה",
+        "translit": "хасолеля кимат рейка",
+        "ru": "Батарея почти пустая"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-battery.webp"
+    },
+    {
+      "id": "tech-1-headphones",
+      "he": "אוזניות",
+      "niqqud": "אוֹזְנִיּוֹת",
+      "translit": "ознийо́т",
+      "ru": "наушники",
+      "gender": "f",
+      "example": {
+        "he": "האוזניות בתיק",
+        "translit": "хаознийот батик",
+        "ru": "Наушники в сумке"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-headphones.webp"
+    },
+    {
+      "id": "tech-1-screen",
+      "he": "מסך",
+      "niqqud": "מָסָךְ",
+      "translit": "маса́х",
+      "ru": "экран",
+      "gender": "m",
+      "example": {
+        "he": "המסך קטן",
+        "translit": "хамасах катан",
+        "ru": "Экран маленький"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-screen.webp"
+    },
+    {
+      "id": "tech-1-app",
+      "he": "אפליקציה",
+      "niqqud": "אַפְּלִיקַצְיָה",
+      "translit": "аплика́цья",
+      "ru": "приложение",
+      "gender": "f",
+      "example": {
+        "he": "זאת אפליקציה טובה",
+        "translit": "зот апликацья това",
+        "ru": "Это хорошее приложение"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-app.webp"
+    },
+    {
+      "id": "tech-1-internet",
+      "he": "אינטרנט",
+      "niqqud": "אִינְטֶרְנֶט",
+      "translit": "и́нтернет",
+      "ru": "интернет",
+      "gender": "m",
+      "example": {
+        "he": "אין כאן אינטרנט",
+        "translit": "эйн кан интернет",
+        "ru": "Здесь нет интернета"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-internet.webp"
+    },
+    {
+      "id": "tech-1-password",
+      "he": "סיסמה",
+      "niqqud": "סִיסְמָה",
+      "translit": "сисма́",
+      "ru": "пароль",
+      "gender": "f",
+      "example": {
+        "he": "מה הסיסמה כאן",
+        "translit": "ма хасисма кан",
+        "ru": "Какой здесь пароль?"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-password.webp"
+    },
+    {
+      "id": "tech-1-message",
+      "he": "הודעה",
+      "niqqud": "הוֹדָעָה",
+      "translit": "ходаа́",
+      "ru": "сообщение",
+      "gender": "f",
+      "example": {
+        "he": "יש לך הודעה",
+        "translit": "йеш леха ходаа",
+        "ru": "Тебе пришло сообщение"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-message.webp"
+    },
+    {
+      "id": "tech-1-email",
+      "he": "אימייל",
+      "niqqud": "אִימֵייל",
+      "translit": "и́мейл",
+      "ru": "электронная почта",
+      "gender": "m",
+      "example": {
+        "he": "יש אימייל חדש",
+        "translit": "йеш имейл хадаш",
+        "ru": "Есть новое письмо"
+      },
+      "reviewed": false,
+      "image": "/words/tech-1-email.webp"
+    }
+  ]
+}

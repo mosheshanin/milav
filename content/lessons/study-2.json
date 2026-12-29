@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "study-2",
+  "topicId": "study",
+  "section": "nouns",
+  "topic": "Учёба",
+  "number": 2,
+  "free": false,
+  "title": "Университет и курсы",
+  "words": [
+    {
+      "id": "study-2-university",
+      "he": "אוניברסיטה",
+      "niqqud": "אוּנִיבֶרְסִיטָה",
+      "translit": "университа́",
+      "ru": "университет",
+      "gender": "f",
+      "example": {
+        "he": "היא לומדת באוניברסיטה",
+        "translit": "хи ломедет бауниверсита",
+        "ru": "Она учится в университете"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-university.webp"
+    },
+    {
+      "id": "study-2-college",
+      "he": "מכללה",
+      "niqqud": "מִכְלָלָה",
+      "translit": "михляла́",
+      "ru": "колледж",
+      "gender": "f",
+      "example": {
+        "he": "המכללה קרובה לבית",
+        "translit": "хамихляла крова лабайт",
+        "ru": "Колледж близко к дому"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-college.webp"
+    },
+    {
+      "id": "study-2-course",
+      "he": "קורס",
+      "niqqud": "קוּרְס",
+      "translit": "курс",
+      "ru": "курс",
+      "gender": "m",
+      "example": {
+        "he": "יש קורס עברית",
+        "translit": "йеш курс иврит",
+        "ru": "Есть курс иврита"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-course.webp"
+    },
+    {
+      "id": "study-2-student",
+      "he": "סטודנט",
+      "niqqud": "סְטוּדֶנְט",
+      "translit": "студэ́нт",
+      "ru": "студент",
+      "gender": "m",
+      "example": {
+        "he": "הוא סטודנט חדש",
+        "translit": "ху студэнт хадаш",
+        "ru": "Он новый студент"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-student.webp"
+    },
+    {
+      "id": "study-2-lecturer",
+      "he": "מרצה",
+      "niqqud": "מַרְצֶה",
+      "translit": "марцэ́",
+      "ru": "преподаватель, лектор",
+      "gender": "m",
+      "example": {
+        "he": "המרצה מדבר מהר",
+        "translit": "хамарцэ медабэр махэр",
+        "ru": "Лектор говорит быстро"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-lecturer.webp"
+    },
+    {
+      "id": "study-2-lecture",
+      "he": "הרצאה",
+      "niqqud": "הַרְצָאָה",
+      "translit": "харцаа́",
+      "ru": "лекция",
+      "gender": "f",
+      "example": {
+        "he": "ההרצאה מעניינת",
+        "translit": "хахарцаа меаньенет",
+        "ru": "Лекция интересная"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-lecture.webp"
+    },
+    {
+      "id": "study-2-homework",
+      "he": "שיעורי בית",
+      "niqqud": "שִׁיעוּרֵי בַּיִת",
+      "translit": "шиуре́й ба́ит",
+      "ru": "домашнее задание",
+      "gender": "m",
+      "example": {
+        "he": "יש הרבה שיעורי בית",
+        "translit": "йеш харбэ шиурей баит",
+        "ru": "Много домашнего задания"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-homework.webp"
+    },
+    {
+      "id": "study-2-exercise",
+      "he": "תרגיל",
+      "niqqud": "תַּרְגִּיל",
+      "translit": "тарги́ль",
+      "ru": "упражнение",
+      "gender": "m",
+      "example": {
+        "he": "זה תרגיל קל",
+        "translit": "зэ таргиль каль",
+        "ru": "Это лёгкое упражнение"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-exercise.webp"
+    },
+    {
+      "id": "study-2-grade",
+      "he": "ציון",
+      "niqqud": "צִיּוּן",
+      "translit": "цию́н",
+      "ru": "оценка",
+      "gender": "m",
+      "example": {
+        "he": "קיבלתי ציון טוב",
+        "translit": "кибальти циюн тов",
+        "ru": "Мне поставили хорошую оценку"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-grade.webp"
+    },
+    {
+      "id": "study-2-degree",
+      "he": "תואר",
+      "niqqud": "תּוֹאַר",
+      "translit": "то́ар",
+      "ru": "учёная степень",
+      "gender": "m",
+      "example": {
+        "he": "יש לו תואר",
+        "translit": "йеш ло тоар",
+        "ru": "У него есть степень"
+      },
+      "reviewed": false,
+      "image": "/words/study-2-degree.webp"
+    }
+  ]
+}
