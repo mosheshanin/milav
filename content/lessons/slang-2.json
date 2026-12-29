@@ -17,10 +17,12 @@
       "example": {
         "he": "בהצלחה במבחן",
         "translit": "бехацлаха бамивхан",
-        "ru": "Удачи на экзамене"
+        "ru": "Удачи на экзамене",
+        "audio": "/audio/slang-2-good-luck-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-good-luck.webp"
+      "image": "/words/slang-2-good-luck.webp",
+      "audio": "/audio/slang-2-good-luck.mp3"
     },
     {
       "id": "slang-2-whats-up",
@@ -31,10 +33,12 @@
       "example": {
         "he": "היי מה קורה",
         "translit": "хай ма коре",
-        "ru": "Привет как дела"
+        "ru": "Привет как дела",
+        "audio": "/audio/slang-2-whats-up-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-whats-up.webp"
+      "image": "/words/slang-2-whats-up.webp",
+      "audio": "/audio/slang-2-whats-up.mp3"
     },
     {
       "id": "slang-2-all-good",
@@ -45,10 +49,12 @@
       "example": {
         "he": "אצלי הכל טוב",
         "translit": "эцли хаколь тов",
-        "ru": "У меня всё хорошо"
+        "ru": "У меня всё хорошо",
+        "audio": "/audio/slang-2-all-good-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-all-good.webp"
+      "image": "/words/slang-2-all-good.webp",
+      "audio": "/audio/slang-2-all-good.mp3"
     },
     {
       "id": "slang-2-of-course-not",
@@ -59,10 +65,12 @@
       "example": {
         "he": "מה פתאום זה לא נכון",
         "translit": "ма питом зэ ло нахон",
-        "ru": "С чего вдруг это неправда"
+        "ru": "С чего вдруг это неправда",
+        "audio": "/audio/slang-2-of-course-not-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-of-course-not.webp"
+      "image": "/words/slang-2-of-course-not.webp",
+      "audio": "/audio/slang-2-of-course-not.mp3"
     },
     {
       "id": "slang-2-no-worries",
@@ -73,10 +81,12 @@
       "example": {
         "he": "לא נורא יש עוד אוטובוס",
         "translit": "ло нора йеш од отобус",
-        "ru": "Ничего страшного есть ещё автобус"
+        "ru": "Ничего страшного есть ещё автобус",
+        "audio": "/audio/slang-2-no-worries-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-no-worries.webp"
+      "image": "/words/slang-2-no-worries.webp",
+      "audio": "/audio/slang-2-no-worries.mp3"
     },
     {
       "id": "slang-2-exactly",
@@ -87,10 +97,12 @@
       "example": {
         "he": "זה בדיוק המקום",
         "translit": "зэ бедиюк хамаком",
-        "ru": "Это именно то место"
+        "ru": "Это именно то место",
+        "audio": "/audio/slang-2-exactly-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-exactly.webp"
+      "image": "/words/slang-2-exactly.webp",
+      "audio": "/audio/slang-2-exactly.mp3"
     },
     {
       "id": "slang-2-not-at-all",
@@ -101,10 +113,12 @@
       "example": {
         "he": "זה ממש לא קשה",
         "translit": "зэ мамаш ло кашэ",
-        "ru": "Это совсем не трудно"
+        "ru": "Это совсем не трудно",
+        "audio": "/audio/slang-2-not-at-all-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-not-at-all.webp"
+      "image": "/words/slang-2-not-at-all.webp",
+      "audio": "/audio/slang-2-not-at-all.mp3"
     },
     {
       "id": "slang-2-i-think",
@@ -115,10 +129,12 @@
       "example": {
         "he": "נראה לי שכן",
         "translit": "нирэ ли шекен",
-        "ru": "Мне кажется да"
+        "ru": "Мне кажется да",
+        "audio": "/audio/slang-2-i-think-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-i-think.webp"
+      "image": "/words/slang-2-i-think.webp",
+      "audio": "/audio/slang-2-i-think.mp3"
     },
     {
       "id": "slang-2-i-want",
@@ -129,10 +145,12 @@
       "example": {
         "he": "בא לי קפה",
         "translit": "ба ли кафэ",
-        "ru": "Мне хочется кофе"
+        "ru": "Мне хочется кофе",
+        "audio": "/audio/slang-2-i-want-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-i-want.webp"
+      "image": "/words/slang-2-i-want.webp",
+      "audio": "/audio/slang-2-i-want.mp3"
     },
     {
       "id": "slang-2-how-fun",
@@ -143,10 +161,12 @@
       "example": {
         "he": "איזה כיף בים",
         "translit": "эйзэ кеф баям",
-        "ru": "Как здорово на море"
+        "ru": "Как здорово на море",
+        "audio": "/audio/slang-2-how-fun-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/slang-2-how-fun.webp"
+      "image": "/words/slang-2-how-fun.webp",
+      "audio": "/audio/slang-2-how-fun.mp3"
     }
   ]
 }

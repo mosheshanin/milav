@@ -18,10 +18,12 @@
       "example": {
         "he": "יש לו כישורים טובים",
         "translit": "йеш ло кишурим товим",
-        "ru": "У него хорошие навыки"
+        "ru": "У него хорошие навыки",
+        "audio": "/audio/work-7-skills-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-skills.webp"
+      "image": "/words/work-7-skills.webp",
+      "audio": "/audio/work-7-skills.mp3"
     },
     {
       "id": "work-7-responsibility",
@@ -33,10 +35,12 @@
       "example": {
         "he": "זו אחריות שלי",
         "translit": "зо ахрайут шели",
-        "ru": "Это моя ответственность"
+        "ru": "Это моя ответственность",
+        "audio": "/audio/work-7-responsibility-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-responsibility.webp"
+      "image": "/words/work-7-responsibility.webp",
+      "audio": "/audio/work-7-responsibility.mp3"
     },
     {
       "id": "work-7-probation",
@@ -48,10 +52,12 @@
       "example": {
         "he": "יש תקופת ניסיון",
         "translit": "йеш ткуфат нисайон",
-        "ru": "Есть испытательный срок"
+        "ru": "Есть испытательный срок",
+        "audio": "/audio/work-7-probation-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-probation.webp"
+      "image": "/words/work-7-probation.webp",
+      "audio": "/audio/work-7-probation.mp3"
     },
     {
       "id": "work-7-reference",
@@ -63,10 +69,12 @@
       "example": {
         "he": "צריך מכתב המלצה",
         "translit": "царих михтав хамлаца",
-        "ru": "Нужно рекомендательное письмо"
+        "ru": "Нужно рекомендательное письмо",
+        "audio": "/audio/work-7-reference-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-reference.webp"
+      "image": "/words/work-7-reference.webp",
+      "audio": "/audio/work-7-reference.mp3"
     },
     {
       "id": "work-7-training",
@@ -78,10 +86,12 @@
       "example": {
         "he": "ההדרכה מתחילה מחר",
         "translit": "хахадраха матхила махар",
-        "ru": "Инструктаж начинается завтра"
+        "ru": "Инструктаж начинается завтра",
+        "audio": "/audio/work-7-training-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-training.webp"
+      "image": "/words/work-7-training.webp",
+      "audio": "/audio/work-7-training.mp3"
     },
     {
       "id": "work-7-goal",
@@ -93,10 +103,12 @@
       "example": {
         "he": "היעד ברור",
         "translit": "хаяад барур",
-        "ru": "Цель ясна"
+        "ru": "Цель ясна",
+        "audio": "/audio/work-7-goal-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-goal.webp"
+      "image": "/words/work-7-goal.webp",
+      "audio": "/audio/work-7-goal.mp3"
     },
     {
       "id": "work-7-budget",
@@ -108,10 +120,12 @@
       "example": {
         "he": "התקציב קטן",
         "translit": "хатакцив катан",
-        "ru": "Бюджет маленький"
+        "ru": "Бюджет маленький",
+        "audio": "/audio/work-7-budget-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-budget.webp"
+      "image": "/words/work-7-budget.webp",
+      "audio": "/audio/work-7-budget.mp3"
     },
     {
       "id": "work-7-deadline",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הדדליין מחר",
         "translit": "хадедлайн махар",
-        "ru": "Крайний срок завтра"
+        "ru": "Крайний срок завтра",
+        "audio": "/audio/work-7-deadline-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-deadline.webp"
+      "image": "/words/work-7-deadline.webp",
+      "audio": "/audio/work-7-deadline.mp3"
     },
     {
       "id": "work-7-team-lead",
@@ -138,10 +154,12 @@
       "example": {
         "he": "היא ראש צוות",
         "translit": "хи рош цевет",
-        "ru": "Она руководитель команды"
+        "ru": "Она руководитель команды",
+        "audio": "/audio/work-7-team-lead-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-team-lead.webp"
+      "image": "/words/work-7-team-lead.webp",
+      "audio": "/audio/work-7-team-lead.mp3"
     },
     {
       "id": "work-7-advantage",
@@ -153,10 +171,12 @@
       "example": {
         "he": "זה יתרון גדול",
         "translit": "зэ итрон гадоль",
-        "ru": "Это большое преимущество"
+        "ru": "Это большое преимущество",
+        "audio": "/audio/work-7-advantage-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-7-advantage.webp"
+      "image": "/words/work-7-advantage.webp",
+      "audio": "/audio/work-7-advantage.mp3"
     }
   ]
 }
