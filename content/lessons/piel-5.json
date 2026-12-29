@@ -1401,8 +1401,10 @@
         "female": {
           "he": "אני מאבדת מפתחות כל הזמן",
           "translit": "ани меабедет мафтехот коль хазман",
-          "ru": "Я вечно теряю ключи"
-        }
+          "ru": "Я вечно теряю ключи",
+          "audio": "/audio/piel-5-lose-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-5-lose-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
