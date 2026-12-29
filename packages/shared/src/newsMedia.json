@@ -611,5 +611,21 @@
       "height": 1688,
       "bytes": 129901
     }
+  ],
+  "2026-12-30-leisure-lessons": [
+    {
+      "file": "news/2026-12-30-leisure-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 160829
+    },
+    {
+      "file": "news/2026-12-30-leisure-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 129796
+    }
   ]
 }
