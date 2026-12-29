@@ -547,5 +547,21 @@
       "height": 1688,
       "bytes": 118691
     }
+  ],
+  "2026-12-29-world-lessons": [
+    {
+      "file": "news/2026-12-29-world-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 178052
+    },
+    {
+      "file": "news/2026-12-29-world-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 136262
+    }
   ]
 }
