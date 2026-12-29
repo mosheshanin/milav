@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "countries-2",
+  "topicId": "countries",
+  "section": "nouns",
+  "topic": "Страны и языки",
+  "number": 2,
+  "free": false,
+  "title": "Языки",
+  "words": [
+    {
+      "id": "countries-2-hebrew",
+      "he": "עברית",
+      "niqqud": "עִבְרִית",
+      "translit": "иври́т",
+      "ru": "иврит",
+      "gender": "f",
+      "example": {
+        "he": "עברית שפה עתיקה",
+        "translit": "иврит сафа атика",
+        "ru": "Иврит — древний язык"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-hebrew.webp"
+    },
+    {
+      "id": "countries-2-russian",
+      "he": "רוסית",
+      "niqqud": "רוּסִית",
+      "translit": "руси́т",
+      "ru": "русский язык",
+      "gender": "f",
+      "example": {
+        "he": "רוסית שפה קשה",
+        "translit": "русит сафа каша",
+        "ru": "Русский — трудный язык"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-russian.webp"
+    },
+    {
+      "id": "countries-2-english",
+      "he": "אנגלית",
+      "niqqud": "אַנְגְּלִית",
+      "translit": "англи́т",
+      "ru": "английский язык",
+      "gender": "f",
+      "example": {
+        "he": "יש שיעור אנגלית",
+        "translit": "йеш шиур англит",
+        "ru": "Есть урок английского"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-english.webp"
+    },
+    {
+      "id": "countries-2-arabic",
+      "he": "ערבית",
+      "niqqud": "עֲרָבִית",
+      "translit": "арави́т",
+      "ru": "арабский язык",
+      "gender": "f",
+      "example": {
+        "he": "שלט בערבית",
+        "translit": "шелет беаравит",
+        "ru": "Вывеска на арабском"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-arabic.webp"
+    },
+    {
+      "id": "countries-2-french",
+      "he": "צרפתית",
+      "niqqud": "צָרְפָתִית",
+      "translit": "царфати́т",
+      "ru": "французский язык",
+      "gender": "f",
+      "example": {
+        "he": "שיר בצרפתית",
+        "translit": "шир бецарфатит",
+        "ru": "Песня на французском"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-french.webp"
+    },
+    {
+      "id": "countries-2-spanish",
+      "he": "ספרדית",
+      "niqqud": "סְפָרַדִּית",
+      "translit": "сфаради́т",
+      "ru": "испанский язык",
+      "gender": "f",
+      "example": {
+        "he": "סרט בספרדית",
+        "translit": "сэрет бисфарадит",
+        "ru": "Фильм на испанском"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-spanish.webp"
+    },
+    {
+      "id": "countries-2-german",
+      "he": "גרמנית",
+      "niqqud": "גֶּרְמָנִית",
+      "translit": "герма́нит",
+      "ru": "немецкий язык",
+      "gender": "f",
+      "example": {
+        "he": "ספר בגרמנית",
+        "translit": "сэфер бегерманит",
+        "ru": "Книга на немецком"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-german.webp"
+    },
+    {
+      "id": "countries-2-ukrainian",
+      "he": "אוקראינית",
+      "niqqud": "אוּקְרָאִינִית",
+      "translit": "украи́нит",
+      "ru": "украинский язык",
+      "gender": "f",
+      "example": {
+        "he": "הוא מדבר אוקראינית",
+        "translit": "ху медабер украинит",
+        "ru": "Он говорит по-украински"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-ukrainian.webp"
+    },
+    {
+      "id": "countries-2-accent",
+      "he": "מבטא",
+      "niqqud": "מִבְטָא",
+      "translit": "мивта́",
+      "ru": "акцент",
+      "gender": "m",
+      "example": {
+        "he": "יש לו מבטא רוסי",
+        "translit": "йеш ло мивта руси",
+        "ru": "У него русский акцент"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-accent.webp"
+    },
+    {
+      "id": "countries-2-sentence",
+      "he": "משפט",
+      "niqqud": "מִשְׁפָּט",
+      "translit": "мишпа́т",
+      "ru": "предложение",
+      "gender": "m",
+      "example": {
+        "he": "זה משפט קצר",
+        "translit": "зэ мишпат кацар",
+        "ru": "Это короткое предложение"
+      },
+      "reviewed": false,
+      "image": "/words/countries-2-sentence.webp"
+    }
+  ]
+}

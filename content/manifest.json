@@ -291,6 +291,23 @@
       "v": "a473806550"
     },
     {
+      "id": "animals-2",
+      "topicId": "animals",
+      "section": "nouns",
+      "topic": "Животные",
+      "number": 2,
+      "free": false,
+      "title": "Дикие животные",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "3ada36a7e2"
+    },
+    {
       "id": "around-1",
       "topicId": "around",
       "section": "basics",
@@ -731,6 +748,23 @@
         "type"
       ],
       "v": "52cf978607"
+    },
+    {
+      "id": "countries-2",
+      "topicId": "countries",
+      "section": "nouns",
+      "topic": "Страны и языки",
+      "number": 2,
+      "free": false,
+      "title": "Языки",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "6767714c6c"
     },
     {
       "id": "emotions-1",
@@ -1413,6 +1447,23 @@
       "v": "5379230d88"
     },
     {
+      "id": "mood-3",
+      "topicId": "mood",
+      "section": "adjectives",
+      "topic": "Люди: характер и чувства",
+      "number": 3,
+      "free": false,
+      "title": "Какой по характеру",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "bb3d445d68"
+    },
+    {
       "id": "morning-1",
       "topicId": "morning",
       "section": "verbs",
@@ -1445,6 +1496,23 @@
         "type"
       ],
       "v": "2a04c4df13"
+    },
+    {
+      "id": "nationalities-1",
+      "topicId": "nationalities",
+      "section": "adjectives",
+      "topic": "Национальности",
+      "number": 1,
+      "free": true,
+      "title": "Откуда что",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "ccf47a1cf5"
     },
     {
       "id": "nature-1",
@@ -1904,6 +1972,23 @@
         "type"
       ],
       "v": "71e83e549a"
+    },
+    {
+      "id": "piel-5",
+      "topicId": "piel",
+      "section": "verbs",
+      "topic": "Пиэль",
+      "number": 5,
+      "free": false,
+      "title": "Обнять и улыбнуться",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "cc887987d4"
     },
     {
       "id": "pronouns-1",
@@ -2672,8 +2757,8 @@
     }
   ],
   "info": {
-    "totalWords": 1490,
-    "totalLessons": 155,
+    "totalWords": 1540,
+    "totalLessons": 160,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2709,7 +2794,8 @@
         "id": "animals",
         "title": "Животные",
         "lessonIds": [
-          "animals-1"
+          "animals-1",
+          "animals-2"
         ]
       },
       {
@@ -2789,7 +2875,8 @@
         "id": "countries",
         "title": "Страны и языки",
         "lessonIds": [
-          "countries-1"
+          "countries-1",
+          "countries-2"
         ]
       },
       {
@@ -2913,7 +3000,8 @@
         "title": "Люди: характер и чувства",
         "lessonIds": [
           "mood-1",
-          "mood-2"
+          "mood-2",
+          "mood-3"
         ]
       },
       {
@@ -2928,6 +3016,13 @@
         "title": "Движение",
         "lessonIds": [
           "motion-1"
+        ]
+      },
+      {
+        "id": "nationalities",
+        "title": "Национальности",
+        "lessonIds": [
+          "nationalities-1"
         ]
       },
       {
@@ -2996,7 +3091,8 @@
           "piel-1",
           "piel-2",
           "piel-3",
-          "piel-4"
+          "piel-4",
+          "piel-5"
         ]
       },
       {

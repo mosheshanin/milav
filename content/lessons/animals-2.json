@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "animals-2",
+  "topicId": "animals",
+  "section": "nouns",
+  "topic": "Животные",
+  "number": 2,
+  "free": false,
+  "title": "Дикие животные",
+  "words": [
+    {
+      "id": "animals-2-wolf",
+      "he": "זאב",
+      "niqqud": "זְאֵב",
+      "translit": "зээ́в",
+      "ru": "волк",
+      "gender": "m",
+      "example": {
+        "he": "הזאב ביער",
+        "translit": "хазээв баяар",
+        "ru": "Волк в лесу"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-wolf.webp"
+    },
+    {
+      "id": "animals-2-bear",
+      "he": "דוב",
+      "niqqud": "דּוֹב",
+      "translit": "дов",
+      "ru": "медведь",
+      "gender": "m",
+      "example": {
+        "he": "הדוב גדול",
+        "translit": "хадов гадоль",
+        "ru": "Медведь большой"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-bear.webp"
+    },
+    {
+      "id": "animals-2-fox",
+      "he": "שועל",
+      "niqqud": "שׁוּעָל",
+      "translit": "шуа́ль",
+      "ru": "лиса",
+      "gender": "m",
+      "example": {
+        "he": "שועל אדום",
+        "translit": "шуаль адом",
+        "ru": "Рыжая лиса"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-fox.webp"
+    },
+    {
+      "id": "animals-2-monkey",
+      "he": "קוף",
+      "niqqud": "קוֹף",
+      "translit": "коф",
+      "ru": "обезьяна",
+      "gender": "m",
+      "example": {
+        "he": "קוף על העץ",
+        "translit": "коф аль хаэц",
+        "ru": "Обезьяна на дереве"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-monkey.webp"
+    },
+    {
+      "id": "animals-2-rabbit",
+      "he": "ארנב",
+      "niqqud": "אַרְנָב",
+      "translit": "арна́в",
+      "ru": "кролик, заяц",
+      "gender": "m",
+      "example": {
+        "he": "ארנב לבן",
+        "translit": "арнав лаван",
+        "ru": "Белый кролик"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-rabbit.webp"
+    },
+    {
+      "id": "animals-2-turtle",
+      "he": "צב",
+      "niqqud": "צָב",
+      "translit": "цав",
+      "ru": "черепаха",
+      "gender": "m",
+      "example": {
+        "he": "הצב איטי",
+        "translit": "хацав ити",
+        "ru": "Черепаха медленная"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-turtle.webp"
+    },
+    {
+      "id": "animals-2-snake",
+      "he": "נחש",
+      "niqqud": "נָחָשׁ",
+      "translit": "наха́ш",
+      "ru": "змея",
+      "gender": "m",
+      "example": {
+        "he": "נחש ארוך",
+        "translit": "нахаш арох",
+        "ru": "Длинная змея"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-snake.webp"
+    },
+    {
+      "id": "animals-2-frog",
+      "he": "צפרדע",
+      "niqqud": "צְפַרְדֵּעַ",
+      "translit": "цфардэ́а",
+      "ru": "лягушка",
+      "gender": "f",
+      "example": {
+        "he": "צפרדע קטנה",
+        "translit": "цфардэа ктана",
+        "ru": "Маленькая лягушка"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-frog.webp"
+    },
+    {
+      "id": "animals-2-butterfly",
+      "he": "פרפר",
+      "niqqud": "פַּרְפַּר",
+      "translit": "парпа́р",
+      "ru": "бабочка",
+      "gender": "m",
+      "example": {
+        "he": "פרפר יפה",
+        "translit": "парпар яфэ",
+        "ru": "Красивая бабочка"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-butterfly.webp"
+    },
+    {
+      "id": "animals-2-bee",
+      "he": "דבורה",
+      "niqqud": "דְּבוֹרָה",
+      "translit": "двора́",
+      "ru": "пчела",
+      "gender": "f",
+      "example": {
+        "he": "דבורה על פרח",
+        "translit": "двора аль перах",
+        "ru": "Пчела на цветке"
+      },
+      "reviewed": false,
+      "image": "/words/animals-2-bee.webp"
+    }
+  ]
+}

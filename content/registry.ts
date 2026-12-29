@@ -15,6 +15,7 @@ import lesson_alphabet_4 from "./lessons/alphabet-4.json";
 import lesson_alphabet_5 from "./lessons/alphabet-5.json";
 import lesson_alphabet_6 from "./lessons/alphabet-6.json";
 import lesson_animals_1 from "./lessons/animals-1.json";
+import lesson_animals_2 from "./lessons/animals-2.json";
 import lesson_around_1 from "./lessons/around-1.json";
 import lesson_around_2 from "./lessons/around-2.json";
 import lesson_around_3 from "./lessons/around-3.json";
@@ -41,6 +42,7 @@ import lesson_connectors_2 from "./lessons/connectors-2.json";
 import lesson_connectors_3 from "./lessons/connectors-3.json";
 import lesson_connectors_4 from "./lessons/connectors-4.json";
 import lesson_countries_1 from "./lessons/countries-1.json";
+import lesson_countries_2 from "./lessons/countries-2.json";
 import lesson_emotions_1 from "./lessons/emotions-1.json";
 import lesson_family_1 from "./lessons/family-1.json";
 import lesson_family_2 from "./lessons/family-2.json";
@@ -81,8 +83,10 @@ import lesson_looks_1 from "./lessons/looks-1.json";
 import lesson_money_1 from "./lessons/money-1.json";
 import lesson_mood_1 from "./lessons/mood-1.json";
 import lesson_mood_2 from "./lessons/mood-2.json";
+import lesson_mood_3 from "./lessons/mood-3.json";
 import lesson_morning_1 from "./lessons/morning-1.json";
 import lesson_motion_1 from "./lessons/motion-1.json";
+import lesson_nationalities_1 from "./lessons/nationalities-1.json";
 import lesson_nature_1 from "./lessons/nature-1.json";
 import lesson_nature_2 from "./lessons/nature-2.json";
 import lesson_nature_3 from "./lessons/nature-3.json";
@@ -110,6 +114,7 @@ import lesson_piel_1 from "./lessons/piel-1.json";
 import lesson_piel_2 from "./lessons/piel-2.json";
 import lesson_piel_3 from "./lessons/piel-3.json";
 import lesson_piel_4 from "./lessons/piel-4.json";
+import lesson_piel_5 from "./lessons/piel-5.json";
 import lesson_pronouns_1 from "./lessons/pronouns-1.json";
 import lesson_pronouns_2 from "./lessons/pronouns-2.json";
 import lesson_pronouns_3 from "./lessons/pronouns-3.json";
@@ -172,6 +177,7 @@ export const lessonFiles: unknown[] = [
   lesson_alphabet_5,
   lesson_alphabet_6,
   lesson_animals_1,
+  lesson_animals_2,
   lesson_around_1,
   lesson_around_2,
   lesson_around_3,
@@ -198,6 +204,7 @@ export const lessonFiles: unknown[] = [
   lesson_connectors_3,
   lesson_connectors_4,
   lesson_countries_1,
+  lesson_countries_2,
   lesson_emotions_1,
   lesson_family_1,
   lesson_family_2,
@@ -238,8 +245,10 @@ export const lessonFiles: unknown[] = [
   lesson_money_1,
   lesson_mood_1,
   lesson_mood_2,
+  lesson_mood_3,
   lesson_morning_1,
   lesson_motion_1,
+  lesson_nationalities_1,
   lesson_nature_1,
   lesson_nature_2,
   lesson_nature_3,
@@ -267,6 +276,7 @@ export const lessonFiles: unknown[] = [
   lesson_piel_2,
   lesson_piel_3,
   lesson_piel_4,
+  lesson_piel_5,
   lesson_pronouns_1,
   lesson_pronouns_2,
   lesson_pronouns_3,

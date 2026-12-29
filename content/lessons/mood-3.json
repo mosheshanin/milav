@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "mood-3",
+  "topicId": "mood",
+  "section": "adjectives",
+  "topic": "Люди: характер и чувства",
+  "number": 3,
+  "free": false,
+  "title": "Какой по характеру",
+  "words": [
+    {
+      "id": "mood-3-generous",
+      "he": "נדיב",
+      "niqqud": "נָדִיב",
+      "translit": "нади́в",
+      "ru": "щедрый",
+      "example": {
+        "he": "שכן נדיב",
+        "translit": "шахен надив",
+        "ru": "Щедрый сосед"
+      },
+      "forms": {
+        "f": {
+          "he": "נדיבה",
+          "niqqud": "נְדִיבָה",
+          "translit": "недива́"
+        },
+        "mp": {
+          "he": "נדיבים",
+          "niqqud": "נְדִיבִים",
+          "translit": "недиви́м"
+        },
+        "fp": {
+          "he": "נדיבות",
+          "niqqud": "נְדִיבוֹת",
+          "translit": "недиво́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-generous.webp"
+    },
+    {
+      "id": "mood-3-stingy",
+      "he": "קמצן",
+      "niqqud": "קַמְצָן",
+      "translit": "камца́н",
+      "ru": "жадный",
+      "example": {
+        "he": "הוא לא קמצן",
+        "translit": "ху ло камцан",
+        "ru": "Он не жадный"
+      },
+      "forms": {
+        "f": {
+          "he": "קמצנית",
+          "niqqud": "קַמְצָנִית",
+          "translit": "камцани́т"
+        },
+        "mp": {
+          "he": "קמצנים",
+          "niqqud": "קַמְצָנִים",
+          "translit": "камцани́м"
+        },
+        "fp": {
+          "he": "קמצניות",
+          "niqqud": "קַמְצָנִיּוֹת",
+          "translit": "камцанийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-stingy.webp"
+    },
+    {
+      "id": "mood-3-hardworking",
+      "he": "חרוץ",
+      "niqqud": "חָרוּץ",
+      "translit": "хару́ц",
+      "ru": "трудолюбивый",
+      "example": {
+        "he": "תלמיד חרוץ",
+        "translit": "тальмид харуц",
+        "ru": "Старательный ученик"
+      },
+      "forms": {
+        "f": {
+          "he": "חרוצה",
+          "niqqud": "חֲרוּצָה",
+          "translit": "харуца́"
+        },
+        "mp": {
+          "he": "חרוצים",
+          "niqqud": "חֲרוּצִים",
+          "translit": "харуци́м"
+        },
+        "fp": {
+          "he": "חרוצות",
+          "niqqud": "חֲרוּצוֹת",
+          "translit": "харуцо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-hardworking.webp"
+    },
+    {
+      "id": "mood-3-lazy",
+      "he": "עצלן",
+      "niqqud": "עַצְלָן",
+      "translit": "ацла́н",
+      "ru": "ленивый",
+      "example": {
+        "he": "חתול עצלן",
+        "translit": "хатуль ацлан",
+        "ru": "Ленивый кот"
+      },
+      "forms": {
+        "f": {
+          "he": "עצלנית",
+          "niqqud": "עַצְלָנִית",
+          "translit": "ацлани́т"
+        },
+        "mp": {
+          "he": "עצלנים",
+          "niqqud": "עַצְלָנִים",
+          "translit": "ацлани́м"
+        },
+        "fp": {
+          "he": "עצלניות",
+          "niqqud": "עַצְלָנִיּוֹת",
+          "translit": "ацланийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-lazy.webp"
+    },
+    {
+      "id": "mood-3-curious",
+      "he": "סקרן",
+      "niqqud": "סַקְרָן",
+      "translit": "сакра́н",
+      "ru": "любопытный",
+      "example": {
+        "he": "ילד סקרן",
+        "translit": "елед сакран",
+        "ru": "Любопытный мальчик"
+      },
+      "forms": {
+        "f": {
+          "he": "סקרנית",
+          "niqqud": "סַקְרָנִית",
+          "translit": "сакрани́т"
+        },
+        "mp": {
+          "he": "סקרנים",
+          "niqqud": "סַקְרָנִים",
+          "translit": "сакрани́м"
+        },
+        "fp": {
+          "he": "סקרניות",
+          "niqqud": "סַקְרָנִיּוֹת",
+          "translit": "сакранийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-curious.webp"
+    },
+    {
+      "id": "mood-3-stubborn",
+      "he": "עקשן",
+      "niqqud": "עַקְשָׁן",
+      "translit": "акша́н",
+      "ru": "упрямый",
+      "example": {
+        "he": "אל תהיה עקשן",
+        "translit": "аль тихйе акшан",
+        "ru": "Не упрямься"
+      },
+      "forms": {
+        "f": {
+          "he": "עקשנית",
+          "niqqud": "עַקְשָׁנִית",
+          "translit": "акшани́т"
+        },
+        "mp": {
+          "he": "עקשנים",
+          "niqqud": "עַקְשָׁנִים",
+          "translit": "акшани́м"
+        },
+        "fp": {
+          "he": "עקשניות",
+          "niqqud": "עַקְשָׁנִיּוֹת",
+          "translit": "акшанийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-stubborn.webp"
+    },
+    {
+      "id": "mood-3-patient",
+      "he": "סבלני",
+      "niqqud": "סַבְלָנִי",
+      "translit": "савлани́",
+      "ru": "терпеливый",
+      "example": {
+        "he": "מורה סבלני",
+        "translit": "морэ савлани",
+        "ru": "Терпеливый учитель"
+      },
+      "forms": {
+        "f": {
+          "he": "סבלנית",
+          "niqqud": "סַבְלָנִית",
+          "translit": "савлани́т"
+        },
+        "mp": {
+          "he": "סבלניים",
+          "niqqud": "סַבְלָנִיִּים",
+          "translit": "савланийи́м"
+        },
+        "fp": {
+          "he": "סבלניות",
+          "niqqud": "סַבְלָנִיּוֹת",
+          "translit": "савланийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-patient.webp"
+    },
+    {
+      "id": "mood-3-honest",
+      "he": "ישר",
+      "niqqud": "יָשָׁר",
+      "translit": "яша́р",
+      "ru": "честный",
+      "example": {
+        "he": "איש ישר",
+        "translit": "иш яшар",
+        "ru": "Честный человек"
+      },
+      "forms": {
+        "f": {
+          "he": "ישרה",
+          "niqqud": "יְשָׁרָה",
+          "translit": "ешара́"
+        },
+        "mp": {
+          "he": "ישרים",
+          "niqqud": "יְשָׁרִים",
+          "translit": "ешари́м"
+        },
+        "fp": {
+          "he": "ישרות",
+          "niqqud": "יְשָׁרוֹת",
+          "translit": "ешаро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-honest.webp"
+    },
+    {
+      "id": "mood-3-polite",
+      "he": "אדיב",
+      "niqqud": "אָדִיב",
+      "translit": "ади́в",
+      "ru": "вежливый",
+      "example": {
+        "he": "מוכר אדיב",
+        "translit": "мохер адив",
+        "ru": "Вежливый продавец"
+      },
+      "forms": {
+        "f": {
+          "he": "אדיבה",
+          "niqqud": "אֲדִיבָה",
+          "translit": "адива́"
+        },
+        "mp": {
+          "he": "אדיבים",
+          "niqqud": "אֲדִיבִים",
+          "translit": "адиви́м"
+        },
+        "fp": {
+          "he": "אדיבות",
+          "niqqud": "אֲדִיבוֹת",
+          "translit": "адиво́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-polite.webp"
+    },
+    {
+      "id": "mood-3-modest",
+      "he": "צנוע",
+      "niqqud": "צָנוּעַ",
+      "translit": "цану́а",
+      "ru": "скромный",
+      "example": {
+        "he": "הוא איש צנוע",
+        "translit": "ху иш цануа",
+        "ru": "Он скромный человек"
+      },
+      "forms": {
+        "f": {
+          "he": "צנועה",
+          "niqqud": "צְנוּעָה",
+          "translit": "цнуа́"
+        },
+        "mp": {
+          "he": "צנועים",
+          "niqqud": "צְנוּעִים",
+          "translit": "цнуи́м"
+        },
+        "fp": {
+          "he": "צנועות",
+          "niqqud": "צְנוּעוֹת",
+          "translit": "цнуо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-3-modest.webp"
+    }
+  ]
+}
