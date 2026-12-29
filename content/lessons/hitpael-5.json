@@ -1788,8 +1788,10 @@
         "female": {
           "he": "אני מתחפשת בפורים",
           "translit": "ани митхапешет бепурим",
-          "ru": "Я наряжаюсь в Пурим"
-        }
+          "ru": "Я наряжаюсь в Пурим",
+          "audio": "/audio/hitpael-5-costume-phrase-f.mp3"
+        },
+        "audio": "/audio/hitpael-5-costume-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -1798,148 +1800,176 @@
           "ms": {
             "he": "מתחפש",
             "niqqud": "מִתְחַפֵּשׁ",
-            "translit": "митхапе́ш"
+            "translit": "митхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתחפשת",
             "niqqud": "מִתְחַפֶּשֶׁת",
-            "translit": "митхапе́шет"
+            "translit": "митхапе́шет",
+            "audio": "/audio/hitpael-5-costume-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתחפשים",
             "niqqud": "מִתְחַפְּשִׁים",
-            "translit": "митхапши́м"
+            "translit": "митхапши́м",
+            "audio": "/audio/hitpael-5-costume-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתחפשות",
             "niqqud": "מִתְחַפְּשׁוֹת",
-            "translit": "митхапшо́т"
+            "translit": "митхапшо́т",
+            "audio": "/audio/hitpael-5-costume-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התחפשתי",
             "niqqud": "הִתְחַפַּשְׁתִּי",
-            "translit": "хитхапа́шти"
+            "translit": "хитхапа́шти",
+            "audio": "/audio/hitpael-5-costume-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התחפשת",
             "niqqud": "הִתְחַפַּשְׁתָּ",
-            "translit": "хитхапа́шта"
+            "translit": "хитхапа́шта",
+            "audio": "/audio/hitpael-5-costume-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התחפשת",
             "niqqud": "הִתְחַפַּשְׁתְּ",
-            "translit": "хитхапа́шт"
+            "translit": "хитхапа́шт",
+            "audio": "/audio/hitpael-5-costume-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התחפש",
             "niqqud": "הִתְחַפֵּשׁ",
-            "translit": "хитхапе́ш"
+            "translit": "хитхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התחפשה",
             "niqqud": "הִתְחַפְּשָׁה",
-            "translit": "хитхапша́"
+            "translit": "хитхапша́",
+            "audio": "/audio/hitpael-5-costume-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התחפשנו",
             "niqqud": "הִתְחַפַּשְׁנוּ",
-            "translit": "хитхапа́шну"
+            "translit": "хитхапа́шну",
+            "audio": "/audio/hitpael-5-costume-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התחפשתם",
             "niqqud": "הִתְחַפַּשְׁתֶּם",
-            "translit": "хитхапаште́м"
+            "translit": "хитхапаште́м",
+            "audio": "/audio/hitpael-5-costume-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התחפשתן",
             "niqqud": "הִתְחַפַּשְׁתֶּן",
-            "translit": "хитхапаште́н"
+            "translit": "хитхапаште́н",
+            "audio": "/audio/hitpael-5-costume-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התחפשו",
             "niqqud": "הִתְחַפְּשׁוּ",
-            "translit": "хитхапшу́"
+            "translit": "хитхапшу́",
+            "audio": "/audio/hitpael-5-costume-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתחפש",
             "niqqud": "אֶתְחַפֵּשׁ",
-            "translit": "этхапе́ш"
+            "translit": "этхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתחפש",
             "niqqud": "תִּתְחַפֵּשׁ",
-            "translit": "титхапе́ш"
+            "translit": "титхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתחפשי",
             "niqqud": "תִּתְחַפְּשִׁי",
-            "translit": "титхапши́"
+            "translit": "титхапши́",
+            "audio": "/audio/hitpael-5-costume-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתחפש",
             "niqqud": "יִתְחַפֵּשׁ",
-            "translit": "итхапе́ш"
+            "translit": "итхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתחפש",
             "niqqud": "תִּתְחַפֵּשׁ",
-            "translit": "титхапе́ш"
+            "translit": "титхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתחפש",
             "niqqud": "נִתְחַפֵּשׁ",
-            "translit": "нитхапе́ш"
+            "translit": "нитхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתחפשו",
             "niqqud": "תִּתְחַפְּשׁוּ",
-            "translit": "титхапшу́"
+            "translit": "титхапшу́",
+            "audio": "/audio/hitpael-5-costume-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתחפשנה",
             "niqqud": "תִּתְחַפֵּשְׁנָה",
-            "translit": "титхапе́шна"
+            "translit": "титхапе́шна",
+            "audio": "/audio/hitpael-5-costume-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתחפשו",
             "niqqud": "יִתְחַפְּשׁוּ",
-            "translit": "итхапшу́"
+            "translit": "итхапшу́",
+            "audio": "/audio/hitpael-5-costume-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתחפשנה",
             "niqqud": "יִתְחַפֵּשְׁנָה",
-            "translit": "итхапе́шна"
+            "translit": "итхапе́шна",
+            "audio": "/audio/hitpael-5-costume-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התחפש",
             "niqqud": "הִתְחַפֵּשׁ",
-            "translit": "хитхапе́ш"
+            "translit": "хитхапе́ш",
+            "audio": "/audio/hitpael-5-costume-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התחפשי",
             "niqqud": "הִתְחַפְּשִׁי",
-            "translit": "хитхапши́"
+            "translit": "хитхапши́",
+            "audio": "/audio/hitpael-5-costume-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התחפשו",
             "niqqud": "הִתְחַפְּשׁוּ",
-            "translit": "хитхапшу́"
+            "translit": "хитхапшу́",
+            "audio": "/audio/hitpael-5-costume-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התחפשנה",
             "niqqud": "הִתְחַפֵּשְׁנָה",
-            "translit": "хитхапе́шна"
+            "translit": "хитхапе́шна",
+            "audio": "/audio/hitpael-5-costume-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/hitpael-5-costume.webp"
+      "image": "/words/hitpael-5-costume.webp",
+      "audio": "/audio/hitpael-5-costume.mp3"
     }
   ]
 }

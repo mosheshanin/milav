@@ -1798,8 +1798,10 @@
           "he": "אני מלווה לאח שלי",
           "niqqud": "אני מַלְוָוה לאח שלי",
           "translit": "ани мальва леах шели",
-          "ru": "Я даю брату в долг"
-        }
+          "ru": "Я даю брату в долг",
+          "audio": "/audio/hifil-7-lend-phrase-f.mp3"
+        },
+        "audio": "/audio/hifil-7-lend-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hifil",
@@ -1811,148 +1813,176 @@
           "ms": {
             "he": "מלווה",
             "niqqud": "מַלְוֶוה",
-            "translit": "мальвэ́"
+            "translit": "мальвэ́",
+            "audio": "/audio/hifil-7-lend-form-present-ms.mp3"
           },
           "fs": {
             "he": "מלווה",
             "niqqud": "מַלְוָוה",
-            "translit": "мальва́"
+            "translit": "мальва́",
+            "audio": "/audio/hifil-7-lend-form-present-fs.mp3"
           },
           "mp": {
             "he": "מלווים",
             "niqqud": "מַלְוִוים",
-            "translit": "мальви́м"
+            "translit": "мальви́м",
+            "audio": "/audio/hifil-7-lend-form-present-mp.mp3"
           },
           "fp": {
             "he": "מלוות",
             "niqqud": "מַלְווֹת",
-            "translit": "мальво́т"
+            "translit": "мальво́т",
+            "audio": "/audio/hifil-7-lend-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "הלוויתי",
             "niqqud": "הִלְוֵויתִי",
-            "translit": "хильве́ти"
+            "translit": "хильве́ти",
+            "audio": "/audio/hifil-7-lend-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הלווית",
             "niqqud": "הִלְוֵויתָ",
-            "translit": "хильве́та"
+            "translit": "хильве́та",
+            "audio": "/audio/hifil-7-lend-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הלווית",
             "niqqud": "הִלְוֵוית",
-            "translit": "хильве́т"
+            "translit": "хильве́т",
+            "audio": "/audio/hifil-7-lend-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הלווה",
             "niqqud": "הִלְוָוה",
-            "translit": "хильва́"
+            "translit": "хильва́",
+            "audio": "/audio/hifil-7-lend-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הלוותה",
             "niqqud": "הִלְוְותָה",
-            "translit": "хильвета́"
+            "translit": "хильвета́",
+            "audio": "/audio/hifil-7-lend-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הלווינו",
             "niqqud": "הִלְוֵוינוּ",
-            "translit": "хильве́ну"
+            "translit": "хильве́ну",
+            "audio": "/audio/hifil-7-lend-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הלוויתם",
             "niqqud": "הִלְוֵויתֶם",
-            "translit": "хильвете́м"
+            "translit": "хильвете́м",
+            "audio": "/audio/hifil-7-lend-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הלוויתן",
             "niqqud": "הִלְוֵויתֶן",
-            "translit": "хильвете́н"
+            "translit": "хильвете́н",
+            "audio": "/audio/hifil-7-lend-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הלוו",
             "niqqud": "הִלְווּ",
-            "translit": "хильву́"
+            "translit": "хильву́",
+            "audio": "/audio/hifil-7-lend-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אלווה",
             "niqqud": "אַלְוֶוה",
-            "translit": "альвэ́"
+            "translit": "альвэ́",
+            "audio": "/audio/hifil-7-lend-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תלווה",
             "niqqud": "תַּלְוֶוה",
-            "translit": "тальвэ́"
+            "translit": "тальвэ́",
+            "audio": "/audio/hifil-7-lend-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תלווי",
             "niqqud": "תַּלְוִוי",
-            "translit": "тальви́"
+            "translit": "тальви́",
+            "audio": "/audio/hifil-7-lend-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ילווה",
             "niqqud": "יַלְוֶוה",
-            "translit": "яльвэ́"
+            "translit": "яльвэ́",
+            "audio": "/audio/hifil-7-lend-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תלווה",
             "niqqud": "תַּלְוֶוה",
-            "translit": "тальвэ́"
+            "translit": "тальвэ́",
+            "audio": "/audio/hifil-7-lend-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נלווה",
             "niqqud": "נַלְוֶוה",
-            "translit": "нальвэ́"
+            "translit": "нальвэ́",
+            "audio": "/audio/hifil-7-lend-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תלוו",
             "niqqud": "תַּלְווּ",
-            "translit": "тальву́"
+            "translit": "тальву́",
+            "audio": "/audio/hifil-7-lend-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תלווינה",
             "niqqud": "תַּלְוֶוינָה",
-            "translit": "тальвэ́на"
+            "translit": "тальвэ́на",
+            "audio": "/audio/hifil-7-lend-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ילוו",
             "niqqud": "יַלְווּ",
-            "translit": "яльву́"
+            "translit": "яльву́",
+            "audio": "/audio/hifil-7-lend-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תלווינה",
             "niqqud": "תַּלְוֶוינָה",
-            "translit": "тальвэ́на"
+            "translit": "тальвэ́на",
+            "audio": "/audio/hifil-7-lend-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הלווה",
             "niqqud": "הַלְוֵוה",
-            "translit": "хальве́"
+            "translit": "хальве́",
+            "audio": "/audio/hifil-7-lend-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הלווי",
             "niqqud": "הַלְוִוי",
-            "translit": "хальви́"
+            "translit": "хальви́",
+            "audio": "/audio/hifil-7-lend-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הלוו",
             "niqqud": "הַלְווּ",
-            "translit": "хальву́"
+            "translit": "хальву́",
+            "audio": "/audio/hifil-7-lend-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הלווינה",
             "niqqud": "הַלְוֶוינָה",
-            "translit": "хальвэ́на"
+            "translit": "хальвэ́на",
+            "audio": "/audio/hifil-7-lend-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/hifil-7-lend.webp"
+      "image": "/words/hifil-7-lend.webp",
+      "audio": "/audio/hifil-7-lend.mp3"
     }
   ]
 }

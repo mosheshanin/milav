@@ -1600,7 +1600,8 @@
       "example": {
         "he": "הנוף מרשים אותי",
         "translit": "ханоф маршим оти",
-        "ru": "Вид меня впечатляет"
+        "ru": "Вид меня впечатляет",
+        "audio": "/audio/hifil-8-impress-phrase.mp3"
       },
       "verb": {
         "binyan": "hifil",
@@ -1609,148 +1610,176 @@
           "ms": {
             "he": "מרשים",
             "niqqud": "מַרְשִׁים",
-            "translit": "марши́м"
+            "translit": "марши́м",
+            "audio": "/audio/hifil-8-impress-form-present-ms.mp3"
           },
           "fs": {
             "he": "מרשימה",
             "niqqud": "מַרְשִׁימָה",
-            "translit": "маршима́"
+            "translit": "маршима́",
+            "audio": "/audio/hifil-8-impress-form-present-fs.mp3"
           },
           "mp": {
             "he": "מרשימים",
             "niqqud": "מַרְשִׁימִים",
-            "translit": "маршими́м"
+            "translit": "маршими́м",
+            "audio": "/audio/hifil-8-impress-form-present-mp.mp3"
           },
           "fp": {
             "he": "מרשימות",
             "niqqud": "מַרְשִׁימוֹת",
-            "translit": "маршимо́т"
+            "translit": "маршимо́т",
+            "audio": "/audio/hifil-8-impress-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "הרשמתי",
             "niqqud": "הִרְשַׁמְתִּי",
-            "translit": "хирша́мти"
+            "translit": "хирша́мти",
+            "audio": "/audio/hifil-8-impress-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הרשמת",
             "niqqud": "הִרְשַׁמְתָּ",
-            "translit": "хирша́мта"
+            "translit": "хирша́мта",
+            "audio": "/audio/hifil-8-impress-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הרשמת",
             "niqqud": "הִרְשַׁמְתְּ",
-            "translit": "хирша́мт"
+            "translit": "хирша́мт",
+            "audio": "/audio/hifil-8-impress-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הרשים",
             "niqqud": "הִרְשִׁים",
-            "translit": "хирши́м"
+            "translit": "хирши́м",
+            "audio": "/audio/hifil-8-impress-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הרשימה",
             "niqqud": "הִרְשִׁימָה",
-            "translit": "хирши́ма"
+            "translit": "хирши́ма",
+            "audio": "/audio/hifil-8-impress-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הרשמנו",
             "niqqud": "הִרְשַׁמְנוּ",
-            "translit": "хирша́мну"
+            "translit": "хирша́мну",
+            "audio": "/audio/hifil-8-impress-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הרשמתם",
             "niqqud": "הִרְשַׁמְתֶּם",
-            "translit": "хиршамте́м"
+            "translit": "хиршамте́м",
+            "audio": "/audio/hifil-8-impress-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הרשמתן",
             "niqqud": "הִרְשַׁמְתֶּן",
-            "translit": "хиршамте́н"
+            "translit": "хиршамте́н",
+            "audio": "/audio/hifil-8-impress-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הרשימו",
             "niqqud": "הִרְשִׁימוּ",
-            "translit": "хирши́му"
+            "translit": "хирши́му",
+            "audio": "/audio/hifil-8-impress-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "ארשים",
             "niqqud": "אַרְשִׁים",
-            "translit": "арши́м"
+            "translit": "арши́м",
+            "audio": "/audio/hifil-8-impress-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תרשים",
             "niqqud": "תַּרְשִׁים",
-            "translit": "тарши́м"
+            "translit": "тарши́м",
+            "audio": "/audio/hifil-8-impress-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תרשימי",
             "niqqud": "תַּרְשִׁימִי",
-            "translit": "тарши́ми"
+            "translit": "тарши́ми",
+            "audio": "/audio/hifil-8-impress-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ירשים",
             "niqqud": "יַרְשִׁים",
-            "translit": "ярши́м"
+            "translit": "ярши́м",
+            "audio": "/audio/hifil-8-impress-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תרשים",
             "niqqud": "תַּרְשִׁים",
-            "translit": "тарши́м"
+            "translit": "тарши́м",
+            "audio": "/audio/hifil-8-impress-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נרשים",
             "niqqud": "נַרְשִׁים",
-            "translit": "нарши́м"
+            "translit": "нарши́м",
+            "audio": "/audio/hifil-8-impress-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תרשימו",
             "niqqud": "תַּרְשִׁימוּ",
-            "translit": "тарши́му"
+            "translit": "тарши́му",
+            "audio": "/audio/hifil-8-impress-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תרשמנה",
             "niqqud": "תַּרְשֵׁמְנָה",
-            "translit": "тарше́мна"
+            "translit": "тарше́мна",
+            "audio": "/audio/hifil-8-impress-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ירשימו",
             "niqqud": "יַרְשִׁימוּ",
-            "translit": "ярши́му"
+            "translit": "ярши́му",
+            "audio": "/audio/hifil-8-impress-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ירשמנה",
             "niqqud": "יַרְשֵׁמְנָה",
-            "translit": "ярше́мна"
+            "translit": "ярше́мна",
+            "audio": "/audio/hifil-8-impress-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הרשם",
             "niqqud": "הַרְשֵׁם",
-            "translit": "харше́м"
+            "translit": "харше́м",
+            "audio": "/audio/hifil-8-impress-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הרשימי",
             "niqqud": "הַרְשִׁימִי",
-            "translit": "харши́ми"
+            "translit": "харши́ми",
+            "audio": "/audio/hifil-8-impress-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הרשימו",
             "niqqud": "הַרְשִׁימוּ",
-            "translit": "харши́му"
+            "translit": "харши́му",
+            "audio": "/audio/hifil-8-impress-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הרשמנה",
             "niqqud": "הַרְשֵׁמְנָה",
-            "translit": "харше́мна"
+            "translit": "харше́мна",
+            "audio": "/audio/hifil-8-impress-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/hifil-8-impress.webp"
+      "image": "/words/hifil-8-impress.webp",
+      "audio": "/audio/hifil-8-impress.mp3"
     },
     {
       "id": "hifil-8-save",
@@ -1761,7 +1790,8 @@
       "example": {
         "he": "הרופא מציל חיים",
         "translit": "харофэ мациль хаим",
-        "ru": "Врач спасает жизни"
+        "ru": "Врач спасает жизни",
+        "audio": "/audio/hifil-8-save-phrase.mp3"
       },
       "verb": {
         "binyan": "hifil",
@@ -1773,148 +1803,176 @@
           "ms": {
             "he": "מציל",
             "niqqud": "מַצִּיל",
-            "translit": "маци́ль"
+            "translit": "маци́ль",
+            "audio": "/audio/hifil-8-save-form-present-ms.mp3"
           },
           "fs": {
             "he": "מצילה",
             "niqqud": "מַצִּילָה",
-            "translit": "мацила́"
+            "translit": "мацила́",
+            "audio": "/audio/hifil-8-save-form-present-fs.mp3"
           },
           "mp": {
             "he": "מצילים",
             "niqqud": "מַצִּילִים",
-            "translit": "мацили́м"
+            "translit": "мацили́м",
+            "audio": "/audio/hifil-8-save-form-present-mp.mp3"
           },
           "fp": {
             "he": "מצילות",
             "niqqud": "מַצִּילוֹת",
-            "translit": "мацило́т"
+            "translit": "мацило́т",
+            "audio": "/audio/hifil-8-save-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "הצלתי",
             "niqqud": "הִצַּלְתִּי",
-            "translit": "хица́льти"
+            "translit": "хица́льти",
+            "audio": "/audio/hifil-8-save-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הצלת",
             "niqqud": "הִצַּלְתָּ",
-            "translit": "хица́льта"
+            "translit": "хица́льта",
+            "audio": "/audio/hifil-8-save-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הצלת",
             "niqqud": "הִצַּלְתְּ",
-            "translit": "хица́льт"
+            "translit": "хица́льт",
+            "audio": "/audio/hifil-8-save-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הציל",
             "niqqud": "הִצִּיל",
-            "translit": "хици́ль"
+            "translit": "хици́ль",
+            "audio": "/audio/hifil-8-save-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הצילה",
             "niqqud": "הִצִּילָה",
-            "translit": "хици́ла"
+            "translit": "хици́ла",
+            "audio": "/audio/hifil-8-save-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הצלנו",
             "niqqud": "הִצַּלְנוּ",
-            "translit": "хица́льну"
+            "translit": "хица́льну",
+            "audio": "/audio/hifil-8-save-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הצלתם",
             "niqqud": "הִצַּלְתֶּם",
-            "translit": "хицальте́м"
+            "translit": "хицальте́м",
+            "audio": "/audio/hifil-8-save-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הצלתן",
             "niqqud": "הִצַּלְתֶּן",
-            "translit": "хицальте́н"
+            "translit": "хицальте́н",
+            "audio": "/audio/hifil-8-save-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הצילו",
             "niqqud": "הִצִּילוּ",
-            "translit": "хици́лу"
+            "translit": "хици́лу",
+            "audio": "/audio/hifil-8-save-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אציל",
             "niqqud": "אַצִּיל",
-            "translit": "аци́ль"
+            "translit": "аци́ль",
+            "audio": "/audio/hifil-8-save-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תציל",
             "niqqud": "תַּצִּיל",
-            "translit": "таци́ль"
+            "translit": "таци́ль",
+            "audio": "/audio/hifil-8-save-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תצילי",
             "niqqud": "תַּצִּילִי",
-            "translit": "таци́ли"
+            "translit": "таци́ли",
+            "audio": "/audio/hifil-8-save-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יציל",
             "niqqud": "יַצִּיל",
-            "translit": "яци́ль"
+            "translit": "яци́ль",
+            "audio": "/audio/hifil-8-save-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תציל",
             "niqqud": "תַּצִּיל",
-            "translit": "таци́ль"
+            "translit": "таци́ль",
+            "audio": "/audio/hifil-8-save-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נציל",
             "niqqud": "נַצִּיל",
-            "translit": "наци́ль"
+            "translit": "наци́ль",
+            "audio": "/audio/hifil-8-save-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תצילו",
             "niqqud": "תַּצִּילוּ",
-            "translit": "таци́лу"
+            "translit": "таци́лу",
+            "audio": "/audio/hifil-8-save-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תצלנה",
             "niqqud": "תַּצֵּלְנָה",
-            "translit": "таце́льна"
+            "translit": "таце́льна",
+            "audio": "/audio/hifil-8-save-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יצילו",
             "niqqud": "יַצִּילוּ",
-            "translit": "яци́лу"
+            "translit": "яци́лу",
+            "audio": "/audio/hifil-8-save-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תצלנה",
             "niqqud": "תַּצֵּלְנָה",
-            "translit": "таце́льна"
+            "translit": "таце́льна",
+            "audio": "/audio/hifil-8-save-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הצל",
             "niqqud": "הַצֵּל",
-            "translit": "хаце́ль"
+            "translit": "хаце́ль",
+            "audio": "/audio/hifil-8-save-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הצילי",
             "niqqud": "הַצִּילִי",
-            "translit": "хаци́ли"
+            "translit": "хаци́ли",
+            "audio": "/audio/hifil-8-save-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הצילו",
             "niqqud": "הַצִּילוּ",
-            "translit": "хаци́лу"
+            "translit": "хаци́лу",
+            "audio": "/audio/hifil-8-save-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הצלנה",
             "niqqud": "הַצֵּלְנָה",
-            "translit": "хаце́льна"
+            "translit": "хаце́льна",
+            "audio": "/audio/hifil-8-save-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/hifil-8-save.webp"
+      "image": "/words/hifil-8-save.webp",
+      "audio": "/audio/hifil-8-save.mp3"
     }
   ]
 }

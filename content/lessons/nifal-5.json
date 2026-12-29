@@ -219,8 +219,10 @@
         "female": {
           "he": "אני נרדמת מהר",
           "translit": "ани нирдэмет махер",
-          "ru": "Я быстро засыпаю"
-        }
+          "ru": "Я быстро засыпаю",
+          "audio": "/audio/nifal-5-fallasleep-phrase-f.mp3"
+        },
+        "audio": "/audio/nifal-5-fallasleep-phrase-m.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -229,148 +231,176 @@
           "ms": {
             "he": "נרדם",
             "niqqud": "נִרְדָּם",
-            "translit": "нирда́м"
+            "translit": "нирда́м",
+            "audio": "/audio/nifal-5-fallasleep-form-present-ms.mp3"
           },
           "fs": {
             "he": "נרדמת",
             "niqqud": "נִרְדֶּמֶת",
-            "translit": "нирдэ́мет"
+            "translit": "нирдэ́мет",
+            "audio": "/audio/nifal-5-fallasleep-form-present-fs.mp3"
           },
           "mp": {
             "he": "נרדמים",
             "niqqud": "נִרְדָּמִים",
-            "translit": "нирдами́м"
+            "translit": "нирдами́м",
+            "audio": "/audio/nifal-5-fallasleep-form-present-mp.mp3"
           },
           "fp": {
             "he": "נרדמות",
             "niqqud": "נִרְדָּמוֹת",
-            "translit": "нирдамо́т"
+            "translit": "нирдамо́т",
+            "audio": "/audio/nifal-5-fallasleep-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נרדמתי",
             "niqqud": "נִרְדַּמְתִּי",
-            "translit": "нирда́мти"
+            "translit": "нирда́мти",
+            "audio": "/audio/nifal-5-fallasleep-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נרדמת",
             "niqqud": "נִרְדַּמְתָּ",
-            "translit": "нирда́мта"
+            "translit": "нирда́мта",
+            "audio": "/audio/nifal-5-fallasleep-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נרדמת",
             "niqqud": "נִרְדַּמְתְּ",
-            "translit": "нирда́мт"
+            "translit": "нирда́мт",
+            "audio": "/audio/nifal-5-fallasleep-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נרדם",
             "niqqud": "נִרְדַּם",
-            "translit": "нирда́м"
+            "translit": "нирда́м",
+            "audio": "/audio/nifal-5-fallasleep-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נרדמה",
             "niqqud": "נִרְדְּמָה",
-            "translit": "нирдема́"
+            "translit": "нирдема́",
+            "audio": "/audio/nifal-5-fallasleep-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נרדמנו",
             "niqqud": "נִרְדַּמְנוּ",
-            "translit": "нирда́мну"
+            "translit": "нирда́мну",
+            "audio": "/audio/nifal-5-fallasleep-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נרדמתם",
             "niqqud": "נִרְדַּמְתֶּם",
-            "translit": "нирдамте́м"
+            "translit": "нирдамте́м",
+            "audio": "/audio/nifal-5-fallasleep-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נרדמתן",
             "niqqud": "נִרְדַּמְתֶּן",
-            "translit": "нирдамте́н"
+            "translit": "нирдамте́н",
+            "audio": "/audio/nifal-5-fallasleep-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נרדמו",
             "niqqud": "נִרְדְּמוּ",
-            "translit": "нирдему́"
+            "translit": "нирдему́",
+            "audio": "/audio/nifal-5-fallasleep-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "ארדם",
             "niqqud": "אֵרָדֵם",
-            "translit": "эраде́м"
+            "translit": "эраде́м",
+            "audio": "/audio/nifal-5-fallasleep-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תירדם",
             "niqqud": "תֵּירָדֵם",
-            "translit": "тераде́м"
+            "translit": "тераде́м",
+            "audio": "/audio/nifal-5-fallasleep-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תירדמי",
             "niqqud": "תֵּירָדְמִי",
-            "translit": "терадеми́"
+            "translit": "терадеми́",
+            "audio": "/audio/nifal-5-fallasleep-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יירדם",
             "niqqud": "יֵירָדֵם",
-            "translit": "йераде́м"
+            "translit": "йераде́м",
+            "audio": "/audio/nifal-5-fallasleep-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תירדם",
             "niqqud": "תֵּירָדֵם",
-            "translit": "тераде́м"
+            "translit": "тераде́м",
+            "audio": "/audio/nifal-5-fallasleep-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נירדם",
             "niqqud": "נֵירָדֵם",
-            "translit": "нераде́м"
+            "translit": "нераде́м",
+            "audio": "/audio/nifal-5-fallasleep-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תירדמו",
             "niqqud": "תֵּירָדְמוּ",
-            "translit": "терадему́"
+            "translit": "терадему́",
+            "audio": "/audio/nifal-5-fallasleep-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תירדמנה",
             "niqqud": "תֵּירָדַמְנָה",
-            "translit": "терада́мна"
+            "translit": "терада́мна",
+            "audio": "/audio/nifal-5-fallasleep-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יירדמו",
             "niqqud": "יֵירָדְמוּ",
-            "translit": "йерадему́"
+            "translit": "йерадему́",
+            "audio": "/audio/nifal-5-fallasleep-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תירדמנה",
             "niqqud": "תֵּירָדַמְנָה",
-            "translit": "терада́мна"
+            "translit": "терада́мна",
+            "audio": "/audio/nifal-5-fallasleep-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הירדם",
             "niqqud": "הֵירָדֵם",
-            "translit": "хераде́м"
+            "translit": "хераде́м",
+            "audio": "/audio/nifal-5-fallasleep-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הירדמי",
             "niqqud": "הֵירָדְמִי",
-            "translit": "херадеми́"
+            "translit": "херадеми́",
+            "audio": "/audio/nifal-5-fallasleep-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הירדמו",
             "niqqud": "הֵירָדְמוּ",
-            "translit": "херадему́"
+            "translit": "херадему́",
+            "audio": "/audio/nifal-5-fallasleep-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הירדמנה",
             "niqqud": "הֵירָדַמְנָה",
-            "translit": "херада́мна"
+            "translit": "херада́мна",
+            "audio": "/audio/nifal-5-fallasleep-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-fallasleep.webp"
+      "image": "/words/nifal-5-fallasleep.webp",
+      "audio": "/audio/nifal-5-fallasleep.mp3"
     },
     {
       "id": "nifal-5-vanish",
@@ -381,7 +411,8 @@
       "example": {
         "he": "השמש נעלמת מאחורי ההר",
         "translit": "хашемеш неэлэмет меахорей хахар",
-        "ru": "Солнце исчезает за горой"
+        "ru": "Солнце исчезает за горой",
+        "audio": "/audio/nifal-5-vanish-phrase.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -390,148 +421,176 @@
           "ms": {
             "he": "נעלם",
             "niqqud": "נֶעֱלָם",
-            "translit": "неэла́м"
+            "translit": "неэла́м",
+            "audio": "/audio/nifal-5-vanish-form-present-ms.mp3"
           },
           "fs": {
             "he": "נעלמת",
             "niqqud": "נֶעֱלֶמֶת",
-            "translit": "неэлэ́мет"
+            "translit": "неэлэ́мет",
+            "audio": "/audio/nifal-5-vanish-form-present-fs.mp3"
           },
           "mp": {
             "he": "נעלמים",
             "niqqud": "נֶעֱלָמִים",
-            "translit": "неэлами́м"
+            "translit": "неэлами́м",
+            "audio": "/audio/nifal-5-vanish-form-present-mp.mp3"
           },
           "fp": {
             "he": "נעלמות",
             "niqqud": "נֶעֱלָמוֹת",
-            "translit": "неэламо́т"
+            "translit": "неэламо́т",
+            "audio": "/audio/nifal-5-vanish-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נעלמתי",
             "niqqud": "נֶעֱלַמְתִּי",
-            "translit": "неэла́мти"
+            "translit": "неэла́мти",
+            "audio": "/audio/nifal-5-vanish-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נעלמת",
             "niqqud": "נֶעֱלַמְתָּ",
-            "translit": "неэла́мта"
+            "translit": "неэла́мта",
+            "audio": "/audio/nifal-5-vanish-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נעלמת",
             "niqqud": "נֶעֱלַמְתְּ",
-            "translit": "неэла́мт"
+            "translit": "неэла́мт",
+            "audio": "/audio/nifal-5-vanish-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נעלם",
             "niqqud": "נֶעֱלַם",
-            "translit": "неэла́м"
+            "translit": "неэла́м",
+            "audio": "/audio/nifal-5-vanish-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נעלמה",
             "niqqud": "נֶעֶלְמָה",
-            "translit": "неэльма́"
+            "translit": "неэльма́",
+            "audio": "/audio/nifal-5-vanish-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נעלמנו",
             "niqqud": "נֶעֱלַמְנוּ",
-            "translit": "неэла́мну"
+            "translit": "неэла́мну",
+            "audio": "/audio/nifal-5-vanish-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נעלמתם",
             "niqqud": "נֶעֱלַמְתֶּם",
-            "translit": "неэламте́м"
+            "translit": "неэламте́м",
+            "audio": "/audio/nifal-5-vanish-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נעלמתן",
             "niqqud": "נֶעֱלַמְתֶּן",
-            "translit": "неэламте́н"
+            "translit": "неэламте́н",
+            "audio": "/audio/nifal-5-vanish-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נעלמו",
             "niqqud": "נֶעֶלְמוּ",
-            "translit": "неэльму́"
+            "translit": "неэльму́",
+            "audio": "/audio/nifal-5-vanish-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אעלם",
             "niqqud": "אֵעָלֵם",
-            "translit": "эале́м"
+            "translit": "эале́м",
+            "audio": "/audio/nifal-5-vanish-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיעלם",
             "niqqud": "תֵּיעָלֵם",
-            "translit": "теале́м"
+            "translit": "теале́м",
+            "audio": "/audio/nifal-5-vanish-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תיעלמי",
             "niqqud": "תֵּיעָלְמִי",
-            "translit": "теальми́"
+            "translit": "теальми́",
+            "audio": "/audio/nifal-5-vanish-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ייעלם",
             "niqqud": "יֵיעָלֵם",
-            "translit": "йеале́м"
+            "translit": "йеале́м",
+            "audio": "/audio/nifal-5-vanish-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיעלם",
             "niqqud": "תֵּיעָלֵם",
-            "translit": "теале́м"
+            "translit": "теале́м",
+            "audio": "/audio/nifal-5-vanish-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניעלם",
             "niqqud": "נֵיעָלֵם",
-            "translit": "неале́м"
+            "translit": "неале́м",
+            "audio": "/audio/nifal-5-vanish-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תיעלמו",
             "niqqud": "תֵּיעָלְמוּ",
-            "translit": "теальму́"
+            "translit": "теальму́",
+            "audio": "/audio/nifal-5-vanish-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תיעלמנה",
             "niqqud": "תֵּיעָלַמְנָה",
-            "translit": "теала́мна"
+            "translit": "теала́мна",
+            "audio": "/audio/nifal-5-vanish-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ייעלמו",
             "niqqud": "יֵיעָלְמוּ",
-            "translit": "йеальму́"
+            "translit": "йеальму́",
+            "audio": "/audio/nifal-5-vanish-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תיעלמנה",
             "niqqud": "תֵּיעָלַמְנָה",
-            "translit": "теала́мна"
+            "translit": "теала́мна",
+            "audio": "/audio/nifal-5-vanish-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "היעלם",
             "niqqud": "הֵיעָלֵם",
-            "translit": "хеале́м"
+            "translit": "хеале́м",
+            "audio": "/audio/nifal-5-vanish-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "היעלמי",
             "niqqud": "הֵיעָלְמִי",
-            "translit": "хеальми́"
+            "translit": "хеальми́",
+            "audio": "/audio/nifal-5-vanish-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "היעלמו",
             "niqqud": "הֵיעָלְמוּ",
-            "translit": "хеальму́"
+            "translit": "хеальму́",
+            "audio": "/audio/nifal-5-vanish-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "היעלמנה",
             "niqqud": "הֵיעָלַמְנָה",
-            "translit": "хеала́мна"
+            "translit": "хеала́мна",
+            "audio": "/audio/nifal-5-vanish-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-vanish.webp"
+      "image": "/words/nifal-5-vanish.webp",
+      "audio": "/audio/nifal-5-vanish.mp3"
     },
     {
       "id": "nifal-5-offended",
@@ -547,8 +606,10 @@
         "female": {
           "he": "אני לא נעלבת",
           "translit": "ани ло неэлэвет",
-          "ru": "Я не обижаюсь"
-        }
+          "ru": "Я не обижаюсь",
+          "audio": "/audio/nifal-5-offended-phrase-f.mp3"
+        },
+        "audio": "/audio/nifal-5-offended-phrase-m.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -557,148 +618,176 @@
           "ms": {
             "he": "נעלב",
             "niqqud": "נֶעֱלָב",
-            "translit": "неэла́в"
+            "translit": "неэла́в",
+            "audio": "/audio/nifal-5-offended-form-present-ms.mp3"
           },
           "fs": {
             "he": "נעלבת",
             "niqqud": "נֶעֱלֶבֶת",
-            "translit": "неэлэ́вет"
+            "translit": "неэлэ́вет",
+            "audio": "/audio/nifal-5-offended-form-present-fs.mp3"
           },
           "mp": {
             "he": "נעלבים",
             "niqqud": "נֶעֱלָבִים",
-            "translit": "неэлави́м"
+            "translit": "неэлави́м",
+            "audio": "/audio/nifal-5-offended-form-present-mp.mp3"
           },
           "fp": {
             "he": "נעלבות",
             "niqqud": "נֶעֱלָבוֹת",
-            "translit": "неэлаво́т"
+            "translit": "неэлаво́т",
+            "audio": "/audio/nifal-5-offended-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נעלבתי",
             "niqqud": "נֶעֱלַבְתִּי",
-            "translit": "неэла́вти"
+            "translit": "неэла́вти",
+            "audio": "/audio/nifal-5-offended-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נעלבת",
             "niqqud": "נֶעֱלַבְתָּ",
-            "translit": "неэла́вта"
+            "translit": "неэла́вта",
+            "audio": "/audio/nifal-5-offended-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נעלבת",
             "niqqud": "נֶעֱלַבְתְּ",
-            "translit": "неэла́вт"
+            "translit": "неэла́вт",
+            "audio": "/audio/nifal-5-offended-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נעלב",
             "niqqud": "נֶעֱלַב",
-            "translit": "неэла́в"
+            "translit": "неэла́в",
+            "audio": "/audio/nifal-5-offended-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נעלבה",
             "niqqud": "נֶעֶלְבָה",
-            "translit": "неэльва́"
+            "translit": "неэльва́",
+            "audio": "/audio/nifal-5-offended-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נעלבנו",
             "niqqud": "נֶעֱלַבְנוּ",
-            "translit": "неэла́вну"
+            "translit": "неэла́вну",
+            "audio": "/audio/nifal-5-offended-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נעלבתם",
             "niqqud": "נֶעֱלַבְתֶּם",
-            "translit": "неэлавте́м"
+            "translit": "неэлавте́м",
+            "audio": "/audio/nifal-5-offended-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נעלבתן",
             "niqqud": "נֶעֱלַבְתֶּן",
-            "translit": "неэлавте́н"
+            "translit": "неэлавте́н",
+            "audio": "/audio/nifal-5-offended-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נעלבו",
             "niqqud": "נֶעֶלְבוּ",
-            "translit": "неэльву́"
+            "translit": "неэльву́",
+            "audio": "/audio/nifal-5-offended-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אעלב",
             "niqqud": "אֵעָלֵב",
-            "translit": "эале́в"
+            "translit": "эале́в",
+            "audio": "/audio/nifal-5-offended-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיעלב",
             "niqqud": "תֵּיעָלֵב",
-            "translit": "теале́в"
+            "translit": "теале́в",
+            "audio": "/audio/nifal-5-offended-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תיעלבי",
             "niqqud": "תֵּיעָלְבִי",
-            "translit": "теальви́"
+            "translit": "теальви́",
+            "audio": "/audio/nifal-5-offended-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ייעלב",
             "niqqud": "יֵיעָלֵב",
-            "translit": "йеале́в"
+            "translit": "йеале́в",
+            "audio": "/audio/nifal-5-offended-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיעלב",
             "niqqud": "תֵּיעָלֵב",
-            "translit": "теале́в"
+            "translit": "теале́в",
+            "audio": "/audio/nifal-5-offended-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניעלב",
             "niqqud": "נֵיעָלֵב",
-            "translit": "неале́в"
+            "translit": "неале́в",
+            "audio": "/audio/nifal-5-offended-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תיעלבו",
             "niqqud": "תֵּיעָלְבוּ",
-            "translit": "теальву́"
+            "translit": "теальву́",
+            "audio": "/audio/nifal-5-offended-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תיעלבנה",
             "niqqud": "תֵּיעָלַבְנָה",
-            "translit": "теала́вна"
+            "translit": "теала́вна",
+            "audio": "/audio/nifal-5-offended-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ייעלבו",
             "niqqud": "יֵיעָלְבוּ",
-            "translit": "йеальву́"
+            "translit": "йеальву́",
+            "audio": "/audio/nifal-5-offended-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תיעלבנה",
             "niqqud": "תֵּיעָלַבְנָה",
-            "translit": "теала́вна"
+            "translit": "теала́вна",
+            "audio": "/audio/nifal-5-offended-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "היעלב",
             "niqqud": "הֵיעָלֵב",
-            "translit": "хеале́в"
+            "translit": "хеале́в",
+            "audio": "/audio/nifal-5-offended-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "היעלבי",
             "niqqud": "הֵיעָלְבִי",
-            "translit": "хеальви́"
+            "translit": "хеальви́",
+            "audio": "/audio/nifal-5-offended-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "היעלבו",
             "niqqud": "הֵיעָלְבוּ",
-            "translit": "хеальву́"
+            "translit": "хеальву́",
+            "audio": "/audio/nifal-5-offended-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "היעלבנה",
             "niqqud": "הֵיעָלַבְנָה",
-            "translit": "хеала́вна"
+            "translit": "хеала́вна",
+            "audio": "/audio/nifal-5-offended-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-offended.webp"
+      "image": "/words/nifal-5-offended.webp",
+      "audio": "/audio/nifal-5-offended.mp3"
     },
     {
       "id": "nifal-5-stuck",
@@ -709,7 +798,8 @@
       "example": {
         "he": "המעלית נתקעת לפעמים",
         "translit": "хамаалит ниткаат лифамим",
-        "ru": "Лифт иногда застревает"
+        "ru": "Лифт иногда застревает",
+        "audio": "/audio/nifal-5-stuck-phrase.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -718,126 +808,150 @@
           "ms": {
             "he": "נתקע",
             "niqqud": "נִתְקָע",
-            "translit": "нитка́"
+            "translit": "нитка́",
+            "audio": "/audio/nifal-5-stuck-form-present-ms.mp3"
           },
           "fs": {
             "he": "נתקעת",
             "niqqud": "נִתְקַעַת",
-            "translit": "нитка́ат"
+            "translit": "нитка́ат",
+            "audio": "/audio/nifal-5-stuck-form-present-fs.mp3"
           },
           "mp": {
             "he": "נתקעים",
             "niqqud": "נִתְקָעִים",
-            "translit": "ниткаи́м"
+            "translit": "ниткаи́м",
+            "audio": "/audio/nifal-5-stuck-form-present-mp.mp3"
           },
           "fp": {
             "he": "נתקעות",
             "niqqud": "נִתְקָעוֹת",
-            "translit": "ниткао́т"
+            "translit": "ниткао́т",
+            "audio": "/audio/nifal-5-stuck-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נתקעתי",
             "niqqud": "נִתְקַעְתִּי",
-            "translit": "нитка́ти"
+            "translit": "нитка́ти",
+            "audio": "/audio/nifal-5-stuck-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נתקעת",
             "niqqud": "נִתְקַעְתָּ",
-            "translit": "нитка́та"
+            "translit": "нитка́та",
+            "audio": "/audio/nifal-5-stuck-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נתקעת",
             "niqqud": "נִתְקַעַתְּ",
-            "translit": "нитка́ат"
+            "translit": "нитка́ат",
+            "audio": "/audio/nifal-5-stuck-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נתקע",
             "niqqud": "נִתְקַע",
-            "translit": "нитка́"
+            "translit": "нитка́",
+            "audio": "/audio/nifal-5-stuck-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נתקעה",
             "niqqud": "נִתְקְעָה",
-            "translit": "ниткеа́"
+            "translit": "ниткеа́",
+            "audio": "/audio/nifal-5-stuck-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נתקענו",
             "niqqud": "נִתְקַעְנוּ",
-            "translit": "нитка́ну"
+            "translit": "нитка́ну",
+            "audio": "/audio/nifal-5-stuck-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נתקעתם",
             "niqqud": "נִתְקַעְתֶּם",
-            "translit": "ниткате́м"
+            "translit": "ниткате́м",
+            "audio": "/audio/nifal-5-stuck-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נתקעתן",
             "niqqud": "נִתְקַעְתֶּן",
-            "translit": "ниткате́н"
+            "translit": "ниткате́н",
+            "audio": "/audio/nifal-5-stuck-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נתקעו",
             "niqqud": "נִתְקְעוּ",
-            "translit": "ниткеу́"
+            "translit": "ниткеу́",
+            "audio": "/audio/nifal-5-stuck-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתקע",
             "niqqud": "אֶתָּקַע",
-            "translit": "этака́"
+            "translit": "этака́",
+            "audio": "/audio/nifal-5-stuck-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיתקע",
             "niqqud": "תִּיתָּקַע",
-            "translit": "титака́"
+            "translit": "титака́",
+            "audio": "/audio/nifal-5-stuck-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תיתקעי",
             "niqqud": "תִּיתָּקְעִי",
-            "translit": "титаки́"
+            "translit": "титаки́",
+            "audio": "/audio/nifal-5-stuck-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ייתקע",
             "niqqud": "יִיתָּקַע",
-            "translit": "итака́"
+            "translit": "итака́",
+            "audio": "/audio/nifal-5-stuck-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיתקע",
             "niqqud": "תִּיתָּקַע",
-            "translit": "титака́"
+            "translit": "титака́",
+            "audio": "/audio/nifal-5-stuck-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניתקע",
             "niqqud": "נִיתָּקַע",
-            "translit": "нитака́"
+            "translit": "нитака́",
+            "audio": "/audio/nifal-5-stuck-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תיתקעו",
             "niqqud": "תִּיתָּקְעוּ",
-            "translit": "титаку́"
+            "translit": "титаку́",
+            "audio": "/audio/nifal-5-stuck-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תיתקענה",
             "niqqud": "תִּיתָּקַעְנָה",
-            "translit": "титака́на"
+            "translit": "титака́на",
+            "audio": "/audio/nifal-5-stuck-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ייתקעו",
             "niqqud": "יִיתָּקְעוּ",
-            "translit": "итаку́"
+            "translit": "итаку́",
+            "audio": "/audio/nifal-5-stuck-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ייתקענה",
             "niqqud": "יִיתָּקַעְנָה",
-            "translit": "итака́на"
+            "translit": "итака́на",
+            "audio": "/audio/nifal-5-stuck-form-future-3fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-stuck.webp"
+      "image": "/words/nifal-5-stuck.webp",
+      "audio": "/audio/nifal-5-stuck.mp3"
     },
     {
       "id": "nifal-5-hurt",
@@ -848,7 +962,8 @@
       "example": {
         "he": "שחקן נפצע במגרש",
         "translit": "сахкан нифца бамиграш",
-        "ru": "Игрок получает травму на поле"
+        "ru": "Игрок получает травму на поле",
+        "audio": "/audio/nifal-5-hurt-phrase.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -857,126 +972,150 @@
           "ms": {
             "he": "נפצע",
             "niqqud": "נִפְצָע",
-            "translit": "нифца́"
+            "translit": "нифца́",
+            "audio": "/audio/nifal-5-hurt-form-present-ms.mp3"
           },
           "fs": {
             "he": "נפצעת",
             "niqqud": "נִפְצַעַת",
-            "translit": "нифца́ат"
+            "translit": "нифца́ат",
+            "audio": "/audio/nifal-5-hurt-form-present-fs.mp3"
           },
           "mp": {
             "he": "נפצעים",
             "niqqud": "נִפְצָעִים",
-            "translit": "нифцаи́м"
+            "translit": "нифцаи́м",
+            "audio": "/audio/nifal-5-hurt-form-present-mp.mp3"
           },
           "fp": {
             "he": "נפצעות",
             "niqqud": "נִפְצָעוֹת",
-            "translit": "нифцао́т"
+            "translit": "нифцао́т",
+            "audio": "/audio/nifal-5-hurt-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נפצעתי",
             "niqqud": "נִפְצַעְתִּי",
-            "translit": "нифца́ти"
+            "translit": "нифца́ти",
+            "audio": "/audio/nifal-5-hurt-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נפצעת",
             "niqqud": "נִפְצַעְתָּ",
-            "translit": "нифца́та"
+            "translit": "нифца́та",
+            "audio": "/audio/nifal-5-hurt-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נפצעת",
             "niqqud": "נִפְצַעַתְּ",
-            "translit": "нифца́ат"
+            "translit": "нифца́ат",
+            "audio": "/audio/nifal-5-hurt-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נפצע",
             "niqqud": "נִפְצַע",
-            "translit": "нифца́"
+            "translit": "нифца́",
+            "audio": "/audio/nifal-5-hurt-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נפצעה",
             "niqqud": "נִפְצְעָה",
-            "translit": "нифцеа́"
+            "translit": "нифцеа́",
+            "audio": "/audio/nifal-5-hurt-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נפצענו",
             "niqqud": "נִפְצַעְנוּ",
-            "translit": "нифца́ну"
+            "translit": "нифца́ну",
+            "audio": "/audio/nifal-5-hurt-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נפצעתם",
             "niqqud": "נִפְצַעְתֶּם",
-            "translit": "нифцате́м"
+            "translit": "нифцате́м",
+            "audio": "/audio/nifal-5-hurt-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נפצעתן",
             "niqqud": "נִפְצַעְתֶּן",
-            "translit": "нифцате́н"
+            "translit": "нифцате́н",
+            "audio": "/audio/nifal-5-hurt-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נפצעו",
             "niqqud": "נִפְצְעוּ",
-            "translit": "нифцеу́"
+            "translit": "нифцеу́",
+            "audio": "/audio/nifal-5-hurt-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אפצע",
             "niqqud": "אֶפָּצַע",
-            "translit": "эпаца́"
+            "translit": "эпаца́",
+            "audio": "/audio/nifal-5-hurt-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיפצע",
             "niqqud": "תִּיפָּצַע",
-            "translit": "типаца́"
+            "translit": "типаца́",
+            "audio": "/audio/nifal-5-hurt-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תיפצעי",
             "niqqud": "תִּיפָּצְעִי",
-            "translit": "типаци́"
+            "translit": "типаци́",
+            "audio": "/audio/nifal-5-hurt-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ייפצע",
             "niqqud": "יִיפָּצַע",
-            "translit": "ипаца́"
+            "translit": "ипаца́",
+            "audio": "/audio/nifal-5-hurt-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיפצע",
             "niqqud": "תִּיפָּצַע",
-            "translit": "типаца́"
+            "translit": "типаца́",
+            "audio": "/audio/nifal-5-hurt-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניפצע",
             "niqqud": "נִיפָּצַע",
-            "translit": "нипаца́"
+            "translit": "нипаца́",
+            "audio": "/audio/nifal-5-hurt-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תיפצעו",
             "niqqud": "תִּיפָּצְעוּ",
-            "translit": "типацу́"
+            "translit": "типацу́",
+            "audio": "/audio/nifal-5-hurt-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תיפצענה",
             "niqqud": "תִּיפָּצַעְנָה",
-            "translit": "типаца́на"
+            "translit": "типаца́на",
+            "audio": "/audio/nifal-5-hurt-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ייפצעו",
             "niqqud": "יִיפָּצְעוּ",
-            "translit": "ипацу́"
+            "translit": "ипацу́",
+            "audio": "/audio/nifal-5-hurt-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ייפצענה",
             "niqqud": "יִיפָּצַעְנָה",
-            "translit": "ипаца́на"
+            "translit": "ипаца́на",
+            "audio": "/audio/nifal-5-hurt-form-future-3fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-hurt.webp"
+      "image": "/words/nifal-5-hurt.webp",
+      "audio": "/audio/nifal-5-hurt.mp3"
     },
     {
       "id": "nifal-5-halt",
@@ -987,7 +1126,8 @@
       "example": {
         "he": "האוטובוס נעצר כאן",
         "translit": "хаотобус неэцар кан",
-        "ru": "Автобус останавливается здесь"
+        "ru": "Автобус останавливается здесь",
+        "audio": "/audio/nifal-5-halt-phrase.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -996,148 +1136,176 @@
           "ms": {
             "he": "נעצר",
             "niqqud": "נֶעֱצָר",
-            "translit": "неэца́р"
+            "translit": "неэца́р",
+            "audio": "/audio/nifal-5-halt-form-present-ms.mp3"
           },
           "fs": {
             "he": "נעצרת",
             "niqqud": "נֶעֱצֶרֶת",
-            "translit": "неэцэ́рет"
+            "translit": "неэцэ́рет",
+            "audio": "/audio/nifal-5-halt-form-present-fs.mp3"
           },
           "mp": {
             "he": "נעצרים",
             "niqqud": "נֶעֱצָרִים",
-            "translit": "неэцари́м"
+            "translit": "неэцари́м",
+            "audio": "/audio/nifal-5-halt-form-present-mp.mp3"
           },
           "fp": {
             "he": "נעצרות",
             "niqqud": "נֶעֱצָרוֹת",
-            "translit": "неэцаро́т"
+            "translit": "неэцаро́т",
+            "audio": "/audio/nifal-5-halt-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נעצרתי",
             "niqqud": "נֶעֱצַרְתִּי",
-            "translit": "неэца́рти"
+            "translit": "неэца́рти",
+            "audio": "/audio/nifal-5-halt-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נעצרת",
             "niqqud": "נֶעֱצַרְתָּ",
-            "translit": "неэца́рта"
+            "translit": "неэца́рта",
+            "audio": "/audio/nifal-5-halt-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נעצרת",
             "niqqud": "נֶעֱצַרְתְּ",
-            "translit": "неэца́рт"
+            "translit": "неэца́рт",
+            "audio": "/audio/nifal-5-halt-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נעצר",
             "niqqud": "נֶעֱצַר",
-            "translit": "неэца́р"
+            "translit": "неэца́р",
+            "audio": "/audio/nifal-5-halt-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נעצרה",
             "niqqud": "נֶעֶצְרָה",
-            "translit": "неэцра́"
+            "translit": "неэцра́",
+            "audio": "/audio/nifal-5-halt-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נעצרנו",
             "niqqud": "נֶעֱצַרְנוּ",
-            "translit": "неэца́рну"
+            "translit": "неэца́рну",
+            "audio": "/audio/nifal-5-halt-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נעצרתם",
             "niqqud": "נֶעֱצַרְתֶּם",
-            "translit": "неэцарте́м"
+            "translit": "неэцарте́м",
+            "audio": "/audio/nifal-5-halt-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נעצרתן",
             "niqqud": "נֶעֱצַרְתֶּן",
-            "translit": "неэцарте́н"
+            "translit": "неэцарте́н",
+            "audio": "/audio/nifal-5-halt-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נעצרו",
             "niqqud": "נֶעֶצְרוּ",
-            "translit": "неэцру́"
+            "translit": "неэцру́",
+            "audio": "/audio/nifal-5-halt-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אעצר",
             "niqqud": "אֵעָצֵר",
-            "translit": "эаце́р"
+            "translit": "эаце́р",
+            "audio": "/audio/nifal-5-halt-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיעצר",
             "niqqud": "תֵּיעָצֵר",
-            "translit": "теаце́р"
+            "translit": "теаце́р",
+            "audio": "/audio/nifal-5-halt-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תיעצרי",
             "niqqud": "תֵּיעָצְרִי",
-            "translit": "теацри́"
+            "translit": "теацри́",
+            "audio": "/audio/nifal-5-halt-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ייעצר",
             "niqqud": "יֵיעָצֵר",
-            "translit": "йеаце́р"
+            "translit": "йеаце́р",
+            "audio": "/audio/nifal-5-halt-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיעצר",
             "niqqud": "תֵּיעָצֵר",
-            "translit": "теаце́р"
+            "translit": "теаце́р",
+            "audio": "/audio/nifal-5-halt-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניעצר",
             "niqqud": "נֵיעָצֵר",
-            "translit": "неаце́р"
+            "translit": "неаце́р",
+            "audio": "/audio/nifal-5-halt-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תיעצרו",
             "niqqud": "תֵּיעָצְרוּ",
-            "translit": "теацру́"
+            "translit": "теацру́",
+            "audio": "/audio/nifal-5-halt-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תיעצרנה",
             "niqqud": "תֵּיעָצַרְנָה",
-            "translit": "теаца́рна"
+            "translit": "теаца́рна",
+            "audio": "/audio/nifal-5-halt-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ייעצרו",
             "niqqud": "יֵיעָצְרוּ",
-            "translit": "йеацру́"
+            "translit": "йеацру́",
+            "audio": "/audio/nifal-5-halt-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תיעצרנה",
             "niqqud": "תֵּיעָצַרְנָה",
-            "translit": "теаца́рна"
+            "translit": "теаца́рна",
+            "audio": "/audio/nifal-5-halt-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "היעצר",
             "niqqud": "הֵיעָצֵר",
-            "translit": "хеаце́р"
+            "translit": "хеаце́р",
+            "audio": "/audio/nifal-5-halt-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "היעצרי",
             "niqqud": "הֵיעָצְרִי",
-            "translit": "хеацри́"
+            "translit": "хеацри́",
+            "audio": "/audio/nifal-5-halt-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "היעצרו",
             "niqqud": "הֵיעָצְרוּ",
-            "translit": "хеацру́"
+            "translit": "хеацру́",
+            "audio": "/audio/nifal-5-halt-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "היעצרנה",
             "niqqud": "הֵיעָצַרְנָה",
-            "translit": "хеаца́рна"
+            "translit": "хеаца́рна",
+            "audio": "/audio/nifal-5-halt-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-halt.webp"
+      "image": "/words/nifal-5-halt.webp",
+      "audio": "/audio/nifal-5-halt.mp3"
     },
     {
       "id": "nifal-5-enroll",
@@ -1153,8 +1321,10 @@
         "female": {
           "he": "אני נרשמת לקורס",
           "translit": "ани ниршэмет лекурс",
-          "ru": "Я записываюсь на курс"
-        }
+          "ru": "Я записываюсь на курс",
+          "audio": "/audio/nifal-5-enroll-phrase-f.mp3"
+        },
+        "audio": "/audio/nifal-5-enroll-phrase-m.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -1163,148 +1333,176 @@
           "ms": {
             "he": "נרשם",
             "niqqud": "נִרְשָׁם",
-            "translit": "нирша́м"
+            "translit": "нирша́м",
+            "audio": "/audio/nifal-5-enroll-form-present-ms.mp3"
           },
           "fs": {
             "he": "נרשמת",
             "niqqud": "נִרְשֶׁמֶת",
-            "translit": "ниршэ́мет"
+            "translit": "ниршэ́мет",
+            "audio": "/audio/nifal-5-enroll-form-present-fs.mp3"
           },
           "mp": {
             "he": "נרשמים",
             "niqqud": "נִרְשָׁמִים",
-            "translit": "ниршами́м"
+            "translit": "ниршами́м",
+            "audio": "/audio/nifal-5-enroll-form-present-mp.mp3"
           },
           "fp": {
             "he": "נרשמות",
             "niqqud": "נִרְשָׁמוֹת",
-            "translit": "ниршамо́т"
+            "translit": "ниршамо́т",
+            "audio": "/audio/nifal-5-enroll-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נרשמתי",
             "niqqud": "נִרְשַׁמְתִּי",
-            "translit": "нирша́мти"
+            "translit": "нирша́мти",
+            "audio": "/audio/nifal-5-enroll-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נרשמת",
             "niqqud": "נִרְשַׁמְתָּ",
-            "translit": "нирша́мта"
+            "translit": "нирша́мта",
+            "audio": "/audio/nifal-5-enroll-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נרשמת",
             "niqqud": "נִרְשַׁמְתְּ",
-            "translit": "нирша́мт"
+            "translit": "нирша́мт",
+            "audio": "/audio/nifal-5-enroll-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נרשם",
             "niqqud": "נִרְשַׁם",
-            "translit": "нирша́м"
+            "translit": "нирша́м",
+            "audio": "/audio/nifal-5-enroll-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נרשמה",
             "niqqud": "נִרְשְׁמָה",
-            "translit": "ниршема́"
+            "translit": "ниршема́",
+            "audio": "/audio/nifal-5-enroll-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נרשמנו",
             "niqqud": "נִרְשַׁמְנוּ",
-            "translit": "нирша́мну"
+            "translit": "нирша́мну",
+            "audio": "/audio/nifal-5-enroll-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נרשמתם",
             "niqqud": "נִרְשַׁמְתֶּם",
-            "translit": "ниршамте́м"
+            "translit": "ниршамте́м",
+            "audio": "/audio/nifal-5-enroll-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נרשמתן",
             "niqqud": "נִרְשַׁמְתֶּן",
-            "translit": "ниршамте́н"
+            "translit": "ниршамте́н",
+            "audio": "/audio/nifal-5-enroll-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נרשמו",
             "niqqud": "נִרְשְׁמוּ",
-            "translit": "ниршему́"
+            "translit": "ниршему́",
+            "audio": "/audio/nifal-5-enroll-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "ארשם",
             "niqqud": "אֵרָשֵׁם",
-            "translit": "эраше́м"
+            "translit": "эраше́м",
+            "audio": "/audio/nifal-5-enroll-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תירשם",
             "niqqud": "תֵּירָשֵׁם",
-            "translit": "тераше́м"
+            "translit": "тераше́м",
+            "audio": "/audio/nifal-5-enroll-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תירשמי",
             "niqqud": "תֵּירָשְׁמִי",
-            "translit": "терашеми́"
+            "translit": "терашеми́",
+            "audio": "/audio/nifal-5-enroll-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יירשם",
             "niqqud": "יֵירָשֵׁם",
-            "translit": "йераше́м"
+            "translit": "йераше́м",
+            "audio": "/audio/nifal-5-enroll-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תירשם",
             "niqqud": "תֵּירָשֵׁם",
-            "translit": "тераше́м"
+            "translit": "тераше́м",
+            "audio": "/audio/nifal-5-enroll-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נירשם",
             "niqqud": "נֵירָשֵׁם",
-            "translit": "нераше́м"
+            "translit": "нераше́м",
+            "audio": "/audio/nifal-5-enroll-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תירשמו",
             "niqqud": "תֵּירָשְׁמוּ",
-            "translit": "терашему́"
+            "translit": "терашему́",
+            "audio": "/audio/nifal-5-enroll-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תירשמנה",
             "niqqud": "תֵּירָשַׁמְנָה",
-            "translit": "тераша́мна"
+            "translit": "тераша́мна",
+            "audio": "/audio/nifal-5-enroll-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יירשמו",
             "niqqud": "יֵירָשְׁמוּ",
-            "translit": "йерашему́"
+            "translit": "йерашему́",
+            "audio": "/audio/nifal-5-enroll-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תירשמנה",
             "niqqud": "תֵּירָשַׁמְנָה",
-            "translit": "тераша́мна"
+            "translit": "тераша́мна",
+            "audio": "/audio/nifal-5-enroll-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הירשם",
             "niqqud": "הֵירָשֵׁם",
-            "translit": "хераше́м"
+            "translit": "хераше́м",
+            "audio": "/audio/nifal-5-enroll-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הירשמי",
             "niqqud": "הֵירָשְׁמִי",
-            "translit": "херашеми́"
+            "translit": "херашеми́",
+            "audio": "/audio/nifal-5-enroll-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הירשמו",
             "niqqud": "הֵירָשְׁמוּ",
-            "translit": "херашему́"
+            "translit": "херашему́",
+            "audio": "/audio/nifal-5-enroll-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הירשמנה",
             "niqqud": "הֵירָשַׁמְנָה",
-            "translit": "хераша́мна"
+            "translit": "хераша́мна",
+            "audio": "/audio/nifal-5-enroll-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-enroll.webp"
+      "image": "/words/nifal-5-enroll.webp",
+      "audio": "/audio/nifal-5-enroll.mp3"
     },
     {
       "id": "nifal-5-surrender",
@@ -1320,8 +1518,10 @@
         "female": {
           "he": "אני לא נכנעת",
           "translit": "ани ло нихнаат",
-          "ru": "Я не сдаюсь"
-        }
+          "ru": "Я не сдаюсь",
+          "audio": "/audio/nifal-5-surrender-phrase-f.mp3"
+        },
+        "audio": "/audio/nifal-5-surrender-phrase-m.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -1330,148 +1530,176 @@
           "ms": {
             "he": "נכנע",
             "niqqud": "נִכְנָע",
-            "translit": "нихна́"
+            "translit": "нихна́",
+            "audio": "/audio/nifal-5-surrender-form-present-ms.mp3"
           },
           "fs": {
             "he": "נכנעת",
             "niqqud": "נִכְנַעַת",
-            "translit": "нихна́ат"
+            "translit": "нихна́ат",
+            "audio": "/audio/nifal-5-surrender-form-present-fs.mp3"
           },
           "mp": {
             "he": "נכנעים",
             "niqqud": "נִכְנָעִים",
-            "translit": "нихнаи́м"
+            "translit": "нихнаи́м",
+            "audio": "/audio/nifal-5-surrender-form-present-mp.mp3"
           },
           "fp": {
             "he": "נכנעות",
             "niqqud": "נִכְנָעוֹת",
-            "translit": "нихнао́т"
+            "translit": "нихнао́т",
+            "audio": "/audio/nifal-5-surrender-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נכנעתי",
             "niqqud": "נִכְנַעְתִּי",
-            "translit": "нихна́ти"
+            "translit": "нихна́ти",
+            "audio": "/audio/nifal-5-surrender-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נכנעת",
             "niqqud": "נִכְנַעְתָּ",
-            "translit": "нихна́та"
+            "translit": "нихна́та",
+            "audio": "/audio/nifal-5-surrender-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נכנעת",
             "niqqud": "נִכְנַעַתְּ",
-            "translit": "нихна́ат"
+            "translit": "нихна́ат",
+            "audio": "/audio/nifal-5-surrender-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נכנע",
             "niqqud": "נִכְנַע",
-            "translit": "нихна́"
+            "translit": "нихна́",
+            "audio": "/audio/nifal-5-surrender-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נכנעה",
             "niqqud": "נִכְנְעָה",
-            "translit": "нихнеа́"
+            "translit": "нихнеа́",
+            "audio": "/audio/nifal-5-surrender-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נכנענו",
             "niqqud": "נִכְנַעְנוּ",
-            "translit": "нихна́ну"
+            "translit": "нихна́ну",
+            "audio": "/audio/nifal-5-surrender-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נכנעתם",
             "niqqud": "נִכְנַעְתֶּם",
-            "translit": "нихнате́м"
+            "translit": "нихнате́м",
+            "audio": "/audio/nifal-5-surrender-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נכנעתן",
             "niqqud": "נִכְנַעְתֶּן",
-            "translit": "нихнате́н"
+            "translit": "нихнате́н",
+            "audio": "/audio/nifal-5-surrender-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נכנעו",
             "niqqud": "נִכְנְעוּ",
-            "translit": "нихнеу́"
+            "translit": "нихнеу́",
+            "audio": "/audio/nifal-5-surrender-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אכנע",
             "niqqud": "אֶכָּנַע",
-            "translit": "экана́"
+            "translit": "экана́",
+            "audio": "/audio/nifal-5-surrender-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיכנע",
             "niqqud": "תִּיכָּנַע",
-            "translit": "тикана́"
+            "translit": "тикана́",
+            "audio": "/audio/nifal-5-surrender-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תיכנעי",
             "niqqud": "תִּיכָּנְעִי",
-            "translit": "тикани́"
+            "translit": "тикани́",
+            "audio": "/audio/nifal-5-surrender-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ייכנע",
             "niqqud": "יִיכָּנַע",
-            "translit": "икана́"
+            "translit": "икана́",
+            "audio": "/audio/nifal-5-surrender-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיכנע",
             "niqqud": "תִּיכָּנַע",
-            "translit": "тикана́"
+            "translit": "тикана́",
+            "audio": "/audio/nifal-5-surrender-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניכנע",
             "niqqud": "נִיכָּנַע",
-            "translit": "никана́"
+            "translit": "никана́",
+            "audio": "/audio/nifal-5-surrender-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תיכנעו",
             "niqqud": "תִּיכָּנְעוּ",
-            "translit": "тикану́"
+            "translit": "тикану́",
+            "audio": "/audio/nifal-5-surrender-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תיכנענה",
             "niqqud": "תִּיכָּנַעְנָה",
-            "translit": "тикана́на"
+            "translit": "тикана́на",
+            "audio": "/audio/nifal-5-surrender-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ייכנעו",
             "niqqud": "יִיכָּנְעוּ",
-            "translit": "икану́"
+            "translit": "икану́",
+            "audio": "/audio/nifal-5-surrender-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ייכנענה",
             "niqqud": "יִיכָּנַעְנָה",
-            "translit": "икана́на"
+            "translit": "икана́на",
+            "audio": "/audio/nifal-5-surrender-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "היכנע",
             "niqqud": "הִיכָּנַע",
-            "translit": "хикана́"
+            "translit": "хикана́",
+            "audio": "/audio/nifal-5-surrender-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "היכנעי",
             "niqqud": "הִיכָּנְעִי",
-            "translit": "хикани́"
+            "translit": "хикани́",
+            "audio": "/audio/nifal-5-surrender-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "היכנעו",
             "niqqud": "הִיכָּנְעוּ",
-            "translit": "хикану́"
+            "translit": "хикану́",
+            "audio": "/audio/nifal-5-surrender-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "היכנענה",
             "niqqud": "הִיכָּנַעְנָה",
-            "translit": "хикана́на"
+            "translit": "хикана́на",
+            "audio": "/audio/nifal-5-surrender-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-surrender.webp"
+      "image": "/words/nifal-5-surrender.webp",
+      "audio": "/audio/nifal-5-surrender.mp3"
     },
     {
       "id": "nifal-5-caught",
@@ -1482,7 +1710,8 @@
       "example": {
         "he": "הגנב תמיד נתפס",
         "translit": "хаганав тамид нитпас",
-        "ru": "Вор всегда попадается"
+        "ru": "Вор всегда попадается",
+        "audio": "/audio/nifal-5-caught-phrase.mp3"
       },
       "verb": {
         "binyan": "nifal",
@@ -1491,126 +1720,150 @@
           "ms": {
             "he": "נתפס",
             "niqqud": "נִתְפָּס",
-            "translit": "нитпа́с"
+            "translit": "нитпа́с",
+            "audio": "/audio/nifal-5-caught-form-present-ms.mp3"
           },
           "fs": {
             "he": "נתפסת",
             "niqqud": "נִתְפֶּסֶת",
-            "translit": "нитпе́сет"
+            "translit": "нитпе́сет",
+            "audio": "/audio/nifal-5-caught-form-present-fs.mp3"
           },
           "mp": {
             "he": "נתפסים",
             "niqqud": "נִתְפָּסִים",
-            "translit": "нитпаси́м"
+            "translit": "нитпаси́м",
+            "audio": "/audio/nifal-5-caught-form-present-mp.mp3"
           },
           "fp": {
             "he": "נתפסות",
             "niqqud": "נִתְפָּסוֹת",
-            "translit": "нитпасо́т"
+            "translit": "нитпасо́т",
+            "audio": "/audio/nifal-5-caught-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נתפסתי",
             "niqqud": "נִתְפַּסְתִּי",
-            "translit": "нитпа́сти"
+            "translit": "нитпа́сти",
+            "audio": "/audio/nifal-5-caught-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נתפסת",
             "niqqud": "נִתְפַּסְתָּ",
-            "translit": "нитпа́ста"
+            "translit": "нитпа́ста",
+            "audio": "/audio/nifal-5-caught-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נתפסת",
             "niqqud": "נִתְפַּסְתְּ",
-            "translit": "нитпа́ст"
+            "translit": "нитпа́ст",
+            "audio": "/audio/nifal-5-caught-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נתפס",
             "niqqud": "נִתְפַּס",
-            "translit": "нитпа́с"
+            "translit": "нитпа́с",
+            "audio": "/audio/nifal-5-caught-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נתפסה",
             "niqqud": "נִתְפְּסָה",
-            "translit": "нитпеса́"
+            "translit": "нитпеса́",
+            "audio": "/audio/nifal-5-caught-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נתפסנו",
             "niqqud": "נִתְפַּסְנוּ",
-            "translit": "нитпа́сну"
+            "translit": "нитпа́сну",
+            "audio": "/audio/nifal-5-caught-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נתפסתם",
             "niqqud": "נִתְפַּסְתֶּם",
-            "translit": "нитпасте́м"
+            "translit": "нитпасте́м",
+            "audio": "/audio/nifal-5-caught-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נתפסתן",
             "niqqud": "נִתְפַּסְתֶּן",
-            "translit": "нитпасте́н"
+            "translit": "нитпасте́н",
+            "audio": "/audio/nifal-5-caught-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נתפסו",
             "niqqud": "נִתְפְּסוּ",
-            "translit": "нитпесу́"
+            "translit": "нитпесу́",
+            "audio": "/audio/nifal-5-caught-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתפס",
             "niqqud": "אֶתָּפֵס",
-            "translit": "этафе́с"
+            "translit": "этафе́с",
+            "audio": "/audio/nifal-5-caught-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תיתפס",
             "niqqud": "תִּיתָּפֵס",
-            "translit": "титафе́с"
+            "translit": "титафе́с",
+            "audio": "/audio/nifal-5-caught-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תיתפסי",
             "niqqud": "תִּיתָּפְסִי",
-            "translit": "титафси́"
+            "translit": "титафси́",
+            "audio": "/audio/nifal-5-caught-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ייתפס",
             "niqqud": "יִיתָּפֵס",
-            "translit": "итафе́с"
+            "translit": "итафе́с",
+            "audio": "/audio/nifal-5-caught-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תיתפס",
             "niqqud": "תִּיתָּפֵס",
-            "translit": "титафе́с"
+            "translit": "титафе́с",
+            "audio": "/audio/nifal-5-caught-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ניתפס",
             "niqqud": "נִיתָּפֵס",
-            "translit": "нитафе́с"
+            "translit": "нитафе́с",
+            "audio": "/audio/nifal-5-caught-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תיתפסו",
             "niqqud": "תִּיתָּפְסוּ",
-            "translit": "титафсу́"
+            "translit": "титафсу́",
+            "audio": "/audio/nifal-5-caught-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תיתפסנה",
             "niqqud": "תִּיתָּפַסְנָה",
-            "translit": "титафа́сна"
+            "translit": "титафа́сна",
+            "audio": "/audio/nifal-5-caught-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ייתפסו",
             "niqqud": "יִיתָּפְסוּ",
-            "translit": "итафсу́"
+            "translit": "итафсу́",
+            "audio": "/audio/nifal-5-caught-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ייתפסנה",
             "niqqud": "יִיתָּפַסְנָה",
-            "translit": "итафа́сна"
+            "translit": "итафа́сна",
+            "audio": "/audio/nifal-5-caught-form-future-3fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/nifal-5-caught.webp"
+      "image": "/words/nifal-5-caught.webp",
+      "audio": "/audio/nifal-5-caught.mp3"
     }
   ]
 }

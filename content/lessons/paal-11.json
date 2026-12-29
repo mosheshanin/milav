@@ -1409,8 +1409,10 @@
         "female": {
           "he": "אני גולשת באינטרנט",
           "translit": "ани голешет баинтэрнэт",
-          "ru": "Я сижу в интернете"
-        }
+          "ru": "Я сижу в интернете",
+          "audio": "/audio/paal-11-glide-phrase-f.mp3"
+        },
+        "audio": "/audio/paal-11-glide-phrase-m.mp3"
       },
       "verb": {
         "binyan": "paal",
@@ -1419,148 +1421,176 @@
           "ms": {
             "he": "גולש",
             "niqqud": "גּוֹלֵשׁ",
-            "translit": "голе́ш"
+            "translit": "голе́ш",
+            "audio": "/audio/paal-11-glide-form-present-ms.mp3"
           },
           "fs": {
             "he": "גולשת",
             "niqqud": "גּוֹלֶשֶׁת",
-            "translit": "голе́шет"
+            "translit": "голе́шет",
+            "audio": "/audio/paal-11-glide-form-present-fs.mp3"
           },
           "mp": {
             "he": "גולשים",
             "niqqud": "גּוֹלְשִׁים",
-            "translit": "голши́м"
+            "translit": "голши́м",
+            "audio": "/audio/paal-11-glide-form-present-mp.mp3"
           },
           "fp": {
             "he": "גולשות",
             "niqqud": "גּוֹלְשׁוֹת",
-            "translit": "голшо́т"
+            "translit": "голшо́т",
+            "audio": "/audio/paal-11-glide-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "גלשתי",
             "niqqud": "גָּלַשְׁתִּי",
-            "translit": "гала́шти"
+            "translit": "гала́шти",
+            "audio": "/audio/paal-11-glide-form-past-1s.mp3"
           },
           "2ms": {
             "he": "גלשת",
             "niqqud": "גָּלַשְׁתָּ",
-            "translit": "гала́шта"
+            "translit": "гала́шта",
+            "audio": "/audio/paal-11-glide-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "גלשת",
             "niqqud": "גָּלַשְׁתְּ",
-            "translit": "гала́шт"
+            "translit": "гала́шт",
+            "audio": "/audio/paal-11-glide-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "גלש",
             "niqqud": "גָּלַשׁ",
-            "translit": "гала́ш"
+            "translit": "гала́ш",
+            "audio": "/audio/paal-11-glide-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "גלשה",
             "niqqud": "גָּלְשָׁה",
-            "translit": "галша́"
+            "translit": "галша́",
+            "audio": "/audio/paal-11-glide-form-past-3fs.mp3"
           },
           "1p": {
             "he": "גלשנו",
             "niqqud": "גָּלַשְׁנוּ",
-            "translit": "гала́шну"
+            "translit": "гала́шну",
+            "audio": "/audio/paal-11-glide-form-past-1p.mp3"
           },
           "2mp": {
             "he": "גלשתם",
             "niqqud": "גְּלַשְׁתֶּם",
-            "translit": "глаште́м"
+            "translit": "глаште́м",
+            "audio": "/audio/paal-11-glide-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "גלשתן",
             "niqqud": "גְּלַשְׁתֶּן",
-            "translit": "глаште́н"
+            "translit": "глаште́н",
+            "audio": "/audio/paal-11-glide-form-past-2fp.mp3"
           },
           "3p": {
             "he": "גלשו",
             "niqqud": "גָּלְשׁוּ",
-            "translit": "галшу́"
+            "translit": "галшу́",
+            "audio": "/audio/paal-11-glide-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אגלוש",
             "niqqud": "אֶגְלוֹשׁ",
-            "translit": "эгло́ш"
+            "translit": "эгло́ш",
+            "audio": "/audio/paal-11-glide-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תגלוש",
             "niqqud": "תִּגְלוֹשׁ",
-            "translit": "тигло́ш"
+            "translit": "тигло́ш",
+            "audio": "/audio/paal-11-glide-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תגלשי",
             "niqqud": "תִּגְלְשִׁי",
-            "translit": "тиглеши́"
+            "translit": "тиглеши́",
+            "audio": "/audio/paal-11-glide-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יגלוש",
             "niqqud": "יִגְלוֹשׁ",
-            "translit": "игло́ш"
+            "translit": "игло́ш",
+            "audio": "/audio/paal-11-glide-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תגלוש",
             "niqqud": "תִּגְלוֹשׁ",
-            "translit": "тигло́ш"
+            "translit": "тигло́ш",
+            "audio": "/audio/paal-11-glide-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נגלוש",
             "niqqud": "נִגְלוֹשׁ",
-            "translit": "нигло́ш"
+            "translit": "нигло́ш",
+            "audio": "/audio/paal-11-glide-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תגלשו",
             "niqqud": "תִּגְלְשׁוּ",
-            "translit": "тиглешу́"
+            "translit": "тиглешу́",
+            "audio": "/audio/paal-11-glide-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תגלשנה",
             "niqqud": "תִּגְלֹשְׁנָה",
-            "translit": "тигло́шна"
+            "translit": "тигло́шна",
+            "audio": "/audio/paal-11-glide-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יגלשו",
             "niqqud": "יִגְלְשׁוּ",
-            "translit": "иглешу́"
+            "translit": "иглешу́",
+            "audio": "/audio/paal-11-glide-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יגלשנה",
             "niqqud": "יִגְלֹשְׁנָה",
-            "translit": "игло́шна"
+            "translit": "игло́шна",
+            "audio": "/audio/paal-11-glide-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "גלוש",
             "niqqud": "גְּלוֹשׁ",
-            "translit": "глош"
+            "translit": "глош",
+            "audio": "/audio/paal-11-glide-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "גלשי",
             "niqqud": "גִּלְשִׁי",
-            "translit": "гилши́"
+            "translit": "гилши́",
+            "audio": "/audio/paal-11-glide-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "גלשו",
             "niqqud": "גִּלְשׁוּ",
-            "translit": "гилшу́"
+            "translit": "гилшу́",
+            "audio": "/audio/paal-11-glide-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "גלשנה",
             "niqqud": "גְּלֹשְׁנָה",
-            "translit": "гло́шна"
+            "translit": "гло́шна",
+            "audio": "/audio/paal-11-glide-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/paal-11-glide.webp"
+      "image": "/words/paal-11-glide.webp",
+      "audio": "/audio/paal-11-glide.mp3"
     },
     {
       "id": "paal-11-breathe",
@@ -1576,8 +1606,10 @@
         "female": {
           "he": "אני נושמת עמוק",
           "translit": "ани ношемет амок",
-          "ru": "Я глубоко дышу"
-        }
+          "ru": "Я глубоко дышу",
+          "audio": "/audio/paal-11-breathe-phrase-f.mp3"
+        },
+        "audio": "/audio/paal-11-breathe-phrase-m.mp3"
       },
       "verb": {
         "binyan": "paal",
@@ -1586,148 +1618,176 @@
           "ms": {
             "he": "נושם",
             "niqqud": "נוֹשֵׁם",
-            "translit": "ноше́м"
+            "translit": "ноше́м",
+            "audio": "/audio/paal-11-breathe-form-present-ms.mp3"
           },
           "fs": {
             "he": "נושמת",
             "niqqud": "נוֹשֶׁמֶת",
-            "translit": "ноше́мет"
+            "translit": "ноше́мет",
+            "audio": "/audio/paal-11-breathe-form-present-fs.mp3"
           },
           "mp": {
             "he": "נושמים",
             "niqqud": "נוֹשְׁמִים",
-            "translit": "ношми́м"
+            "translit": "ношми́м",
+            "audio": "/audio/paal-11-breathe-form-present-mp.mp3"
           },
           "fp": {
             "he": "נושמות",
             "niqqud": "נוֹשְׁמוֹת",
-            "translit": "ношмо́т"
+            "translit": "ношмо́т",
+            "audio": "/audio/paal-11-breathe-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "נשמתי",
             "niqqud": "נָשַׁמְתִּי",
-            "translit": "наша́мти"
+            "translit": "наша́мти",
+            "audio": "/audio/paal-11-breathe-form-past-1s.mp3"
           },
           "2ms": {
             "he": "נשמת",
             "niqqud": "נָשַׁמְתָּ",
-            "translit": "наша́мта"
+            "translit": "наша́мта",
+            "audio": "/audio/paal-11-breathe-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "נשמת",
             "niqqud": "נָשַׁמְתְּ",
-            "translit": "наша́мт"
+            "translit": "наша́мт",
+            "audio": "/audio/paal-11-breathe-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "נשם",
             "niqqud": "נָשַׁם",
-            "translit": "наша́м"
+            "translit": "наша́м",
+            "audio": "/audio/paal-11-breathe-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "נשמה",
             "niqqud": "נָשְׁמָה",
-            "translit": "нашма́"
+            "translit": "нашма́",
+            "audio": "/audio/paal-11-breathe-form-past-3fs.mp3"
           },
           "1p": {
             "he": "נשמנו",
             "niqqud": "נָשַׁמְנוּ",
-            "translit": "наша́мну"
+            "translit": "наша́мну",
+            "audio": "/audio/paal-11-breathe-form-past-1p.mp3"
           },
           "2mp": {
             "he": "נשמתם",
             "niqqud": "נְשַׁמְתֶּם",
-            "translit": "нешамте́м"
+            "translit": "нешамте́м",
+            "audio": "/audio/paal-11-breathe-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "נשמתן",
             "niqqud": "נְשַׁמְתֶּן",
-            "translit": "нешамте́н"
+            "translit": "нешамте́н",
+            "audio": "/audio/paal-11-breathe-form-past-2fp.mp3"
           },
           "3p": {
             "he": "נשמו",
             "niqqud": "נָשְׁמוּ",
-            "translit": "нашму́"
+            "translit": "нашму́",
+            "audio": "/audio/paal-11-breathe-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אנשום",
             "niqqud": "אֶנְשׁוֹם",
-            "translit": "эншо́м"
+            "translit": "эншо́м",
+            "audio": "/audio/paal-11-breathe-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תנשום",
             "niqqud": "תִּנְשׁוֹם",
-            "translit": "тиншо́м"
+            "translit": "тиншо́м",
+            "audio": "/audio/paal-11-breathe-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תנשמי",
             "niqqud": "תִּנְשְׁמִי",
-            "translit": "тиншеми́"
+            "translit": "тиншеми́",
+            "audio": "/audio/paal-11-breathe-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ינשום",
             "niqqud": "יִנְשׁוֹם",
-            "translit": "йиншо́м"
+            "translit": "йиншо́м",
+            "audio": "/audio/paal-11-breathe-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תנשום",
             "niqqud": "תִּנְשׁוֹם",
-            "translit": "тиншо́м"
+            "translit": "тиншо́м",
+            "audio": "/audio/paal-11-breathe-form-future-3fs.mp3"
           },
           "1p": {
             "he": "ננשום",
             "niqqud": "נִנְשׁוֹם",
-            "translit": "ниншо́м"
+            "translit": "ниншо́м",
+            "audio": "/audio/paal-11-breathe-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תנשמו",
             "niqqud": "תִּנְשְׁמוּ",
-            "translit": "тиншему́"
+            "translit": "тиншему́",
+            "audio": "/audio/paal-11-breathe-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תנשומנה",
             "niqqud": "תִּנְשׁוֹמְנָה",
-            "translit": "тиншо́мна"
+            "translit": "тиншо́мна",
+            "audio": "/audio/paal-11-breathe-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ינשמו",
             "niqqud": "יִנְשְׁמוּ",
-            "translit": "йиншему́"
+            "translit": "йиншему́",
+            "audio": "/audio/paal-11-breathe-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תנשומנה",
             "niqqud": "תִּנְשׁוֹמְנָה",
-            "translit": "тиншо́мна"
+            "translit": "тиншо́мна",
+            "audio": "/audio/paal-11-breathe-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "נשום",
             "niqqud": "נְשׁוֹם",
-            "translit": "нешо́м"
+            "translit": "нешо́м",
+            "audio": "/audio/paal-11-breathe-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "נשמי",
             "niqqud": "נִשְׁמִי",
-            "translit": "нишми́"
+            "translit": "нишми́",
+            "audio": "/audio/paal-11-breathe-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "נשמו",
             "niqqud": "נִשְׁמוּ",
-            "translit": "нишму́"
+            "translit": "нишму́",
+            "audio": "/audio/paal-11-breathe-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "נשומנה",
             "niqqud": "נְשׁוֹמְנָה",
-            "translit": "нешо́мна"
+            "translit": "нешо́мна",
+            "audio": "/audio/paal-11-breathe-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/paal-11-breathe.webp"
+      "image": "/words/paal-11-breathe.webp",
+      "audio": "/audio/paal-11-breathe.mp3"
     },
     {
       "id": "paal-11-grow",
@@ -1738,7 +1798,8 @@
       "example": {
         "he": "הילד גודל מהר",
         "translit": "хайелед годел махер",
-        "ru": "Ребёнок быстро растёт"
+        "ru": "Ребёнок быстро растёт",
+        "audio": "/audio/paal-11-grow-phrase.mp3"
       },
       "verb": {
         "binyan": "paal",
@@ -1747,148 +1808,176 @@
           "ms": {
             "he": "גודל",
             "niqqud": "גּוֹדֵל",
-            "translit": "годе́л"
+            "translit": "годе́л",
+            "audio": "/audio/paal-11-grow-form-present-ms.mp3"
           },
           "fs": {
             "he": "גודלת",
             "niqqud": "גּוֹדֶלֶת",
-            "translit": "годе́лет"
+            "translit": "годе́лет",
+            "audio": "/audio/paal-11-grow-form-present-fs.mp3"
           },
           "mp": {
             "he": "גודלים",
             "niqqud": "גּוֹדְלִים",
-            "translit": "годли́м"
+            "translit": "годли́м",
+            "audio": "/audio/paal-11-grow-form-present-mp.mp3"
           },
           "fp": {
             "he": "גודלות",
             "niqqud": "גּוֹדְלוֹת",
-            "translit": "годло́т"
+            "translit": "годло́т",
+            "audio": "/audio/paal-11-grow-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "גדלתי",
             "niqqud": "גָּדַלְתִּי",
-            "translit": "гада́лти"
+            "translit": "гада́лти",
+            "audio": "/audio/paal-11-grow-form-past-1s.mp3"
           },
           "2ms": {
             "he": "גדלת",
             "niqqud": "גָּדַלְתָּ",
-            "translit": "гада́лта"
+            "translit": "гада́лта",
+            "audio": "/audio/paal-11-grow-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "גדלת",
             "niqqud": "גָּדַלְתְּ",
-            "translit": "гада́лт"
+            "translit": "гада́лт",
+            "audio": "/audio/paal-11-grow-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "גדל",
             "niqqud": "גָּדַל",
-            "translit": "гада́л"
+            "translit": "гада́л",
+            "audio": "/audio/paal-11-grow-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "גדלה",
             "niqqud": "גָּדְלָה",
-            "translit": "гадла́"
+            "translit": "гадла́",
+            "audio": "/audio/paal-11-grow-form-past-3fs.mp3"
           },
           "1p": {
             "he": "גדלנו",
             "niqqud": "גָּדַלְנוּ",
-            "translit": "гада́лну"
+            "translit": "гада́лну",
+            "audio": "/audio/paal-11-grow-form-past-1p.mp3"
           },
           "2mp": {
             "he": "גדלתם",
             "niqqud": "גְּדַלְתֶּם",
-            "translit": "гдалте́м"
+            "translit": "гдалте́м",
+            "audio": "/audio/paal-11-grow-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "גדלתן",
             "niqqud": "גְּדַלְתֶּן",
-            "translit": "гдалте́н"
+            "translit": "гдалте́н",
+            "audio": "/audio/paal-11-grow-form-past-2fp.mp3"
           },
           "3p": {
             "he": "גדלו",
             "niqqud": "גָּדְלוּ",
-            "translit": "гадлу́"
+            "translit": "гадлу́",
+            "audio": "/audio/paal-11-grow-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אגדול",
             "niqqud": "אֶגְדּוֹל",
-            "translit": "эгдо́л"
+            "translit": "эгдо́л",
+            "audio": "/audio/paal-11-grow-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תגדול",
             "niqqud": "תִּגְדּוֹל",
-            "translit": "тигдо́л"
+            "translit": "тигдо́л",
+            "audio": "/audio/paal-11-grow-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תגדלי",
             "niqqud": "תִּגְדְּלִי",
-            "translit": "тигдели́"
+            "translit": "тигдели́",
+            "audio": "/audio/paal-11-grow-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יגדול",
             "niqqud": "יִגְדּוֹל",
-            "translit": "игдо́л"
+            "translit": "игдо́л",
+            "audio": "/audio/paal-11-grow-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תגדול",
             "niqqud": "תִּגְדּוֹל",
-            "translit": "тигдо́л"
+            "translit": "тигдо́л",
+            "audio": "/audio/paal-11-grow-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נגדול",
             "niqqud": "נִגְדּוֹל",
-            "translit": "нигдо́л"
+            "translit": "нигдо́л",
+            "audio": "/audio/paal-11-grow-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תגדלו",
             "niqqud": "תִּגְדְּלוּ",
-            "translit": "тигделу́"
+            "translit": "тигделу́",
+            "audio": "/audio/paal-11-grow-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תגדלנה",
             "niqqud": "תִּגְדֹּלְנָה",
-            "translit": "тигдо́лна"
+            "translit": "тигдо́лна",
+            "audio": "/audio/paal-11-grow-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יגדלו",
             "niqqud": "יִגְדְּלוּ",
-            "translit": "игделу́"
+            "translit": "игделу́",
+            "audio": "/audio/paal-11-grow-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יגדלנה",
             "niqqud": "יִגְדֹּלְנָה",
-            "translit": "игдо́лна"
+            "translit": "игдо́лна",
+            "audio": "/audio/paal-11-grow-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "גדול",
             "niqqud": "גְּדוֹל",
-            "translit": "гдол"
+            "translit": "гдол",
+            "audio": "/audio/paal-11-grow-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "גדלי",
             "niqqud": "גִּדְלִי",
-            "translit": "гидли́"
+            "translit": "гидли́",
+            "audio": "/audio/paal-11-grow-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "גדלו",
             "niqqud": "גִּדְלוּ",
-            "translit": "гидлу́"
+            "translit": "гидлу́",
+            "audio": "/audio/paal-11-grow-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "גדלנה",
             "niqqud": "גְּדֹלְנָה",
-            "translit": "гдо́лна"
+            "translit": "гдо́лна",
+            "audio": "/audio/paal-11-grow-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/paal-11-grow.webp"
+      "image": "/words/paal-11-grow.webp",
+      "audio": "/audio/paal-11-grow.mp3"
     }
   ]
 }

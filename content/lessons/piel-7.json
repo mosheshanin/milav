@@ -1601,8 +1601,10 @@
         "female": {
           "he": "אני מתרגמת לעברית",
           "translit": "ани метаргемет леиврит",
-          "ru": "Я перевожу на иврит"
-        }
+          "ru": "Я перевожу на иврит",
+          "audio": "/audio/piel-7-translate-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-7-translate-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1611,148 +1613,176 @@
           "ms": {
             "he": "מתרגם",
             "niqqud": "מְתַרְגֵּם",
-            "translit": "метарге́м"
+            "translit": "метарге́м",
+            "audio": "/audio/piel-7-translate-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתרגמת",
             "niqqud": "מְתַרְגֶּמֶת",
-            "translit": "метарге́мет"
+            "translit": "метарге́мет",
+            "audio": "/audio/piel-7-translate-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתרגמים",
             "niqqud": "מְתַרְגְּמִים",
-            "translit": "метаргеми́м"
+            "translit": "метаргеми́м",
+            "audio": "/audio/piel-7-translate-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתרגמות",
             "niqqud": "מְתַרְגְּמוֹת",
-            "translit": "метаргемо́т"
+            "translit": "метаргемо́т",
+            "audio": "/audio/piel-7-translate-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "תרגמתי",
             "niqqud": "תִּרְגַּמְתִּי",
-            "translit": "тирга́мти"
+            "translit": "тирга́мти",
+            "audio": "/audio/piel-7-translate-form-past-1s.mp3"
           },
           "2ms": {
             "he": "תרגמת",
             "niqqud": "תִּרְגַּמְתָּ",
-            "translit": "тирга́мта"
+            "translit": "тирга́мта",
+            "audio": "/audio/piel-7-translate-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "תרגמת",
             "niqqud": "תִּרְגַּמְתְּ",
-            "translit": "тирга́мт"
+            "translit": "тирга́мт",
+            "audio": "/audio/piel-7-translate-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "תרגם",
             "niqqud": "תִּרְגֵּם",
-            "translit": "тирге́м"
+            "translit": "тирге́м",
+            "audio": "/audio/piel-7-translate-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "תרגמה",
             "niqqud": "תִּרְגְּמָה",
-            "translit": "тиргема́"
+            "translit": "тиргема́",
+            "audio": "/audio/piel-7-translate-form-past-3fs.mp3"
           },
           "1p": {
             "he": "תרגמנו",
             "niqqud": "תִּרְגַּמְנוּ",
-            "translit": "тирга́мну"
+            "translit": "тирга́мну",
+            "audio": "/audio/piel-7-translate-form-past-1p.mp3"
           },
           "2mp": {
             "he": "תרגמתם",
             "niqqud": "תִּרְגַּמְתֶּם",
-            "translit": "тиргамте́м"
+            "translit": "тиргамте́м",
+            "audio": "/audio/piel-7-translate-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "תרגמתן",
             "niqqud": "תִּרְגַּמְתֶּן",
-            "translit": "тиргамте́н"
+            "translit": "тиргамте́н",
+            "audio": "/audio/piel-7-translate-form-past-2fp.mp3"
           },
           "3p": {
             "he": "תרגמו",
             "niqqud": "תִּרְגְּמוּ",
-            "translit": "тиргему́"
+            "translit": "тиргему́",
+            "audio": "/audio/piel-7-translate-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתרגם",
             "niqqud": "אֲתַרְגֵּם",
-            "translit": "атарге́м"
+            "translit": "атарге́м",
+            "audio": "/audio/piel-7-translate-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתרגם",
             "niqqud": "תְּתַרְגֵּם",
-            "translit": "тетарге́м"
+            "translit": "тетарге́м",
+            "audio": "/audio/piel-7-translate-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתרגמי",
             "niqqud": "תְּתַרְגְּמִי",
-            "translit": "тетаргеми́"
+            "translit": "тетаргеми́",
+            "audio": "/audio/piel-7-translate-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתרגם",
             "niqqud": "יְתַרְגֵּם",
-            "translit": "йетарге́м"
+            "translit": "йетарге́м",
+            "audio": "/audio/piel-7-translate-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתרגם",
             "niqqud": "תְּתַרְגֵּם",
-            "translit": "тетарге́м"
+            "translit": "тетарге́м",
+            "audio": "/audio/piel-7-translate-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתרגם",
             "niqqud": "נְתַרְגֵּם",
-            "translit": "нетарге́м"
+            "translit": "нетарге́м",
+            "audio": "/audio/piel-7-translate-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתרגמו",
             "niqqud": "תְּתַרְגְּמוּ",
-            "translit": "тетаргему́"
+            "translit": "тетаргему́",
+            "audio": "/audio/piel-7-translate-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתרגמנה",
             "niqqud": "תְּתַרְגֵּמְנָה",
-            "translit": "тетарге́мна"
+            "translit": "тетарге́мна",
+            "audio": "/audio/piel-7-translate-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתרגמו",
             "niqqud": "יְתַרְגְּמוּ",
-            "translit": "йетаргему́"
+            "translit": "йетаргему́",
+            "audio": "/audio/piel-7-translate-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תתרגמנה",
             "niqqud": "תְּתַרְגֵּמְנָה",
-            "translit": "тетарге́мна"
+            "translit": "тетарге́мна",
+            "audio": "/audio/piel-7-translate-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "תרגם",
             "niqqud": "תַּרְגֵּם",
-            "translit": "тарге́м"
+            "translit": "тарге́м",
+            "audio": "/audio/piel-7-translate-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "תרגמי",
             "niqqud": "תַּרְגְּמִי",
-            "translit": "таргеми́"
+            "translit": "таргеми́",
+            "audio": "/audio/piel-7-translate-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "תרגמו",
             "niqqud": "תַּרְגְּמוּ",
-            "translit": "таргему́"
+            "translit": "таргему́",
+            "audio": "/audio/piel-7-translate-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "תרגמנה",
             "niqqud": "תַּרְגֵּמְנָה",
-            "translit": "тарге́мна"
+            "translit": "тарге́мна",
+            "audio": "/audio/piel-7-translate-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-7-translate.webp"
+      "image": "/words/piel-7-translate.webp",
+      "audio": "/audio/piel-7-translate.mp3"
     },
     {
       "id": "piel-7-mark",
@@ -1768,8 +1798,10 @@
         "female": {
           "he": "אני מסמנת תשובה",
           "translit": "ани месаменет тшува",
-          "ru": "Я отмечаю ответ"
-        }
+          "ru": "Я отмечаю ответ",
+          "audio": "/audio/piel-7-mark-phrase-f.mp3"
+        },
+        "audio": "/audio/piel-7-mark-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1778,148 +1810,176 @@
           "ms": {
             "he": "מסמן",
             "niqqud": "מְסַמֵּן",
-            "translit": "месаме́н"
+            "translit": "месаме́н",
+            "audio": "/audio/piel-7-mark-form-present-ms.mp3"
           },
           "fs": {
             "he": "מסמנת",
             "niqqud": "מְסַמֶּנֶת",
-            "translit": "месаме́нет"
+            "translit": "месаме́нет",
+            "audio": "/audio/piel-7-mark-form-present-fs.mp3"
           },
           "mp": {
             "he": "מסמנים",
             "niqqud": "מְסַמְּנִים",
-            "translit": "месамени́м"
+            "translit": "месамени́м",
+            "audio": "/audio/piel-7-mark-form-present-mp.mp3"
           },
           "fp": {
             "he": "מסמנות",
             "niqqud": "מְסַמְּנוֹת",
-            "translit": "месамено́т"
+            "translit": "месамено́т",
+            "audio": "/audio/piel-7-mark-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "סימנתי",
             "niqqud": "סִימַּנְתִּי",
-            "translit": "сима́нти"
+            "translit": "сима́нти",
+            "audio": "/audio/piel-7-mark-form-past-1s.mp3"
           },
           "2ms": {
             "he": "סימנת",
             "niqqud": "סִימַּנְתָּ",
-            "translit": "сима́нта"
+            "translit": "сима́нта",
+            "audio": "/audio/piel-7-mark-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "סימנת",
             "niqqud": "סִימַּנְתְּ",
-            "translit": "сима́нт"
+            "translit": "сима́нт",
+            "audio": "/audio/piel-7-mark-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "סימן",
             "niqqud": "סִימֵּן",
-            "translit": "симе́н"
+            "translit": "симе́н",
+            "audio": "/audio/piel-7-mark-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "סימנה",
             "niqqud": "סִימְּנָה",
-            "translit": "симена́"
+            "translit": "симена́",
+            "audio": "/audio/piel-7-mark-form-past-3fs.mp3"
           },
           "1p": {
             "he": "סימנו",
             "niqqud": "סִימַּנּוּ",
-            "translit": "сима́ну"
+            "translit": "сима́ну",
+            "audio": "/audio/piel-7-mark-form-past-1p.mp3"
           },
           "2mp": {
             "he": "סימנתם",
             "niqqud": "סִימַּנְתֶּם",
-            "translit": "симанте́м"
+            "translit": "симанте́м",
+            "audio": "/audio/piel-7-mark-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "סימנתן",
             "niqqud": "סִימַּנְתֶּן",
-            "translit": "симанте́н"
+            "translit": "симанте́н",
+            "audio": "/audio/piel-7-mark-form-past-2fp.mp3"
           },
           "3p": {
             "he": "סימנו",
             "niqqud": "סִימְּנוּ",
-            "translit": "симену́"
+            "translit": "симену́",
+            "audio": "/audio/piel-7-mark-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אסמן",
             "niqqud": "אֲסַמֵּן",
-            "translit": "асаме́н"
+            "translit": "асаме́н",
+            "audio": "/audio/piel-7-mark-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תסמן",
             "niqqud": "תְּסַמֵּן",
-            "translit": "тесаме́н"
+            "translit": "тесаме́н",
+            "audio": "/audio/piel-7-mark-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תסמני",
             "niqqud": "תְּסַמְּנִי",
-            "translit": "тесамени́"
+            "translit": "тесамени́",
+            "audio": "/audio/piel-7-mark-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יסמן",
             "niqqud": "יְסַמֵּן",
-            "translit": "йесаме́н"
+            "translit": "йесаме́н",
+            "audio": "/audio/piel-7-mark-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תסמן",
             "niqqud": "תְּסַמֵּן",
-            "translit": "тесаме́н"
+            "translit": "тесаме́н",
+            "audio": "/audio/piel-7-mark-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נסמן",
             "niqqud": "נְסַמֵּן",
-            "translit": "несаме́н"
+            "translit": "несаме́н",
+            "audio": "/audio/piel-7-mark-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תסמנו",
             "niqqud": "תְּסַמְּנוּ",
-            "translit": "тесамену́"
+            "translit": "тесамену́",
+            "audio": "/audio/piel-7-mark-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תסמנה",
             "niqqud": "תְּסַמֵּנָּה",
-            "translit": "тесаме́на"
+            "translit": "тесаме́на",
+            "audio": "/audio/piel-7-mark-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יסמנו",
             "niqqud": "יְסַמְּנוּ",
-            "translit": "йесамену́"
+            "translit": "йесамену́",
+            "audio": "/audio/piel-7-mark-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תסמנה",
             "niqqud": "תְּסַמֵּנָּה",
-            "translit": "тесаме́на"
+            "translit": "тесаме́на",
+            "audio": "/audio/piel-7-mark-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "סמן",
             "niqqud": "סַמֵּן",
-            "translit": "саме́н"
+            "translit": "саме́н",
+            "audio": "/audio/piel-7-mark-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "סמני",
             "niqqud": "סַמְּנִי",
-            "translit": "самени́"
+            "translit": "самени́",
+            "audio": "/audio/piel-7-mark-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "סמנו",
             "niqqud": "סַמְּנוּ",
-            "translit": "самену́"
+            "translit": "самену́",
+            "audio": "/audio/piel-7-mark-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "סמנה",
             "niqqud": "סַמֵּנָּה",
-            "translit": "саме́на"
+            "translit": "саме́на",
+            "audio": "/audio/piel-7-mark-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/piel-7-mark.webp"
+      "image": "/words/piel-7-mark.webp",
+      "audio": "/audio/piel-7-mark.mp3"
     }
   ]
 }

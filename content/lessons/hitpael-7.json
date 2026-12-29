@@ -1407,8 +1407,10 @@
         "female": {
           "he": "אני מתמודדת עם לחץ",
           "translit": "ани митмодедет им лахац",
-          "ru": "Я справляюсь с давлением"
-        }
+          "ru": "Я справляюсь с давлением",
+          "audio": "/audio/hitpael-7-cope-phrase-f.mp3"
+        },
+        "audio": "/audio/hitpael-7-cope-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -1417,148 +1419,176 @@
           "ms": {
             "he": "מתמודד",
             "niqqud": "מִתְמוֹדֵד",
-            "translit": "митмоде́д"
+            "translit": "митмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתמודדת",
             "niqqud": "מִתְמוֹדֶדֶת",
-            "translit": "митмоде́дет"
+            "translit": "митмоде́дет",
+            "audio": "/audio/hitpael-7-cope-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתמודדים",
             "niqqud": "מִתְמוֹדְדִים",
-            "translit": "митмодеди́м"
+            "translit": "митмодеди́м",
+            "audio": "/audio/hitpael-7-cope-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתמודדות",
             "niqqud": "מִתְמוֹדְדוֹת",
-            "translit": "митмодедо́т"
+            "translit": "митмодедо́т",
+            "audio": "/audio/hitpael-7-cope-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התמודדתי",
             "niqqud": "הִתְמוֹדַדְתִּי",
-            "translit": "хитмода́дти"
+            "translit": "хитмода́дти",
+            "audio": "/audio/hitpael-7-cope-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התמודדת",
             "niqqud": "הִתְמוֹדַדְתָּ",
-            "translit": "хитмода́дта"
+            "translit": "хитмода́дта",
+            "audio": "/audio/hitpael-7-cope-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התמודדת",
             "niqqud": "הִתְמוֹדַדְתְּ",
-            "translit": "хитмода́дт"
+            "translit": "хитмода́дт",
+            "audio": "/audio/hitpael-7-cope-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התמודד",
             "niqqud": "הִתְמוֹדֵד",
-            "translit": "хитмоде́д"
+            "translit": "хитмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התמודדה",
             "niqqud": "הִתְמוֹדְדָה",
-            "translit": "хитмодеда́"
+            "translit": "хитмодеда́",
+            "audio": "/audio/hitpael-7-cope-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התמודדנו",
             "niqqud": "הִתְמוֹדַדְנוּ",
-            "translit": "хитмода́дну"
+            "translit": "хитмода́дну",
+            "audio": "/audio/hitpael-7-cope-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התמודדתם",
             "niqqud": "הִתְמוֹדַדְתֶּם",
-            "translit": "хитмодадте́м"
+            "translit": "хитмодадте́м",
+            "audio": "/audio/hitpael-7-cope-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התמודדתן",
             "niqqud": "הִתְמוֹדַדְתֶּן",
-            "translit": "хитмодадте́н"
+            "translit": "хитмодадте́н",
+            "audio": "/audio/hitpael-7-cope-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התמודדו",
             "niqqud": "הִתְמוֹדְדוּ",
-            "translit": "хитмодеду́"
+            "translit": "хитмодеду́",
+            "audio": "/audio/hitpael-7-cope-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתמודד",
             "niqqud": "אֶתְמוֹדֵד",
-            "translit": "этмоде́д"
+            "translit": "этмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתמודד",
             "niqqud": "תִּתְמוֹדֵד",
-            "translit": "титмоде́д"
+            "translit": "титмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתמודדי",
             "niqqud": "תִּתְמוֹדְדִי",
-            "translit": "титмодеди́"
+            "translit": "титмодеди́",
+            "audio": "/audio/hitpael-7-cope-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתמודד",
             "niqqud": "יִתְמוֹדֵד",
-            "translit": "йитмоде́д"
+            "translit": "йитмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתמודד",
             "niqqud": "תִּתְמוֹדֵד",
-            "translit": "титмоде́д"
+            "translit": "титмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתמודד",
             "niqqud": "נִתְמוֹדֵד",
-            "translit": "нитмоде́д"
+            "translit": "нитмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתמודדו",
             "niqqud": "תִּתְמוֹדְדוּ",
-            "translit": "титмодеду́"
+            "translit": "титмодеду́",
+            "audio": "/audio/hitpael-7-cope-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתמודדנה",
             "niqqud": "תִּתְמוֹדֵדְנָה",
-            "translit": "титмоде́дна"
+            "translit": "титмоде́дна",
+            "audio": "/audio/hitpael-7-cope-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתמודדו",
             "niqqud": "יִתְמוֹדְדוּ",
-            "translit": "йитмодеду́"
+            "translit": "йитмодеду́",
+            "audio": "/audio/hitpael-7-cope-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תתמודדנה",
             "niqqud": "תִּתְמוֹדֵדְנָה",
-            "translit": "титмоде́дна"
+            "translit": "титмоде́дна",
+            "audio": "/audio/hitpael-7-cope-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התמודד",
             "niqqud": "הִתְמוֹדֵד",
-            "translit": "хитмоде́д"
+            "translit": "хитмоде́д",
+            "audio": "/audio/hitpael-7-cope-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התמודדי",
             "niqqud": "הִתְמוֹדְדִי",
-            "translit": "хитмодеди́"
+            "translit": "хитмодеди́",
+            "audio": "/audio/hitpael-7-cope-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התמודדו",
             "niqqud": "הִתְמוֹדְדוּ",
-            "translit": "хитмодеду́"
+            "translit": "хитмодеду́",
+            "audio": "/audio/hitpael-7-cope-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התמודדנה",
             "niqqud": "הִתְמוֹדֵדְנָה",
-            "translit": "хитмоде́дна"
+            "translit": "хитмоде́дна",
+            "audio": "/audio/hitpael-7-cope-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/hitpael-7-cope.webp"
+      "image": "/words/hitpael-7-cope.webp",
+      "audio": "/audio/hitpael-7-cope.mp3"
     },
     {
       "id": "hitpael-7-reside",
@@ -1574,8 +1604,10 @@
         "female": {
           "he": "אני מתגוררת בחיפה",
           "translit": "ани митгоререт бехайфа",
-          "ru": "Я проживаю в Хайфе"
-        }
+          "ru": "Я проживаю в Хайфе",
+          "audio": "/audio/hitpael-7-reside-phrase-f.mp3"
+        },
+        "audio": "/audio/hitpael-7-reside-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -1584,148 +1616,176 @@
           "ms": {
             "he": "מתגורר",
             "niqqud": "מִתְגּוֹרֵר",
-            "translit": "митгоре́р"
+            "translit": "митгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתגוררת",
             "niqqud": "מִתְגּוֹרֶרֶת",
-            "translit": "митгоре́рет"
+            "translit": "митгоре́рет",
+            "audio": "/audio/hitpael-7-reside-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתגוררים",
             "niqqud": "מִתְגּוֹרְרִים",
-            "translit": "митгорери́м"
+            "translit": "митгорери́м",
+            "audio": "/audio/hitpael-7-reside-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתגוררות",
             "niqqud": "מִתְגּוֹרְרוֹת",
-            "translit": "митгореро́т"
+            "translit": "митгореро́т",
+            "audio": "/audio/hitpael-7-reside-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התגוררתי",
             "niqqud": "הִתְגּוֹרַרְתִּי",
-            "translit": "хитгора́рти"
+            "translit": "хитгора́рти",
+            "audio": "/audio/hitpael-7-reside-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התגוררת",
             "niqqud": "הִתְגּוֹרַרְתָּ",
-            "translit": "хитгора́рта"
+            "translit": "хитгора́рта",
+            "audio": "/audio/hitpael-7-reside-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התגוררת",
             "niqqud": "הִתְגּוֹרַרְתְּ",
-            "translit": "хитгора́рт"
+            "translit": "хитгора́рт",
+            "audio": "/audio/hitpael-7-reside-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התגורר",
             "niqqud": "הִתְגּוֹרֵר",
-            "translit": "хитгоре́р"
+            "translit": "хитгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התגוררה",
             "niqqud": "הִתְגּוֹרְרָה",
-            "translit": "хитгорера́"
+            "translit": "хитгорера́",
+            "audio": "/audio/hitpael-7-reside-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התגוררנו",
             "niqqud": "הִתְגּוֹרַרְנוּ",
-            "translit": "хитгора́рну"
+            "translit": "хитгора́рну",
+            "audio": "/audio/hitpael-7-reside-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התגוררתם",
             "niqqud": "הִתְגּוֹרַרְתֶּם",
-            "translit": "хитгорарте́м"
+            "translit": "хитгорарте́м",
+            "audio": "/audio/hitpael-7-reside-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התגוררתן",
             "niqqud": "הִתְגּוֹרַרְתֶּן",
-            "translit": "хитгорарте́н"
+            "translit": "хитгорарте́н",
+            "audio": "/audio/hitpael-7-reside-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התגוררו",
             "niqqud": "הִתְגּוֹרְרוּ",
-            "translit": "хитгореру́"
+            "translit": "хитгореру́",
+            "audio": "/audio/hitpael-7-reside-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתגורר",
             "niqqud": "אֶתְגּוֹרֵר",
-            "translit": "этгоре́р"
+            "translit": "этгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתגורר",
             "niqqud": "תִּתְגּוֹרֵר",
-            "translit": "титгоре́р"
+            "translit": "титгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתגוררי",
             "niqqud": "תִּתְגּוֹרְרִי",
-            "translit": "титгорери́"
+            "translit": "титгорери́",
+            "audio": "/audio/hitpael-7-reside-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתגורר",
             "niqqud": "יִתְגּוֹרֵר",
-            "translit": "йитгоре́р"
+            "translit": "йитгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתגורר",
             "niqqud": "תִּתְגּוֹרֵר",
-            "translit": "титгоре́р"
+            "translit": "титгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתגורר",
             "niqqud": "נִתְגּוֹרֵר",
-            "translit": "нитгоре́р"
+            "translit": "нитгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתגוררו",
             "niqqud": "תִּתְגּוֹרְרוּ",
-            "translit": "титгореру́"
+            "translit": "титгореру́",
+            "audio": "/audio/hitpael-7-reside-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתגוררנה",
             "niqqud": "תִּתְגּוֹרֵרְנָה",
-            "translit": "титгоре́рна"
+            "translit": "титгоре́рна",
+            "audio": "/audio/hitpael-7-reside-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתגוררו",
             "niqqud": "יִתְגּוֹרְרוּ",
-            "translit": "йитгореру́"
+            "translit": "йитгореру́",
+            "audio": "/audio/hitpael-7-reside-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "תתגוררנה",
             "niqqud": "תִּתְגּוֹרֵרְנָה",
-            "translit": "титгоре́рна"
+            "translit": "титгоре́рна",
+            "audio": "/audio/hitpael-7-reside-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התגורר",
             "niqqud": "הִתְגּוֹרֵר",
-            "translit": "хитгоре́р"
+            "translit": "хитгоре́р",
+            "audio": "/audio/hitpael-7-reside-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התגוררי",
             "niqqud": "הִתְגּוֹרְרִי",
-            "translit": "хитгорери́"
+            "translit": "хитгорери́",
+            "audio": "/audio/hitpael-7-reside-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התגוררו",
             "niqqud": "הִתְגּוֹרְרוּ",
-            "translit": "хитгореру́"
+            "translit": "хитгореру́",
+            "audio": "/audio/hitpael-7-reside-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התגוררנה",
             "niqqud": "הִתְגּוֹרֵרְנָה",
-            "translit": "хитгоре́рна"
+            "translit": "хитгоре́рна",
+            "audio": "/audio/hitpael-7-reside-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/hitpael-7-reside.webp"
+      "image": "/words/hitpael-7-reside.webp",
+      "audio": "/audio/hitpael-7-reside.mp3"
     },
     {
       "id": "hitpael-7-compromise",
@@ -1741,8 +1801,10 @@
         "female": {
           "he": "אני מתפשרת בקלות",
           "translit": "ани митпашерет бекалут",
-          "ru": "Я легко иду на компромисс"
-        }
+          "ru": "Я легко иду на компромисс",
+          "audio": "/audio/hitpael-7-compromise-phrase-f.mp3"
+        },
+        "audio": "/audio/hitpael-7-compromise-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -1751,148 +1813,176 @@
           "ms": {
             "he": "מתפשר",
             "niqqud": "מִתְפַּשֵּׁר",
-            "translit": "митпаше́р"
+            "translit": "митпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתפשרת",
             "niqqud": "מִתְפַּשֶּׁרֶת",
-            "translit": "митпаше́рет"
+            "translit": "митпаше́рет",
+            "audio": "/audio/hitpael-7-compromise-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתפשרים",
             "niqqud": "מִתְפַּשְּׁרִים",
-            "translit": "митпашри́м"
+            "translit": "митпашри́м",
+            "audio": "/audio/hitpael-7-compromise-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתפשרות",
             "niqqud": "מִתְפַּשְּׁרוֹת",
-            "translit": "митпашро́т"
+            "translit": "митпашро́т",
+            "audio": "/audio/hitpael-7-compromise-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התפשרתי",
             "niqqud": "הִתְפַּשַּׁרְתִּי",
-            "translit": "хитпаша́рти"
+            "translit": "хитпаша́рти",
+            "audio": "/audio/hitpael-7-compromise-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התפשרת",
             "niqqud": "הִתְפַּשַּׁרְתָּ",
-            "translit": "хитпаша́рта"
+            "translit": "хитпаша́рта",
+            "audio": "/audio/hitpael-7-compromise-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התפשרת",
             "niqqud": "הִתְפַּשַּׁרְתְּ",
-            "translit": "хитпаша́рт"
+            "translit": "хитпаша́рт",
+            "audio": "/audio/hitpael-7-compromise-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התפשר",
             "niqqud": "הִתְפַּשֵּׁר",
-            "translit": "хитпаше́р"
+            "translit": "хитпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התפשרה",
             "niqqud": "הִתְפַּשְּׁרָה",
-            "translit": "хитпашра́"
+            "translit": "хитпашра́",
+            "audio": "/audio/hitpael-7-compromise-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התפשרנו",
             "niqqud": "הִתְפַּשַּׁרְנוּ",
-            "translit": "хитпаша́рну"
+            "translit": "хитпаша́рну",
+            "audio": "/audio/hitpael-7-compromise-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התפשרתם",
             "niqqud": "הִתְפַּשַּׁרְתֶּם",
-            "translit": "хитпашарте́м"
+            "translit": "хитпашарте́м",
+            "audio": "/audio/hitpael-7-compromise-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התפשרתן",
             "niqqud": "הִתְפַּשַּׁרְתֶּן",
-            "translit": "хитпашарте́н"
+            "translit": "хитпашарте́н",
+            "audio": "/audio/hitpael-7-compromise-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התפשרו",
             "niqqud": "הִתְפַּשְּׁרוּ",
-            "translit": "хитпашру́"
+            "translit": "хитпашру́",
+            "audio": "/audio/hitpael-7-compromise-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתפשר",
             "niqqud": "אֶתְפַּשֵּׁר",
-            "translit": "этпаше́р"
+            "translit": "этпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתפשר",
             "niqqud": "תִּתְפַּשֵּׁר",
-            "translit": "титпаше́р"
+            "translit": "титпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתפשרי",
             "niqqud": "תִּתְפַּשְּׁרִי",
-            "translit": "титпашри́"
+            "translit": "титпашри́",
+            "audio": "/audio/hitpael-7-compromise-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתפשר",
             "niqqud": "יִתְפַּשֵּׁר",
-            "translit": "итпаше́р"
+            "translit": "итпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתפשר",
             "niqqud": "תִּתְפַּשֵּׁר",
-            "translit": "титпаше́р"
+            "translit": "титпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתפשר",
             "niqqud": "נִתְפַּשֵּׁר",
-            "translit": "нитпаше́р"
+            "translit": "нитпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתפשרו",
             "niqqud": "תִּתְפַּשְּׁרוּ",
-            "translit": "титпашру́"
+            "translit": "титпашру́",
+            "audio": "/audio/hitpael-7-compromise-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתפשרנה",
             "niqqud": "תִּתְפַּשֵּׁרְנָה",
-            "translit": "титпаше́рна"
+            "translit": "титпаше́рна",
+            "audio": "/audio/hitpael-7-compromise-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתפשרו",
             "niqqud": "יִתְפַּשְּׁרוּ",
-            "translit": "итпашру́"
+            "translit": "итпашру́",
+            "audio": "/audio/hitpael-7-compromise-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתפשרנה",
             "niqqud": "יִתְפַּשֵּׁרְנָה",
-            "translit": "итпаше́рна"
+            "translit": "итпаше́рна",
+            "audio": "/audio/hitpael-7-compromise-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התפשר",
             "niqqud": "הִתְפַּשֵּׁר",
-            "translit": "хитпаше́р"
+            "translit": "хитпаше́р",
+            "audio": "/audio/hitpael-7-compromise-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התפשרי",
             "niqqud": "הִתְפַּשְּׁרִי",
-            "translit": "хитпашри́"
+            "translit": "хитпашри́",
+            "audio": "/audio/hitpael-7-compromise-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התפשרו",
             "niqqud": "הִתְפַּשְּׁרוּ",
-            "translit": "хитпашру́"
+            "translit": "хитпашру́",
+            "audio": "/audio/hitpael-7-compromise-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התפשרנה",
             "niqqud": "הִתְפַּשֵּׁרְנָה",
-            "translit": "хитпаше́рна"
+            "translit": "хитпаше́рна",
+            "audio": "/audio/hitpael-7-compromise-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/hitpael-7-compromise.webp"
+      "image": "/words/hitpael-7-compromise.webp",
+      "audio": "/audio/hitpael-7-compromise.mp3"
     }
   ]
 }
