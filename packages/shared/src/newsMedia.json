@@ -563,5 +563,21 @@
       "height": 1688,
       "bytes": 136262
     }
+  ],
+  "2026-12-29-nature-family-lessons": [
+    {
+      "file": "news/2026-12-29-nature-family-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 156751
+    },
+    {
+      "file": "news/2026-12-29-nature-family-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 126700
+    }
   ]
 }
