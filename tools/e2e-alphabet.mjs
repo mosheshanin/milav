@@ -240,7 +240,10 @@ await page.click('[data-testid="celebration-close"]');
 await page.waitForSelector('[data-testid="celebration"]', { state: "detached" });
 await page.click('[data-testid="quiz-home"]');
 await revealLesson(page, lesson.id);
-await page.waitForTimeout(500);
+// Главная сначала показывает сохранённое и обновляется ответом сервера: ждём отметку, а не фиксированную паузу (29.12.2026).
+await page
+  .waitForSelector(`[data-testid="lesson-quiz-${lesson.id}"][data-passed="1"]`, { timeout: 15000 })
+  .catch(() => {});
 await shot(page, "12-home-after");
 check(
   (await page.getAttribute(`[data-testid="lesson-quiz-${lesson.id}"]`, "data-passed")) === "1",
