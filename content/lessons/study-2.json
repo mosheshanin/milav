@@ -18,10 +18,12 @@
       "example": {
         "he": "היא לומדת באוניברסיטה",
         "translit": "хи ломедет бауниверсита",
-        "ru": "Она учится в университете"
+        "ru": "Она учится в университете",
+        "audio": "/audio/study-2-university-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-university.webp"
+      "image": "/words/study-2-university.webp",
+      "audio": "/audio/study-2-university.mp3"
     },
     {
       "id": "study-2-college",
@@ -33,10 +35,12 @@
       "example": {
         "he": "המכללה קרובה לבית",
         "translit": "хамихляла крова лабайт",
-        "ru": "Колледж близко к дому"
+        "ru": "Колледж близко к дому",
+        "audio": "/audio/study-2-college-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-college.webp"
+      "image": "/words/study-2-college.webp",
+      "audio": "/audio/study-2-college.mp3"
     },
     {
       "id": "study-2-course",
@@ -48,10 +52,12 @@
       "example": {
         "he": "יש קורס עברית",
         "translit": "йеш курс иврит",
-        "ru": "Есть курс иврита"
+        "ru": "Есть курс иврита",
+        "audio": "/audio/study-2-course-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-course.webp"
+      "image": "/words/study-2-course.webp",
+      "audio": "/audio/study-2-course.mp3"
     },
     {
       "id": "study-2-student",
@@ -63,10 +69,12 @@
       "example": {
         "he": "הוא סטודנט חדש",
         "translit": "ху студэнт хадаш",
-        "ru": "Он новый студент"
+        "ru": "Он новый студент",
+        "audio": "/audio/study-2-student-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-student.webp"
+      "image": "/words/study-2-student.webp",
+      "audio": "/audio/study-2-student.mp3"
     },
     {
       "id": "study-2-lecturer",
@@ -78,10 +86,12 @@
       "example": {
         "he": "המרצה מדבר מהר",
         "translit": "хамарцэ медабэр махэр",
-        "ru": "Лектор говорит быстро"
+        "ru": "Лектор говорит быстро",
+        "audio": "/audio/study-2-lecturer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-lecturer.webp"
+      "image": "/words/study-2-lecturer.webp",
+      "audio": "/audio/study-2-lecturer.mp3"
     },
     {
       "id": "study-2-lecture",
@@ -93,10 +103,12 @@
       "example": {
         "he": "ההרצאה מעניינת",
         "translit": "хахарцаа меаньенет",
-        "ru": "Лекция интересная"
+        "ru": "Лекция интересная",
+        "audio": "/audio/study-2-lecture-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-lecture.webp"
+      "image": "/words/study-2-lecture.webp",
+      "audio": "/audio/study-2-lecture.mp3"
     },
     {
       "id": "study-2-homework",
@@ -108,10 +120,12 @@
       "example": {
         "he": "יש הרבה שיעורי בית",
         "translit": "йеш харбэ шиурей баит",
-        "ru": "Много домашнего задания"
+        "ru": "Много домашнего задания",
+        "audio": "/audio/study-2-homework-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-homework.webp"
+      "image": "/words/study-2-homework.webp",
+      "audio": "/audio/study-2-homework.mp3"
     },
     {
       "id": "study-2-exercise",
@@ -123,10 +137,12 @@
       "example": {
         "he": "זה תרגיל קל",
         "translit": "зэ таргиль каль",
-        "ru": "Это лёгкое упражнение"
+        "ru": "Это лёгкое упражнение",
+        "audio": "/audio/study-2-exercise-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-exercise.webp"
+      "image": "/words/study-2-exercise.webp",
+      "audio": "/audio/study-2-exercise.mp3"
     },
     {
       "id": "study-2-grade",
@@ -138,10 +154,12 @@
       "example": {
         "he": "קיבלתי ציון טוב",
         "translit": "кибальти циюн тов",
-        "ru": "Мне поставили хорошую оценку"
+        "ru": "Мне поставили хорошую оценку",
+        "audio": "/audio/study-2-grade-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-grade.webp"
+      "image": "/words/study-2-grade.webp",
+      "audio": "/audio/study-2-grade.mp3"
     },
     {
       "id": "study-2-degree",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש לו תואר",
         "translit": "йеш ло тоар",
-        "ru": "У него есть степень"
+        "ru": "У него есть степень",
+        "audio": "/audio/study-2-degree-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-2-degree.webp"
+      "image": "/words/study-2-degree.webp",
+      "audio": "/audio/study-2-degree.mp3"
     }
   ]
 }

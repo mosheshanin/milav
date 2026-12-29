@@ -18,10 +18,12 @@
       "example": {
         "he": "המזכירה עונה לטלפון",
         "translit": "хамазкира она лателефон",
-        "ru": "Секретарь отвечает на звонки"
+        "ru": "Секретарь отвечает на звонки",
+        "audio": "/audio/work-3-secretary-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-secretary.webp"
+      "image": "/words/work-3-secretary.webp",
+      "audio": "/audio/work-3-secretary.mp3"
     },
     {
       "id": "work-3-meeting",
@@ -33,10 +35,12 @@
       "example": {
         "he": "יש ישיבה בעשר",
         "translit": "йеш ешива беэсер",
-        "ru": "В десять совещание"
+        "ru": "В десять совещание",
+        "audio": "/audio/work-3-meeting-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-meeting.webp"
+      "image": "/words/work-3-meeting.webp",
+      "audio": "/audio/work-3-meeting.mp3"
     },
     {
       "id": "work-3-break",
@@ -48,10 +52,12 @@
       "example": {
         "he": "עכשיו יש הפסקה",
         "translit": "ахшав йеш хафсака",
-        "ru": "Сейчас перерыв"
+        "ru": "Сейчас перерыв",
+        "audio": "/audio/work-3-break-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-break.webp"
+      "image": "/words/work-3-break.webp",
+      "audio": "/audio/work-3-break.mp3"
     },
     {
       "id": "work-3-task",
@@ -63,10 +69,12 @@
       "example": {
         "he": "זאת משימה קשה",
         "translit": "зот месима каша",
-        "ru": "Это трудная задача"
+        "ru": "Это трудная задача",
+        "audio": "/audio/work-3-task-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-task.webp"
+      "image": "/words/work-3-task.webp",
+      "audio": "/audio/work-3-task.mp3"
     },
     {
       "id": "work-3-report",
@@ -78,10 +86,12 @@
       "example": {
         "he": "הדוח מוכן",
         "translit": "хадоах мухан",
-        "ru": "Отчёт готов"
+        "ru": "Отчёт готов",
+        "audio": "/audio/work-3-report-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-report.webp"
+      "image": "/words/work-3-report.webp",
+      "audio": "/audio/work-3-report.mp3"
     },
     {
       "id": "work-3-overtime",
@@ -93,10 +103,12 @@
       "example": {
         "he": "יש לי שעות נוספות",
         "translit": "йеш ли шаот носафот",
-        "ru": "У меня сверхурочные"
+        "ru": "У меня сверхурочные",
+        "audio": "/audio/work-3-overtime-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-overtime.webp"
+      "image": "/words/work-3-overtime.webp",
+      "audio": "/audio/work-3-overtime.mp3"
     },
     {
       "id": "work-3-printer",
@@ -108,10 +120,12 @@
       "example": {
         "he": "המדפסת לא עובדת",
         "translit": "хамадпесет ло оведет",
-        "ru": "Принтер не работает"
+        "ru": "Принтер не работает",
+        "audio": "/audio/work-3-printer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-printer.webp"
+      "image": "/words/work-3-printer.webp",
+      "audio": "/audio/work-3-printer.mp3"
     },
     {
       "id": "work-3-file",
@@ -123,10 +137,12 @@
       "example": {
         "he": "איפה הקובץ",
         "translit": "эйфо хаковец",
-        "ru": "Где файл?"
+        "ru": "Где файл?",
+        "audio": "/audio/work-3-file-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-file.webp"
+      "image": "/words/work-3-file.webp",
+      "audio": "/audio/work-3-file.mp3"
     },
     {
       "id": "work-3-binder",
@@ -138,10 +154,12 @@
       "example": {
         "he": "הדפים בקלסר",
         "translit": "хадапим бакласэр",
-        "ru": "Листы в папке"
+        "ru": "Листы в папке",
+        "audio": "/audio/work-3-binder-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-binder.webp"
+      "image": "/words/work-3-binder.webp",
+      "audio": "/audio/work-3-binder.mp3"
     },
     {
       "id": "work-3-stamp",
@@ -153,10 +171,12 @@
       "example": {
         "he": "צריך כאן חותמת",
         "translit": "царих кан хотемет",
-        "ru": "Здесь нужна печать"
+        "ru": "Здесь нужна печать",
+        "audio": "/audio/work-3-stamp-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-3-stamp.webp"
+      "image": "/words/work-3-stamp.webp",
+      "audio": "/audio/work-3-stamp.mp3"
     }
   ]
 }

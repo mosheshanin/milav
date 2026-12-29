@@ -18,10 +18,12 @@
       "example": {
         "he": "הוא מהנדס טוב",
         "translit": "ху механдэс тов",
-        "ru": "Он хороший инженер"
+        "ru": "Он хороший инженер",
+        "audio": "/audio/work-2-engineer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-engineer.webp"
+      "image": "/words/work-2-engineer.webp",
+      "audio": "/audio/work-2-engineer.mp3"
     },
     {
       "id": "work-2-lawyer",
@@ -33,10 +35,12 @@
       "example": {
         "he": "יש לי עורך דין",
         "translit": "йеш ли орэх дин",
-        "ru": "У меня есть адвокат"
+        "ru": "У меня есть адвокат",
+        "audio": "/audio/work-2-lawyer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-lawyer.webp"
+      "image": "/words/work-2-lawyer.webp",
+      "audio": "/audio/work-2-lawyer.mp3"
     },
     {
       "id": "work-2-accountant",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הוא רואה חשבון",
         "translit": "ху роэ хешбон",
-        "ru": "Он бухгалтер"
+        "ru": "Он бухгалтер",
+        "audio": "/audio/work-2-accountant-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-accountant.webp"
+      "image": "/words/work-2-accountant.webp",
+      "audio": "/audio/work-2-accountant.mp3"
     },
     {
       "id": "work-2-programmer",
@@ -63,10 +69,12 @@
       "example": {
         "he": "הבן שלי מתכנת",
         "translit": "хабэн шели метахнэт",
-        "ru": "Мой сын программист"
+        "ru": "Мой сын программист",
+        "audio": "/audio/work-2-programmer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-programmer.webp"
+      "image": "/words/work-2-programmer.webp",
+      "audio": "/audio/work-2-programmer.mp3"
     },
     {
       "id": "work-2-cook",
@@ -78,10 +86,12 @@
       "example": {
         "he": "הטבח במטבח",
         "translit": "хатабах бамитбах",
-        "ru": "Повар на кухне"
+        "ru": "Повар на кухне",
+        "audio": "/audio/work-2-cook-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-cook.webp"
+      "image": "/words/work-2-cook.webp",
+      "audio": "/audio/work-2-cook.mp3"
     },
     {
       "id": "work-2-electrician",
@@ -93,10 +103,12 @@
       "example": {
         "he": "צריך חשמלאי היום",
         "translit": "царих хашмалай хайом",
-        "ru": "Сегодня нужен электрик"
+        "ru": "Сегодня нужен электрик",
+        "audio": "/audio/work-2-electrician-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-electrician.webp"
+      "image": "/words/work-2-electrician.webp",
+      "audio": "/audio/work-2-electrician.mp3"
     },
     {
       "id": "work-2-plumber",
@@ -108,10 +120,12 @@
       "example": {
         "he": "האינסטלטור בא מחר",
         "translit": "хаинсталатор ба махар",
-        "ru": "Сантехник придёт завтра"
+        "ru": "Сантехник придёт завтра",
+        "audio": "/audio/work-2-plumber-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-plumber.webp"
+      "image": "/words/work-2-plumber.webp",
+      "audio": "/audio/work-2-plumber.mp3"
     },
     {
       "id": "work-2-carpenter",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הנגר תיקן את הדלת",
         "translit": "ханагар тикен эт хадэлет",
-        "ru": "Столяр починил дверь"
+        "ru": "Столяр починил дверь",
+        "audio": "/audio/work-2-carpenter-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-carpenter.webp"
+      "image": "/words/work-2-carpenter.webp",
+      "audio": "/audio/work-2-carpenter.mp3"
     },
     {
       "id": "work-2-caregiver",
@@ -138,10 +154,12 @@
       "example": {
         "he": "לסבתא יש מטפלת",
         "translit": "лесавта йеш метапелет",
-        "ru": "У бабушки есть сиделка"
+        "ru": "У бабушки есть сиделка",
+        "audio": "/audio/work-2-caregiver-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-caregiver.webp"
+      "image": "/words/work-2-caregiver.webp",
+      "audio": "/audio/work-2-caregiver.mp3"
     },
     {
       "id": "work-2-guard",
@@ -153,10 +171,12 @@
       "example": {
         "he": "השומר בכניסה",
         "translit": "хашомэр бакниса",
-        "ru": "Охранник у входа"
+        "ru": "Охранник у входа",
+        "audio": "/audio/work-2-guard-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-2-guard.webp"
+      "image": "/words/work-2-guard.webp",
+      "audio": "/audio/work-2-guard.mp3"
     }
   ]
 }

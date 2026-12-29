@@ -18,10 +18,12 @@
       "example": {
         "he": "איפה הנייד שלי",
         "translit": "эйфо ханаяд шели",
-        "ru": "Где мой мобильный?"
+        "ru": "Где мой мобильный?",
+        "audio": "/audio/tech-1-mobile-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-mobile.webp"
+      "image": "/words/tech-1-mobile.webp",
+      "audio": "/audio/tech-1-mobile.mp3"
     },
     {
       "id": "tech-1-charger",
@@ -33,10 +35,12 @@
       "example": {
         "he": "יש לך מטען",
         "translit": "йеш леха матэн",
-        "ru": "У тебя есть зарядка?"
+        "ru": "У тебя есть зарядка?",
+        "audio": "/audio/tech-1-charger-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-charger.webp"
+      "image": "/words/tech-1-charger.webp",
+      "audio": "/audio/tech-1-charger.mp3"
     },
     {
       "id": "tech-1-battery",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הסוללה כמעט ריקה",
         "translit": "хасолеля кимат рейка",
-        "ru": "Батарея почти пустая"
+        "ru": "Батарея почти пустая",
+        "audio": "/audio/tech-1-battery-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-battery.webp"
+      "image": "/words/tech-1-battery.webp",
+      "audio": "/audio/tech-1-battery.mp3"
     },
     {
       "id": "tech-1-headphones",
@@ -63,10 +69,12 @@
       "example": {
         "he": "האוזניות בתיק",
         "translit": "хаознийот батик",
-        "ru": "Наушники в сумке"
+        "ru": "Наушники в сумке",
+        "audio": "/audio/tech-1-headphones-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-headphones.webp"
+      "image": "/words/tech-1-headphones.webp",
+      "audio": "/audio/tech-1-headphones.mp3"
     },
     {
       "id": "tech-1-screen",
@@ -78,10 +86,12 @@
       "example": {
         "he": "המסך קטן",
         "translit": "хамасах катан",
-        "ru": "Экран маленький"
+        "ru": "Экран маленький",
+        "audio": "/audio/tech-1-screen-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-screen.webp"
+      "image": "/words/tech-1-screen.webp",
+      "audio": "/audio/tech-1-screen.mp3"
     },
     {
       "id": "tech-1-app",
@@ -93,10 +103,12 @@
       "example": {
         "he": "זאת אפליקציה טובה",
         "translit": "зот апликацья това",
-        "ru": "Это хорошее приложение"
+        "ru": "Это хорошее приложение",
+        "audio": "/audio/tech-1-app-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-app.webp"
+      "image": "/words/tech-1-app.webp",
+      "audio": "/audio/tech-1-app.mp3"
     },
     {
       "id": "tech-1-internet",
@@ -108,10 +120,12 @@
       "example": {
         "he": "אין כאן אינטרנט",
         "translit": "эйн кан интернет",
-        "ru": "Здесь нет интернета"
+        "ru": "Здесь нет интернета",
+        "audio": "/audio/tech-1-internet-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-internet.webp"
+      "image": "/words/tech-1-internet.webp",
+      "audio": "/audio/tech-1-internet.mp3"
     },
     {
       "id": "tech-1-password",
@@ -123,10 +137,12 @@
       "example": {
         "he": "מה הסיסמה כאן",
         "translit": "ма хасисма кан",
-        "ru": "Какой здесь пароль?"
+        "ru": "Какой здесь пароль?",
+        "audio": "/audio/tech-1-password-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-password.webp"
+      "image": "/words/tech-1-password.webp",
+      "audio": "/audio/tech-1-password.mp3"
     },
     {
       "id": "tech-1-message",
@@ -138,10 +154,12 @@
       "example": {
         "he": "יש לך הודעה",
         "translit": "йеш леха ходаа",
-        "ru": "Тебе пришло сообщение"
+        "ru": "Тебе пришло сообщение",
+        "audio": "/audio/tech-1-message-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-message.webp"
+      "image": "/words/tech-1-message.webp",
+      "audio": "/audio/tech-1-message.mp3"
     },
     {
       "id": "tech-1-email",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש אימייל חדש",
         "translit": "йеш имейл хадаш",
-        "ru": "Есть новое письмо"
+        "ru": "Есть новое письмо",
+        "audio": "/audio/tech-1-email-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-1-email.webp"
+      "image": "/words/tech-1-email.webp",
+      "audio": "/audio/tech-1-email.mp3"
     }
   ]
 }
