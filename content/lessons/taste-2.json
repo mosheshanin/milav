@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "taste-2",
+  "topicId": "taste",
+  "section": "adjectives",
+  "topic": "Вкус и свежесть",
+  "number": 2,
+  "free": false,
+  "title": "Как приготовлено",
+  "words": [
+    {
+      "id": "taste-2-grilled",
+      "he": "צלוי",
+      "niqqud": "צָלוּי",
+      "translit": "цалу́й",
+      "ru": "жареный на огне",
+      "example": {
+        "he": "בשר צלוי",
+        "translit": "басар цалуй",
+        "ru": "Мясо на огне"
+      },
+      "forms": {
+        "f": {
+          "he": "צלויה",
+          "niqqud": "צְלוּיָה",
+          "translit": "цлуя́"
+        },
+        "mp": {
+          "he": "צלויים",
+          "niqqud": "צְלוּיִים",
+          "translit": "цлуи́м"
+        },
+        "fp": {
+          "he": "צלויות",
+          "niqqud": "צְלוּיוֹת",
+          "translit": "цлуйо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-grilled.webp"
+    },
+    {
+      "id": "taste-2-fried",
+      "he": "מטוגן",
+      "niqqud": "מְטוּגָּן",
+      "translit": "метуга́н",
+      "ru": "жареный в масле",
+      "example": {
+        "he": "דג מטוגן",
+        "translit": "даг метуган",
+        "ru": "Жареная рыба"
+      },
+      "forms": {
+        "f": {
+          "he": "מטוגנת",
+          "niqqud": "מְטוּגֶּנֶת",
+          "translit": "метуге́нет"
+        },
+        "mp": {
+          "he": "מטוגנים",
+          "niqqud": "מְטוּגָּנִים",
+          "translit": "метугани́м"
+        },
+        "fp": {
+          "he": "מטוגנות",
+          "niqqud": "מְטוּגָּנוֹת",
+          "translit": "метугано́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-fried.webp"
+    },
+    {
+      "id": "taste-2-baked",
+      "he": "אפוי",
+      "niqqud": "אָפוּי",
+      "translit": "афу́й",
+      "ru": "печёный",
+      "example": {
+        "he": "תפוח אפוי",
+        "translit": "тапуах афуй",
+        "ru": "Печёное яблоко"
+      },
+      "forms": {
+        "f": {
+          "he": "אפויה",
+          "niqqud": "אֲפוּיָה",
+          "translit": "афуя́"
+        },
+        "mp": {
+          "he": "אפויים",
+          "niqqud": "אֲפוּיִים",
+          "translit": "афуи́м"
+        },
+        "fp": {
+          "he": "אפויות",
+          "niqqud": "אֲפוּיוֹת",
+          "translit": "афуйо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-baked.webp"
+    },
+    {
+      "id": "taste-2-smoked",
+      "he": "מעושן",
+      "niqqud": "מְעוּשָּׁן",
+      "translit": "меуша́н",
+      "ru": "копчёный",
+      "example": {
+        "he": "סלמון מעושן",
+        "translit": "сальмон меушан",
+        "ru": "Копчёный лосось"
+      },
+      "forms": {
+        "f": {
+          "he": "מעושנת",
+          "niqqud": "מְעוּשֶּׁנֶת",
+          "translit": "меуше́нет"
+        },
+        "mp": {
+          "he": "מעושנים",
+          "niqqud": "מְעוּשָּׁנִים",
+          "translit": "меушани́м"
+        },
+        "fp": {
+          "he": "מעושנות",
+          "niqqud": "מְעוּשָּׁנוֹת",
+          "translit": "меушано́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-smoked.webp"
+    },
+    {
+      "id": "taste-2-pickled",
+      "he": "כבוש",
+      "niqqud": "כָּבוּשׁ",
+      "translit": "каву́ш",
+      "ru": "маринованный",
+      "example": {
+        "he": "מלפפון כבוש",
+        "translit": "мелафефон кавуш",
+        "ru": "Маринованный огурец"
+      },
+      "forms": {
+        "f": {
+          "he": "כבושה",
+          "niqqud": "כְּבוּשָׁה",
+          "translit": "квуша́"
+        },
+        "mp": {
+          "he": "כבושים",
+          "niqqud": "כְּבוּשִׁים",
+          "translit": "квуши́м"
+        },
+        "fp": {
+          "he": "כבושות",
+          "niqqud": "כְּבוּשׁוֹת",
+          "translit": "квушо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-pickled.webp"
+    },
+    {
+      "id": "taste-2-spiced",
+      "he": "מתובל",
+      "niqqud": "מְתוּבָּל",
+      "translit": "метуба́ль",
+      "ru": "пряный, со специями",
+      "example": {
+        "he": "אורז מתובל",
+        "translit": "орез метубаль",
+        "ru": "Рис со специями"
+      },
+      "forms": {
+        "f": {
+          "he": "מתובלת",
+          "niqqud": "מְתוּבֶּלֶת",
+          "translit": "метубе́лет"
+        },
+        "mp": {
+          "he": "מתובלים",
+          "niqqud": "מְתוּבָּלִים",
+          "translit": "метубали́м"
+        },
+        "fp": {
+          "he": "מתובלות",
+          "niqqud": "מְתוּבָּלוֹת",
+          "translit": "метубало́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-spiced.webp"
+    },
+    {
+      "id": "taste-2-crispy",
+      "he": "פריך",
+      "niqqud": "פָּרִיךְ",
+      "translit": "пари́х",
+      "ru": "хрустящий",
+      "example": {
+        "he": "לחם פריך",
+        "translit": "лехем парих",
+        "ru": "Хрустящий хлеб"
+      },
+      "forms": {
+        "f": {
+          "he": "פריכה",
+          "niqqud": "פְּרִיכָה",
+          "translit": "приха́"
+        },
+        "mp": {
+          "he": "פריכים",
+          "niqqud": "פְּרִיכִים",
+          "translit": "прихи́м"
+        },
+        "fp": {
+          "he": "פריכות",
+          "niqqud": "פְּרִיכוֹת",
+          "translit": "прихо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-crispy.webp"
+    },
+    {
+      "id": "taste-2-juicy",
+      "he": "עסיסי",
+      "niqqud": "עֲסִיסִי",
+      "translit": "асиси́",
+      "ru": "сочный",
+      "example": {
+        "he": "אפרסק עסיסי",
+        "translit": "афарсек асиси",
+        "ru": "Сочный персик"
+      },
+      "forms": {
+        "f": {
+          "he": "עסיסית",
+          "niqqud": "עֲסִיסִית",
+          "translit": "асиси́т"
+        },
+        "mp": {
+          "he": "עסיסיים",
+          "niqqud": "עֲסִיסִיִּים",
+          "translit": "асисии́м"
+        },
+        "fp": {
+          "he": "עסיסיות",
+          "niqqud": "עֲסִיסִיּוֹת",
+          "translit": "асисийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-juicy.webp"
+    },
+    {
+      "id": "taste-2-greasy",
+      "he": "שמנוני",
+      "niqqud": "שַׁמְנוּנִי",
+      "translit": "шамнуни́",
+      "ru": "жирный",
+      "example": {
+        "he": "אוכל שמנוני",
+        "translit": "охель шамнуни",
+        "ru": "Жирная еда"
+      },
+      "forms": {
+        "f": {
+          "he": "שמנונית",
+          "niqqud": "שַׁמְנוּנִית",
+          "translit": "шамнуни́т"
+        },
+        "mp": {
+          "he": "שמנוניים",
+          "niqqud": "שַׁמְנוּנִיִּים",
+          "translit": "шамнунии́м"
+        },
+        "fp": {
+          "he": "שמנוניות",
+          "niqqud": "שַׁמְנוּנִיּוֹת",
+          "translit": "шамнунийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-greasy.webp"
+    },
+    {
+      "id": "taste-2-lukewarm",
+      "he": "פושר",
+      "niqqud": "פּוֹשֵׁר",
+      "translit": "поше́р",
+      "ru": "чуть тёплый",
+      "example": {
+        "he": "מים פושרים",
+        "translit": "маим пошрим",
+        "ru": "Тёплая вода"
+      },
+      "forms": {
+        "f": {
+          "he": "פושרת",
+          "niqqud": "פּוֹשֶׁרֶת",
+          "translit": "поше́рет"
+        },
+        "mp": {
+          "he": "פושרים",
+          "niqqud": "פּוֹשְׁרִים",
+          "translit": "пошри́м"
+        },
+        "fp": {
+          "he": "פושרות",
+          "niqqud": "פּוֹשְׁרוֹת",
+          "translit": "пошро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/taste-2-lukewarm.webp"
+    }
+  ]
+}

@@ -682,6 +682,23 @@
       "v": "06efaa693e"
     },
     {
+      "id": "colors-3",
+      "topicId": "colors",
+      "section": "adjectives",
+      "topic": "Цвета",
+      "number": 3,
+      "free": false,
+      "title": "Оттенки и узоры",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "c95cf7e9c2"
+    },
+    {
       "id": "comms-1",
       "topicId": "comms",
       "section": "verbs",
@@ -1651,6 +1668,23 @@
       "v": "de80ba980d"
     },
     {
+      "id": "nationalities-2",
+      "topicId": "nationalities",
+      "section": "adjectives",
+      "topic": "Национальности",
+      "number": 2,
+      "free": false,
+      "title": "Откуда что: ещё страны",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "924937f03d"
+    },
+    {
       "id": "nature-1",
       "topicId": "nature",
       "section": "nouns",
@@ -2535,6 +2569,23 @@
       "v": "fa63c9b3e3"
     },
     {
+      "id": "taste-2",
+      "topicId": "taste",
+      "section": "adjectives",
+      "topic": "Вкус и свежесть",
+      "number": 2,
+      "free": false,
+      "title": "Как приготовлено",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "2cd3bda815"
+    },
+    {
       "id": "tech-1",
       "topicId": "tech",
       "section": "nouns",
@@ -2927,8 +2978,8 @@
     }
   ],
   "info": {
-    "totalWords": 1640,
-    "totalLessons": 170,
+    "totalWords": 1670,
+    "totalLessons": 173,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -3023,7 +3074,8 @@
         "title": "Цвета",
         "lessonIds": [
           "colors-1",
-          "colors-2"
+          "colors-2",
+          "colors-3"
         ]
       },
       {
@@ -3200,7 +3252,8 @@
         "id": "nationalities",
         "title": "Национальности",
         "lessonIds": [
-          "nationalities-1"
+          "nationalities-1",
+          "nationalities-2"
         ]
       },
       {
@@ -3336,7 +3389,8 @@
         "id": "taste",
         "title": "Вкус и свежесть",
         "lessonIds": [
-          "taste-1"
+          "taste-1",
+          "taste-2"
         ]
       },
       {

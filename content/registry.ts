@@ -38,6 +38,7 @@ import lesson_clothes_2 from "./lessons/clothes-2.json";
 import lesson_clothes_3 from "./lessons/clothes-3.json";
 import lesson_colors_1 from "./lessons/colors-1.json";
 import lesson_colors_2 from "./lessons/colors-2.json";
+import lesson_colors_3 from "./lessons/colors-3.json";
 import lesson_comms_1 from "./lessons/comms-1.json";
 import lesson_connectors_1 from "./lessons/connectors-1.json";
 import lesson_connectors_2 from "./lessons/connectors-2.json";
@@ -95,6 +96,7 @@ import lesson_mood_4 from "./lessons/mood-4.json";
 import lesson_morning_1 from "./lessons/morning-1.json";
 import lesson_motion_1 from "./lessons/motion-1.json";
 import lesson_nationalities_1 from "./lessons/nationalities-1.json";
+import lesson_nationalities_2 from "./lessons/nationalities-2.json";
 import lesson_nature_1 from "./lessons/nature-1.json";
 import lesson_nature_2 from "./lessons/nature-2.json";
 import lesson_nature_3 from "./lessons/nature-3.json";
@@ -147,6 +149,7 @@ import lesson_study_2 from "./lessons/study-2.json";
 import lesson_study_3 from "./lessons/study-3.json";
 import lesson_study_4 from "./lessons/study-4.json";
 import lesson_taste_1 from "./lessons/taste-1.json";
+import lesson_taste_2 from "./lessons/taste-2.json";
 import lesson_tech_1 from "./lessons/tech-1.json";
 import lesson_tech_2 from "./lessons/tech-2.json";
 import lesson_tech_3 from "./lessons/tech-3.json";
@@ -210,6 +213,7 @@ export const lessonFiles: unknown[] = [
   lesson_clothes_3,
   lesson_colors_1,
   lesson_colors_2,
+  lesson_colors_3,
   lesson_comms_1,
   lesson_connectors_1,
   lesson_connectors_2,
@@ -267,6 +271,7 @@ export const lessonFiles: unknown[] = [
   lesson_morning_1,
   lesson_motion_1,
   lesson_nationalities_1,
+  lesson_nationalities_2,
   lesson_nature_1,
   lesson_nature_2,
   lesson_nature_3,
@@ -319,6 +324,7 @@ export const lessonFiles: unknown[] = [
   lesson_study_3,
   lesson_study_4,
   lesson_taste_1,
+  lesson_taste_2,
   lesson_tech_1,
   lesson_tech_2,
   lesson_tech_3,

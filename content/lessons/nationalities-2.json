@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "nationalities-2",
+  "topicId": "nationalities",
+  "section": "adjectives",
+  "topic": "Национальности",
+  "number": 2,
+  "free": false,
+  "title": "Откуда что: ещё страны",
+  "words": [
+    {
+      "id": "nationalities-2-polish",
+      "he": "פולני",
+      "niqqud": "פּוֹלָנִי",
+      "translit": "пола́ни",
+      "ru": "польский",
+      "example": {
+        "he": "סבתא פולנית",
+        "translit": "савта поланит",
+        "ru": "Бабушка-полька"
+      },
+      "forms": {
+        "f": {
+          "he": "פולנית",
+          "niqqud": "פּוֹלָנִית",
+          "translit": "пола́нит"
+        },
+        "mp": {
+          "he": "פולנים",
+          "niqqud": "פּוֹלָנִים",
+          "translit": "пола́ним"
+        },
+        "fp": {
+          "he": "פולניות",
+          "niqqud": "פּוֹלָנִיּוֹת",
+          "translit": "пола́нийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-polish.webp"
+    },
+    {
+      "id": "nationalities-2-greek",
+      "he": "יווני",
+      "niqqud": "יְוָונִי",
+      "translit": "евани́",
+      "ru": "греческий",
+      "example": {
+        "he": "סלט יווני",
+        "translit": "салат евани",
+        "ru": "Греческий салат"
+      },
+      "forms": {
+        "f": {
+          "he": "יוונית",
+          "niqqud": "יְוָונִית",
+          "translit": "евани́т"
+        },
+        "mp": {
+          "he": "יוונים",
+          "niqqud": "יְוָונִים",
+          "translit": "евани́м"
+        },
+        "fp": {
+          "he": "יווניות",
+          "niqqud": "יְוָונִיּוֹת",
+          "translit": "еванийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-greek.webp"
+    },
+    {
+      "id": "nationalities-2-turkish",
+      "he": "טורקי",
+      "niqqud": "טוּרְקִי",
+      "translit": "ту́рки",
+      "ru": "турецкий",
+      "example": {
+        "he": "קפה טורקי",
+        "translit": "кафэ турки",
+        "ru": "Кофе по-турецки"
+      },
+      "forms": {
+        "f": {
+          "he": "טורקית",
+          "niqqud": "טוּרְקִית",
+          "translit": "ту́ркит"
+        },
+        "mp": {
+          "he": "טורקים",
+          "niqqud": "טוּרְקִים",
+          "translit": "ту́рким"
+        },
+        "fp": {
+          "he": "טורקיות",
+          "niqqud": "טוּרְקִיּוֹת",
+          "translit": "ту́ркийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-turkish.webp"
+    },
+    {
+      "id": "nationalities-2-egyptian",
+      "he": "מצרי",
+      "niqqud": "מִצְרִי",
+      "translit": "мицри́",
+      "ru": "египетский",
+      "example": {
+        "he": "שחקן מצרי",
+        "translit": "сахкан мицри",
+        "ru": "Египетский актёр"
+      },
+      "forms": {
+        "f": {
+          "he": "מצרית",
+          "niqqud": "מִצְרִית",
+          "translit": "мицри́т"
+        },
+        "mp": {
+          "he": "מצריים",
+          "niqqud": "מִצְרִיִּים",
+          "translit": "мицрии́м"
+        },
+        "fp": {
+          "he": "מצריות",
+          "niqqud": "מִצְרִיּוֹת",
+          "translit": "мицрийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-egyptian.webp"
+    },
+    {
+      "id": "nationalities-2-moroccan",
+      "he": "מרוקאי",
+      "niqqud": "מָרוֹקָאִי",
+      "translit": "марока́и",
+      "ru": "марокканский",
+      "example": {
+        "he": "אוכל מרוקאי",
+        "translit": "охель марокаи",
+        "ru": "Марокканская еда"
+      },
+      "forms": {
+        "f": {
+          "he": "מרוקאית",
+          "niqqud": "מָרוֹקָאִית",
+          "translit": "марока́ит"
+        },
+        "mp": {
+          "he": "מרוקאים",
+          "niqqud": "מָרוֹקָאִים",
+          "translit": "марока́им"
+        },
+        "fp": {
+          "he": "מרוקאיות",
+          "niqqud": "מָרוֹקָאִיּוֹת",
+          "translit": "марокаийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-moroccan.webp"
+    },
+    {
+      "id": "nationalities-2-yemeni",
+      "he": "תימני",
+      "niqqud": "תֵּימָנִי",
+      "translit": "тейма́ни",
+      "ru": "йеменский",
+      "example": {
+        "he": "מרק תימני",
+        "translit": "марак теймани",
+        "ru": "Йеменский суп"
+      },
+      "forms": {
+        "f": {
+          "he": "תימנית",
+          "niqqud": "תֵּימָנִית",
+          "translit": "тейма́нит"
+        },
+        "mp": {
+          "he": "תימנים",
+          "niqqud": "תֵּימָנִים",
+          "translit": "тейма́ним"
+        },
+        "fp": {
+          "he": "תימניות",
+          "niqqud": "תֵּימָנִיּוֹת",
+          "translit": "тейма́нийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-yemeni.webp"
+    },
+    {
+      "id": "nationalities-2-ethiopian",
+      "he": "אתיופי",
+      "niqqud": "אֶתְיוֹפִּי",
+      "translit": "этйо́пи",
+      "ru": "эфиопский",
+      "example": {
+        "he": "שכן אתיופי",
+        "translit": "шахен этйопи",
+        "ru": "Сосед из Эфиопии"
+      },
+      "forms": {
+        "f": {
+          "he": "אתיופית",
+          "niqqud": "אֶתְיוֹפִּית",
+          "translit": "этйо́пит"
+        },
+        "mp": {
+          "he": "אתיופים",
+          "niqqud": "אֶתְיוֹפִּים",
+          "translit": "этйо́пим"
+        },
+        "fp": {
+          "he": "אתיופיות",
+          "niqqud": "אֶתְיוֹפִּיּוֹת",
+          "translit": "этйо́пийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-ethiopian.webp"
+    },
+    {
+      "id": "nationalities-2-indian",
+      "he": "הודי",
+      "niqqud": "הוֹדִי",
+      "translit": "хо́ди",
+      "ru": "индийский",
+      "example": {
+        "he": "תה הודי",
+        "translit": "тэ ходи",
+        "ru": "Индийский чай"
+      },
+      "forms": {
+        "f": {
+          "he": "הודית",
+          "niqqud": "הוֹדִית",
+          "translit": "хо́дит"
+        },
+        "mp": {
+          "he": "הודים",
+          "niqqud": "הוֹדִים",
+          "translit": "хо́дим"
+        },
+        "fp": {
+          "he": "הודיות",
+          "niqqud": "הוֹדִיּוֹת",
+          "translit": "хо́дийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-indian.webp"
+    },
+    {
+      "id": "nationalities-2-chinese",
+      "he": "סיני",
+      "niqqud": "סִינִי",
+      "translit": "си́ни",
+      "ru": "китайский",
+      "example": {
+        "he": "מטבח סיני",
+        "translit": "митбах сини",
+        "ru": "Китайская кухня"
+      },
+      "forms": {
+        "f": {
+          "he": "סינית",
+          "niqqud": "סִינִית",
+          "translit": "си́нит"
+        },
+        "mp": {
+          "he": "סינים",
+          "niqqud": "סִינִים",
+          "translit": "си́ним"
+        },
+        "fp": {
+          "he": "סיניות",
+          "niqqud": "סִינִיּוֹת",
+          "translit": "си́нийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-chinese.webp"
+    },
+    {
+      "id": "nationalities-2-japanese",
+      "he": "יפני",
+      "niqqud": "יַפָּנִי",
+      "translit": "япа́ни",
+      "ru": "японский",
+      "example": {
+        "he": "גן יפני",
+        "translit": "ган япани",
+        "ru": "Японский сад"
+      },
+      "forms": {
+        "f": {
+          "he": "יפנית",
+          "niqqud": "יַפָּנִית",
+          "translit": "япа́нит"
+        },
+        "mp": {
+          "he": "יפנים",
+          "niqqud": "יַפָּנִים",
+          "translit": "япа́ним"
+        },
+        "fp": {
+          "he": "יפניות",
+          "niqqud": "יַפָּנִיּוֹת",
+          "translit": "япа́нийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/nationalities-2-japanese.webp"
+    }
+  ]
+}

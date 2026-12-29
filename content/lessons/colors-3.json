@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "colors-3",
+  "topicId": "colors",
+  "section": "adjectives",
+  "topic": "Цвета",
+  "number": 3,
+  "free": false,
+  "title": "Оттенки и узоры",
+  "words": [
+    {
+      "id": "colors-3-lightblue",
+      "he": "תכול",
+      "niqqud": "תָּכוֹל",
+      "translit": "тахо́ль",
+      "ru": "голубой",
+      "example": {
+        "he": "שמיים תכולים",
+        "translit": "шамаим тхулим",
+        "ru": "Голубое небо"
+      },
+      "forms": {
+        "f": {
+          "he": "תכולה",
+          "niqqud": "תְּכוּלָּה",
+          "translit": "тхула́"
+        },
+        "mp": {
+          "he": "תכולים",
+          "niqqud": "תְּכוּלִּים",
+          "translit": "тхули́м"
+        },
+        "fp": {
+          "he": "תכולות",
+          "niqqud": "תְּכוּלּוֹת",
+          "translit": "тхуло́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-lightblue.webp"
+    },
+    {
+      "id": "colors-3-bluish",
+      "he": "כחלחל",
+      "niqqud": "כְּחַלְחַל",
+      "translit": "кхальха́ль",
+      "ru": "синеватый",
+      "example": {
+        "he": "אור כחלחל",
+        "translit": "ор кхальхаль",
+        "ru": "Синеватый свет"
+      },
+      "forms": {
+        "f": {
+          "he": "כחלחלה",
+          "niqqud": "כְּחַלְחֲלָה",
+          "translit": "кхальхала́"
+        },
+        "mp": {
+          "he": "כחלחלים",
+          "niqqud": "כְּחַלְחַלִּים",
+          "translit": "кхальхали́м"
+        },
+        "fp": {
+          "he": "כחלחלות",
+          "niqqud": "כְּחַלְחַלּוֹת",
+          "translit": "кхальхало́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-bluish.webp"
+    },
+    {
+      "id": "colors-3-greenish",
+      "he": "ירקרק",
+      "niqqud": "יְרַקְרַק",
+      "translit": "еракра́к",
+      "ru": "зеленоватый",
+      "example": {
+        "he": "מים ירקרקים",
+        "translit": "маим еракраким",
+        "ru": "Зеленоватая вода"
+      },
+      "forms": {
+        "f": {
+          "he": "ירקרקה",
+          "niqqud": "יְרַקְרַקָּה",
+          "translit": "еракрака́"
+        },
+        "mp": {
+          "he": "ירקרקים",
+          "niqqud": "יְרַקְרַקִּים",
+          "translit": "еракраки́м"
+        },
+        "fp": {
+          "he": "ירקרקות",
+          "niqqud": "יְרַקְרַקּוֹת",
+          "translit": "еракрако́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-greenish.webp"
+    },
+    {
+      "id": "colors-3-yellowish",
+      "he": "צהבהב",
+      "niqqud": "צְהַבְהַב",
+      "translit": "цехавха́в",
+      "ru": "желтоватый",
+      "example": {
+        "he": "נייר צהבהב",
+        "translit": "неяр цехавхав",
+        "ru": "Желтоватая бумага"
+      },
+      "forms": {
+        "f": {
+          "he": "צהבהבה",
+          "niqqud": "צְהַבְהַבָּה",
+          "translit": "цехавхаба́"
+        },
+        "mp": {
+          "he": "צהבהבים",
+          "niqqud": "צְהַבְהַבִּים",
+          "translit": "цехавхаби́м"
+        },
+        "fp": {
+          "he": "צהבהבות",
+          "niqqud": "צְהַבְהַבּוֹת",
+          "translit": "цехавхабо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-yellowish.webp"
+    },
+    {
+      "id": "colors-3-reddish",
+      "he": "אדמדם",
+      "niqqud": "אֲדַמְדַּם",
+      "translit": "адамда́м",
+      "ru": "красноватый",
+      "example": {
+        "he": "שיער אדמדם",
+        "translit": "сеар адамдам",
+        "ru": "Красноватые волосы"
+      },
+      "forms": {
+        "f": {
+          "he": "אדמדמה",
+          "niqqud": "אֲדַמְדַּמָּה",
+          "translit": "адамдама́"
+        },
+        "mp": {
+          "he": "אדמדמים",
+          "niqqud": "אֲדַמְדַּמִּים",
+          "translit": "адамдами́м"
+        },
+        "fp": {
+          "he": "אדמדמות",
+          "niqqud": "אֲדַמְדַּמּוֹת",
+          "translit": "адамдамо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-reddish.webp"
+    },
+    {
+      "id": "colors-3-pinkish",
+      "he": "ורדרד",
+      "niqqud": "וְרַדְרַד",
+      "translit": "врадра́д",
+      "ru": "розоватый",
+      "example": {
+        "he": "ענן ורדרד",
+        "translit": "анан врадрад",
+        "ru": "Розоватое облако"
+      },
+      "forms": {
+        "f": {
+          "he": "ורדרדה",
+          "niqqud": "וְרַדְרַדָּה",
+          "translit": "врадрада́"
+        },
+        "mp": {
+          "he": "ורדרדים",
+          "niqqud": "וְרַדְרַדִּים",
+          "translit": "врадради́м"
+        },
+        "fp": {
+          "he": "ורדרדות",
+          "niqqud": "וְרַדְרַדּוֹת",
+          "translit": "врадрадо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-pinkish.webp"
+    },
+    {
+      "id": "colors-3-pale",
+      "he": "חיוור",
+      "niqqud": "חִיוֵּור",
+      "translit": "хиве́р",
+      "ru": "бледный",
+      "example": {
+        "he": "אתה חיוור",
+        "translit": "ата хивер",
+        "ru": "Ты бледный"
+      },
+      "forms": {
+        "f": {
+          "he": "חיוורת",
+          "niqqud": "חִיוֶּורֶת",
+          "translit": "хиве́рет"
+        },
+        "mp": {
+          "he": "חיוורים",
+          "niqqud": "חִיוְורִים",
+          "translit": "хиври́м"
+        },
+        "fp": {
+          "he": "חיוורות",
+          "niqqud": "חִיוְורוֹת",
+          "translit": "хивро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-pale.webp"
+    },
+    {
+      "id": "colors-3-bright",
+      "he": "זוהר",
+      "niqqud": "זוֹהֵר",
+      "translit": "зоэ́р",
+      "ru": "яркий, светящийся",
+      "example": {
+        "he": "כוכב זוהר",
+        "translit": "кохав зоэр",
+        "ru": "Яркая звезда"
+      },
+      "forms": {
+        "f": {
+          "he": "זוהרת",
+          "niqqud": "זוֹהֶרֶת",
+          "translit": "зоэ́рет"
+        },
+        "mp": {
+          "he": "זוהרים",
+          "niqqud": "זוֹהֲרִים",
+          "translit": "зоари́м"
+        },
+        "fp": {
+          "he": "זוהרות",
+          "niqqud": "זוֹהֲרוֹת",
+          "translit": "зоаро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-bright.webp"
+    },
+    {
+      "id": "colors-3-striped",
+      "he": "מפוספס",
+      "niqqud": "מְפוּסְפָּס",
+      "translit": "мефуспа́с",
+      "ru": "полосатый",
+      "example": {
+        "he": "חתול מפוספס",
+        "translit": "хатуль мефуспас",
+        "ru": "Полосатый кот"
+      },
+      "forms": {
+        "f": {
+          "he": "מפוספסת",
+          "niqqud": "מְפוּסְפֶּסֶת",
+          "translit": "мефуспе́сет"
+        },
+        "mp": {
+          "he": "מפוספסים",
+          "niqqud": "מְפוּסְפָּסִים",
+          "translit": "мефуспаси́м"
+        },
+        "fp": {
+          "he": "מפוספסות",
+          "niqqud": "מְפוּסְפָּסוֹת",
+          "translit": "мефуспасо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-striped.webp"
+    },
+    {
+      "id": "colors-3-checked",
+      "he": "משובץ",
+      "niqqud": "מְשׁוּבָּץ",
+      "translit": "мешуба́ц",
+      "ru": "в клетку",
+      "example": {
+        "he": "בד משובץ",
+        "translit": "бад мешубац",
+        "ru": "Ткань в клетку"
+      },
+      "forms": {
+        "f": {
+          "he": "משובצת",
+          "niqqud": "מְשׁוּבֶּצֶת",
+          "translit": "мешубе́цет"
+        },
+        "mp": {
+          "he": "משובצים",
+          "niqqud": "מְשׁוּבָּצִים",
+          "translit": "мешубаци́м"
+        },
+        "fp": {
+          "he": "משובצות",
+          "niqqud": "מְשׁוּבָּצוֹת",
+          "translit": "мешубацо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-3-checked.webp"
+    }
+  ]
+}
