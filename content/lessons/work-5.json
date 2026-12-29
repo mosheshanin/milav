@@ -18,9 +18,11 @@
       "example": {
         "he": "הקובץ בתיקייה",
         "translit": "хаковэц батикия",
-        "ru": "Файл в папке"
+        "ru": "Файл в папке",
+        "audio": "/audio/work-5-folder-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-folder.mp3"
     },
     {
       "id": "work-5-presentation",
@@ -32,9 +34,11 @@
       "example": {
         "he": "המצגת מוכנה",
         "translit": "хамацегет мухана",
-        "ru": "Презентация готова"
+        "ru": "Презентация готова",
+        "audio": "/audio/work-5-presentation-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-presentation.mp3"
     },
     {
       "id": "work-5-table",
@@ -46,9 +50,11 @@
       "example": {
         "he": "יש טבלה בדוח",
         "translit": "йеш тавла бадох",
-        "ru": "В отчёте есть таблица"
+        "ru": "В отчёте есть таблица",
+        "audio": "/audio/work-5-table-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-table.mp3"
     },
     {
       "id": "work-5-copy",
@@ -60,9 +66,11 @@
       "example": {
         "he": "צריך העתק",
         "translit": "царих хэтэк",
-        "ru": "Нужна копия"
+        "ru": "Нужна копия",
+        "audio": "/audio/work-5-copy-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-copy.mp3"
     },
     {
       "id": "work-5-printout",
@@ -74,9 +82,11 @@
       "example": {
         "he": "זה תדפיס מהבנק",
         "translit": "зэ тадпис мехабанк",
-        "ru": "Это выписка из банка"
+        "ru": "Это выписка из банка",
+        "audio": "/audio/work-5-printout-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-printout.mp3"
     },
     {
       "id": "work-5-attachment",
@@ -88,9 +98,11 @@
       "example": {
         "he": "יש נספח למייל",
         "translit": "йеш ниспах ламейл",
-        "ru": "К письму есть приложение"
+        "ru": "К письму есть приложение",
+        "audio": "/audio/work-5-attachment-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-attachment.mp3"
     },
     {
       "id": "work-5-invoice",
@@ -102,9 +114,11 @@
       "example": {
         "he": "קיבלנו חשבונית",
         "translit": "кибальну хешбонит",
-        "ru": "Нам пришла счёт-фактура"
+        "ru": "Нам пришла счёт-фактура",
+        "audio": "/audio/work-5-invoice-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-invoice.mp3"
     },
     {
       "id": "work-5-supplier",
@@ -116,9 +130,11 @@
       "example": {
         "he": "הספק מאחר",
         "translit": "хасапак меахэр",
-        "ru": "Поставщик опаздывает"
+        "ru": "Поставщик опаздывает",
+        "audio": "/audio/work-5-supplier-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-supplier.mp3"
     },
     {
       "id": "work-5-schedule",
@@ -130,9 +146,11 @@
       "example": {
         "he": "יש לוח זמנים חדש",
         "translit": "йеш луах зманим хадаш",
-        "ru": "Есть новый график"
+        "ru": "Есть новый график",
+        "audio": "/audio/work-5-schedule-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-schedule.mp3"
     },
     {
       "id": "work-5-email",
@@ -144,9 +162,11 @@
       "example": {
         "he": "שלחו בדואר אלקטרוני",
         "translit": "шильху бедоар электрони",
-        "ru": "Отправьте по электронной почте"
+        "ru": "Отправьте по электронной почте",
+        "audio": "/audio/work-5-email-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/work-5-email.mp3"
     }
   ]
 }

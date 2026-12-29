@@ -17,9 +17,11 @@
       "example": {
         "he": "אצלי הכל סבבה",
         "translit": "эцли хаколь сабаба",
-        "ru": "У меня всё окей"
+        "ru": "У меня всё окей",
+        "audio": "/audio/slang-1-sababa-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-sababa.mp3"
     },
     {
       "id": "slang-1-ahla",
@@ -30,9 +32,11 @@
       "example": {
         "he": "אחלה יום",
         "translit": "ахла йом",
-        "ru": "Отличный день"
+        "ru": "Отличный день",
+        "audio": "/audio/slang-1-ahla-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-ahla.mp3"
     },
     {
       "id": "slang-1-yalla",
@@ -43,9 +47,11 @@
       "example": {
         "he": "יאללה הולכים",
         "translit": "ялла холхим",
-        "ru": "Давай, пошли"
+        "ru": "Давай, пошли",
+        "audio": "/audio/slang-1-yalla-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-yalla.mp3"
     },
     {
       "id": "slang-1-walla",
@@ -56,9 +62,11 @@
       "example": {
         "he": "וואלה זה נכון",
         "translit": "валла зэ нахон",
-        "ru": "Да ну, это правда"
+        "ru": "Да ну, это правда",
+        "audio": "/audio/slang-1-walla-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-walla.mp3"
     },
     {
       "id": "slang-1-bekef",
@@ -69,9 +77,11 @@
       "example": {
         "he": "אעזור לך בכיף",
         "translit": "ээзор леха бекейф",
-        "ru": "С удовольствием тебе помогу"
+        "ru": "С удовольствием тебе помогу",
+        "audio": "/audio/slang-1-bekef-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-bekef.mp3"
     },
     {
       "id": "slang-1-tahles",
@@ -82,9 +92,11 @@
       "example": {
         "he": "תכלס הוא צודק",
         "translit": "тахлес ху цодэк",
-        "ru": "По сути он прав"
+        "ru": "По сути он прав",
+        "audio": "/audio/slang-1-tahles-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-tahles.mp3"
     },
     {
       "id": "slang-1-stam",
@@ -95,9 +107,11 @@
       "example": {
         "he": "סתם שאלה",
         "translit": "стам шэела",
-        "ru": "Просто вопрос"
+        "ru": "Просто вопрос",
+        "audio": "/audio/slang-1-stam-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-stam.mp3"
     },
     {
       "id": "slang-1-keilu",
@@ -108,9 +122,11 @@
       "example": {
         "he": "זה כאילו חינם",
         "translit": "зэ кеилу хинам",
-        "ru": "Это типа бесплатно"
+        "ru": "Это типа бесплатно",
+        "audio": "/audio/slang-1-keilu-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-keilu.mp3"
     },
     {
       "id": "slang-1-no-way",
@@ -121,9 +137,11 @@
       "example": {
         "he": "אין מצב שהוא בא",
         "translit": "эйн мацав шеху ба",
-        "ru": "Не может быть чтобы он пришёл"
+        "ru": "Не может быть чтобы он пришёл",
+        "audio": "/audio/slang-1-no-way-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-no-way.mp3"
     },
     {
       "id": "slang-1-amazing",
@@ -134,9 +152,11 @@
       "example": {
         "he": "היה חבל על הזמן",
         "translit": "хая хаваль аль хазман",
-        "ru": "Было обалденно"
+        "ru": "Было обалденно",
+        "audio": "/audio/slang-1-amazing-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/slang-1-amazing.mp3"
     }
   ]
 }

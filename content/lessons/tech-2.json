@@ -18,9 +18,11 @@
       "example": {
         "he": "המקלדת חדשה",
         "translit": "хамикледет хадаша",
-        "ru": "Клавиатура новая"
+        "ru": "Клавиатура новая",
+        "audio": "/audio/tech-2-keyboard-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-keyboard.mp3"
     },
     {
       "id": "tech-2-camera",
@@ -32,9 +34,11 @@
       "example": {
         "he": "יש מצלמה בטלפון",
         "translit": "йеш мацлема бателефон",
-        "ru": "В телефоне есть камера"
+        "ru": "В телефоне есть камера",
+        "audio": "/audio/tech-2-camera-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-camera.mp3"
     },
     {
       "id": "tech-2-speaker",
@@ -46,9 +50,11 @@
       "example": {
         "he": "הרמקול חזק",
         "translit": "харамколь хазак",
-        "ru": "Динамик громкий"
+        "ru": "Динамик громкий",
+        "audio": "/audio/tech-2-speaker-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-speaker.mp3"
     },
     {
       "id": "tech-2-cable",
@@ -60,9 +66,11 @@
       "example": {
         "he": "איפה הכבל",
         "translit": "эйфо хакевель",
-        "ru": "Где кабель"
+        "ru": "Где кабель",
+        "audio": "/audio/tech-2-cable-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-cable.mp3"
     },
     {
       "id": "tech-2-socket",
@@ -74,9 +82,11 @@
       "example": {
         "he": "יש שקע ליד המיטה",
         "translit": "йеш шека лейяд хамита",
-        "ru": "Возле кровати есть розетка"
+        "ru": "Возле кровати есть розетка",
+        "audio": "/audio/tech-2-socket-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-socket.mp3"
     },
     {
       "id": "tech-2-software",
@@ -88,9 +98,11 @@
       "example": {
         "he": "התוכנה לא עובדת",
         "translit": "хатохна ло овэдет",
-        "ru": "Программа не работает"
+        "ru": "Программа не работает",
+        "audio": "/audio/tech-2-software-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-software.mp3"
     },
     {
       "id": "tech-2-site",
@@ -102,9 +114,11 @@
       "example": {
         "he": "יש לנו אתר",
         "translit": "йеш лану атар",
-        "ru": "У нас есть сайт"
+        "ru": "У нас есть сайт",
+        "audio": "/audio/tech-2-site-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-site.mp3"
     },
     {
       "id": "tech-2-link",
@@ -116,9 +130,11 @@
       "example": {
         "he": "שלח לי קישור",
         "translit": "шлах ли кишур",
-        "ru": "Пришли мне ссылку"
+        "ru": "Пришли мне ссылку",
+        "audio": "/audio/tech-2-link-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-link.mp3"
     },
     {
       "id": "tech-2-network",
@@ -130,9 +146,11 @@
       "example": {
         "he": "אין רשת",
         "translit": "эйн решет",
-        "ru": "Нет сети"
+        "ru": "Нет сети",
+        "audio": "/audio/tech-2-network-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-network.mp3"
     },
     {
       "id": "tech-2-update",
@@ -144,9 +162,11 @@
       "example": {
         "he": "יש עדכון חדש",
         "translit": "йеш идкун хадаш",
-        "ru": "Вышло новое обновление"
+        "ru": "Вышло новое обновление",
+        "audio": "/audio/tech-2-update-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/tech-2-update.mp3"
     }
   ]
 }

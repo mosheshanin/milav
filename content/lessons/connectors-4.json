@@ -17,9 +17,11 @@
       "example": {
         "he": "הוא אוהב אותי",
         "translit": "ху охэв оти",
-        "ru": "Он меня любит"
+        "ru": "Он меня любит",
+        "audio": "/audio/connectors-4-oti-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-oti.mp3"
     },
     {
       "id": "connectors-4-otkha",
@@ -30,9 +32,11 @@
       "example": {
         "he": "הוא מכיר אותך",
         "translit": "ху макир отха",
-        "ru": "Он тебя знает"
+        "ru": "Он тебя знает",
+        "audio": "/audio/connectors-4-otkha-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-otkha.mp3"
     },
     {
       "id": "connectors-4-oto",
@@ -43,9 +47,11 @@
       "example": {
         "he": "אתה מכיר אותו",
         "translit": "ата макир ото",
-        "ru": "Ты его знаешь"
+        "ru": "Ты его знаешь",
+        "audio": "/audio/connectors-4-oto-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-oto.mp3"
     },
     {
       "id": "connectors-4-ota",
@@ -56,9 +62,11 @@
       "example": {
         "he": "כולם אוהבים אותה",
         "translit": "кулам охавим ота",
-        "ru": "Все её любят"
+        "ru": "Все её любят",
+        "audio": "/audio/connectors-4-ota-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-ota.mp3"
     },
     {
       "id": "connectors-4-iti",
@@ -69,9 +77,11 @@
       "example": {
         "he": "בוא איתי",
         "translit": "бо ити",
-        "ru": "Пойдём со мной"
+        "ru": "Пойдём со мной",
+        "audio": "/audio/connectors-4-iti-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-iti.mp3"
     },
     {
       "id": "connectors-4-itkha",
@@ -82,9 +92,11 @@
       "example": {
         "he": "אפשר לדבר איתך",
         "translit": "эфшар ледабер итха",
-        "ru": "Можно с тобой поговорить"
+        "ru": "Можно с тобой поговорить",
+        "audio": "/audio/connectors-4-itkha-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-itkha.mp3"
     },
     {
       "id": "connectors-4-etsli",
@@ -95,9 +107,11 @@
       "example": {
         "he": "הם אצלי בבית",
         "translit": "хэм эцли бабайт",
-        "ru": "Они у меня дома"
+        "ru": "Они у меня дома",
+        "audio": "/audio/connectors-4-etsli-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-etsli.mp3"
     },
     {
       "id": "connectors-4-bishvili",
@@ -108,9 +122,11 @@
       "example": {
         "he": "זה בשבילי",
         "translit": "зэ бишвили",
-        "ru": "Это для меня"
+        "ru": "Это для меня",
+        "audio": "/audio/connectors-4-bishvili-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-bishvili.mp3"
     },
     {
       "id": "connectors-4-mimeni",
@@ -121,9 +137,11 @@
       "example": {
         "he": "הוא גדול ממני",
         "translit": "ху гадоль мимэни",
-        "ru": "Он старше меня"
+        "ru": "Он старше меня",
+        "audio": "/audio/connectors-4-mimeni-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-mimeni.mp3"
     },
     {
       "id": "connectors-4-alay",
@@ -134,9 +152,11 @@
       "example": {
         "he": "הוא מדבר עליי",
         "translit": "ху медабэр алай",
-        "ru": "Он говорит обо мне"
+        "ru": "Он говорит обо мне",
+        "audio": "/audio/connectors-4-alay-phrase.mp3"
       },
-      "reviewed": false
+      "reviewed": false,
+      "audio": "/audio/connectors-4-alay.mp3"
     }
   ]
 }
