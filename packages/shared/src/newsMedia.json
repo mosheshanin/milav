@@ -579,5 +579,21 @@
       "height": 1688,
       "bytes": 126700
     }
+  ],
+  "2026-12-29-plants-lessons": [
+    {
+      "file": "news/2026-12-29-plants-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 157983
+    },
+    {
+      "file": "news/2026-12-29-plants-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 138576
+    }
   ]
 }
