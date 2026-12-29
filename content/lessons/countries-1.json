@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "countries-1",
+  "topicId": "countries",
+  "section": "nouns",
+  "topic": "Страны и языки",
+  "number": 1,
+  "free": true,
+  "title": "Страны",
+  "words": [
+    {
+      "id": "countries-1-state",
+      "he": "מדינה",
+      "niqqud": "מְדִינָה",
+      "translit": "медина́",
+      "ru": "государство, страна",
+      "gender": "f",
+      "example": {
+        "he": "זו מדינה קטנה",
+        "translit": "зо медина ктана",
+        "ru": "Это маленькая страна"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-state.webp"
+    },
+    {
+      "id": "countries-1-language",
+      "he": "שפה",
+      "niqqud": "שָׂפָה",
+      "translit": "сафа́",
+      "ru": "язык",
+      "gender": "f",
+      "example": {
+        "he": "זו שפה יפה",
+        "translit": "зо сафа яфа",
+        "ru": "Это красивый язык"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-language.webp"
+    },
+    {
+      "id": "countries-1-border",
+      "he": "גבול",
+      "niqqud": "גְּבוּל",
+      "translit": "гвуль",
+      "ru": "граница",
+      "gender": "m",
+      "example": {
+        "he": "הגבול סגור",
+        "translit": "хагвуль сагур",
+        "ru": "Граница закрыта"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-border.webp"
+    },
+    {
+      "id": "countries-1-russia",
+      "he": "רוסיה",
+      "niqqud": "רוּסְיָה",
+      "translit": "ру́сия",
+      "ru": "Россия",
+      "gender": "f",
+      "example": {
+        "he": "אני מרוסיה",
+        "translit": "ани мерусия",
+        "ru": "Я из России"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-russia.webp"
+    },
+    {
+      "id": "countries-1-ukraine",
+      "he": "אוקראינה",
+      "niqqud": "אוּקְרָאִינָה",
+      "translit": "укра́ина",
+      "ru": "Украина",
+      "gender": "f",
+      "example": {
+        "he": "היא מאוקראינה",
+        "translit": "хи меукраина",
+        "ru": "Она из Украины"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-ukraine.webp"
+    },
+    {
+      "id": "countries-1-usa",
+      "he": "ארצות הברית",
+      "niqqud": "אַרְצוֹת הַבְּרִית",
+      "translit": "арцо́т хабри́т",
+      "ru": "США",
+      "gender": "f",
+      "example": {
+        "he": "טיסה לארצות הברית",
+        "translit": "тиса леарцот хабрит",
+        "ru": "Рейс в США"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-usa.webp"
+    },
+    {
+      "id": "countries-1-england",
+      "he": "אנגליה",
+      "niqqud": "אַנְגְּלִיָּה",
+      "translit": "а́нглия",
+      "ru": "Англия",
+      "gender": "f",
+      "example": {
+        "he": "לונדון באנגליה",
+        "translit": "лондон беанглия",
+        "ru": "Лондон в Англии"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-england.webp"
+    },
+    {
+      "id": "countries-1-france",
+      "he": "צרפת",
+      "niqqud": "צָרְפַת",
+      "translit": "царфа́т",
+      "ru": "Франция",
+      "gender": "f",
+      "example": {
+        "he": "פריז בצרפת",
+        "translit": "париз бецарфат",
+        "ru": "Париж во Франции"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-france.webp"
+    },
+    {
+      "id": "countries-1-germany",
+      "he": "גרמניה",
+      "niqqud": "גֶּרְמַנְיָה",
+      "translit": "герма́ния",
+      "ru": "Германия",
+      "gender": "f",
+      "example": {
+        "he": "הוא גר בגרמניה",
+        "translit": "ху гар бегермания",
+        "ru": "Он живёт в Германии"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-germany.webp"
+    },
+    {
+      "id": "countries-1-italy",
+      "he": "איטליה",
+      "niqqud": "אִיטַלְיָה",
+      "translit": "ита́лия",
+      "ru": "Италия",
+      "gender": "f",
+      "example": {
+        "he": "חופשה באיטליה",
+        "translit": "хуфша беиталия",
+        "ru": "Отпуск в Италии"
+      },
+      "reviewed": false,
+      "image": "/words/countries-1-italy.webp"
+    }
+  ]
+}

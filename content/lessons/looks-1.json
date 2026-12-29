@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "looks-1",
+  "topicId": "looks",
+  "section": "adjectives",
+  "topic": "Внешность",
+  "number": 1,
+  "free": true,
+  "title": "Какой на вид",
+  "words": [
+    {
+      "id": "looks-1-thin",
+      "he": "רזה",
+      "niqqud": "רָזֶה",
+      "translit": "разэ́",
+      "ru": "худой",
+      "example": {
+        "he": "הוא גבוה ורזה",
+        "translit": "ху гавоа вэразэ",
+        "ru": "Он высокий и худой"
+      },
+      "forms": {
+        "f": {
+          "he": "רזה",
+          "niqqud": "רָזָה",
+          "translit": "раза́"
+        },
+        "mp": {
+          "he": "רזים",
+          "niqqud": "רָזִים",
+          "translit": "рази́м"
+        },
+        "fp": {
+          "he": "רזות",
+          "niqqud": "רָזוֹת",
+          "translit": "разо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-thin.webp"
+    },
+    {
+      "id": "looks-1-cute",
+      "he": "חמוד",
+      "niqqud": "חָמוּד",
+      "translit": "хаму́д",
+      "ru": "милый",
+      "example": {
+        "he": "תינוק חמוד",
+        "translit": "тинок хамуд",
+        "ru": "Милый малыш"
+      },
+      "forms": {
+        "f": {
+          "he": "חמודה",
+          "niqqud": "חֲמוּדָה",
+          "translit": "хамуда́"
+        },
+        "mp": {
+          "he": "חמודים",
+          "niqqud": "חֲמוּדִים",
+          "translit": "хамуди́м"
+        },
+        "fp": {
+          "he": "חמודות",
+          "niqqud": "חֲמוּדוֹת",
+          "translit": "хамудо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-cute.webp"
+    },
+    {
+      "id": "looks-1-ugly",
+      "he": "מכוער",
+      "niqqud": "מְכוֹעָר",
+      "translit": "мехоа́р",
+      "ru": "некрасивый",
+      "example": {
+        "he": "בניין מכוער",
+        "translit": "биньян мехоар",
+        "ru": "Некрасивое здание"
+      },
+      "forms": {
+        "f": {
+          "he": "מכוערת",
+          "niqqud": "מְכוֹעֶרֶת",
+          "translit": "мехоэ́рет"
+        },
+        "mp": {
+          "he": "מכוערים",
+          "niqqud": "מְכוֹעָרִים",
+          "translit": "мехоари́м"
+        },
+        "fp": {
+          "he": "מכוערות",
+          "niqqud": "מְכוֹעָרוֹת",
+          "translit": "мехоаро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-ugly.webp"
+    },
+    {
+      "id": "looks-1-blond",
+      "he": "בלונדיני",
+      "niqqud": "בְּלוֹנְדִּינִי",
+      "translit": "блонди́ни",
+      "ru": "светловолосый",
+      "example": {
+        "he": "ילד בלונדיני",
+        "translit": "елед блондини",
+        "ru": "Светловолосый мальчик"
+      },
+      "forms": {
+        "f": {
+          "he": "בלונדינית",
+          "niqqud": "בְּלוֹנְדִּינִית",
+          "translit": "блонди́нит"
+        },
+        "mp": {
+          "he": "בלונדינים",
+          "niqqud": "בְּלוֹנְדִּינִים",
+          "translit": "блонди́ним"
+        },
+        "fp": {
+          "he": "בלונדיניות",
+          "niqqud": "בְּלוֹנְדִּינִיּוֹת",
+          "translit": "блондинийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-blond.webp"
+    },
+    {
+      "id": "looks-1-dark",
+      "he": "שחרחר",
+      "niqqud": "שְׁחַרְחַר",
+      "translit": "шхарха́р",
+      "ru": "смуглый, темноволосый",
+      "example": {
+        "he": "בחור שחרחר",
+        "translit": "бахур шхархар",
+        "ru": "Смуглый парень"
+      },
+      "forms": {
+        "f": {
+          "he": "שחרחרת",
+          "niqqud": "שְׁחַרְחֹרֶת",
+          "translit": "шхархо́рет"
+        },
+        "mp": {
+          "he": "שחרחרים",
+          "niqqud": "שְׁחַרְחָרִים",
+          "translit": "шхархари́м"
+        },
+        "fp": {
+          "he": "שחרחרות",
+          "niqqud": "שְׁחַרְחָרוֹת",
+          "translit": "шхархаро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-dark.webp"
+    },
+    {
+      "id": "looks-1-bald",
+      "he": "קירח",
+      "niqqud": "קֵירֵחַ",
+      "translit": "кэрэ́ах",
+      "ru": "лысый",
+      "example": {
+        "he": "אבא שלי קירח",
+        "translit": "аба шели кэрэах",
+        "ru": "Мой папа лысый"
+      },
+      "forms": {
+        "f": {
+          "he": "קירחת",
+          "niqqud": "קֵירַחַת",
+          "translit": "кэра́хат"
+        },
+        "mp": {
+          "he": "קירחים",
+          "niqqud": "קֵירְחִים",
+          "translit": "кэрхи́м"
+        },
+        "fp": {
+          "he": "קירחות",
+          "niqqud": "קֵירְחוֹת",
+          "translit": "кэрхо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-bald.webp"
+    },
+    {
+      "id": "looks-1-curly",
+      "he": "מתולתל",
+      "niqqud": "מְתוּלְתָּל",
+      "translit": "метульта́ль",
+      "ru": "кудрявый",
+      "example": {
+        "he": "שיער מתולתל",
+        "translit": "сэар метульталь",
+        "ru": "Кудрявые волосы"
+      },
+      "forms": {
+        "f": {
+          "he": "מתולתלת",
+          "niqqud": "מְתוּלְתֶּלֶת",
+          "translit": "метульте́лет"
+        },
+        "mp": {
+          "he": "מתולתלים",
+          "niqqud": "מְתוּלְתָּלִים",
+          "translit": "метультали́м"
+        },
+        "fp": {
+          "he": "מתולתלות",
+          "niqqud": "מְתוּלְתָּלוֹת",
+          "translit": "метультало́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-curly.webp"
+    },
+    {
+      "id": "looks-1-old",
+      "he": "זקן",
+      "niqqud": "זָקֵן",
+      "translit": "заке́н",
+      "ru": "старый (о людях и животных)",
+      "example": {
+        "he": "כלב זקן",
+        "translit": "келев закен",
+        "ru": "Старая собака"
+      },
+      "forms": {
+        "f": {
+          "he": "זקנה",
+          "niqqud": "זְקֵנָה",
+          "translit": "зкена́"
+        },
+        "mp": {
+          "he": "זקנים",
+          "niqqud": "זְקֵנִים",
+          "translit": "зкени́м"
+        },
+        "fp": {
+          "he": "זקנות",
+          "niqqud": "זְקֵנוֹת",
+          "translit": "зкено́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-old.webp"
+    },
+    {
+      "id": "looks-1-muscular",
+      "he": "שרירי",
+      "niqqud": "שְׁרִירִי",
+      "translit": "шрири́",
+      "ru": "мускулистый",
+      "example": {
+        "he": "הוא מאוד שרירי",
+        "translit": "ху меод шрири",
+        "ru": "Он очень мускулистый"
+      },
+      "forms": {
+        "f": {
+          "he": "שרירית",
+          "niqqud": "שְׁרִירִית",
+          "translit": "шрири́т"
+        },
+        "mp": {
+          "he": "שריריים",
+          "niqqud": "שְׁרִירִיִּים",
+          "translit": "шририи́м"
+        },
+        "fp": {
+          "he": "שריריות",
+          "niqqud": "שְׁרִירִיּוֹת",
+          "translit": "шририйо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-muscular.webp"
+    },
+    {
+      "id": "looks-1-ginger",
+      "he": "אדמוני",
+      "niqqud": "אַדְמוֹנִי",
+      "translit": "адмони́",
+      "ru": "рыжий",
+      "example": {
+        "he": "חתול אדמוני",
+        "translit": "хатуль адмони",
+        "ru": "Рыжий кот"
+      },
+      "forms": {
+        "f": {
+          "he": "אדמונית",
+          "niqqud": "אַדְמוֹנִית",
+          "translit": "адмони́т"
+        },
+        "mp": {
+          "he": "אדמוניים",
+          "niqqud": "אַדְמוֹנִיִּים",
+          "translit": "адмонии́м"
+        },
+        "fp": {
+          "he": "אדמוניות",
+          "niqqud": "אַדְמוֹנִיּוֹת",
+          "translit": "адмонийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-1-ginger.webp"
+    }
+  ]
+}

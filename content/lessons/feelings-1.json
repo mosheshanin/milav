@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "feelings-1",
+  "topicId": "feelings",
+  "section": "nouns",
+  "topic": "Чувства",
+  "number": 1,
+  "free": true,
+  "title": "Чувства",
+  "words": [
+    {
+      "id": "feelings-1-joy",
+      "he": "שמחה",
+      "niqqud": "שִׂמְחָה",
+      "translit": "симха́",
+      "ru": "радость",
+      "gender": "f",
+      "example": {
+        "he": "איזו שמחה",
+        "translit": "эйзо симха",
+        "ru": "Какая радость"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-joy.webp"
+    },
+    {
+      "id": "feelings-1-sadness",
+      "he": "עצב",
+      "niqqud": "עֶצֶב",
+      "translit": "э́цев",
+      "ru": "грусть",
+      "gender": "m",
+      "example": {
+        "he": "זה עצב גדול",
+        "translit": "зэ эцев гадоль",
+        "ru": "Это большая грусть"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-sadness.webp"
+    },
+    {
+      "id": "feelings-1-anger",
+      "he": "כעס",
+      "niqqud": "כַּעַס",
+      "translit": "ка́ас",
+      "ru": "злость",
+      "gender": "m",
+      "example": {
+        "he": "הכעס עבר",
+        "translit": "хакаас авар",
+        "ru": "Злость прошла"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-anger.webp"
+    },
+    {
+      "id": "feelings-1-fear",
+      "he": "פחד",
+      "niqqud": "פַּחַד",
+      "translit": "па́хад",
+      "ru": "страх",
+      "gender": "m",
+      "example": {
+        "he": "יש לי פחד גבהים",
+        "translit": "йеш ли пахад гвахим",
+        "ru": "У меня страх высоты"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-fear.webp"
+    },
+    {
+      "id": "feelings-1-hope",
+      "he": "תקווה",
+      "niqqud": "תִּקְוָוה",
+      "translit": "тиква́",
+      "ru": "надежда",
+      "gender": "f",
+      "example": {
+        "he": "תמיד יש תקווה",
+        "translit": "тамид йеш тиква",
+        "ru": "Надежда есть всегда"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-hope.webp"
+    },
+    {
+      "id": "feelings-1-surprise",
+      "he": "הפתעה",
+      "niqqud": "הַפְתָּעָה",
+      "translit": "хафтаа́",
+      "ru": "сюрприз",
+      "gender": "f",
+      "example": {
+        "he": "זו הפתעה טובה",
+        "translit": "зо хафтаа това",
+        "ru": "Это приятный сюрприз"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-surprise.webp"
+    },
+    {
+      "id": "feelings-1-pride",
+      "he": "גאווה",
+      "niqqud": "גַּאֲוָוה",
+      "translit": "гаава́",
+      "ru": "гордость",
+      "gender": "f",
+      "example": {
+        "he": "זו גאווה גדולה",
+        "translit": "зо гаава гдола",
+        "ru": "Это большая гордость"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-pride.webp"
+    },
+    {
+      "id": "feelings-1-shame",
+      "he": "בושה",
+      "niqqud": "בּוּשָׁה",
+      "translit": "буша́",
+      "ru": "стыд",
+      "gender": "f",
+      "example": {
+        "he": "איזו בושה",
+        "translit": "эйзо буша",
+        "ru": "Какой стыд"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-shame.webp"
+    },
+    {
+      "id": "feelings-1-letdown",
+      "he": "אכזבה",
+      "niqqud": "אַכְזָבָה",
+      "translit": "ахзава́",
+      "ru": "разочарование",
+      "gender": "f",
+      "example": {
+        "he": "זו הייתה אכזבה",
+        "translit": "зо хайета ахзава",
+        "ru": "Это было разочарование"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-letdown.webp"
+    },
+    {
+      "id": "feelings-1-longing",
+      "he": "געגועים",
+      "niqqud": "גַּעְגּוּעִים",
+      "translit": "гаагуи́м",
+      "ru": "тоска по кому-то",
+      "gender": "m",
+      "example": {
+        "he": "יש לי געגועים הביתה",
+        "translit": "йеш ли гаагуим хабайта",
+        "ru": "Я скучаю по дому"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-1-longing.webp"
+    }
+  ]
+}

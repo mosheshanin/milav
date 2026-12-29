@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "nature-3",
+  "topicId": "nature",
+  "section": "nouns",
+  "topic": "Природа и погода",
+  "number": 3,
+  "free": false,
+  "title": "Лес и пустыня",
+  "words": [
+    {
+      "id": "nature-3-forest",
+      "he": "יער",
+      "niqqud": "יַעַר",
+      "translit": "я́ар",
+      "ru": "лес",
+      "gender": "m",
+      "example": {
+        "he": "זה יער ירוק",
+        "translit": "зэ яар ярок",
+        "ru": "Это зелёный лес"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-forest.webp"
+    },
+    {
+      "id": "nature-3-desert",
+      "he": "מדבר",
+      "niqqud": "מִדְבָּר",
+      "translit": "мидба́р",
+      "ru": "пустыня",
+      "gender": "m",
+      "example": {
+        "he": "המדבר חם",
+        "translit": "хамидбар хам",
+        "ru": "В пустыне жарко"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-desert.webp"
+    },
+    {
+      "id": "nature-3-star",
+      "he": "כוכב",
+      "niqqud": "כּוֹכָב",
+      "translit": "коха́в",
+      "ru": "звезда",
+      "gender": "m",
+      "example": {
+        "he": "יש כוכב בשמיים",
+        "translit": "йеш кохав башамаим",
+        "ru": "В небе есть звезда"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-star.webp"
+    },
+    {
+      "id": "nature-3-moon",
+      "he": "ירח",
+      "niqqud": "יָרֵחַ",
+      "translit": "ярэ́ах",
+      "ru": "луна",
+      "gender": "m",
+      "example": {
+        "he": "הירח מלא",
+        "translit": "хаярэах мале",
+        "ru": "Луна полная"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-moon.webp"
+    },
+    {
+      "id": "nature-3-soil",
+      "he": "אדמה",
+      "niqqud": "אֲדָמָה",
+      "translit": "адама́",
+      "ru": "земля, почва",
+      "gender": "f",
+      "example": {
+        "he": "האדמה יבשה",
+        "translit": "хаадама йевеша",
+        "ru": "Земля сухая"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-soil.webp"
+    },
+    {
+      "id": "nature-3-rock",
+      "he": "סלע",
+      "niqqud": "סֶלַע",
+      "translit": "сэ́ла",
+      "ru": "скала",
+      "gender": "m",
+      "example": {
+        "he": "זה סלע גדול",
+        "translit": "зэ сэла гадоль",
+        "ru": "Это большая скала"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-rock.webp"
+    },
+    {
+      "id": "nature-3-hill",
+      "he": "גבעה",
+      "niqqud": "גִּבְעָה",
+      "translit": "гива́",
+      "ru": "холм",
+      "gender": "f",
+      "example": {
+        "he": "הבית על גבעה",
+        "translit": "хабайт аль гива",
+        "ru": "Дом на холме"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-hill.webp"
+    },
+    {
+      "id": "nature-3-valley",
+      "he": "עמק",
+      "niqqud": "עֵמֶק",
+      "translit": "э́мек",
+      "ru": "долина",
+      "gender": "m",
+      "example": {
+        "he": "העמק יפה מאוד",
+        "translit": "хаэмек яфэ меод",
+        "ru": "Долина очень красивая"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-valley.webp"
+    },
+    {
+      "id": "nature-3-spring",
+      "he": "מעיין",
+      "niqqud": "מַעְיָין",
+      "translit": "маая́н",
+      "ru": "родник",
+      "gender": "m",
+      "example": {
+        "he": "יש כאן מעיין",
+        "translit": "йеш кан мааян",
+        "ru": "Здесь есть родник"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-spring.webp"
+    },
+    {
+      "id": "nature-3-waterfall",
+      "he": "מפל",
+      "niqqud": "מַפָּל",
+      "translit": "мапа́ль",
+      "ru": "водопад",
+      "gender": "m",
+      "example": {
+        "he": "המפל גבוה",
+        "translit": "хамапаль гавоа",
+        "ru": "Водопад высокий"
+      },
+      "reviewed": false,
+      "image": "/words/nature-3-waterfall.webp"
+    }
+  ]
+}

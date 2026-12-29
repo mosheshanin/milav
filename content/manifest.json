@@ -716,6 +716,40 @@
       "v": "df7492cd0c"
     },
     {
+      "id": "countries-1",
+      "topicId": "countries",
+      "section": "nouns",
+      "topic": "Страны и языки",
+      "number": 1,
+      "free": true,
+      "title": "Страны",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "ec69bff09d"
+    },
+    {
+      "id": "emotions-1",
+      "topicId": "emotions",
+      "section": "verbs",
+      "topic": "Эмоции",
+      "number": 1,
+      "free": true,
+      "title": "Что мы чувствуем",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "daa50d9d5e"
+    },
+    {
       "id": "family-1",
       "topicId": "family",
       "section": "nouns",
@@ -799,6 +833,23 @@
         "type"
       ],
       "v": "e3d7cf4c23"
+    },
+    {
+      "id": "feelings-1",
+      "topicId": "feelings",
+      "section": "nouns",
+      "topic": "Чувства",
+      "number": 1,
+      "free": true,
+      "title": "Чувства",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "d72a72d027"
     },
     {
       "id": "food-1",
@@ -1294,6 +1345,23 @@
       "v": "40c8563602"
     },
     {
+      "id": "looks-1",
+      "topicId": "looks",
+      "section": "adjectives",
+      "topic": "Внешность",
+      "number": 1,
+      "free": true,
+      "title": "Какой на вид",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "15112817a1"
+    },
+    {
       "id": "money-1",
       "topicId": "money",
       "section": "verbs",
@@ -1411,6 +1479,23 @@
         "type"
       ],
       "v": "e5e7545f32"
+    },
+    {
+      "id": "nature-3",
+      "topicId": "nature",
+      "section": "nouns",
+      "topic": "Природа и погода",
+      "number": 3,
+      "free": false,
+      "title": "Лес и пустыня",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "de774206ac"
     },
     {
       "id": "nifal-1",
@@ -2587,8 +2672,8 @@
     }
   ],
   "info": {
-    "totalWords": 1440,
-    "totalLessons": 150,
+    "totalWords": 1490,
+    "totalLessons": 155,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2701,6 +2786,20 @@
         ]
       },
       {
+        "id": "countries",
+        "title": "Страны и языки",
+        "lessonIds": [
+          "countries-1"
+        ]
+      },
+      {
+        "id": "emotions",
+        "title": "Эмоции",
+        "lessonIds": [
+          "emotions-1"
+        ]
+      },
+      {
         "id": "family",
         "title": "Семья",
         "lessonIds": [
@@ -2709,6 +2808,13 @@
           "family-3",
           "family-4",
           "family-5"
+        ]
+      },
+      {
+        "id": "feelings",
+        "title": "Чувства",
+        "lessonIds": [
+          "feelings-1"
         ]
       },
       {
@@ -2789,6 +2895,13 @@
         ]
       },
       {
+        "id": "looks",
+        "title": "Внешность",
+        "lessonIds": [
+          "looks-1"
+        ]
+      },
+      {
         "id": "money",
         "title": "Деньги и вещи",
         "lessonIds": [
@@ -2822,7 +2935,8 @@
         "title": "Природа и погода",
         "lessonIds": [
           "nature-1",
-          "nature-2"
+          "nature-2",
+          "nature-3"
         ]
       },
       {
