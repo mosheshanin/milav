@@ -17,27 +17,32 @@
       "example": {
         "he": "עובד אחראי",
         "translit": "овед ахрай",
-        "ru": "Ответственный работник"
+        "ru": "Ответственный работник",
+        "audio": "/audio/mood-4-responsible-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אחראית",
           "niqqud": "אַחְרָאִית",
-          "translit": "ахраи́т"
+          "translit": "ахраи́т",
+          "audio": "/audio/mood-4-responsible-form-f.mp3"
         },
         "mp": {
           "he": "אחראים",
           "niqqud": "אַחְרָאִים",
-          "translit": "ахраи́м"
+          "translit": "ахраи́м",
+          "audio": "/audio/mood-4-responsible-form-mp.mp3"
         },
         "fp": {
           "he": "אחראיות",
           "niqqud": "אַחְרָאִיּוֹת",
-          "translit": "ахраийо́т"
+          "translit": "ахраийо́т",
+          "audio": "/audio/mood-4-responsible-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-responsible.webp"
+      "image": "/words/mood-4-responsible.webp",
+      "audio": "/audio/mood-4-responsible.mp3"
     },
     {
       "id": "mood-4-reliable",
@@ -48,27 +53,32 @@
       "example": {
         "he": "רכב אמין",
         "translit": "рехев амин",
-        "ru": "Надёжная машина"
+        "ru": "Надёжная машина",
+        "audio": "/audio/mood-4-reliable-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אמינה",
           "niqqud": "אֲמִינָה",
-          "translit": "амина́"
+          "translit": "амина́",
+          "audio": "/audio/mood-4-reliable-form-f.mp3"
         },
         "mp": {
           "he": "אמינים",
           "niqqud": "אֲמִינִים",
-          "translit": "амини́м"
+          "translit": "амини́м",
+          "audio": "/audio/mood-4-reliable-form-mp.mp3"
         },
         "fp": {
           "he": "אמינות",
           "niqqud": "אֲמִינוֹת",
-          "translit": "амино́т"
+          "translit": "амино́т",
+          "audio": "/audio/mood-4-reliable-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-reliable.webp"
+      "image": "/words/mood-4-reliable.webp",
+      "audio": "/audio/mood-4-reliable.mp3"
     },
     {
       "id": "mood-4-loyal",
@@ -79,27 +89,32 @@
       "example": {
         "he": "חבר נאמן",
         "translit": "хавер неэман",
-        "ru": "Верный друг"
+        "ru": "Верный друг",
+        "audio": "/audio/mood-4-loyal-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "נאמנה",
           "niqqud": "נֶאֱמָנָה",
-          "translit": "неэмана́"
+          "translit": "неэмана́",
+          "audio": "/audio/mood-4-loyal-form-f.mp3"
         },
         "mp": {
           "he": "נאמנים",
           "niqqud": "נֶאֱמָנִים",
-          "translit": "неэмани́м"
+          "translit": "неэмани́м",
+          "audio": "/audio/mood-4-loyal-form-mp.mp3"
         },
         "fp": {
           "he": "נאמנות",
           "niqqud": "נֶאֱמָנוֹת",
-          "translit": "неэмано́т"
+          "translit": "неэмано́т",
+          "audio": "/audio/mood-4-loyal-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-loyal.webp"
+      "image": "/words/mood-4-loyal.webp",
+      "audio": "/audio/mood-4-loyal.mp3"
     },
     {
       "id": "mood-4-serious",
@@ -110,27 +125,32 @@
       "example": {
         "he": "אדם רציני",
         "translit": "адам рецини",
-        "ru": "Серьёзный человек"
+        "ru": "Серьёзный человек",
+        "audio": "/audio/mood-4-serious-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "רצינית",
           "niqqud": "רְצִינִית",
-          "translit": "рецини́т"
+          "translit": "рецини́т",
+          "audio": "/audio/mood-4-serious-form-f.mp3"
         },
         "mp": {
           "he": "רציניים",
           "niqqud": "רְצִינִיִּים",
-          "translit": "рецинии́м"
+          "translit": "рецинии́м",
+          "audio": "/audio/mood-4-serious-form-mp.mp3"
         },
         "fp": {
           "he": "רציניות",
           "niqqud": "רְצִינִיּוֹת",
-          "translit": "рецинийо́т"
+          "translit": "рецинийо́т",
+          "audio": "/audio/mood-4-serious-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-serious.webp"
+      "image": "/words/mood-4-serious.webp",
+      "audio": "/audio/mood-4-serious.mp3"
     },
     {
       "id": "mood-4-sensitive",
@@ -141,27 +161,32 @@
       "example": {
         "he": "ילד רגיש",
         "translit": "елед рагиш",
-        "ru": "Чувствительный ребёнок"
+        "ru": "Чувствительный ребёнок",
+        "audio": "/audio/mood-4-sensitive-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "רגישה",
           "niqqud": "רְגִישָׁה",
-          "translit": "региша́"
+          "translit": "региша́",
+          "audio": "/audio/mood-4-sensitive-form-f.mp3"
         },
         "mp": {
           "he": "רגישים",
           "niqqud": "רְגִישִׁים",
-          "translit": "региши́м"
+          "translit": "региши́м",
+          "audio": "/audio/mood-4-sensitive-form-mp.mp3"
         },
         "fp": {
           "he": "רגישות",
           "niqqud": "רְגִישׁוֹת",
-          "translit": "регишо́т"
+          "translit": "регишо́т",
+          "audio": "/audio/mood-4-sensitive-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-sensitive.webp"
+      "image": "/words/mood-4-sensitive.webp",
+      "audio": "/audio/mood-4-sensitive.mp3"
     },
     {
       "id": "mood-4-yielding",
@@ -172,27 +197,32 @@
       "example": {
         "he": "הוא ותרן",
         "translit": "ху ватран",
-        "ru": "Он уступчивый"
+        "ru": "Он уступчивый",
+        "audio": "/audio/mood-4-yielding-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ותרנית",
           "niqqud": "וַתְּרָנִית",
-          "translit": "ватрани́т"
+          "translit": "ватрани́т",
+          "audio": "/audio/mood-4-yielding-form-f.mp3"
         },
         "mp": {
           "he": "ותרנים",
           "niqqud": "וַתְּרָנִים",
-          "translit": "ватрани́м"
+          "translit": "ватрани́м",
+          "audio": "/audio/mood-4-yielding-form-mp.mp3"
         },
         "fp": {
           "he": "ותרניות",
           "niqqud": "וַתְּרָנִיּוֹת",
-          "translit": "ватранийо́т"
+          "translit": "ватранийо́т",
+          "audio": "/audio/mood-4-yielding-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-yielding.webp"
+      "image": "/words/mood-4-yielding.webp",
+      "audio": "/audio/mood-4-yielding.mp3"
     },
     {
       "id": "mood-4-selfish",
@@ -203,27 +233,32 @@
       "example": {
         "he": "אדם אנוכי",
         "translit": "адам анохи",
-        "ru": "Эгоистичный человек"
+        "ru": "Эгоистичный человек",
+        "audio": "/audio/mood-4-selfish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אנוכית",
           "niqqud": "אָנוֹכִית",
-          "translit": "анохи́т"
+          "translit": "анохи́т",
+          "audio": "/audio/mood-4-selfish-form-f.mp3"
         },
         "mp": {
           "he": "אנוכיים",
           "niqqud": "אָנוֹכִיִּים",
-          "translit": "анохии́м"
+          "translit": "анохии́м",
+          "audio": "/audio/mood-4-selfish-form-mp.mp3"
         },
         "fp": {
           "he": "אנוכיות",
           "niqqud": "אָנוֹכִיּוֹת",
-          "translit": "анохийо́т"
+          "translit": "анохийо́т",
+          "audio": "/audio/mood-4-selfish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-selfish.webp"
+      "image": "/words/mood-4-selfish.webp",
+      "audio": "/audio/mood-4-selfish.mp3"
     },
     {
       "id": "mood-4-cheeky",
@@ -234,27 +269,32 @@
       "example": {
         "he": "ילד חצוף",
         "translit": "елед хацуф",
-        "ru": "Наглый мальчишка"
+        "ru": "Наглый мальчишка",
+        "audio": "/audio/mood-4-cheeky-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "חצופה",
           "niqqud": "חֲצוּפָה",
-          "translit": "хацуфа́"
+          "translit": "хацуфа́",
+          "audio": "/audio/mood-4-cheeky-form-f.mp3"
         },
         "mp": {
           "he": "חצופים",
           "niqqud": "חֲצוּפִים",
-          "translit": "хацуфи́м"
+          "translit": "хацуфи́м",
+          "audio": "/audio/mood-4-cheeky-form-mp.mp3"
         },
         "fp": {
           "he": "חצופות",
           "niqqud": "חֲצוּפוֹת",
-          "translit": "хацуфо́т"
+          "translit": "хацуфо́т",
+          "audio": "/audio/mood-4-cheeky-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-cheeky.webp"
+      "image": "/words/mood-4-cheeky.webp",
+      "audio": "/audio/mood-4-cheeky.mp3"
     },
     {
       "id": "mood-4-optimist",
@@ -270,28 +310,34 @@
         "female": {
           "he": "אני אופטימית",
           "translit": "ани оптимит",
-          "ru": "Я оптимистка"
-        }
+          "ru": "Я оптимистка",
+          "audio": "/audio/mood-4-optimist-phrase-f.mp3"
+        },
+        "audio": "/audio/mood-4-optimist-phrase-m.mp3"
       },
       "forms": {
         "f": {
           "he": "אופטימית",
           "niqqud": "אוֹפְּטִימִית",
-          "translit": "опти́мит"
+          "translit": "опти́мит",
+          "audio": "/audio/mood-4-optimist-form-f.mp3"
         },
         "mp": {
           "he": "אופטימיים",
           "niqqud": "אוֹפְּטִימִיִּים",
-          "translit": "опти́миим"
+          "translit": "опти́миим",
+          "audio": "/audio/mood-4-optimist-form-mp.mp3"
         },
         "fp": {
           "he": "אופטימיות",
           "niqqud": "אוֹפְּטִימִיּוֹת",
-          "translit": "опти́мийот"
+          "translit": "опти́мийот",
+          "audio": "/audio/mood-4-optimist-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-optimist.webp"
+      "image": "/words/mood-4-optimist.webp",
+      "audio": "/audio/mood-4-optimist.mp3"
     },
     {
       "id": "mood-4-pessimist",
@@ -302,27 +348,32 @@
       "example": {
         "he": "הוא פסימי",
         "translit": "ху песими",
-        "ru": "Он пессимист"
+        "ru": "Он пессимист",
+        "audio": "/audio/mood-4-pessimist-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "פסימית",
           "niqqud": "פֶּסִימִית",
-          "translit": "песи́мит"
+          "translit": "песи́мит",
+          "audio": "/audio/mood-4-pessimist-form-f.mp3"
         },
         "mp": {
           "he": "פסימיים",
           "niqqud": "פֶּסִימִיִּים",
-          "translit": "песи́миим"
+          "translit": "песи́миим",
+          "audio": "/audio/mood-4-pessimist-form-mp.mp3"
         },
         "fp": {
           "he": "פסימיות",
           "niqqud": "פֶּסִימִיּוֹת",
-          "translit": "песи́мийот"
+          "translit": "песи́мийот",
+          "audio": "/audio/mood-4-pessimist-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/mood-4-pessimist.webp"
+      "image": "/words/mood-4-pessimist.webp",
+      "audio": "/audio/mood-4-pessimist.mp3"
     }
   ]
 }

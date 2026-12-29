@@ -17,27 +17,32 @@
       "example": {
         "he": "ילד ממושקף",
         "translit": "елед мемушкаф",
-        "ru": "Мальчик в очках"
+        "ru": "Мальчик в очках",
+        "audio": "/audio/looks-2-glasses-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ממושקפת",
           "niqqud": "מְמוּשְׁקֶפֶת",
-          "translit": "мемушке́фет"
+          "translit": "мемушке́фет",
+          "audio": "/audio/looks-2-glasses-form-f.mp3"
         },
         "mp": {
           "he": "ממושקפים",
           "niqqud": "מְמוּשְׁקָפִים",
-          "translit": "мемушкафи́м"
+          "translit": "мемушкафи́м",
+          "audio": "/audio/looks-2-glasses-form-mp.mp3"
         },
         "fp": {
           "he": "ממושקפות",
           "niqqud": "מְמוּשְׁקָפוֹת",
-          "translit": "мемушкафо́т"
+          "translit": "мемушкафо́т",
+          "audio": "/audio/looks-2-glasses-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-glasses.webp"
+      "image": "/words/looks-2-glasses.webp",
+      "audio": "/audio/looks-2-glasses.mp3"
     },
     {
       "id": "looks-2-bearded",
@@ -48,27 +53,32 @@
       "example": {
         "he": "איש מזוקן",
         "translit": "иш мезукан",
-        "ru": "Бородатый мужчина"
+        "ru": "Бородатый мужчина",
+        "audio": "/audio/looks-2-bearded-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מזוקנת",
           "niqqud": "מְזוּקֶּנֶת",
-          "translit": "мезуке́нет"
+          "translit": "мезуке́нет",
+          "audio": "/audio/looks-2-bearded-form-f.mp3"
         },
         "mp": {
           "he": "מזוקנים",
           "niqqud": "מְזוּקָּנִים",
-          "translit": "мезукани́м"
+          "translit": "мезукани́м",
+          "audio": "/audio/looks-2-bearded-form-mp.mp3"
         },
         "fp": {
           "he": "מזוקנות",
           "niqqud": "מְזוּקָּנוֹת",
-          "translit": "мезукано́т"
+          "translit": "мезукано́т",
+          "audio": "/audio/looks-2-bearded-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-bearded.webp"
+      "image": "/words/looks-2-bearded.webp",
+      "audio": "/audio/looks-2-bearded.mp3"
     },
     {
       "id": "looks-2-freckled",
@@ -79,27 +89,32 @@
       "example": {
         "he": "ילד מנומש",
         "translit": "елед менумаш",
-        "ru": "Веснушчатый мальчик"
+        "ru": "Веснушчатый мальчик",
+        "audio": "/audio/looks-2-freckled-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מנומשת",
           "niqqud": "מְנוּמֶּשֶׁת",
-          "translit": "менуме́шет"
+          "translit": "менуме́шет",
+          "audio": "/audio/looks-2-freckled-form-f.mp3"
         },
         "mp": {
           "he": "מנומשים",
           "niqqud": "מְנוּמָּשִׁים",
-          "translit": "менумаши́м"
+          "translit": "менумаши́м",
+          "audio": "/audio/looks-2-freckled-form-mp.mp3"
         },
         "fp": {
           "he": "מנומשות",
           "niqqud": "מְנוּמָּשׁוֹת",
-          "translit": "менумашо́т"
+          "translit": "менумашо́т",
+          "audio": "/audio/looks-2-freckled-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-freckled.webp"
+      "image": "/words/looks-2-freckled.webp",
+      "audio": "/audio/looks-2-freckled.mp3"
     },
     {
       "id": "looks-2-tanned",
@@ -110,27 +125,32 @@
       "example": {
         "he": "הוא חזר שזוף",
         "translit": "ху хазар шазуф",
-        "ru": "Он вернулся загорелым"
+        "ru": "Он вернулся загорелым",
+        "audio": "/audio/looks-2-tanned-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "שזופה",
           "niqqud": "שְׁזוּפָה",
-          "translit": "шзуфа́"
+          "translit": "шзуфа́",
+          "audio": "/audio/looks-2-tanned-form-f.mp3"
         },
         "mp": {
           "he": "שזופים",
           "niqqud": "שְׁזוּפִים",
-          "translit": "шзуфи́м"
+          "translit": "шзуфи́м",
+          "audio": "/audio/looks-2-tanned-form-mp.mp3"
         },
         "fp": {
           "he": "שזופות",
           "niqqud": "שְׁזוּפוֹת",
-          "translit": "шзуфо́т"
+          "translit": "шзуфо́т",
+          "audio": "/audio/looks-2-tanned-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-tanned.webp"
+      "image": "/words/looks-2-tanned.webp",
+      "audio": "/audio/looks-2-tanned.mp3"
     },
     {
       "id": "looks-2-wrinkled",
@@ -141,27 +161,32 @@
       "example": {
         "he": "מצח מקומט",
         "translit": "мецах мекумат",
-        "ru": "Морщинистый лоб"
+        "ru": "Морщинистый лоб",
+        "audio": "/audio/looks-2-wrinkled-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מקומטת",
           "niqqud": "מְקוּמֶּטֶת",
-          "translit": "мекуме́тет"
+          "translit": "мекуме́тет",
+          "audio": "/audio/looks-2-wrinkled-form-f.mp3"
         },
         "mp": {
           "he": "מקומטים",
           "niqqud": "מְקוּמָּטִים",
-          "translit": "мекумати́м"
+          "translit": "мекумати́м",
+          "audio": "/audio/looks-2-wrinkled-form-mp.mp3"
         },
         "fp": {
           "he": "מקומטות",
           "niqqud": "מְקוּמָּטוֹת",
-          "translit": "мекумато́т"
+          "translit": "мекумато́т",
+          "audio": "/audio/looks-2-wrinkled-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-wrinkled.webp"
+      "image": "/words/looks-2-wrinkled.webp",
+      "audio": "/audio/looks-2-wrinkled.mp3"
     },
     {
       "id": "looks-2-fit",
@@ -172,27 +197,32 @@
       "example": {
         "he": "גוף חטוב",
         "translit": "гуф хатув",
-        "ru": "Подтянутое тело"
+        "ru": "Подтянутое тело",
+        "audio": "/audio/looks-2-fit-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "חטובה",
           "niqqud": "חֲטוּבָה",
-          "translit": "хатува́"
+          "translit": "хатува́",
+          "audio": "/audio/looks-2-fit-form-f.mp3"
         },
         "mp": {
           "he": "חטובים",
           "niqqud": "חֲטוּבִים",
-          "translit": "хатуви́м"
+          "translit": "хатуви́м",
+          "audio": "/audio/looks-2-fit-form-mp.mp3"
         },
         "fp": {
           "he": "חטובות",
           "niqqud": "חֲטוּבוֹת",
-          "translit": "хатуво́т"
+          "translit": "хатуво́т",
+          "audio": "/audio/looks-2-fit-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-fit.webp"
+      "image": "/words/looks-2-fit.webp",
+      "audio": "/audio/looks-2-fit.mp3"
     },
     {
       "id": "looks-2-groomed",
@@ -203,27 +233,32 @@
       "example": {
         "he": "גן מטופח",
         "translit": "ган метупах",
-        "ru": "Ухоженный сад"
+        "ru": "Ухоженный сад",
+        "audio": "/audio/looks-2-groomed-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מטופחת",
           "niqqud": "מְטוּפַּחַת",
-          "translit": "метупа́хат"
+          "translit": "метупа́хат",
+          "audio": "/audio/looks-2-groomed-form-f.mp3"
         },
         "mp": {
           "he": "מטופחים",
           "niqqud": "מְטוּפָּחִים",
-          "translit": "метупахи́м"
+          "translit": "метупахи́м",
+          "audio": "/audio/looks-2-groomed-form-mp.mp3"
         },
         "fp": {
           "he": "מטופחות",
           "niqqud": "מְטוּפָּחוֹת",
-          "translit": "метупахо́т"
+          "translit": "метупахо́т",
+          "audio": "/audio/looks-2-groomed-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-groomed.webp"
+      "image": "/words/looks-2-groomed.webp",
+      "audio": "/audio/looks-2-groomed.mp3"
     },
     {
       "id": "looks-2-neglected",
@@ -234,27 +269,32 @@
       "example": {
         "he": "בית מוזנח",
         "translit": "байт музнах",
-        "ru": "Запущенный дом"
+        "ru": "Запущенный дом",
+        "audio": "/audio/looks-2-neglected-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מוזנחת",
           "niqqud": "מוּזְנַחַת",
-          "translit": "музна́хат"
+          "translit": "музна́хат",
+          "audio": "/audio/looks-2-neglected-form-f.mp3"
         },
         "mp": {
           "he": "מוזנחים",
           "niqqud": "מוּזְנָחִים",
-          "translit": "музнахи́м"
+          "translit": "музнахи́м",
+          "audio": "/audio/looks-2-neglected-form-mp.mp3"
         },
         "fp": {
           "he": "מוזנחות",
           "niqqud": "מוּזְנָחוֹת",
-          "translit": "музнахо́т"
+          "translit": "музнахо́т",
+          "audio": "/audio/looks-2-neglected-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-neglected.webp"
+      "image": "/words/looks-2-neglected.webp",
+      "audio": "/audio/looks-2-neglected.mp3"
     },
     {
       "id": "looks-2-elegant",
@@ -265,27 +305,32 @@
       "example": {
         "he": "איש אלגנטי",
         "translit": "иш элеганти",
-        "ru": "Элегантный мужчина"
+        "ru": "Элегантный мужчина",
+        "audio": "/audio/looks-2-elegant-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אלגנטית",
           "niqqud": "אֶלֶגַנְטִית",
-          "translit": "элега́нтит"
+          "translit": "элега́нтит",
+          "audio": "/audio/looks-2-elegant-form-f.mp3"
         },
         "mp": {
           "he": "אלגנטיים",
           "niqqud": "אֶלֶגַנְטִיִּים",
-          "translit": "элега́нтиим"
+          "translit": "элега́нтиим",
+          "audio": "/audio/looks-2-elegant-form-mp.mp3"
         },
         "fp": {
           "he": "אלגנטיות",
           "niqqud": "אֶלֶגַנְטִיּוֹת",
-          "translit": "элега́нтийот"
+          "translit": "элега́нтийот",
+          "audio": "/audio/looks-2-elegant-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-elegant.webp"
+      "image": "/words/looks-2-elegant.webp",
+      "audio": "/audio/looks-2-elegant.mp3"
     },
     {
       "id": "looks-2-adult",
@@ -296,27 +341,32 @@
       "example": {
         "he": "איש מבוגר",
         "translit": "иш мевугар",
-        "ru": "Немолодой мужчина"
+        "ru": "Немолодой мужчина",
+        "audio": "/audio/looks-2-adult-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מבוגרת",
           "niqqud": "מְבוּגֶּרֶת",
-          "translit": "мевуге́рет"
+          "translit": "мевуге́рет",
+          "audio": "/audio/looks-2-adult-form-f.mp3"
         },
         "mp": {
           "he": "מבוגרים",
           "niqqud": "מְבוּגָּרִים",
-          "translit": "мевугари́м"
+          "translit": "мевугари́м",
+          "audio": "/audio/looks-2-adult-form-mp.mp3"
         },
         "fp": {
           "he": "מבוגרות",
           "niqqud": "מְבוּגָּרוֹת",
-          "translit": "мевугаро́т"
+          "translit": "мевугаро́т",
+          "audio": "/audio/looks-2-adult-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/looks-2-adult.webp"
+      "image": "/words/looks-2-adult.webp",
+      "audio": "/audio/looks-2-adult.mp3"
     }
   ]
 }

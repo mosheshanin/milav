@@ -18,10 +18,12 @@
       "example": {
         "he": "אושר גדול",
         "translit": "ошер гадоль",
-        "ru": "Большое счастье"
+        "ru": "Большое счастье",
+        "audio": "/audio/feelings-2-happiness-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-happiness.webp"
+      "image": "/words/feelings-2-happiness.webp",
+      "audio": "/audio/feelings-2-happiness.mp3"
     },
     {
       "id": "feelings-2-hate",
@@ -33,10 +35,12 @@
       "example": {
         "he": "שנאה זה רע",
         "translit": "сина зэ ра",
-        "ru": "Ненависть — это плохо"
+        "ru": "Ненависть — это плохо",
+        "audio": "/audio/feelings-2-hate-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-hate.webp"
+      "image": "/words/feelings-2-hate.webp",
+      "audio": "/audio/feelings-2-hate.mp3"
     },
     {
       "id": "feelings-2-envy",
@@ -48,10 +52,12 @@
       "example": {
         "he": "זה מקנאה",
         "translit": "зэ микина",
-        "ru": "Это из зависти"
+        "ru": "Это из зависти",
+        "audio": "/audio/feelings-2-envy-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-envy.webp"
+      "image": "/words/feelings-2-envy.webp",
+      "audio": "/audio/feelings-2-envy.mp3"
     },
     {
       "id": "feelings-2-worry",
@@ -63,10 +69,12 @@
       "example": {
         "he": "יש לי דאגה",
         "translit": "йеш ли деага",
-        "ru": "У меня есть беспокойство"
+        "ru": "У меня есть беспокойство",
+        "audio": "/audio/feelings-2-worry-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-worry.webp"
+      "image": "/words/feelings-2-worry.webp",
+      "audio": "/audio/feelings-2-worry.mp3"
     },
     {
       "id": "feelings-2-tension",
@@ -78,10 +86,12 @@
       "example": {
         "he": "יש מתח בעבודה",
         "translit": "йеш метах баавода",
-        "ru": "На работе напряжение"
+        "ru": "На работе напряжение",
+        "audio": "/audio/feelings-2-tension-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-tension.webp"
+      "image": "/words/feelings-2-tension.webp",
+      "audio": "/audio/feelings-2-tension.mp3"
     },
     {
       "id": "feelings-2-excitement",
@@ -93,10 +103,12 @@
       "example": {
         "he": "התרגשות לפני החתונה",
         "translit": "хитрагшут лифней хахатуна",
-        "ru": "Волнение перед свадьбой"
+        "ru": "Волнение перед свадьбой",
+        "audio": "/audio/feelings-2-excitement-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-excitement.webp"
+      "image": "/words/feelings-2-excitement.webp",
+      "audio": "/audio/feelings-2-excitement.mp3"
     },
     {
       "id": "feelings-2-loneliness",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הוא מרגיש בדידות",
         "translit": "ху маргиш бдидут",
-        "ru": "Он чувствует одиночество"
+        "ru": "Он чувствует одиночество",
+        "audio": "/audio/feelings-2-loneliness-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-loneliness.webp"
+      "image": "/words/feelings-2-loneliness.webp",
+      "audio": "/audio/feelings-2-loneliness.mp3"
     },
     {
       "id": "feelings-2-boredom",
@@ -123,10 +137,12 @@
       "example": {
         "he": "איזה שעמום",
         "translit": "эйзэ шиамум",
-        "ru": "Какая скука"
+        "ru": "Какая скука",
+        "audio": "/audio/feelings-2-boredom-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-boredom.webp"
+      "image": "/words/feelings-2-boredom.webp",
+      "audio": "/audio/feelings-2-boredom.mp3"
     },
     {
       "id": "feelings-2-trust",
@@ -138,10 +154,12 @@
       "example": {
         "he": "יש לי אמון בך",
         "translit": "йеш ли эмун беха",
-        "ru": "Я тебе доверяю"
+        "ru": "Я тебе доверяю",
+        "audio": "/audio/feelings-2-trust-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-trust.webp"
+      "image": "/words/feelings-2-trust.webp",
+      "audio": "/audio/feelings-2-trust.mp3"
     },
     {
       "id": "feelings-2-relief",
@@ -153,10 +171,12 @@
       "example": {
         "he": "איזו הקלה",
         "translit": "эйзо хакала",
-        "ru": "Какое облегчение"
+        "ru": "Какое облегчение",
+        "audio": "/audio/feelings-2-relief-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/feelings-2-relief.webp"
+      "image": "/words/feelings-2-relief.webp",
+      "audio": "/audio/feelings-2-relief.mp3"
     }
   ]
 }

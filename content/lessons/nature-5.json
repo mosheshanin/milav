@@ -18,10 +18,12 @@
       "example": {
         "he": "יש צמח בבית",
         "translit": "йеш цемах бабайт",
-        "ru": "Дома есть растение"
+        "ru": "Дома есть растение",
+        "audio": "/audio/nature-5-plant-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-plant.webp"
+      "image": "/words/nature-5-plant.webp",
+      "audio": "/audio/nature-5-plant.mp3"
     },
     {
       "id": "nature-5-leaf",
@@ -33,10 +35,12 @@
       "example": {
         "he": "עלה ירוק",
         "translit": "алэ ярок",
-        "ru": "Зелёный лист"
+        "ru": "Зелёный лист",
+        "audio": "/audio/nature-5-leaf-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-leaf.webp"
+      "image": "/words/nature-5-leaf.webp",
+      "audio": "/audio/nature-5-leaf.mp3"
     },
     {
       "id": "nature-5-trunk",
@@ -48,10 +52,12 @@
       "example": {
         "he": "גזע עבה",
         "translit": "геза аве",
-        "ru": "Толстый ствол"
+        "ru": "Толстый ствол",
+        "audio": "/audio/nature-5-trunk-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-trunk.webp"
+      "image": "/words/nature-5-trunk.webp",
+      "audio": "/audio/nature-5-trunk.mp3"
     },
     {
       "id": "nature-5-bush",
@@ -63,10 +69,12 @@
       "example": {
         "he": "שיח קטן",
         "translit": "сиах катан",
-        "ru": "Маленький куст"
+        "ru": "Маленький куст",
+        "audio": "/audio/nature-5-bush-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-bush.webp"
+      "image": "/words/nature-5-bush.webp",
+      "audio": "/audio/nature-5-bush.mp3"
     },
     {
       "id": "nature-5-seed",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זרע של פרח",
         "translit": "зера шель перах",
-        "ru": "Семя цветка"
+        "ru": "Семя цветка",
+        "audio": "/audio/nature-5-seed-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-seed.webp"
+      "image": "/words/nature-5-seed.webp",
+      "audio": "/audio/nature-5-seed.mp3"
     },
     {
       "id": "nature-5-thorn",
@@ -93,10 +103,12 @@
       "example": {
         "he": "יש לי קוץ ביד",
         "translit": "йеш ли коц баяд",
-        "ru": "У меня колючка в руке"
+        "ru": "У меня колючка в руке",
+        "audio": "/audio/nature-5-thorn-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-thorn.webp"
+      "image": "/words/nature-5-thorn.webp",
+      "audio": "/audio/nature-5-thorn.mp3"
     },
     {
       "id": "nature-5-rose",
@@ -108,10 +120,12 @@
       "example": {
         "he": "ורד אדום",
         "translit": "веред адом",
-        "ru": "Красная роза"
+        "ru": "Красная роза",
+        "audio": "/audio/nature-5-rose-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-rose.webp"
+      "image": "/words/nature-5-rose.webp",
+      "audio": "/audio/nature-5-rose.mp3"
     },
     {
       "id": "nature-5-anemone",
@@ -123,10 +137,12 @@
       "example": {
         "he": "כלנית אדומה",
         "translit": "каланит адума",
-        "ru": "Красная анемона"
+        "ru": "Красная анемона",
+        "audio": "/audio/nature-5-anemone-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-anemone.webp"
+      "image": "/words/nature-5-anemone.webp",
+      "audio": "/audio/nature-5-anemone.mp3"
     },
     {
       "id": "nature-5-sunflower",
@@ -138,10 +154,12 @@
       "example": {
         "he": "חמנית צהובה",
         "translit": "хаманит цехуба",
-        "ru": "Жёлтый подсолнух"
+        "ru": "Жёлтый подсолнух",
+        "audio": "/audio/nature-5-sunflower-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-sunflower.webp"
+      "image": "/words/nature-5-sunflower.webp",
+      "audio": "/audio/nature-5-sunflower.mp3"
     },
     {
       "id": "nature-5-cactus",
@@ -153,10 +171,12 @@
       "example": {
         "he": "קקטוס על החלון",
         "translit": "кактус аль хахалон",
-        "ru": "Кактус на окне"
+        "ru": "Кактус на окне",
+        "audio": "/audio/nature-5-cactus-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-5-cactus.webp"
+      "image": "/words/nature-5-cactus.webp",
+      "audio": "/audio/nature-5-cactus.mp3"
     }
   ]
 }
