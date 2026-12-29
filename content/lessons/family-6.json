@@ -18,10 +18,12 @@
       "example": {
         "he": "הגיסה שלי רופאה",
         "translit": "хагиса шели рофа",
-        "ru": "Моя свояченица — врач"
+        "ru": "Моя свояченица — врач",
+        "audio": "/audio/family-6-sisterinlaw-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-sisterinlaw.webp"
+      "image": "/words/family-6-sisterinlaw.webp",
+      "audio": "/audio/family-6-sisterinlaw.mp3"
     },
     {
       "id": "family-6-twins",
@@ -33,10 +35,12 @@
       "example": {
         "he": "יש לה תאומים",
         "translit": "йеш ла теомим",
-        "ru": "У неё близнецы"
+        "ru": "У неё близнецы",
+        "audio": "/audio/family-6-twins-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-twins.webp"
+      "image": "/words/family-6-twins.webp",
+      "audio": "/audio/family-6-twins.mp3"
     },
     {
       "id": "family-6-married",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הוא נשוי",
         "translit": "ху насуй",
-        "ru": "Он женат"
+        "ru": "Он женат",
+        "audio": "/audio/family-6-married-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-married.webp"
+      "image": "/words/family-6-married.webp",
+      "audio": "/audio/family-6-married.mp3"
     },
     {
       "id": "family-6-divorced",
@@ -63,10 +69,12 @@
       "example": {
         "he": "השכן שלי גרוש",
         "translit": "хашахен шели гаруш",
-        "ru": "Мой сосед разведён"
+        "ru": "Мой сосед разведён",
+        "audio": "/audio/family-6-divorced-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-divorced.webp"
+      "image": "/words/family-6-divorced.webp",
+      "audio": "/audio/family-6-divorced.mp3"
     },
     {
       "id": "family-6-widower",
@@ -78,10 +86,12 @@
       "example": {
         "he": "סבא שלי אלמן",
         "translit": "саба шели альман",
-        "ru": "Мой дедушка — вдовец"
+        "ru": "Мой дедушка — вдовец",
+        "audio": "/audio/family-6-widower-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-widower.webp"
+      "image": "/words/family-6-widower.webp",
+      "audio": "/audio/family-6-widower.mp3"
     },
     {
       "id": "family-6-orphan",
@@ -93,10 +103,12 @@
       "example": {
         "he": "זה ילד יתום",
         "translit": "зэ елед ятом",
-        "ru": "Это мальчик-сирота"
+        "ru": "Это мальчик-сирота",
+        "audio": "/audio/family-6-orphan-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-orphan.webp"
+      "image": "/words/family-6-orphan.webp",
+      "audio": "/audio/family-6-orphan.mp3"
     },
     {
       "id": "family-6-fiance",
@@ -108,10 +120,12 @@
       "example": {
         "he": "הארוס שלה נחמד",
         "translit": "хаарус шела нэхмад",
-        "ru": "Её жених милый"
+        "ru": "Её жених милый",
+        "audio": "/audio/family-6-fiance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-fiance.webp"
+      "image": "/words/family-6-fiance.webp",
+      "audio": "/audio/family-6-fiance.mp3"
     },
     {
       "id": "family-6-fiancee",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הארוסה שלו רופאה",
         "translit": "хааруса шело рофа",
-        "ru": "Его невеста — врач"
+        "ru": "Его невеста — врач",
+        "audio": "/audio/family-6-fiancee-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-fiancee.webp"
+      "image": "/words/family-6-fiancee.webp",
+      "audio": "/audio/family-6-fiancee.mp3"
     },
     {
       "id": "family-6-stepfather",
@@ -138,10 +154,12 @@
       "example": {
         "he": "יש לי אבא חורג",
         "translit": "йеш ли аба хорег",
-        "ru": "У меня есть отчим"
+        "ru": "У меня есть отчим",
+        "audio": "/audio/family-6-stepfather-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-stepfather.webp"
+      "image": "/words/family-6-stepfather.webp",
+      "audio": "/audio/family-6-stepfather.mp3"
     },
     {
       "id": "family-6-relative",
@@ -153,10 +171,12 @@
       "example": {
         "he": "הוא קרוב משפחה שלי",
         "translit": "ху кров мишпаха шели",
-        "ru": "Он мой родственник"
+        "ru": "Он мой родственник",
+        "audio": "/audio/family-6-relative-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/family-6-relative.webp"
+      "image": "/words/family-6-relative.webp",
+      "audio": "/audio/family-6-relative.mp3"
     }
   ]
 }

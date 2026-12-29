@@ -18,10 +18,12 @@
       "example": {
         "he": "אי קטן בים",
         "translit": "и катан баям",
-        "ru": "Маленький остров в море"
+        "ru": "Маленький остров в море",
+        "audio": "/audio/nature-4-island-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-island.webp"
+      "image": "/words/nature-4-island.webp",
+      "audio": "/audio/nature-4-island.mp3"
     },
     {
       "id": "nature-4-field",
@@ -33,10 +35,12 @@
       "example": {
         "he": "שדה ירוק",
         "translit": "садэ ярок",
-        "ru": "Зелёное поле"
+        "ru": "Зелёное поле",
+        "audio": "/audio/nature-4-field-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-field.webp"
+      "image": "/words/nature-4-field.webp",
+      "audio": "/audio/nature-4-field.mp3"
     },
     {
       "id": "nature-4-root",
@@ -48,10 +52,12 @@
       "example": {
         "he": "שורש עמוק",
         "translit": "шореш амок",
-        "ru": "Глубокий корень"
+        "ru": "Глубокий корень",
+        "audio": "/audio/nature-4-root-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-root.webp"
+      "image": "/words/nature-4-root.webp",
+      "audio": "/audio/nature-4-root.mp3"
     },
     {
       "id": "nature-4-branch",
@@ -63,10 +69,12 @@
       "example": {
         "he": "ענף שבור",
         "translit": "анаф шавур",
-        "ru": "Сломанная ветка"
+        "ru": "Сломанная ветка",
+        "audio": "/audio/nature-4-branch-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-branch.webp"
+      "image": "/words/nature-4-branch.webp",
+      "audio": "/audio/nature-4-branch.mp3"
     },
     {
       "id": "nature-4-wave",
@@ -78,10 +86,12 @@
       "example": {
         "he": "גל גדול",
         "translit": "галь гадоль",
-        "ru": "Большая волна"
+        "ru": "Большая волна",
+        "audio": "/audio/nature-4-wave-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-wave.webp"
+      "image": "/words/nature-4-wave.webp",
+      "audio": "/audio/nature-4-wave.mp3"
     },
     {
       "id": "nature-4-rainbow",
@@ -93,10 +103,12 @@
       "example": {
         "he": "יש קשת בשמיים",
         "translit": "йеш кешет башамаим",
-        "ru": "В небе радуга"
+        "ru": "В небе радуга",
+        "audio": "/audio/nature-4-rainbow-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-rainbow.webp"
+      "image": "/words/nature-4-rainbow.webp",
+      "audio": "/audio/nature-4-rainbow.mp3"
     },
     {
       "id": "nature-4-thunder",
@@ -108,10 +120,12 @@
       "example": {
         "he": "יש רעם חזק",
         "translit": "йеш раам хазак",
-        "ru": "Сильный гром"
+        "ru": "Сильный гром",
+        "audio": "/audio/nature-4-thunder-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-thunder.webp"
+      "image": "/words/nature-4-thunder.webp",
+      "audio": "/audio/nature-4-thunder.mp3"
     },
     {
       "id": "nature-4-puddle",
@@ -123,10 +137,12 @@
       "example": {
         "he": "יש שלולית בדרך",
         "translit": "йеш шлулит бадерех",
-        "ru": "Лужа на дороге"
+        "ru": "Лужа на дороге",
+        "audio": "/audio/nature-4-puddle-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-puddle.webp"
+      "image": "/words/nature-4-puddle.webp",
+      "audio": "/audio/nature-4-puddle.mp3"
     },
     {
       "id": "nature-4-mud",
@@ -138,10 +154,12 @@
       "example": {
         "he": "הנעליים בבוץ",
         "translit": "ханаалаим бабоц",
-        "ru": "Обувь в грязи"
+        "ru": "Обувь в грязи",
+        "audio": "/audio/nature-4-mud-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-mud.webp"
+      "image": "/words/nature-4-mud.webp",
+      "audio": "/audio/nature-4-mud.mp3"
     },
     {
       "id": "nature-4-cave",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש מערה בהר",
         "translit": "йеш меара бахар",
-        "ru": "В горе есть пещера"
+        "ru": "В горе есть пещера",
+        "audio": "/audio/nature-4-cave-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/nature-4-cave.webp"
+      "image": "/words/nature-4-cave.webp",
+      "audio": "/audio/nature-4-cave.mp3"
     }
   ]
 }

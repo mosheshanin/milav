@@ -17,27 +17,32 @@
       "example": {
         "he": "חתול אפור",
         "translit": "хатуль афор",
-        "ru": "Серый кот"
+        "ru": "Серый кот",
+        "audio": "/audio/colors-2-grey-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אפורה",
           "niqqud": "אֲפוֹרָה",
-          "translit": "афора́"
+          "translit": "афора́",
+          "audio": "/audio/colors-2-grey-form-f.mp3"
         },
         "mp": {
           "he": "אפורים",
           "niqqud": "אֲפוֹרִים",
-          "translit": "афори́м"
+          "translit": "афори́м",
+          "audio": "/audio/colors-2-grey-form-mp.mp3"
         },
         "fp": {
           "he": "אפורות",
           "niqqud": "אֲפוֹרוֹת",
-          "translit": "афоро́т"
+          "translit": "афоро́т",
+          "audio": "/audio/colors-2-grey-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-grey.webp"
+      "image": "/words/colors-2-grey.webp",
+      "audio": "/audio/colors-2-grey.mp3"
     },
     {
       "id": "colors-2-light",
@@ -48,27 +53,32 @@
       "example": {
         "he": "חדר בהיר",
         "translit": "хедер бахир",
-        "ru": "Светлая комната"
+        "ru": "Светлая комната",
+        "audio": "/audio/colors-2-light-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "בהירה",
           "niqqud": "בְּהִירָה",
-          "translit": "бехира́"
+          "translit": "бехира́",
+          "audio": "/audio/colors-2-light-form-f.mp3"
         },
         "mp": {
           "he": "בהירים",
           "niqqud": "בְּהִירִים",
-          "translit": "бехири́м"
+          "translit": "бехири́м",
+          "audio": "/audio/colors-2-light-form-mp.mp3"
         },
         "fp": {
           "he": "בהירות",
           "niqqud": "בְּהִירוֹת",
-          "translit": "бехиро́т"
+          "translit": "бехиро́т",
+          "audio": "/audio/colors-2-light-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-light.webp"
+      "image": "/words/colors-2-light.webp",
+      "audio": "/audio/colors-2-light.mp3"
     },
     {
       "id": "colors-2-dark",
@@ -79,27 +89,32 @@
       "example": {
         "he": "מעיל כהה",
         "translit": "меиль кеэ",
-        "ru": "Тёмное пальто"
+        "ru": "Тёмное пальто",
+        "audio": "/audio/colors-2-dark-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "כהה",
           "niqqud": "כֵּהָה",
-          "translit": "кеа́"
+          "translit": "кеа́",
+          "audio": "/audio/colors-2-dark-form-f.mp3"
         },
         "mp": {
           "he": "כהים",
           "niqqud": "כֵּהִים",
-          "translit": "кеи́м"
+          "translit": "кеи́м",
+          "audio": "/audio/colors-2-dark-form-mp.mp3"
         },
         "fp": {
           "he": "כהות",
           "niqqud": "כֵּהוֹת",
-          "translit": "кео́т"
+          "translit": "кео́т",
+          "audio": "/audio/colors-2-dark-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-dark.webp"
+      "image": "/words/colors-2-dark.webp",
+      "audio": "/audio/colors-2-dark.mp3"
     },
     {
       "id": "colors-2-golden",
@@ -110,27 +125,32 @@
       "example": {
         "he": "שיער זהוב",
         "translit": "сеар захов",
-        "ru": "Золотистые волосы"
+        "ru": "Золотистые волосы",
+        "audio": "/audio/colors-2-golden-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "זהובה",
           "niqqud": "זְהוּבָּה",
-          "translit": "зехуба́"
+          "translit": "зехуба́",
+          "audio": "/audio/colors-2-golden-form-f.mp3"
         },
         "mp": {
           "he": "זהובים",
           "niqqud": "זְהוּבִּים",
-          "translit": "зехуби́м"
+          "translit": "зехуби́м",
+          "audio": "/audio/colors-2-golden-form-mp.mp3"
         },
         "fp": {
           "he": "זהובות",
           "niqqud": "זְהוּבּוֹת",
-          "translit": "зехубо́т"
+          "translit": "зехубо́т",
+          "audio": "/audio/colors-2-golden-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-golden.webp"
+      "image": "/words/colors-2-golden.webp",
+      "audio": "/audio/colors-2-golden.mp3"
     },
     {
       "id": "colors-2-silver",
@@ -141,27 +161,32 @@
       "example": {
         "he": "רכב כסוף",
         "translit": "рехев касуф",
-        "ru": "Серебристая машина"
+        "ru": "Серебристая машина",
+        "audio": "/audio/colors-2-silver-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "כסופה",
           "niqqud": "כְּסוּפָה",
-          "translit": "ксуфа́"
+          "translit": "ксуфа́",
+          "audio": "/audio/colors-2-silver-form-f.mp3"
         },
         "mp": {
           "he": "כסופים",
           "niqqud": "כְּסוּפִים",
-          "translit": "ксуфи́м"
+          "translit": "ксуфи́м",
+          "audio": "/audio/colors-2-silver-form-mp.mp3"
         },
         "fp": {
           "he": "כסופות",
           "niqqud": "כְּסוּפוֹת",
-          "translit": "ксуфо́т"
+          "translit": "ксуфо́т",
+          "audio": "/audio/colors-2-silver-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-silver.webp"
+      "image": "/words/colors-2-silver.webp",
+      "audio": "/audio/colors-2-silver.mp3"
     },
     {
       "id": "colors-2-colorful",
@@ -172,27 +197,32 @@
       "example": {
         "he": "ציור צבעוני",
         "translit": "циюр цивони",
-        "ru": "Разноцветный рисунок"
+        "ru": "Разноцветный рисунок",
+        "audio": "/audio/colors-2-colorful-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "צבעונית",
           "niqqud": "צִבְעוֹנִית",
-          "translit": "цивони́т"
+          "translit": "цивони́т",
+          "audio": "/audio/colors-2-colorful-form-f.mp3"
         },
         "mp": {
           "he": "צבעוניים",
           "niqqud": "צִבְעוֹנִיִּים",
-          "translit": "цивонии́м"
+          "translit": "цивонии́м",
+          "audio": "/audio/colors-2-colorful-form-mp.mp3"
         },
         "fp": {
           "he": "צבעוניות",
           "niqqud": "צִבְעוֹנִיּוֹת",
-          "translit": "цивонийо́т"
+          "translit": "цивонийо́т",
+          "audio": "/audio/colors-2-colorful-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-colorful.webp"
+      "image": "/words/colors-2-colorful.webp",
+      "audio": "/audio/colors-2-colorful.mp3"
     },
     {
       "id": "colors-2-transparent",
@@ -203,27 +233,32 @@
       "example": {
         "he": "בקבוק שקוף",
         "translit": "бакбук шакуф",
-        "ru": "Прозрачная бутылка"
+        "ru": "Прозрачная бутылка",
+        "audio": "/audio/colors-2-transparent-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "שקופה",
           "niqqud": "שְׁקוּפָה",
-          "translit": "шкуфа́"
+          "translit": "шкуфа́",
+          "audio": "/audio/colors-2-transparent-form-f.mp3"
         },
         "mp": {
           "he": "שקופים",
           "niqqud": "שְׁקוּפִים",
-          "translit": "шкуфи́м"
+          "translit": "шкуфи́м",
+          "audio": "/audio/colors-2-transparent-form-mp.mp3"
         },
         "fp": {
           "he": "שקופות",
           "niqqud": "שְׁקוּפוֹת",
-          "translit": "шкуфо́т"
+          "translit": "шкуфо́т",
+          "audio": "/audio/colors-2-transparent-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-transparent.webp"
+      "image": "/words/colors-2-transparent.webp",
+      "audio": "/audio/colors-2-transparent.mp3"
     },
     {
       "id": "colors-2-shiny",
@@ -234,27 +269,32 @@
       "example": {
         "he": "שיער מבריק",
         "translit": "сеар маврик",
-        "ru": "Блестящие волосы"
+        "ru": "Блестящие волосы",
+        "audio": "/audio/colors-2-shiny-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מבריקה",
           "niqqud": "מַבְרִיקָה",
-          "translit": "маврика́"
+          "translit": "маврика́",
+          "audio": "/audio/colors-2-shiny-form-f.mp3"
         },
         "mp": {
           "he": "מבריקים",
           "niqqud": "מַבְרִיקִים",
-          "translit": "маврики́м"
+          "translit": "маврики́м",
+          "audio": "/audio/colors-2-shiny-form-mp.mp3"
         },
         "fp": {
           "he": "מבריקות",
           "niqqud": "מַבְרִיקוֹת",
-          "translit": "маврико́т"
+          "translit": "маврико́т",
+          "audio": "/audio/colors-2-shiny-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-shiny.webp"
+      "image": "/words/colors-2-shiny.webp",
+      "audio": "/audio/colors-2-shiny.mp3"
     },
     {
       "id": "colors-2-plain",
@@ -265,27 +305,32 @@
       "example": {
         "he": "צבע אחיד",
         "translit": "цева ахид",
-        "ru": "Ровный цвет"
+        "ru": "Ровный цвет",
+        "audio": "/audio/colors-2-plain-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אחידה",
           "niqqud": "אֲחִידָה",
-          "translit": "ахида́"
+          "translit": "ахида́",
+          "audio": "/audio/colors-2-plain-form-f.mp3"
         },
         "mp": {
           "he": "אחידים",
           "niqqud": "אֲחִידִים",
-          "translit": "ахиди́м"
+          "translit": "ахиди́м",
+          "audio": "/audio/colors-2-plain-form-mp.mp3"
         },
         "fp": {
           "he": "אחידות",
           "niqqud": "אֲחִידוֹת",
-          "translit": "ахидо́т"
+          "translit": "ахидо́т",
+          "audio": "/audio/colors-2-plain-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-plain.webp"
+      "image": "/words/colors-2-plain.webp",
+      "audio": "/audio/colors-2-plain.mp3"
     },
     {
       "id": "colors-2-dotted",
@@ -296,27 +341,32 @@
       "example": {
         "he": "בד מנוקד",
         "translit": "бад менукад",
-        "ru": "Ткань в горошек"
+        "ru": "Ткань в горошек",
+        "audio": "/audio/colors-2-dotted-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מנוקדת",
           "niqqud": "מְנוּקֶּדֶת",
-          "translit": "менуке́дет"
+          "translit": "менуке́дет",
+          "audio": "/audio/colors-2-dotted-form-f.mp3"
         },
         "mp": {
           "he": "מנוקדים",
           "niqqud": "מְנוּקָּדִים",
-          "translit": "менукади́м"
+          "translit": "менукади́м",
+          "audio": "/audio/colors-2-dotted-form-mp.mp3"
         },
         "fp": {
           "he": "מנוקדות",
           "niqqud": "מְנוּקָּדוֹת",
-          "translit": "менукадо́т"
+          "translit": "менукадо́т",
+          "audio": "/audio/colors-2-dotted-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-2-dotted.webp"
+      "image": "/words/colors-2-dotted.webp",
+      "audio": "/audio/colors-2-dotted.mp3"
     }
   ]
 }

@@ -18,10 +18,12 @@
       "example": {
         "he": "צילום של הריאה",
         "translit": "цилум шель хареа",
-        "ru": "Снимок лёгкого"
+        "ru": "Снимок лёгкого",
+        "audio": "/audio/body-6-lung-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-lung.webp"
+      "image": "/words/body-6-lung.webp",
+      "audio": "/audio/body-6-lung.mp3"
     },
     {
       "id": "body-6-kidney",
@@ -33,10 +35,12 @@
       "example": {
         "he": "כליה אחת מספיקה",
         "translit": "килья ахат маспика",
-        "ru": "Одной почки достаточно"
+        "ru": "Одной почки достаточно",
+        "audio": "/audio/body-6-kidney-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-kidney.webp"
+      "image": "/words/body-6-kidney.webp",
+      "audio": "/audio/body-6-kidney.mp3"
     },
     {
       "id": "body-6-bone",
@@ -48,10 +52,12 @@
       "example": {
         "he": "הכלב עם עצם",
         "translit": "хакелев им эцем",
-        "ru": "Собака с костью"
+        "ru": "Собака с костью",
+        "audio": "/audio/body-6-bone-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-bone.webp"
+      "image": "/words/body-6-bone.webp",
+      "audio": "/audio/body-6-bone.mp3"
     },
     {
       "id": "body-6-muscle",
@@ -63,10 +69,12 @@
       "example": {
         "he": "כואב לי שריר",
         "translit": "коэв ли шрир",
-        "ru": "У меня болит мышца"
+        "ru": "У меня болит мышца",
+        "audio": "/audio/body-6-muscle-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-muscle.webp"
+      "image": "/words/body-6-muscle.webp",
+      "audio": "/audio/body-6-muscle.mp3"
     },
     {
       "id": "body-6-brain",
@@ -78,10 +86,12 @@
       "example": {
         "he": "המוח עובד",
         "translit": "хамоах овед",
-        "ru": "Мозг работает"
+        "ru": "Мозг работает",
+        "audio": "/audio/body-6-brain-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-brain.webp"
+      "image": "/words/body-6-brain.webp",
+      "audio": "/audio/body-6-brain.mp3"
     },
     {
       "id": "body-6-throat",
@@ -93,10 +103,12 @@
       "example": {
         "he": "כואב לי הגרון",
         "translit": "коэв ли хагарон",
-        "ru": "У меня болит горло"
+        "ru": "У меня болит горло",
+        "audio": "/audio/body-6-throat-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-throat.webp"
+      "image": "/words/body-6-throat.webp",
+      "audio": "/audio/body-6-throat.mp3"
     },
     {
       "id": "body-6-elbow",
@@ -108,10 +120,12 @@
       "example": {
         "he": "יש מכה במרפק",
         "translit": "йеш мака бамарпек",
-        "ru": "Ушиб на локте"
+        "ru": "Ушиб на локте",
+        "audio": "/audio/body-6-elbow-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-elbow.webp"
+      "image": "/words/body-6-elbow.webp",
+      "audio": "/audio/body-6-elbow.mp3"
     },
     {
       "id": "body-6-ankle",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הקרסול נפוח",
         "translit": "хакарсоль нафуах",
-        "ru": "Лодыжка опухла"
+        "ru": "Лодыжка опухла",
+        "audio": "/audio/body-6-ankle-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-ankle.webp"
+      "image": "/words/body-6-ankle.webp",
+      "audio": "/audio/body-6-ankle.mp3"
     },
     {
       "id": "body-6-nail",
@@ -138,10 +154,12 @@
       "example": {
         "he": "נשברה לי ציפורן",
         "translit": "нишбера ли ципорен",
-        "ru": "У меня сломался ноготь"
+        "ru": "У меня сломался ноготь",
+        "audio": "/audio/body-6-nail-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-nail.webp"
+      "image": "/words/body-6-nail.webp",
+      "audio": "/audio/body-6-nail.mp3"
     },
     {
       "id": "body-6-forehead",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש לו מצח גבוה",
         "translit": "йеш ло мецах гавоа",
-        "ru": "У него высокий лоб"
+        "ru": "У него высокий лоб",
+        "audio": "/audio/body-6-forehead-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/body-6-forehead.webp"
+      "image": "/words/body-6-forehead.webp",
+      "audio": "/audio/body-6-forehead.mp3"
     }
   ]
 }
