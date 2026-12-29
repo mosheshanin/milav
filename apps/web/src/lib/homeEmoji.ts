@@ -241,6 +241,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "family-6": "🏠",
   "body-6": "🧠",
   "nature-4": "🌈",
+  "nature-5": "🌱",
+  "feelings-2": "😢",
+  "hifil-4": "🎁",
+  "looks-2": "👁️",
+  "mood-4": "🤝",
   "colors-2": "🎨",
   "hitpael-4": "🙏",
 };

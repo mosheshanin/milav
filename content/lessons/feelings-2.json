@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "feelings-2",
+  "topicId": "feelings",
+  "section": "nouns",
+  "topic": "Чувства",
+  "number": 2,
+  "free": false,
+  "title": "Сильные чувства",
+  "words": [
+    {
+      "id": "feelings-2-happiness",
+      "he": "אושר",
+      "niqqud": "אוֹשֶׁר",
+      "translit": "о́шер",
+      "ru": "счастье",
+      "gender": "m",
+      "example": {
+        "he": "אושר גדול",
+        "translit": "ошер гадоль",
+        "ru": "Большое счастье"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-happiness.webp"
+    },
+    {
+      "id": "feelings-2-hate",
+      "he": "שנאה",
+      "niqqud": "שִׂנְאָה",
+      "translit": "сина́",
+      "ru": "ненависть",
+      "gender": "f",
+      "example": {
+        "he": "שנאה זה רע",
+        "translit": "сина зэ ра",
+        "ru": "Ненависть — это плохо"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-hate.webp"
+    },
+    {
+      "id": "feelings-2-envy",
+      "he": "קנאה",
+      "niqqud": "קִנְאָה",
+      "translit": "кина́",
+      "ru": "зависть, ревность",
+      "gender": "f",
+      "example": {
+        "he": "זה מקנאה",
+        "translit": "зэ микина",
+        "ru": "Это из зависти"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-envy.webp"
+    },
+    {
+      "id": "feelings-2-worry",
+      "he": "דאגה",
+      "niqqud": "דְּאָגָה",
+      "translit": "деага́",
+      "ru": "беспокойство",
+      "gender": "f",
+      "example": {
+        "he": "יש לי דאגה",
+        "translit": "йеш ли деага",
+        "ru": "У меня есть беспокойство"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-worry.webp"
+    },
+    {
+      "id": "feelings-2-tension",
+      "he": "מתח",
+      "niqqud": "מֶתַח",
+      "translit": "ме́тах",
+      "ru": "напряжение",
+      "gender": "m",
+      "example": {
+        "he": "יש מתח בעבודה",
+        "translit": "йеш метах баавода",
+        "ru": "На работе напряжение"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-tension.webp"
+    },
+    {
+      "id": "feelings-2-excitement",
+      "he": "התרגשות",
+      "niqqud": "הִתְרַגְּשׁוּת",
+      "translit": "хитрагшу́т",
+      "ru": "волнение",
+      "gender": "f",
+      "example": {
+        "he": "התרגשות לפני החתונה",
+        "translit": "хитрагшут лифней хахатуна",
+        "ru": "Волнение перед свадьбой"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-excitement.webp"
+    },
+    {
+      "id": "feelings-2-loneliness",
+      "he": "בדידות",
+      "niqqud": "בְּדִידוּת",
+      "translit": "бдиду́т",
+      "ru": "одиночество",
+      "gender": "f",
+      "example": {
+        "he": "הוא מרגיש בדידות",
+        "translit": "ху маргиш бдидут",
+        "ru": "Он чувствует одиночество"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-loneliness.webp"
+    },
+    {
+      "id": "feelings-2-boredom",
+      "he": "שעמום",
+      "niqqud": "שִׁעֲמוּם",
+      "translit": "шиаму́м",
+      "ru": "скука",
+      "gender": "m",
+      "example": {
+        "he": "איזה שעמום",
+        "translit": "эйзэ шиамум",
+        "ru": "Какая скука"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-boredom.webp"
+    },
+    {
+      "id": "feelings-2-trust",
+      "he": "אמון",
+      "niqqud": "אֵמוּן",
+      "translit": "эму́н",
+      "ru": "доверие",
+      "gender": "m",
+      "example": {
+        "he": "יש לי אמון בך",
+        "translit": "йеш ли эмун беха",
+        "ru": "Я тебе доверяю"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-trust.webp"
+    },
+    {
+      "id": "feelings-2-relief",
+      "he": "הקלה",
+      "niqqud": "הֲקָלָה",
+      "translit": "хакала́",
+      "ru": "облегчение",
+      "gender": "f",
+      "example": {
+        "he": "איזו הקלה",
+        "translit": "эйзо хакала",
+        "ru": "Какое облегчение"
+      },
+      "reviewed": false,
+      "image": "/words/feelings-2-relief.webp"
+    }
+  ]
+}

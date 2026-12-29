@@ -1,0 +1,328 @@
+{
+  "$schema": "../schema.json",
+  "id": "mood-4",
+  "topicId": "mood",
+  "section": "adjectives",
+  "topic": "Люди: характер и чувства",
+  "number": 4,
+  "free": false,
+  "title": "Можно ли положиться",
+  "words": [
+    {
+      "id": "mood-4-responsible",
+      "he": "אחראי",
+      "niqqud": "אַחְרַאי",
+      "translit": "ахра́й",
+      "ru": "ответственный",
+      "example": {
+        "he": "עובד אחראי",
+        "translit": "овед ахрай",
+        "ru": "Ответственный работник"
+      },
+      "forms": {
+        "f": {
+          "he": "אחראית",
+          "niqqud": "אַחְרָאִית",
+          "translit": "ахраи́т"
+        },
+        "mp": {
+          "he": "אחראים",
+          "niqqud": "אַחְרָאִים",
+          "translit": "ахраи́м"
+        },
+        "fp": {
+          "he": "אחראיות",
+          "niqqud": "אַחְרָאִיּוֹת",
+          "translit": "ахраийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-responsible.webp"
+    },
+    {
+      "id": "mood-4-reliable",
+      "he": "אמין",
+      "niqqud": "אָמִין",
+      "translit": "ами́н",
+      "ru": "надёжный",
+      "example": {
+        "he": "רכב אמין",
+        "translit": "рехев амин",
+        "ru": "Надёжная машина"
+      },
+      "forms": {
+        "f": {
+          "he": "אמינה",
+          "niqqud": "אֲמִינָה",
+          "translit": "амина́"
+        },
+        "mp": {
+          "he": "אמינים",
+          "niqqud": "אֲמִינִים",
+          "translit": "амини́м"
+        },
+        "fp": {
+          "he": "אמינות",
+          "niqqud": "אֲמִינוֹת",
+          "translit": "амино́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-reliable.webp"
+    },
+    {
+      "id": "mood-4-loyal",
+      "he": "נאמן",
+      "niqqud": "נֶאֱמָן",
+      "translit": "неэма́н",
+      "ru": "верный, преданный",
+      "example": {
+        "he": "חבר נאמן",
+        "translit": "хавер неэман",
+        "ru": "Верный друг"
+      },
+      "forms": {
+        "f": {
+          "he": "נאמנה",
+          "niqqud": "נֶאֱמָנָה",
+          "translit": "неэмана́"
+        },
+        "mp": {
+          "he": "נאמנים",
+          "niqqud": "נֶאֱמָנִים",
+          "translit": "неэмани́м"
+        },
+        "fp": {
+          "he": "נאמנות",
+          "niqqud": "נֶאֱמָנוֹת",
+          "translit": "неэмано́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-loyal.webp"
+    },
+    {
+      "id": "mood-4-serious",
+      "he": "רציני",
+      "niqqud": "רְצִינִי",
+      "translit": "рецини́",
+      "ru": "серьёзный",
+      "example": {
+        "he": "אדם רציני",
+        "translit": "адам рецини",
+        "ru": "Серьёзный человек"
+      },
+      "forms": {
+        "f": {
+          "he": "רצינית",
+          "niqqud": "רְצִינִית",
+          "translit": "рецини́т"
+        },
+        "mp": {
+          "he": "רציניים",
+          "niqqud": "רְצִינִיִּים",
+          "translit": "рецинии́м"
+        },
+        "fp": {
+          "he": "רציניות",
+          "niqqud": "רְצִינִיּוֹת",
+          "translit": "рецинийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-serious.webp"
+    },
+    {
+      "id": "mood-4-sensitive",
+      "he": "רגיש",
+      "niqqud": "רָגִישׁ",
+      "translit": "раги́ш",
+      "ru": "чувствительный",
+      "example": {
+        "he": "ילד רגיש",
+        "translit": "елед рагиш",
+        "ru": "Чувствительный ребёнок"
+      },
+      "forms": {
+        "f": {
+          "he": "רגישה",
+          "niqqud": "רְגִישָׁה",
+          "translit": "региша́"
+        },
+        "mp": {
+          "he": "רגישים",
+          "niqqud": "רְגִישִׁים",
+          "translit": "региши́м"
+        },
+        "fp": {
+          "he": "רגישות",
+          "niqqud": "רְגִישׁוֹת",
+          "translit": "регишо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-sensitive.webp"
+    },
+    {
+      "id": "mood-4-yielding",
+      "he": "ותרן",
+      "niqqud": "וַתְּרָן",
+      "translit": "ватра́н",
+      "ru": "уступчивый",
+      "example": {
+        "he": "הוא ותרן",
+        "translit": "ху ватран",
+        "ru": "Он уступчивый"
+      },
+      "forms": {
+        "f": {
+          "he": "ותרנית",
+          "niqqud": "וַתְּרָנִית",
+          "translit": "ватрани́т"
+        },
+        "mp": {
+          "he": "ותרנים",
+          "niqqud": "וַתְּרָנִים",
+          "translit": "ватрани́м"
+        },
+        "fp": {
+          "he": "ותרניות",
+          "niqqud": "וַתְּרָנִיּוֹת",
+          "translit": "ватранийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-yielding.webp"
+    },
+    {
+      "id": "mood-4-selfish",
+      "he": "אנוכי",
+      "niqqud": "אָנוֹכִי",
+      "translit": "анохи́",
+      "ru": "эгоистичный",
+      "example": {
+        "he": "אדם אנוכי",
+        "translit": "адам анохи",
+        "ru": "Эгоистичный человек"
+      },
+      "forms": {
+        "f": {
+          "he": "אנוכית",
+          "niqqud": "אָנוֹכִית",
+          "translit": "анохи́т"
+        },
+        "mp": {
+          "he": "אנוכיים",
+          "niqqud": "אָנוֹכִיִּים",
+          "translit": "анохии́м"
+        },
+        "fp": {
+          "he": "אנוכיות",
+          "niqqud": "אָנוֹכִיּוֹת",
+          "translit": "анохийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-selfish.webp"
+    },
+    {
+      "id": "mood-4-cheeky",
+      "he": "חצוף",
+      "niqqud": "חָצוּף",
+      "translit": "хацу́ф",
+      "ru": "наглый",
+      "example": {
+        "he": "ילד חצוף",
+        "translit": "елед хацуф",
+        "ru": "Наглый мальчишка"
+      },
+      "forms": {
+        "f": {
+          "he": "חצופה",
+          "niqqud": "חֲצוּפָה",
+          "translit": "хацуфа́"
+        },
+        "mp": {
+          "he": "חצופים",
+          "niqqud": "חֲצוּפִים",
+          "translit": "хацуфи́м"
+        },
+        "fp": {
+          "he": "חצופות",
+          "niqqud": "חֲצוּפוֹת",
+          "translit": "хацуфо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-cheeky.webp"
+    },
+    {
+      "id": "mood-4-optimist",
+      "he": "אופטימי",
+      "niqqud": "אוֹפְּטִימִי",
+      "translit": "опти́ми",
+      "ru": "оптимистичный",
+      "example": {
+        "he": "אני אופטימי",
+        "translit": "ани оптими",
+        "ru": "Я оптимист",
+        "speaker": "m",
+        "female": {
+          "he": "אני אופטימית",
+          "translit": "ани оптимит",
+          "ru": "Я оптимистка"
+        }
+      },
+      "forms": {
+        "f": {
+          "he": "אופטימית",
+          "niqqud": "אוֹפְּטִימִית",
+          "translit": "опти́мит"
+        },
+        "mp": {
+          "he": "אופטימיים",
+          "niqqud": "אוֹפְּטִימִיִּים",
+          "translit": "опти́миим"
+        },
+        "fp": {
+          "he": "אופטימיות",
+          "niqqud": "אוֹפְּטִימִיּוֹת",
+          "translit": "опти́мийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-optimist.webp"
+    },
+    {
+      "id": "mood-4-pessimist",
+      "he": "פסימי",
+      "niqqud": "פֶּסִימִי",
+      "translit": "песи́ми",
+      "ru": "пессимистичный",
+      "example": {
+        "he": "הוא פסימי",
+        "translit": "ху песими",
+        "ru": "Он пессимист"
+      },
+      "forms": {
+        "f": {
+          "he": "פסימית",
+          "niqqud": "פֶּסִימִית",
+          "translit": "песи́мит"
+        },
+        "mp": {
+          "he": "פסימיים",
+          "niqqud": "פֶּסִימִיִּים",
+          "translit": "песи́миим"
+        },
+        "fp": {
+          "he": "פסימיות",
+          "niqqud": "פֶּסִימִיּוֹת",
+          "translit": "песи́мийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/mood-4-pessimist.webp"
+    }
+  ]
+}

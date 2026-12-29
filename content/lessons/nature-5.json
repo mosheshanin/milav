@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "nature-5",
+  "topicId": "nature",
+  "section": "nouns",
+  "topic": "Природа и погода",
+  "number": 5,
+  "free": false,
+  "title": "Растения",
+  "words": [
+    {
+      "id": "nature-5-plant",
+      "he": "צמח",
+      "niqqud": "צֶמַח",
+      "translit": "це́мах",
+      "ru": "растение",
+      "gender": "m",
+      "example": {
+        "he": "יש צמח בבית",
+        "translit": "йеш цемах бабайт",
+        "ru": "Дома есть растение"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-plant.webp"
+    },
+    {
+      "id": "nature-5-leaf",
+      "he": "עלה",
+      "niqqud": "עָלֶה",
+      "translit": "алэ́",
+      "ru": "лист (растения)",
+      "gender": "m",
+      "example": {
+        "he": "עלה ירוק",
+        "translit": "алэ ярок",
+        "ru": "Зелёный лист"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-leaf.webp"
+    },
+    {
+      "id": "nature-5-trunk",
+      "he": "גזע",
+      "niqqud": "גֶּזַע",
+      "translit": "ге́за",
+      "ru": "ствол",
+      "gender": "m",
+      "example": {
+        "he": "גזע עבה",
+        "translit": "геза аве",
+        "ru": "Толстый ствол"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-trunk.webp"
+    },
+    {
+      "id": "nature-5-bush",
+      "he": "שיח",
+      "niqqud": "שִׂיחַ",
+      "translit": "си́ах",
+      "ru": "куст",
+      "gender": "m",
+      "example": {
+        "he": "שיח קטן",
+        "translit": "сиах катан",
+        "ru": "Маленький куст"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-bush.webp"
+    },
+    {
+      "id": "nature-5-seed",
+      "he": "זרע",
+      "niqqud": "זֶרַע",
+      "translit": "зе́ра",
+      "ru": "семя",
+      "gender": "m",
+      "example": {
+        "he": "זרע של פרח",
+        "translit": "зера шель перах",
+        "ru": "Семя цветка"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-seed.webp"
+    },
+    {
+      "id": "nature-5-thorn",
+      "he": "קוץ",
+      "niqqud": "קוֹץ",
+      "translit": "коц",
+      "ru": "колючка",
+      "gender": "m",
+      "example": {
+        "he": "יש לי קוץ ביד",
+        "translit": "йеш ли коц баяд",
+        "ru": "У меня колючка в руке"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-thorn.webp"
+    },
+    {
+      "id": "nature-5-rose",
+      "he": "ורד",
+      "niqqud": "וֶרֶד",
+      "translit": "ве́ред",
+      "ru": "роза",
+      "gender": "m",
+      "example": {
+        "he": "ורד אדום",
+        "translit": "веред адом",
+        "ru": "Красная роза"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-rose.webp"
+    },
+    {
+      "id": "nature-5-anemone",
+      "he": "כלנית",
+      "niqqud": "כַּלָּנִית",
+      "translit": "калани́т",
+      "ru": "анемона",
+      "gender": "f",
+      "example": {
+        "he": "כלנית אדומה",
+        "translit": "каланит адума",
+        "ru": "Красная анемона"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-anemone.webp"
+    },
+    {
+      "id": "nature-5-sunflower",
+      "he": "חמנית",
+      "niqqud": "חַמָּנִית",
+      "translit": "хамани́т",
+      "ru": "подсолнух",
+      "gender": "f",
+      "example": {
+        "he": "חמנית צהובה",
+        "translit": "хаманит цехуба",
+        "ru": "Жёлтый подсолнух"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-sunflower.webp"
+    },
+    {
+      "id": "nature-5-cactus",
+      "he": "קקטוס",
+      "niqqud": "קַקְטוּס",
+      "translit": "ка́ктус",
+      "ru": "кактус",
+      "gender": "m",
+      "example": {
+        "he": "קקטוס על החלון",
+        "translit": "кактус аль хахалон",
+        "ru": "Кактус на окне"
+      },
+      "reviewed": false,
+      "image": "/words/nature-5-cactus.webp"
+    }
+  ]
+}

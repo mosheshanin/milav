@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "looks-2",
+  "topicId": "looks",
+  "section": "adjectives",
+  "topic": "Внешность",
+  "number": 2,
+  "free": false,
+  "title": "Приметы",
+  "words": [
+    {
+      "id": "looks-2-glasses",
+      "he": "ממושקף",
+      "niqqud": "מְמוּשְׁקָף",
+      "translit": "мемушка́ф",
+      "ru": "в очках",
+      "example": {
+        "he": "ילד ממושקף",
+        "translit": "елед мемушкаф",
+        "ru": "Мальчик в очках"
+      },
+      "forms": {
+        "f": {
+          "he": "ממושקפת",
+          "niqqud": "מְמוּשְׁקֶפֶת",
+          "translit": "мемушке́фет"
+        },
+        "mp": {
+          "he": "ממושקפים",
+          "niqqud": "מְמוּשְׁקָפִים",
+          "translit": "мемушкафи́м"
+        },
+        "fp": {
+          "he": "ממושקפות",
+          "niqqud": "מְמוּשְׁקָפוֹת",
+          "translit": "мемушкафо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-glasses.webp"
+    },
+    {
+      "id": "looks-2-bearded",
+      "he": "מזוקן",
+      "niqqud": "מְזוּקָּן",
+      "translit": "мезука́н",
+      "ru": "бородатый",
+      "example": {
+        "he": "איש מזוקן",
+        "translit": "иш мезукан",
+        "ru": "Бородатый мужчина"
+      },
+      "forms": {
+        "f": {
+          "he": "מזוקנת",
+          "niqqud": "מְזוּקֶּנֶת",
+          "translit": "мезуке́нет"
+        },
+        "mp": {
+          "he": "מזוקנים",
+          "niqqud": "מְזוּקָּנִים",
+          "translit": "мезукани́м"
+        },
+        "fp": {
+          "he": "מזוקנות",
+          "niqqud": "מְזוּקָּנוֹת",
+          "translit": "мезукано́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-bearded.webp"
+    },
+    {
+      "id": "looks-2-freckled",
+      "he": "מנומש",
+      "niqqud": "מְנוּמָּשׁ",
+      "translit": "менума́ш",
+      "ru": "веснушчатый",
+      "example": {
+        "he": "ילד מנומש",
+        "translit": "елед менумаш",
+        "ru": "Веснушчатый мальчик"
+      },
+      "forms": {
+        "f": {
+          "he": "מנומשת",
+          "niqqud": "מְנוּמֶּשֶׁת",
+          "translit": "менуме́шет"
+        },
+        "mp": {
+          "he": "מנומשים",
+          "niqqud": "מְנוּמָּשִׁים",
+          "translit": "менумаши́м"
+        },
+        "fp": {
+          "he": "מנומשות",
+          "niqqud": "מְנוּמָּשׁוֹת",
+          "translit": "менумашо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-freckled.webp"
+    },
+    {
+      "id": "looks-2-tanned",
+      "he": "שזוף",
+      "niqqud": "שָׁזוּף",
+      "translit": "шазу́ф",
+      "ru": "загорелый",
+      "example": {
+        "he": "הוא חזר שזוף",
+        "translit": "ху хазар шазуф",
+        "ru": "Он вернулся загорелым"
+      },
+      "forms": {
+        "f": {
+          "he": "שזופה",
+          "niqqud": "שְׁזוּפָה",
+          "translit": "шзуфа́"
+        },
+        "mp": {
+          "he": "שזופים",
+          "niqqud": "שְׁזוּפִים",
+          "translit": "шзуфи́м"
+        },
+        "fp": {
+          "he": "שזופות",
+          "niqqud": "שְׁזוּפוֹת",
+          "translit": "шзуфо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-tanned.webp"
+    },
+    {
+      "id": "looks-2-wrinkled",
+      "he": "מקומט",
+      "niqqud": "מְקוּמָּט",
+      "translit": "мекума́т",
+      "ru": "морщинистый, мятый",
+      "example": {
+        "he": "מצח מקומט",
+        "translit": "мецах мекумат",
+        "ru": "Морщинистый лоб"
+      },
+      "forms": {
+        "f": {
+          "he": "מקומטת",
+          "niqqud": "מְקוּמֶּטֶת",
+          "translit": "мекуме́тет"
+        },
+        "mp": {
+          "he": "מקומטים",
+          "niqqud": "מְקוּמָּטִים",
+          "translit": "мекумати́м"
+        },
+        "fp": {
+          "he": "מקומטות",
+          "niqqud": "מְקוּמָּטוֹת",
+          "translit": "мекумато́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-wrinkled.webp"
+    },
+    {
+      "id": "looks-2-fit",
+      "he": "חטוב",
+      "niqqud": "חָטוּב",
+      "translit": "хату́в",
+      "ru": "подтянутый",
+      "example": {
+        "he": "גוף חטוב",
+        "translit": "гуф хатув",
+        "ru": "Подтянутое тело"
+      },
+      "forms": {
+        "f": {
+          "he": "חטובה",
+          "niqqud": "חֲטוּבָה",
+          "translit": "хатува́"
+        },
+        "mp": {
+          "he": "חטובים",
+          "niqqud": "חֲטוּבִים",
+          "translit": "хатуви́м"
+        },
+        "fp": {
+          "he": "חטובות",
+          "niqqud": "חֲטוּבוֹת",
+          "translit": "хатуво́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-fit.webp"
+    },
+    {
+      "id": "looks-2-groomed",
+      "he": "מטופח",
+      "niqqud": "מְטוּפָּח",
+      "translit": "метупа́х",
+      "ru": "ухоженный",
+      "example": {
+        "he": "גן מטופח",
+        "translit": "ган метупах",
+        "ru": "Ухоженный сад"
+      },
+      "forms": {
+        "f": {
+          "he": "מטופחת",
+          "niqqud": "מְטוּפַּחַת",
+          "translit": "метупа́хат"
+        },
+        "mp": {
+          "he": "מטופחים",
+          "niqqud": "מְטוּפָּחִים",
+          "translit": "метупахи́м"
+        },
+        "fp": {
+          "he": "מטופחות",
+          "niqqud": "מְטוּפָּחוֹת",
+          "translit": "метупахо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-groomed.webp"
+    },
+    {
+      "id": "looks-2-neglected",
+      "he": "מוזנח",
+      "niqqud": "מוּזְנָח",
+      "translit": "музна́х",
+      "ru": "неухоженный, запущенный",
+      "example": {
+        "he": "בית מוזנח",
+        "translit": "байт музнах",
+        "ru": "Запущенный дом"
+      },
+      "forms": {
+        "f": {
+          "he": "מוזנחת",
+          "niqqud": "מוּזְנַחַת",
+          "translit": "музна́хат"
+        },
+        "mp": {
+          "he": "מוזנחים",
+          "niqqud": "מוּזְנָחִים",
+          "translit": "музнахи́м"
+        },
+        "fp": {
+          "he": "מוזנחות",
+          "niqqud": "מוּזְנָחוֹת",
+          "translit": "музнахо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-neglected.webp"
+    },
+    {
+      "id": "looks-2-elegant",
+      "he": "אלגנטי",
+      "niqqud": "אֶלֶגַנְטִי",
+      "translit": "элега́нти",
+      "ru": "элегантный",
+      "example": {
+        "he": "איש אלגנטי",
+        "translit": "иш элеганти",
+        "ru": "Элегантный мужчина"
+      },
+      "forms": {
+        "f": {
+          "he": "אלגנטית",
+          "niqqud": "אֶלֶגַנְטִית",
+          "translit": "элега́нтит"
+        },
+        "mp": {
+          "he": "אלגנטיים",
+          "niqqud": "אֶלֶגַנְטִיִּים",
+          "translit": "элега́нтиим"
+        },
+        "fp": {
+          "he": "אלגנטיות",
+          "niqqud": "אֶלֶגַנְטִיּוֹת",
+          "translit": "элега́нтийот"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-elegant.webp"
+    },
+    {
+      "id": "looks-2-adult",
+      "he": "מבוגר",
+      "niqqud": "מְבוּגָּר",
+      "translit": "мевуга́р",
+      "ru": "взрослый, немолодой",
+      "example": {
+        "he": "איש מבוגר",
+        "translit": "иш мевугар",
+        "ru": "Немолодой мужчина"
+      },
+      "forms": {
+        "f": {
+          "he": "מבוגרת",
+          "niqqud": "מְבוּגֶּרֶת",
+          "translit": "мевуге́рет"
+        },
+        "mp": {
+          "he": "מבוגרים",
+          "niqqud": "מְבוּגָּרִים",
+          "translit": "мевугари́м"
+        },
+        "fp": {
+          "he": "מבוגרות",
+          "niqqud": "מְבוּגָּרוֹת",
+          "translit": "мевугаро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/looks-2-adult.webp"
+    }
+  ]
+}
