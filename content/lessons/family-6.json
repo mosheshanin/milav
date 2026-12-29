@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "family-6",
+  "topicId": "family",
+  "section": "nouns",
+  "topic": "Семья",
+  "number": 6,
+  "free": false,
+  "title": "Семейное положение",
+  "words": [
+    {
+      "id": "family-6-sisterinlaw",
+      "he": "גיסה",
+      "niqqud": "גִּיסָה",
+      "translit": "гиса́",
+      "ru": "свояченица, золовка",
+      "gender": "f",
+      "example": {
+        "he": "הגיסה שלי רופאה",
+        "translit": "хагиса шели рофа",
+        "ru": "Моя свояченица — врач"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-sisterinlaw.webp"
+    },
+    {
+      "id": "family-6-twins",
+      "he": "תאומים",
+      "niqqud": "תְּאוֹמִים",
+      "translit": "теоми́м",
+      "ru": "близнецы",
+      "gender": "m",
+      "example": {
+        "he": "יש לה תאומים",
+        "translit": "йеш ла теомим",
+        "ru": "У неё близнецы"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-twins.webp"
+    },
+    {
+      "id": "family-6-married",
+      "he": "נשוי",
+      "niqqud": "נָשׂוּי",
+      "translit": "насу́й",
+      "ru": "женатый",
+      "gender": "m",
+      "example": {
+        "he": "הוא נשוי",
+        "translit": "ху насуй",
+        "ru": "Он женат"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-married.webp"
+    },
+    {
+      "id": "family-6-divorced",
+      "he": "גרוש",
+      "niqqud": "גָּרוּשׁ",
+      "translit": "гару́ш",
+      "ru": "разведённый",
+      "gender": "m",
+      "example": {
+        "he": "השכן שלי גרוש",
+        "translit": "хашахен шели гаруш",
+        "ru": "Мой сосед разведён"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-divorced.webp"
+    },
+    {
+      "id": "family-6-widower",
+      "he": "אלמן",
+      "niqqud": "אַלְמָן",
+      "translit": "альма́н",
+      "ru": "вдовец",
+      "gender": "m",
+      "example": {
+        "he": "סבא שלי אלמן",
+        "translit": "саба шели альман",
+        "ru": "Мой дедушка — вдовец"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-widower.webp"
+    },
+    {
+      "id": "family-6-orphan",
+      "he": "יתום",
+      "niqqud": "יָתוֹם",
+      "translit": "ято́м",
+      "ru": "сирота",
+      "gender": "m",
+      "example": {
+        "he": "זה ילד יתום",
+        "translit": "зэ елед ятом",
+        "ru": "Это мальчик-сирота"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-orphan.webp"
+    },
+    {
+      "id": "family-6-fiance",
+      "he": "ארוס",
+      "niqqud": "אָרוּס",
+      "translit": "ару́с",
+      "ru": "жених (после помолвки)",
+      "gender": "m",
+      "example": {
+        "he": "הארוס שלה נחמד",
+        "translit": "хаарус шела нэхмад",
+        "ru": "Её жених милый"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-fiance.webp"
+    },
+    {
+      "id": "family-6-fiancee",
+      "he": "ארוסה",
+      "niqqud": "אֲרוּסָה",
+      "translit": "аруса́",
+      "ru": "невеста (после помолвки)",
+      "gender": "f",
+      "example": {
+        "he": "הארוסה שלו רופאה",
+        "translit": "хааруса шело рофа",
+        "ru": "Его невеста — врач"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-fiancee.webp"
+    },
+    {
+      "id": "family-6-stepfather",
+      "he": "אבא חורג",
+      "niqqud": "אַבָּא חוֹרֵג",
+      "translit": "а́ба хоре́г",
+      "ru": "отчим",
+      "gender": "m",
+      "example": {
+        "he": "יש לי אבא חורג",
+        "translit": "йеш ли аба хорег",
+        "ru": "У меня есть отчим"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-stepfather.webp"
+    },
+    {
+      "id": "family-6-relative",
+      "he": "קרוב משפחה",
+      "niqqud": "קְרוֹב מִשְׁפָּחָה",
+      "translit": "кров мишпаха́",
+      "ru": "родственник",
+      "gender": "m",
+      "example": {
+        "he": "הוא קרוב משפחה שלי",
+        "translit": "ху кров мишпаха шели",
+        "ru": "Он мой родственник"
+      },
+      "reviewed": false,
+      "image": "/words/family-6-relative.webp"
+    }
+  ]
+}

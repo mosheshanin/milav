@@ -1,0 +1,322 @@
+{
+  "$schema": "../schema.json",
+  "id": "colors-2",
+  "topicId": "colors",
+  "section": "adjectives",
+  "topic": "Цвета",
+  "number": 2,
+  "free": false,
+  "title": "Какой на цвет",
+  "words": [
+    {
+      "id": "colors-2-grey",
+      "he": "אפור",
+      "niqqud": "אָפוֹר",
+      "translit": "афо́р",
+      "ru": "серый",
+      "example": {
+        "he": "חתול אפור",
+        "translit": "хатуль афор",
+        "ru": "Серый кот"
+      },
+      "forms": {
+        "f": {
+          "he": "אפורה",
+          "niqqud": "אֲפוֹרָה",
+          "translit": "афора́"
+        },
+        "mp": {
+          "he": "אפורים",
+          "niqqud": "אֲפוֹרִים",
+          "translit": "афори́м"
+        },
+        "fp": {
+          "he": "אפורות",
+          "niqqud": "אֲפוֹרוֹת",
+          "translit": "афоро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-grey.webp"
+    },
+    {
+      "id": "colors-2-light",
+      "he": "בהיר",
+      "niqqud": "בָּהִיר",
+      "translit": "бахи́р",
+      "ru": "светлый",
+      "example": {
+        "he": "חדר בהיר",
+        "translit": "хедер бахир",
+        "ru": "Светлая комната"
+      },
+      "forms": {
+        "f": {
+          "he": "בהירה",
+          "niqqud": "בְּהִירָה",
+          "translit": "бехира́"
+        },
+        "mp": {
+          "he": "בהירים",
+          "niqqud": "בְּהִירִים",
+          "translit": "бехири́м"
+        },
+        "fp": {
+          "he": "בהירות",
+          "niqqud": "בְּהִירוֹת",
+          "translit": "бехиро́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-light.webp"
+    },
+    {
+      "id": "colors-2-dark",
+      "he": "כהה",
+      "niqqud": "כֵּהֶה",
+      "translit": "кеэ́",
+      "ru": "тёмный",
+      "example": {
+        "he": "מעיל כהה",
+        "translit": "меиль кеэ",
+        "ru": "Тёмное пальто"
+      },
+      "forms": {
+        "f": {
+          "he": "כהה",
+          "niqqud": "כֵּהָה",
+          "translit": "кеа́"
+        },
+        "mp": {
+          "he": "כהים",
+          "niqqud": "כֵּהִים",
+          "translit": "кеи́м"
+        },
+        "fp": {
+          "he": "כהות",
+          "niqqud": "כֵּהוֹת",
+          "translit": "кео́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-dark.webp"
+    },
+    {
+      "id": "colors-2-golden",
+      "he": "זהוב",
+      "niqqud": "זָהוֹב",
+      "translit": "захо́в",
+      "ru": "золотистый",
+      "example": {
+        "he": "שיער זהוב",
+        "translit": "сеар захов",
+        "ru": "Золотистые волосы"
+      },
+      "forms": {
+        "f": {
+          "he": "זהובה",
+          "niqqud": "זְהוּבָּה",
+          "translit": "зехуба́"
+        },
+        "mp": {
+          "he": "זהובים",
+          "niqqud": "זְהוּבִּים",
+          "translit": "зехуби́м"
+        },
+        "fp": {
+          "he": "זהובות",
+          "niqqud": "זְהוּבּוֹת",
+          "translit": "зехубо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-golden.webp"
+    },
+    {
+      "id": "colors-2-silver",
+      "he": "כסוף",
+      "niqqud": "כָּסוּף",
+      "translit": "касу́ф",
+      "ru": "серебристый",
+      "example": {
+        "he": "רכב כסוף",
+        "translit": "рехев касуф",
+        "ru": "Серебристая машина"
+      },
+      "forms": {
+        "f": {
+          "he": "כסופה",
+          "niqqud": "כְּסוּפָה",
+          "translit": "ксуфа́"
+        },
+        "mp": {
+          "he": "כסופים",
+          "niqqud": "כְּסוּפִים",
+          "translit": "ксуфи́м"
+        },
+        "fp": {
+          "he": "כסופות",
+          "niqqud": "כְּסוּפוֹת",
+          "translit": "ксуфо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-silver.webp"
+    },
+    {
+      "id": "colors-2-colorful",
+      "he": "צבעוני",
+      "niqqud": "צִבְעוֹנִי",
+      "translit": "цивони́",
+      "ru": "разноцветный",
+      "example": {
+        "he": "ציור צבעוני",
+        "translit": "циюр цивони",
+        "ru": "Разноцветный рисунок"
+      },
+      "forms": {
+        "f": {
+          "he": "צבעונית",
+          "niqqud": "צִבְעוֹנִית",
+          "translit": "цивони́т"
+        },
+        "mp": {
+          "he": "צבעוניים",
+          "niqqud": "צִבְעוֹנִיִּים",
+          "translit": "цивонии́м"
+        },
+        "fp": {
+          "he": "צבעוניות",
+          "niqqud": "צִבְעוֹנִיּוֹת",
+          "translit": "цивонийо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-colorful.webp"
+    },
+    {
+      "id": "colors-2-transparent",
+      "he": "שקוף",
+      "niqqud": "שָׁקוּף",
+      "translit": "шаку́ф",
+      "ru": "прозрачный",
+      "example": {
+        "he": "בקבוק שקוף",
+        "translit": "бакбук шакуф",
+        "ru": "Прозрачная бутылка"
+      },
+      "forms": {
+        "f": {
+          "he": "שקופה",
+          "niqqud": "שְׁקוּפָה",
+          "translit": "шкуфа́"
+        },
+        "mp": {
+          "he": "שקופים",
+          "niqqud": "שְׁקוּפִים",
+          "translit": "шкуфи́м"
+        },
+        "fp": {
+          "he": "שקופות",
+          "niqqud": "שְׁקוּפוֹת",
+          "translit": "шкуфо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-transparent.webp"
+    },
+    {
+      "id": "colors-2-shiny",
+      "he": "מבריק",
+      "niqqud": "מַבְרִיק",
+      "translit": "маври́к",
+      "ru": "блестящий",
+      "example": {
+        "he": "שיער מבריק",
+        "translit": "сеар маврик",
+        "ru": "Блестящие волосы"
+      },
+      "forms": {
+        "f": {
+          "he": "מבריקה",
+          "niqqud": "מַבְרִיקָה",
+          "translit": "маврика́"
+        },
+        "mp": {
+          "he": "מבריקים",
+          "niqqud": "מַבְרִיקִים",
+          "translit": "маврики́м"
+        },
+        "fp": {
+          "he": "מבריקות",
+          "niqqud": "מַבְרִיקוֹת",
+          "translit": "маврико́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-shiny.webp"
+    },
+    {
+      "id": "colors-2-plain",
+      "he": "אחיד",
+      "niqqud": "אָחִיד",
+      "translit": "ахи́д",
+      "ru": "однотонный",
+      "example": {
+        "he": "צבע אחיד",
+        "translit": "цева ахид",
+        "ru": "Ровный цвет"
+      },
+      "forms": {
+        "f": {
+          "he": "אחידה",
+          "niqqud": "אֲחִידָה",
+          "translit": "ахида́"
+        },
+        "mp": {
+          "he": "אחידים",
+          "niqqud": "אֲחִידִים",
+          "translit": "ахиди́м"
+        },
+        "fp": {
+          "he": "אחידות",
+          "niqqud": "אֲחִידוֹת",
+          "translit": "ахидо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-plain.webp"
+    },
+    {
+      "id": "colors-2-dotted",
+      "he": "מנוקד",
+      "niqqud": "מְנוּקָּד",
+      "translit": "менука́д",
+      "ru": "в горошек",
+      "example": {
+        "he": "בד מנוקד",
+        "translit": "бад менукад",
+        "ru": "Ткань в горошек"
+      },
+      "forms": {
+        "f": {
+          "he": "מנוקדת",
+          "niqqud": "מְנוּקֶּדֶת",
+          "translit": "менуке́дет"
+        },
+        "mp": {
+          "he": "מנוקדים",
+          "niqqud": "מְנוּקָּדִים",
+          "translit": "менукади́м"
+        },
+        "fp": {
+          "he": "מנוקדות",
+          "niqqud": "מְנוּקָּדוֹת",
+          "translit": "менукадо́т"
+        }
+      },
+      "reviewed": false,
+      "image": "/words/colors-2-dotted.webp"
+    }
+  ]
+}

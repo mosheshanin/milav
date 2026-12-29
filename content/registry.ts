@@ -25,6 +25,7 @@ import lesson_body_2 from "./lessons/body-2.json";
 import lesson_body_3 from "./lessons/body-3.json";
 import lesson_body_4 from "./lessons/body-4.json";
 import lesson_body_5 from "./lessons/body-5.json";
+import lesson_body_6 from "./lessons/body-6.json";
 import lesson_city_1 from "./lessons/city-1.json";
 import lesson_city_2 from "./lessons/city-2.json";
 import lesson_city_3 from "./lessons/city-3.json";
@@ -36,6 +37,7 @@ import lesson_clothes_1 from "./lessons/clothes-1.json";
 import lesson_clothes_2 from "./lessons/clothes-2.json";
 import lesson_clothes_3 from "./lessons/clothes-3.json";
 import lesson_colors_1 from "./lessons/colors-1.json";
+import lesson_colors_2 from "./lessons/colors-2.json";
 import lesson_comms_1 from "./lessons/comms-1.json";
 import lesson_connectors_1 from "./lessons/connectors-1.json";
 import lesson_connectors_2 from "./lessons/connectors-2.json";
@@ -49,6 +51,7 @@ import lesson_family_2 from "./lessons/family-2.json";
 import lesson_family_3 from "./lessons/family-3.json";
 import lesson_family_4 from "./lessons/family-4.json";
 import lesson_family_5 from "./lessons/family-5.json";
+import lesson_family_6 from "./lessons/family-6.json";
 import lesson_feelings_1 from "./lessons/feelings-1.json";
 import lesson_food_1 from "./lessons/food-1.json";
 import lesson_food_2 from "./lessons/food-2.json";
@@ -68,6 +71,7 @@ import lesson_hifil_3 from "./lessons/hifil-3.json";
 import lesson_hitpael_1 from "./lessons/hitpael-1.json";
 import lesson_hitpael_2 from "./lessons/hitpael-2.json";
 import lesson_hitpael_3 from "./lessons/hitpael-3.json";
+import lesson_hitpael_4 from "./lessons/hitpael-4.json";
 import lesson_holidays_1 from "./lessons/holidays-1.json";
 import lesson_holidays_2 from "./lessons/holidays-2.json";
 import lesson_holidays_3 from "./lessons/holidays-3.json";
@@ -90,6 +94,7 @@ import lesson_nationalities_1 from "./lessons/nationalities-1.json";
 import lesson_nature_1 from "./lessons/nature-1.json";
 import lesson_nature_2 from "./lessons/nature-2.json";
 import lesson_nature_3 from "./lessons/nature-3.json";
+import lesson_nature_4 from "./lessons/nature-4.json";
 import lesson_nifal_1 from "./lessons/nifal-1.json";
 import lesson_nifal_2 from "./lessons/nifal-2.json";
 import lesson_nifal_3 from "./lessons/nifal-3.json";
@@ -187,6 +192,7 @@ export const lessonFiles: unknown[] = [
   lesson_body_3,
   lesson_body_4,
   lesson_body_5,
+  lesson_body_6,
   lesson_city_1,
   lesson_city_2,
   lesson_city_3,
@@ -198,6 +204,7 @@ export const lessonFiles: unknown[] = [
   lesson_clothes_2,
   lesson_clothes_3,
   lesson_colors_1,
+  lesson_colors_2,
   lesson_comms_1,
   lesson_connectors_1,
   lesson_connectors_2,
@@ -211,6 +218,7 @@ export const lessonFiles: unknown[] = [
   lesson_family_3,
   lesson_family_4,
   lesson_family_5,
+  lesson_family_6,
   lesson_feelings_1,
   lesson_food_1,
   lesson_food_2,
@@ -230,6 +238,7 @@ export const lessonFiles: unknown[] = [
   lesson_hitpael_1,
   lesson_hitpael_2,
   lesson_hitpael_3,
+  lesson_hitpael_4,
   lesson_holidays_1,
   lesson_holidays_2,
   lesson_holidays_3,
@@ -252,6 +261,7 @@ export const lessonFiles: unknown[] = [
   lesson_nature_1,
   lesson_nature_2,
   lesson_nature_3,
+  lesson_nature_4,
   lesson_nifal_1,
   lesson_nifal_2,
   lesson_nifal_3,

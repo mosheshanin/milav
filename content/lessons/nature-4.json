@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "nature-4",
+  "topicId": "nature",
+  "section": "nouns",
+  "topic": "Природа и погода",
+  "number": 4,
+  "free": false,
+  "title": "Поле и гроза",
+  "words": [
+    {
+      "id": "nature-4-island",
+      "he": "אי",
+      "niqqud": "אִי",
+      "translit": "и",
+      "ru": "остров",
+      "gender": "m",
+      "example": {
+        "he": "אי קטן בים",
+        "translit": "и катан баям",
+        "ru": "Маленький остров в море"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-island.webp"
+    },
+    {
+      "id": "nature-4-field",
+      "he": "שדה",
+      "niqqud": "שָׂדֶה",
+      "translit": "садэ́",
+      "ru": "поле",
+      "gender": "m",
+      "example": {
+        "he": "שדה ירוק",
+        "translit": "садэ ярок",
+        "ru": "Зелёное поле"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-field.webp"
+    },
+    {
+      "id": "nature-4-root",
+      "he": "שורש",
+      "niqqud": "שׁוֹרֶשׁ",
+      "translit": "шо́реш",
+      "ru": "корень",
+      "gender": "m",
+      "example": {
+        "he": "שורש עמוק",
+        "translit": "шореш амок",
+        "ru": "Глубокий корень"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-root.webp"
+    },
+    {
+      "id": "nature-4-branch",
+      "he": "ענף",
+      "niqqud": "עָנָף",
+      "translit": "ана́ф",
+      "ru": "ветка",
+      "gender": "m",
+      "example": {
+        "he": "ענף שבור",
+        "translit": "анаф шавур",
+        "ru": "Сломанная ветка"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-branch.webp"
+    },
+    {
+      "id": "nature-4-wave",
+      "he": "גל",
+      "niqqud": "גַּל",
+      "translit": "галь",
+      "ru": "волна",
+      "gender": "m",
+      "example": {
+        "he": "גל גדול",
+        "translit": "галь гадоль",
+        "ru": "Большая волна"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-wave.webp"
+    },
+    {
+      "id": "nature-4-rainbow",
+      "he": "קשת",
+      "niqqud": "קֶשֶׁת",
+      "translit": "ке́шет",
+      "ru": "радуга",
+      "gender": "f",
+      "example": {
+        "he": "יש קשת בשמיים",
+        "translit": "йеш кешет башамаим",
+        "ru": "В небе радуга"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-rainbow.webp"
+    },
+    {
+      "id": "nature-4-thunder",
+      "he": "רעם",
+      "niqqud": "רַעַם",
+      "translit": "ра́ам",
+      "ru": "гром",
+      "gender": "m",
+      "example": {
+        "he": "יש רעם חזק",
+        "translit": "йеш раам хазак",
+        "ru": "Сильный гром"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-thunder.webp"
+    },
+    {
+      "id": "nature-4-puddle",
+      "he": "שלולית",
+      "niqqud": "שְׁלוּלִית",
+      "translit": "шлули́т",
+      "ru": "лужа",
+      "gender": "f",
+      "example": {
+        "he": "יש שלולית בדרך",
+        "translit": "йеш шлулит бадерех",
+        "ru": "Лужа на дороге"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-puddle.webp"
+    },
+    {
+      "id": "nature-4-mud",
+      "he": "בוץ",
+      "niqqud": "בּוֹץ",
+      "translit": "боц",
+      "ru": "грязь",
+      "gender": "m",
+      "example": {
+        "he": "הנעליים בבוץ",
+        "translit": "ханаалаим бабоц",
+        "ru": "Обувь в грязи"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-mud.webp"
+    },
+    {
+      "id": "nature-4-cave",
+      "he": "מערה",
+      "niqqud": "מְעָרָה",
+      "translit": "меара́",
+      "ru": "пещера",
+      "gender": "f",
+      "example": {
+        "he": "יש מערה בהר",
+        "translit": "йеш меара бахар",
+        "ru": "В горе есть пещера"
+      },
+      "reviewed": false,
+      "image": "/words/nature-4-cave.webp"
+    }
+  ]
+}

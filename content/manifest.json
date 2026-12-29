@@ -461,6 +461,23 @@
       "v": "88cfa29533"
     },
     {
+      "id": "body-6",
+      "topicId": "body",
+      "section": "nouns",
+      "topic": "Тело",
+      "number": 6,
+      "free": false,
+      "title": "Внутри и снаружи",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "62d0666d72"
+    },
+    {
       "id": "city-1",
       "topicId": "city",
       "section": "nouns",
@@ -646,6 +663,23 @@
         "type"
       ],
       "v": "2cf1a85391"
+    },
+    {
+      "id": "colors-2",
+      "topicId": "colors",
+      "section": "adjectives",
+      "topic": "Цвета",
+      "number": 2,
+      "free": false,
+      "title": "Какой на цвет",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "b8f0e8d03e"
     },
     {
       "id": "comms-1",
@@ -867,6 +901,23 @@
         "type"
       ],
       "v": "e3d7cf4c23"
+    },
+    {
+      "id": "family-6",
+      "topicId": "family",
+      "section": "nouns",
+      "topic": "Семья",
+      "number": 6,
+      "free": false,
+      "title": "Семейное положение",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "a20f846427"
     },
     {
       "id": "feelings-1",
@@ -1190,6 +1241,23 @@
         "type"
       ],
       "v": "1b2f7526c1"
+    },
+    {
+      "id": "hitpael-4",
+      "topicId": "hitpael",
+      "section": "verbs",
+      "topic": "Хитпаэль",
+      "number": 4,
+      "free": false,
+      "title": "Что происходит с собой",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "6e8dffc0dd"
     },
     {
       "id": "holidays-1",
@@ -1564,6 +1632,23 @@
         "type"
       ],
       "v": "49b86eaebd"
+    },
+    {
+      "id": "nature-4",
+      "topicId": "nature",
+      "section": "nouns",
+      "topic": "Природа и погода",
+      "number": 4,
+      "free": false,
+      "title": "Поле и гроза",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "9af3956bc8"
     },
     {
       "id": "nifal-1",
@@ -2757,8 +2842,8 @@
     }
   ],
   "info": {
-    "totalWords": 1540,
-    "totalLessons": 160,
+    "totalWords": 1590,
+    "totalLessons": 165,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2816,7 +2901,8 @@
           "body-2",
           "body-3",
           "body-4",
-          "body-5"
+          "body-5",
+          "body-6"
         ]
       },
       {
@@ -2851,7 +2937,8 @@
         "id": "colors",
         "title": "Цвета",
         "lessonIds": [
-          "colors-1"
+          "colors-1",
+          "colors-2"
         ]
       },
       {
@@ -2894,7 +2981,8 @@
           "family-2",
           "family-3",
           "family-4",
-          "family-5"
+          "family-5",
+          "family-6"
         ]
       },
       {
@@ -2943,7 +3031,8 @@
         "lessonIds": [
           "hitpael-1",
           "hitpael-2",
-          "hitpael-3"
+          "hitpael-3",
+          "hitpael-4"
         ]
       },
       {
@@ -3031,7 +3120,8 @@
         "lessonIds": [
           "nature-1",
           "nature-2",
-          "nature-3"
+          "nature-3",
+          "nature-4"
         ]
       },
       {

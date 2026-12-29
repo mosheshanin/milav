@@ -238,6 +238,11 @@ export const LESSON_EMOJI: Record<string, string> = {
   "nationalities-1": "🏁",
   "mood-3": "😍",
   "piel-5": "💞",
+  "family-6": "🏠",
+  "body-6": "🧠",
+  "nature-4": "🌈",
+  "colors-2": "🎨",
+  "hitpael-4": "🙏",
 };
 
 export function sectionEmoji(section: Section): string {

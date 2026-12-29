@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "body-6",
+  "topicId": "body",
+  "section": "nouns",
+  "topic": "Тело",
+  "number": 6,
+  "free": false,
+  "title": "Внутри и снаружи",
+  "words": [
+    {
+      "id": "body-6-lung",
+      "he": "ריאה",
+      "niqqud": "רֵיאָה",
+      "translit": "реа́",
+      "ru": "лёгкое",
+      "gender": "f",
+      "example": {
+        "he": "צילום של הריאה",
+        "translit": "цилум шель хареа",
+        "ru": "Снимок лёгкого"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-lung.webp"
+    },
+    {
+      "id": "body-6-kidney",
+      "he": "כליה",
+      "niqqud": "כִּלְיָה",
+      "translit": "килья́",
+      "ru": "почка",
+      "gender": "f",
+      "example": {
+        "he": "כליה אחת מספיקה",
+        "translit": "килья ахат маспика",
+        "ru": "Одной почки достаточно"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-kidney.webp"
+    },
+    {
+      "id": "body-6-bone",
+      "he": "עצם",
+      "niqqud": "עֶצֶם",
+      "translit": "э́цем",
+      "ru": "кость",
+      "gender": "f",
+      "example": {
+        "he": "הכלב עם עצם",
+        "translit": "хакелев им эцем",
+        "ru": "Собака с костью"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-bone.webp"
+    },
+    {
+      "id": "body-6-muscle",
+      "he": "שריר",
+      "niqqud": "שְׁרִיר",
+      "translit": "шрир",
+      "ru": "мышца",
+      "gender": "m",
+      "example": {
+        "he": "כואב לי שריר",
+        "translit": "коэв ли шрир",
+        "ru": "У меня болит мышца"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-muscle.webp"
+    },
+    {
+      "id": "body-6-brain",
+      "he": "מוח",
+      "niqqud": "מוֹחַ",
+      "translit": "мо́ах",
+      "ru": "мозг",
+      "gender": "m",
+      "example": {
+        "he": "המוח עובד",
+        "translit": "хамоах овед",
+        "ru": "Мозг работает"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-brain.webp"
+    },
+    {
+      "id": "body-6-throat",
+      "he": "גרון",
+      "niqqud": "גָּרוֹן",
+      "translit": "гаро́н",
+      "ru": "горло",
+      "gender": "m",
+      "example": {
+        "he": "כואב לי הגרון",
+        "translit": "коэв ли хагарон",
+        "ru": "У меня болит горло"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-throat.webp"
+    },
+    {
+      "id": "body-6-elbow",
+      "he": "מרפק",
+      "niqqud": "מַרְפֵּק",
+      "translit": "марпе́к",
+      "ru": "локоть",
+      "gender": "m",
+      "example": {
+        "he": "יש מכה במרפק",
+        "translit": "йеш мака бамарпек",
+        "ru": "Ушиб на локте"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-elbow.webp"
+    },
+    {
+      "id": "body-6-ankle",
+      "he": "קרסול",
+      "niqqud": "קַרְסוֹל",
+      "translit": "карсо́ль",
+      "ru": "лодыжка",
+      "gender": "m",
+      "example": {
+        "he": "הקרסול נפוח",
+        "translit": "хакарсоль нафуах",
+        "ru": "Лодыжка опухла"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-ankle.webp"
+    },
+    {
+      "id": "body-6-nail",
+      "he": "ציפורן",
+      "niqqud": "צִיפּוֹרֶן",
+      "translit": "ципо́рен",
+      "ru": "ноготь",
+      "gender": "f",
+      "example": {
+        "he": "נשברה לי ציפורן",
+        "translit": "нишбера ли ципорен",
+        "ru": "У меня сломался ноготь"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-nail.webp"
+    },
+    {
+      "id": "body-6-forehead",
+      "he": "מצח",
+      "niqqud": "מֵצַח",
+      "translit": "ме́цах",
+      "ru": "лоб",
+      "gender": "m",
+      "example": {
+        "he": "יש לו מצח גבוה",
+        "translit": "йеш ло мецах гавоа",
+        "ru": "У него высокий лоб"
+      },
+      "reviewed": false,
+      "image": "/words/body-6-forehead.webp"
+    }
+  ]
+}
