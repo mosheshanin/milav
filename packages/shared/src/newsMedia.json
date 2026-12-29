@@ -499,5 +499,21 @@
       "height": 1688,
       "bytes": 130946
     }
+  ],
+  "2026-12-29-jobs-lessons": [
+    {
+      "file": "news/2026-12-29-jobs-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 153635
+    },
+    {
+      "file": "news/2026-12-29-jobs-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 133601
+    }
   ]
 }
