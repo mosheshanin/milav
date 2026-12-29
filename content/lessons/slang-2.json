@@ -1,0 +1,152 @@
+{
+  "$schema": "../schema.json",
+  "id": "slang-2",
+  "topicId": "slang",
+  "section": "basics",
+  "topic": "Разговорная речь",
+  "number": 2,
+  "free": false,
+  "title": "Разговорные фразы",
+  "words": [
+    {
+      "id": "slang-2-good-luck",
+      "he": "בהצלחה",
+      "niqqud": "בְּהַצְלָחָה",
+      "translit": "бехацлаха́",
+      "ru": "удачи",
+      "example": {
+        "he": "בהצלחה במבחן",
+        "translit": "бехацлаха бамивхан",
+        "ru": "Удачи на экзамене"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-good-luck.webp"
+    },
+    {
+      "id": "slang-2-whats-up",
+      "he": "מה קורה",
+      "niqqud": "מָה קוֹרֶה",
+      "translit": "ма коре́",
+      "ru": "как дела, что происходит",
+      "example": {
+        "he": "היי מה קורה",
+        "translit": "хай ма коре",
+        "ru": "Привет как дела"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-whats-up.webp"
+    },
+    {
+      "id": "slang-2-all-good",
+      "he": "הכל טוב",
+      "niqqud": "הַכֹּל טוֹב",
+      "translit": "хако́ль тов",
+      "ru": "всё хорошо",
+      "example": {
+        "he": "אצלי הכל טוב",
+        "translit": "эцли хаколь тов",
+        "ru": "У меня всё хорошо"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-all-good.webp"
+    },
+    {
+      "id": "slang-2-of-course-not",
+      "he": "מה פתאום",
+      "niqqud": "מָה פִּתְאוֹם",
+      "translit": "ма пито́м",
+      "ru": "вовсе нет, с чего вдруг",
+      "example": {
+        "he": "מה פתאום זה לא נכון",
+        "translit": "ма питом зэ ло нахон",
+        "ru": "С чего вдруг это неправда"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-of-course-not.webp"
+    },
+    {
+      "id": "slang-2-no-worries",
+      "he": "לא נורא",
+      "niqqud": "לֹא נוֹרָא",
+      "translit": "ло нора́",
+      "ru": "ничего страшного",
+      "example": {
+        "he": "לא נורא יש עוד אוטובוס",
+        "translit": "ло нора йеш од отобус",
+        "ru": "Ничего страшного есть ещё автобус"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-no-worries.webp"
+    },
+    {
+      "id": "slang-2-exactly",
+      "he": "בדיוק",
+      "niqqud": "בְּדִיּוּק",
+      "translit": "бедию́к",
+      "ru": "именно, точно",
+      "example": {
+        "he": "זה בדיוק המקום",
+        "translit": "зэ бедиюк хамаком",
+        "ru": "Это именно то место"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-exactly.webp"
+    },
+    {
+      "id": "slang-2-not-at-all",
+      "he": "ממש לא",
+      "niqqud": "מַמָּשׁ לֹא",
+      "translit": "мама́ш ло",
+      "ru": "совсем нет",
+      "example": {
+        "he": "זה ממש לא קשה",
+        "translit": "зэ мамаш ло кашэ",
+        "ru": "Это совсем не трудно"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-not-at-all.webp"
+    },
+    {
+      "id": "slang-2-i-think",
+      "he": "נראה לי",
+      "niqqud": "נִרְאֶה לִי",
+      "translit": "нирэ́ ли",
+      "ru": "мне кажется",
+      "example": {
+        "he": "נראה לי שכן",
+        "translit": "нирэ ли шекен",
+        "ru": "Мне кажется да"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-i-think.webp"
+    },
+    {
+      "id": "slang-2-i-want",
+      "he": "בא לי",
+      "niqqud": "בָּא לִי",
+      "translit": "ба ли",
+      "ru": "мне хочется",
+      "example": {
+        "he": "בא לי קפה",
+        "translit": "ба ли кафэ",
+        "ru": "Мне хочется кофе"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-i-want.webp"
+    },
+    {
+      "id": "slang-2-how-fun",
+      "he": "איזה כיף",
+      "niqqud": "אֵיזֶה כֵּיף",
+      "translit": "э́йзэ кеф",
+      "ru": "как здорово",
+      "example": {
+        "he": "איזה כיף בים",
+        "translit": "эйзэ кеф баям",
+        "ru": "Как здорово на море"
+      },
+      "reviewed": false,
+      "image": "/words/slang-2-how-fun.webp"
+    }
+  ]
+}

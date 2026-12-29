@@ -119,6 +119,7 @@ import lesson_shops_2 from "./lessons/shops-2.json";
 import lesson_shops_3 from "./lessons/shops-3.json";
 import lesson_shops_4 from "./lessons/shops-4.json";
 import lesson_slang_1 from "./lessons/slang-1.json";
+import lesson_slang_2 from "./lessons/slang-2.json";
 import lesson_speech_1 from "./lessons/speech-1.json";
 import lesson_speech_2 from "./lessons/speech-2.json";
 import lesson_study_1 from "./lessons/study-1.json";
@@ -146,6 +147,7 @@ import lesson_work_3 from "./lessons/work-3.json";
 import lesson_work_4 from "./lessons/work-4.json";
 import lesson_work_5 from "./lessons/work-5.json";
 import lesson_work_6 from "./lessons/work-6.json";
+import lesson_work_7 from "./lessons/work-7.json";
 import lesson_yesno_1 from "./lessons/yesno-1.json";
 import lesson_yesno_2 from "./lessons/yesno-2.json";
 
@@ -269,6 +271,7 @@ export const lessonFiles: unknown[] = [
   lesson_shops_3,
   lesson_shops_4,
   lesson_slang_1,
+  lesson_slang_2,
   lesson_speech_1,
   lesson_speech_2,
   lesson_study_1,
@@ -296,6 +299,7 @@ export const lessonFiles: unknown[] = [
   lesson_work_4,
   lesson_work_5,
   lesson_work_6,
+  lesson_work_7,
   lesson_yesno_1,
   lesson_yesno_2,
 ];

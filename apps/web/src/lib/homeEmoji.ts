@@ -215,6 +215,8 @@ export const LESSON_EMOJI: Record<string, string> = {
   "tech-3": "📺",
   "gov-4": "⚖️",
   "jobs-1": "💼",
+  "slang-2": "👌",
+  "work-7": "🎯",
   "around-2": "🛍️",
   "shops-4": "🛒",
   "city-6": "🏛️",

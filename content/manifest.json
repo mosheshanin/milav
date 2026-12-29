@@ -2059,6 +2059,23 @@
       "v": "bb6b68e502"
     },
     {
+      "id": "slang-2",
+      "topicId": "slang",
+      "section": "basics",
+      "topic": "Разговорная речь",
+      "number": 2,
+      "free": false,
+      "title": "Разговорные фразы",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "45a2f02931"
+    },
+    {
       "id": "speech-1",
       "topicId": "speech",
       "section": "verbs",
@@ -2518,6 +2535,23 @@
       "v": "1fe64bd0ab"
     },
     {
+      "id": "work-7",
+      "topicId": "work",
+      "section": "nouns",
+      "topic": "Работа",
+      "number": 7,
+      "free": false,
+      "title": "Команда и задачи",
+      "count": 10,
+      "stages": [
+        "listen",
+        "speak",
+        "write",
+        "type"
+      ],
+      "v": "c71587897d"
+    },
+    {
       "id": "yesno-1",
       "topicId": "yesno",
       "section": "basics",
@@ -2553,8 +2587,8 @@
     }
   ],
   "info": {
-    "totalWords": 1420,
-    "totalLessons": 148,
+    "totalWords": 1440,
+    "totalLessons": 150,
     "alphabetLessons": 6,
     "alphabetLetters": 30,
     "sections": [
@@ -2886,7 +2920,8 @@
         "id": "slang",
         "title": "Разговорная речь",
         "lessonIds": [
-          "slang-1"
+          "slang-1",
+          "slang-2"
         ]
       },
       {
@@ -2955,7 +2990,8 @@
           "work-3",
           "work-4",
           "work-5",
-          "work-6"
+          "work-6",
+          "work-7"
         ]
       },
       {

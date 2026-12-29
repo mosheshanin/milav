@@ -1,0 +1,162 @@
+{
+  "$schema": "../schema.json",
+  "id": "work-7",
+  "topicId": "work",
+  "section": "nouns",
+  "topic": "Работа",
+  "number": 7,
+  "free": false,
+  "title": "Команда и задачи",
+  "words": [
+    {
+      "id": "work-7-skills",
+      "he": "כישורים",
+      "niqqud": "כִּישׁוּרִים",
+      "translit": "кишури́м",
+      "ru": "навыки",
+      "gender": "m",
+      "example": {
+        "he": "יש לו כישורים טובים",
+        "translit": "йеш ло кишурим товим",
+        "ru": "У него хорошие навыки"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-skills.webp"
+    },
+    {
+      "id": "work-7-responsibility",
+      "he": "אחריות",
+      "niqqud": "אַחְרָיוּת",
+      "translit": "ахрайу́т",
+      "ru": "ответственность",
+      "gender": "f",
+      "example": {
+        "he": "זו אחריות שלי",
+        "translit": "зо ахрайут шели",
+        "ru": "Это моя ответственность"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-responsibility.webp"
+    },
+    {
+      "id": "work-7-probation",
+      "he": "תקופת ניסיון",
+      "niqqud": "תְּקוּפַת נִיסָּיוֹן",
+      "translit": "ткуфа́т нисайо́н",
+      "ru": "испытательный срок",
+      "gender": "f",
+      "example": {
+        "he": "יש תקופת ניסיון",
+        "translit": "йеш ткуфат нисайон",
+        "ru": "Есть испытательный срок"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-probation.webp"
+    },
+    {
+      "id": "work-7-reference",
+      "he": "המלצה",
+      "niqqud": "הַמְלָצָה",
+      "translit": "хамлаца́",
+      "ru": "рекомендация",
+      "gender": "f",
+      "example": {
+        "he": "צריך מכתב המלצה",
+        "translit": "царих михтав хамлаца",
+        "ru": "Нужно рекомендательное письмо"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-reference.webp"
+    },
+    {
+      "id": "work-7-training",
+      "he": "הדרכה",
+      "niqqud": "הַדְרָכָה",
+      "translit": "хадраха́",
+      "ru": "инструктаж, обучение",
+      "gender": "f",
+      "example": {
+        "he": "ההדרכה מתחילה מחר",
+        "translit": "хахадраха матхила махар",
+        "ru": "Инструктаж начинается завтра"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-training.webp"
+    },
+    {
+      "id": "work-7-goal",
+      "he": "יעד",
+      "niqqud": "יַעַד",
+      "translit": "я́ад",
+      "ru": "цель",
+      "gender": "m",
+      "example": {
+        "he": "היעד ברור",
+        "translit": "хаяад барур",
+        "ru": "Цель ясна"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-goal.webp"
+    },
+    {
+      "id": "work-7-budget",
+      "he": "תקציב",
+      "niqqud": "תַּקְצִיב",
+      "translit": "такци́в",
+      "ru": "бюджет",
+      "gender": "m",
+      "example": {
+        "he": "התקציב קטן",
+        "translit": "хатакцив катан",
+        "ru": "Бюджет маленький"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-budget.webp"
+    },
+    {
+      "id": "work-7-deadline",
+      "he": "דדליין",
+      "niqqud": "דֶּדְלַיְין",
+      "translit": "де́длайн",
+      "ru": "крайний срок",
+      "gender": "m",
+      "example": {
+        "he": "הדדליין מחר",
+        "translit": "хадедлайн махар",
+        "ru": "Крайний срок завтра"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-deadline.webp"
+    },
+    {
+      "id": "work-7-team-lead",
+      "he": "ראש צוות",
+      "niqqud": "רֹאשׁ צֶוֶות",
+      "translit": "рош це́вет",
+      "ru": "руководитель команды",
+      "gender": "m",
+      "example": {
+        "he": "היא ראש צוות",
+        "translit": "хи рош цевет",
+        "ru": "Она руководитель команды"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-team-lead.webp"
+    },
+    {
+      "id": "work-7-advantage",
+      "he": "יתרון",
+      "niqqud": "יִתְרוֹן",
+      "translit": "итро́н",
+      "ru": "преимущество",
+      "gender": "m",
+      "example": {
+        "he": "זה יתרון גדול",
+        "translit": "зэ итрон гадоль",
+        "ru": "Это большое преимущество"
+      },
+      "reviewed": false,
+      "image": "/words/work-7-advantage.webp"
+    }
+  ]
+}
