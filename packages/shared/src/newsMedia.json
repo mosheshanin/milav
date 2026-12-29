@@ -483,5 +483,21 @@
       "height": 1688,
       "bytes": 139432
     }
+  ],
+  "2026-12-29-slang-lessons": [
+    {
+      "file": "news/2026-12-29-slang-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 172299
+    },
+    {
+      "file": "news/2026-12-29-slang-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 130946
+    }
   ]
 }
