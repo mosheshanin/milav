@@ -17,27 +17,32 @@
       "example": {
         "he": "שמיים תכולים",
         "translit": "шамаим тхулим",
-        "ru": "Голубое небо"
+        "ru": "Голубое небо",
+        "audio": "/audio/colors-3-lightblue-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "תכולה",
           "niqqud": "תְּכוּלָּה",
-          "translit": "тхула́"
+          "translit": "тхула́",
+          "audio": "/audio/colors-3-lightblue-form-f.mp3"
         },
         "mp": {
           "he": "תכולים",
           "niqqud": "תְּכוּלִּים",
-          "translit": "тхули́м"
+          "translit": "тхули́м",
+          "audio": "/audio/colors-3-lightblue-form-mp.mp3"
         },
         "fp": {
           "he": "תכולות",
           "niqqud": "תְּכוּלּוֹת",
-          "translit": "тхуло́т"
+          "translit": "тхуло́т",
+          "audio": "/audio/colors-3-lightblue-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-lightblue.webp"
+      "image": "/words/colors-3-lightblue.webp",
+      "audio": "/audio/colors-3-lightblue.mp3"
     },
     {
       "id": "colors-3-bluish",
@@ -48,27 +53,32 @@
       "example": {
         "he": "אור כחלחל",
         "translit": "ор кхальхаль",
-        "ru": "Синеватый свет"
+        "ru": "Синеватый свет",
+        "audio": "/audio/colors-3-bluish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "כחלחלה",
           "niqqud": "כְּחַלְחֲלָה",
-          "translit": "кхальхала́"
+          "translit": "кхальхала́",
+          "audio": "/audio/colors-3-bluish-form-f.mp3"
         },
         "mp": {
           "he": "כחלחלים",
           "niqqud": "כְּחַלְחַלִּים",
-          "translit": "кхальхали́м"
+          "translit": "кхальхали́м",
+          "audio": "/audio/colors-3-bluish-form-mp.mp3"
         },
         "fp": {
           "he": "כחלחלות",
           "niqqud": "כְּחַלְחַלּוֹת",
-          "translit": "кхальхало́т"
+          "translit": "кхальхало́т",
+          "audio": "/audio/colors-3-bluish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-bluish.webp"
+      "image": "/words/colors-3-bluish.webp",
+      "audio": "/audio/colors-3-bluish.mp3"
     },
     {
       "id": "colors-3-greenish",
@@ -79,27 +89,32 @@
       "example": {
         "he": "מים ירקרקים",
         "translit": "маим еракраким",
-        "ru": "Зеленоватая вода"
+        "ru": "Зеленоватая вода",
+        "audio": "/audio/colors-3-greenish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ירקרקה",
           "niqqud": "יְרַקְרַקָּה",
-          "translit": "еракрака́"
+          "translit": "еракрака́",
+          "audio": "/audio/colors-3-greenish-form-f.mp3"
         },
         "mp": {
           "he": "ירקרקים",
           "niqqud": "יְרַקְרַקִּים",
-          "translit": "еракраки́м"
+          "translit": "еракраки́м",
+          "audio": "/audio/colors-3-greenish-form-mp.mp3"
         },
         "fp": {
           "he": "ירקרקות",
           "niqqud": "יְרַקְרַקּוֹת",
-          "translit": "еракрако́т"
+          "translit": "еракрако́т",
+          "audio": "/audio/colors-3-greenish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-greenish.webp"
+      "image": "/words/colors-3-greenish.webp",
+      "audio": "/audio/colors-3-greenish.mp3"
     },
     {
       "id": "colors-3-yellowish",
@@ -110,27 +125,32 @@
       "example": {
         "he": "נייר צהבהב",
         "translit": "неяр цехавхав",
-        "ru": "Желтоватая бумага"
+        "ru": "Желтоватая бумага",
+        "audio": "/audio/colors-3-yellowish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "צהבהבה",
           "niqqud": "צְהַבְהַבָּה",
-          "translit": "цехавхаба́"
+          "translit": "цехавхаба́",
+          "audio": "/audio/colors-3-yellowish-form-f.mp3"
         },
         "mp": {
           "he": "צהבהבים",
           "niqqud": "צְהַבְהַבִּים",
-          "translit": "цехавхаби́м"
+          "translit": "цехавхаби́м",
+          "audio": "/audio/colors-3-yellowish-form-mp.mp3"
         },
         "fp": {
           "he": "צהבהבות",
           "niqqud": "צְהַבְהַבּוֹת",
-          "translit": "цехавхабо́т"
+          "translit": "цехавхабо́т",
+          "audio": "/audio/colors-3-yellowish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-yellowish.webp"
+      "image": "/words/colors-3-yellowish.webp",
+      "audio": "/audio/colors-3-yellowish.mp3"
     },
     {
       "id": "colors-3-reddish",
@@ -141,27 +161,32 @@
       "example": {
         "he": "שיער אדמדם",
         "translit": "сеар адамдам",
-        "ru": "Красноватые волосы"
+        "ru": "Красноватые волосы",
+        "audio": "/audio/colors-3-reddish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אדמדמה",
           "niqqud": "אֲדַמְדַּמָּה",
-          "translit": "адамдама́"
+          "translit": "адамдама́",
+          "audio": "/audio/colors-3-reddish-form-f.mp3"
         },
         "mp": {
           "he": "אדמדמים",
           "niqqud": "אֲדַמְדַּמִּים",
-          "translit": "адамдами́м"
+          "translit": "адамдами́м",
+          "audio": "/audio/colors-3-reddish-form-mp.mp3"
         },
         "fp": {
           "he": "אדמדמות",
           "niqqud": "אֲדַמְדַּמּוֹת",
-          "translit": "адамдамо́т"
+          "translit": "адамдамо́т",
+          "audio": "/audio/colors-3-reddish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-reddish.webp"
+      "image": "/words/colors-3-reddish.webp",
+      "audio": "/audio/colors-3-reddish.mp3"
     },
     {
       "id": "colors-3-pinkish",
@@ -172,27 +197,32 @@
       "example": {
         "he": "ענן ורדרד",
         "translit": "анан врадрад",
-        "ru": "Розоватое облако"
+        "ru": "Розоватое облако",
+        "audio": "/audio/colors-3-pinkish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "ורדרדה",
           "niqqud": "וְרַדְרַדָּה",
-          "translit": "врадрада́"
+          "translit": "врадрада́",
+          "audio": "/audio/colors-3-pinkish-form-f.mp3"
         },
         "mp": {
           "he": "ורדרדים",
           "niqqud": "וְרַדְרַדִּים",
-          "translit": "врадради́м"
+          "translit": "врадради́м",
+          "audio": "/audio/colors-3-pinkish-form-mp.mp3"
         },
         "fp": {
           "he": "ורדרדות",
           "niqqud": "וְרַדְרַדּוֹת",
-          "translit": "врадрадо́т"
+          "translit": "врадрадо́т",
+          "audio": "/audio/colors-3-pinkish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-pinkish.webp"
+      "image": "/words/colors-3-pinkish.webp",
+      "audio": "/audio/colors-3-pinkish.mp3"
     },
     {
       "id": "colors-3-pale",
@@ -203,27 +233,32 @@
       "example": {
         "he": "אתה חיוור",
         "translit": "ата хивер",
-        "ru": "Ты бледный"
+        "ru": "Ты бледный",
+        "audio": "/audio/colors-3-pale-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "חיוורת",
           "niqqud": "חִיוֶּורֶת",
-          "translit": "хиве́рет"
+          "translit": "хиве́рет",
+          "audio": "/audio/colors-3-pale-form-f.mp3"
         },
         "mp": {
           "he": "חיוורים",
           "niqqud": "חִיוְורִים",
-          "translit": "хиври́м"
+          "translit": "хиври́м",
+          "audio": "/audio/colors-3-pale-form-mp.mp3"
         },
         "fp": {
           "he": "חיוורות",
           "niqqud": "חִיוְורוֹת",
-          "translit": "хивро́т"
+          "translit": "хивро́т",
+          "audio": "/audio/colors-3-pale-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-pale.webp"
+      "image": "/words/colors-3-pale.webp",
+      "audio": "/audio/colors-3-pale.mp3"
     },
     {
       "id": "colors-3-bright",
@@ -234,27 +269,32 @@
       "example": {
         "he": "כוכב זוהר",
         "translit": "кохав зоэр",
-        "ru": "Яркая звезда"
+        "ru": "Яркая звезда",
+        "audio": "/audio/colors-3-bright-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "זוהרת",
           "niqqud": "זוֹהֶרֶת",
-          "translit": "зоэ́рет"
+          "translit": "зоэ́рет",
+          "audio": "/audio/colors-3-bright-form-f.mp3"
         },
         "mp": {
           "he": "זוהרים",
           "niqqud": "זוֹהֲרִים",
-          "translit": "зоари́м"
+          "translit": "зоари́м",
+          "audio": "/audio/colors-3-bright-form-mp.mp3"
         },
         "fp": {
           "he": "זוהרות",
           "niqqud": "זוֹהֲרוֹת",
-          "translit": "зоаро́т"
+          "translit": "зоаро́т",
+          "audio": "/audio/colors-3-bright-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-bright.webp"
+      "image": "/words/colors-3-bright.webp",
+      "audio": "/audio/colors-3-bright.mp3"
     },
     {
       "id": "colors-3-striped",
@@ -265,27 +305,32 @@
       "example": {
         "he": "חתול מפוספס",
         "translit": "хатуль мефуспас",
-        "ru": "Полосатый кот"
+        "ru": "Полосатый кот",
+        "audio": "/audio/colors-3-striped-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מפוספסת",
           "niqqud": "מְפוּסְפֶּסֶת",
-          "translit": "мефуспе́сет"
+          "translit": "мефуспе́сет",
+          "audio": "/audio/colors-3-striped-form-f.mp3"
         },
         "mp": {
           "he": "מפוספסים",
           "niqqud": "מְפוּסְפָּסִים",
-          "translit": "мефуспаси́м"
+          "translit": "мефуспаси́м",
+          "audio": "/audio/colors-3-striped-form-mp.mp3"
         },
         "fp": {
           "he": "מפוספסות",
           "niqqud": "מְפוּסְפָּסוֹת",
-          "translit": "мефуспасо́т"
+          "translit": "мефуспасо́т",
+          "audio": "/audio/colors-3-striped-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-striped.webp"
+      "image": "/words/colors-3-striped.webp",
+      "audio": "/audio/colors-3-striped.mp3"
     },
     {
       "id": "colors-3-checked",
@@ -296,27 +341,32 @@
       "example": {
         "he": "בד משובץ",
         "translit": "бад мешубац",
-        "ru": "Ткань в клетку"
+        "ru": "Ткань в клетку",
+        "audio": "/audio/colors-3-checked-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "משובצת",
           "niqqud": "מְשׁוּבֶּצֶת",
-          "translit": "мешубе́цет"
+          "translit": "мешубе́цет",
+          "audio": "/audio/colors-3-checked-form-f.mp3"
         },
         "mp": {
           "he": "משובצים",
           "niqqud": "מְשׁוּבָּצִים",
-          "translit": "мешубаци́м"
+          "translit": "мешубаци́м",
+          "audio": "/audio/colors-3-checked-form-mp.mp3"
         },
         "fp": {
           "he": "משובצות",
           "niqqud": "מְשׁוּבָּצוֹת",
-          "translit": "мешубацо́т"
+          "translit": "мешубацо́т",
+          "audio": "/audio/colors-3-checked-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/colors-3-checked.webp"
+      "image": "/words/colors-3-checked.webp",
+      "audio": "/audio/colors-3-checked.mp3"
     }
   ]
 }

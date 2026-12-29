@@ -17,27 +17,32 @@
       "example": {
         "he": "סבתא פולנית",
         "translit": "савта поланит",
-        "ru": "Бабушка-полька"
+        "ru": "Бабушка-полька",
+        "audio": "/audio/nationalities-2-polish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "פולנית",
           "niqqud": "פּוֹלָנִית",
-          "translit": "пола́нит"
+          "translit": "пола́нит",
+          "audio": "/audio/nationalities-2-polish-form-f.mp3"
         },
         "mp": {
           "he": "פולנים",
           "niqqud": "פּוֹלָנִים",
-          "translit": "пола́ним"
+          "translit": "пола́ним",
+          "audio": "/audio/nationalities-2-polish-form-mp.mp3"
         },
         "fp": {
           "he": "פולניות",
           "niqqud": "פּוֹלָנִיּוֹת",
-          "translit": "пола́нийот"
+          "translit": "пола́нийот",
+          "audio": "/audio/nationalities-2-polish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-polish.webp"
+      "image": "/words/nationalities-2-polish.webp",
+      "audio": "/audio/nationalities-2-polish.mp3"
     },
     {
       "id": "nationalities-2-greek",
@@ -48,27 +53,32 @@
       "example": {
         "he": "סלט יווני",
         "translit": "салат евани",
-        "ru": "Греческий салат"
+        "ru": "Греческий салат",
+        "audio": "/audio/nationalities-2-greek-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "יוונית",
           "niqqud": "יְוָונִית",
-          "translit": "евани́т"
+          "translit": "евани́т",
+          "audio": "/audio/nationalities-2-greek-form-f.mp3"
         },
         "mp": {
           "he": "יוונים",
           "niqqud": "יְוָונִים",
-          "translit": "евани́м"
+          "translit": "евани́м",
+          "audio": "/audio/nationalities-2-greek-form-mp.mp3"
         },
         "fp": {
           "he": "יווניות",
           "niqqud": "יְוָונִיּוֹת",
-          "translit": "еванийо́т"
+          "translit": "еванийо́т",
+          "audio": "/audio/nationalities-2-greek-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-greek.webp"
+      "image": "/words/nationalities-2-greek.webp",
+      "audio": "/audio/nationalities-2-greek.mp3"
     },
     {
       "id": "nationalities-2-turkish",
@@ -79,27 +89,32 @@
       "example": {
         "he": "קפה טורקי",
         "translit": "кафэ турки",
-        "ru": "Кофе по-турецки"
+        "ru": "Кофе по-турецки",
+        "audio": "/audio/nationalities-2-turkish-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "טורקית",
           "niqqud": "טוּרְקִית",
-          "translit": "ту́ркит"
+          "translit": "ту́ркит",
+          "audio": "/audio/nationalities-2-turkish-form-f.mp3"
         },
         "mp": {
           "he": "טורקים",
           "niqqud": "טוּרְקִים",
-          "translit": "ту́рким"
+          "translit": "ту́рким",
+          "audio": "/audio/nationalities-2-turkish-form-mp.mp3"
         },
         "fp": {
           "he": "טורקיות",
           "niqqud": "טוּרְקִיּוֹת",
-          "translit": "ту́ркийот"
+          "translit": "ту́ркийот",
+          "audio": "/audio/nationalities-2-turkish-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-turkish.webp"
+      "image": "/words/nationalities-2-turkish.webp",
+      "audio": "/audio/nationalities-2-turkish.mp3"
     },
     {
       "id": "nationalities-2-egyptian",
@@ -110,27 +125,32 @@
       "example": {
         "he": "שחקן מצרי",
         "translit": "сахкан мицри",
-        "ru": "Египетский актёр"
+        "ru": "Египетский актёр",
+        "audio": "/audio/nationalities-2-egyptian-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מצרית",
           "niqqud": "מִצְרִית",
-          "translit": "мицри́т"
+          "translit": "мицри́т",
+          "audio": "/audio/nationalities-2-egyptian-form-f.mp3"
         },
         "mp": {
           "he": "מצריים",
           "niqqud": "מִצְרִיִּים",
-          "translit": "мицрии́м"
+          "translit": "мицрии́м",
+          "audio": "/audio/nationalities-2-egyptian-form-mp.mp3"
         },
         "fp": {
           "he": "מצריות",
           "niqqud": "מִצְרִיּוֹת",
-          "translit": "мицрийо́т"
+          "translit": "мицрийо́т",
+          "audio": "/audio/nationalities-2-egyptian-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-egyptian.webp"
+      "image": "/words/nationalities-2-egyptian.webp",
+      "audio": "/audio/nationalities-2-egyptian.mp3"
     },
     {
       "id": "nationalities-2-moroccan",
@@ -141,27 +161,32 @@
       "example": {
         "he": "אוכל מרוקאי",
         "translit": "охель марокаи",
-        "ru": "Марокканская еда"
+        "ru": "Марокканская еда",
+        "audio": "/audio/nationalities-2-moroccan-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מרוקאית",
           "niqqud": "מָרוֹקָאִית",
-          "translit": "марока́ит"
+          "translit": "марока́ит",
+          "audio": "/audio/nationalities-2-moroccan-form-f.mp3"
         },
         "mp": {
           "he": "מרוקאים",
           "niqqud": "מָרוֹקָאִים",
-          "translit": "марока́им"
+          "translit": "марока́им",
+          "audio": "/audio/nationalities-2-moroccan-form-mp.mp3"
         },
         "fp": {
           "he": "מרוקאיות",
           "niqqud": "מָרוֹקָאִיּוֹת",
-          "translit": "марокаийо́т"
+          "translit": "марокаийо́т",
+          "audio": "/audio/nationalities-2-moroccan-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-moroccan.webp"
+      "image": "/words/nationalities-2-moroccan.webp",
+      "audio": "/audio/nationalities-2-moroccan.mp3"
     },
     {
       "id": "nationalities-2-yemeni",
@@ -172,27 +197,32 @@
       "example": {
         "he": "מרק תימני",
         "translit": "марак теймани",
-        "ru": "Йеменский суп"
+        "ru": "Йеменский суп",
+        "audio": "/audio/nationalities-2-yemeni-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "תימנית",
           "niqqud": "תֵּימָנִית",
-          "translit": "тейма́нит"
+          "translit": "тейма́нит",
+          "audio": "/audio/nationalities-2-yemeni-form-f.mp3"
         },
         "mp": {
           "he": "תימנים",
           "niqqud": "תֵּימָנִים",
-          "translit": "тейма́ним"
+          "translit": "тейма́ним",
+          "audio": "/audio/nationalities-2-yemeni-form-mp.mp3"
         },
         "fp": {
           "he": "תימניות",
           "niqqud": "תֵּימָנִיּוֹת",
-          "translit": "тейма́нийот"
+          "translit": "тейма́нийот",
+          "audio": "/audio/nationalities-2-yemeni-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-yemeni.webp"
+      "image": "/words/nationalities-2-yemeni.webp",
+      "audio": "/audio/nationalities-2-yemeni.mp3"
     },
     {
       "id": "nationalities-2-ethiopian",
@@ -203,27 +233,32 @@
       "example": {
         "he": "שכן אתיופי",
         "translit": "шахен этйопи",
-        "ru": "Сосед из Эфиопии"
+        "ru": "Сосед из Эфиопии",
+        "audio": "/audio/nationalities-2-ethiopian-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אתיופית",
           "niqqud": "אֶתְיוֹפִּית",
-          "translit": "этйо́пит"
+          "translit": "этйо́пит",
+          "audio": "/audio/nationalities-2-ethiopian-form-f.mp3"
         },
         "mp": {
           "he": "אתיופים",
           "niqqud": "אֶתְיוֹפִּים",
-          "translit": "этйо́пим"
+          "translit": "этйо́пим",
+          "audio": "/audio/nationalities-2-ethiopian-form-mp.mp3"
         },
         "fp": {
           "he": "אתיופיות",
           "niqqud": "אֶתְיוֹפִּיּוֹת",
-          "translit": "этйо́пийот"
+          "translit": "этйо́пийот",
+          "audio": "/audio/nationalities-2-ethiopian-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-ethiopian.webp"
+      "image": "/words/nationalities-2-ethiopian.webp",
+      "audio": "/audio/nationalities-2-ethiopian.mp3"
     },
     {
       "id": "nationalities-2-indian",
@@ -234,27 +269,32 @@
       "example": {
         "he": "תה הודי",
         "translit": "тэ ходи",
-        "ru": "Индийский чай"
+        "ru": "Индийский чай",
+        "audio": "/audio/nationalities-2-indian-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "הודית",
           "niqqud": "הוֹדִית",
-          "translit": "хо́дит"
+          "translit": "хо́дит",
+          "audio": "/audio/nationalities-2-indian-form-f.mp3"
         },
         "mp": {
           "he": "הודים",
           "niqqud": "הוֹדִים",
-          "translit": "хо́дим"
+          "translit": "хо́дим",
+          "audio": "/audio/nationalities-2-indian-form-mp.mp3"
         },
         "fp": {
           "he": "הודיות",
           "niqqud": "הוֹדִיּוֹת",
-          "translit": "хо́дийот"
+          "translit": "хо́дийот",
+          "audio": "/audio/nationalities-2-indian-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-indian.webp"
+      "image": "/words/nationalities-2-indian.webp",
+      "audio": "/audio/nationalities-2-indian.mp3"
     },
     {
       "id": "nationalities-2-chinese",
@@ -265,27 +305,32 @@
       "example": {
         "he": "מטבח סיני",
         "translit": "митбах сини",
-        "ru": "Китайская кухня"
+        "ru": "Китайская кухня",
+        "audio": "/audio/nationalities-2-chinese-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "סינית",
           "niqqud": "סִינִית",
-          "translit": "си́нит"
+          "translit": "си́нит",
+          "audio": "/audio/nationalities-2-chinese-form-f.mp3"
         },
         "mp": {
           "he": "סינים",
           "niqqud": "סִינִים",
-          "translit": "си́ним"
+          "translit": "си́ним",
+          "audio": "/audio/nationalities-2-chinese-form-mp.mp3"
         },
         "fp": {
           "he": "סיניות",
           "niqqud": "סִינִיּוֹת",
-          "translit": "си́нийот"
+          "translit": "си́нийот",
+          "audio": "/audio/nationalities-2-chinese-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-chinese.webp"
+      "image": "/words/nationalities-2-chinese.webp",
+      "audio": "/audio/nationalities-2-chinese.mp3"
     },
     {
       "id": "nationalities-2-japanese",
@@ -296,27 +341,32 @@
       "example": {
         "he": "גן יפני",
         "translit": "ган япани",
-        "ru": "Японский сад"
+        "ru": "Японский сад",
+        "audio": "/audio/nationalities-2-japanese-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "יפנית",
           "niqqud": "יַפָּנִית",
-          "translit": "япа́нит"
+          "translit": "япа́нит",
+          "audio": "/audio/nationalities-2-japanese-form-f.mp3"
         },
         "mp": {
           "he": "יפנים",
           "niqqud": "יַפָּנִים",
-          "translit": "япа́ним"
+          "translit": "япа́ним",
+          "audio": "/audio/nationalities-2-japanese-form-mp.mp3"
         },
         "fp": {
           "he": "יפניות",
           "niqqud": "יַפָּנִיּוֹת",
-          "translit": "япа́нийот"
+          "translit": "япа́нийот",
+          "audio": "/audio/nationalities-2-japanese-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/nationalities-2-japanese.webp"
+      "image": "/words/nationalities-2-japanese.webp",
+      "audio": "/audio/nationalities-2-japanese.mp3"
     }
   ]
 }

@@ -17,27 +17,32 @@
       "example": {
         "he": "בשר צלוי",
         "translit": "басар цалуй",
-        "ru": "Мясо на огне"
+        "ru": "Мясо на огне",
+        "audio": "/audio/taste-2-grilled-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "צלויה",
           "niqqud": "צְלוּיָה",
-          "translit": "цлуя́"
+          "translit": "цлуя́",
+          "audio": "/audio/taste-2-grilled-form-f.mp3"
         },
         "mp": {
           "he": "צלויים",
           "niqqud": "צְלוּיִים",
-          "translit": "цлуи́м"
+          "translit": "цлуи́м",
+          "audio": "/audio/taste-2-grilled-form-mp.mp3"
         },
         "fp": {
           "he": "צלויות",
           "niqqud": "צְלוּיוֹת",
-          "translit": "цлуйо́т"
+          "translit": "цлуйо́т",
+          "audio": "/audio/taste-2-grilled-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-grilled.webp"
+      "image": "/words/taste-2-grilled.webp",
+      "audio": "/audio/taste-2-grilled.mp3"
     },
     {
       "id": "taste-2-fried",
@@ -48,27 +53,32 @@
       "example": {
         "he": "דג מטוגן",
         "translit": "даг метуган",
-        "ru": "Жареная рыба"
+        "ru": "Жареная рыба",
+        "audio": "/audio/taste-2-fried-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מטוגנת",
           "niqqud": "מְטוּגֶּנֶת",
-          "translit": "метуге́нет"
+          "translit": "метуге́нет",
+          "audio": "/audio/taste-2-fried-form-f.mp3"
         },
         "mp": {
           "he": "מטוגנים",
           "niqqud": "מְטוּגָּנִים",
-          "translit": "метугани́м"
+          "translit": "метугани́м",
+          "audio": "/audio/taste-2-fried-form-mp.mp3"
         },
         "fp": {
           "he": "מטוגנות",
           "niqqud": "מְטוּגָּנוֹת",
-          "translit": "метугано́т"
+          "translit": "метугано́т",
+          "audio": "/audio/taste-2-fried-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-fried.webp"
+      "image": "/words/taste-2-fried.webp",
+      "audio": "/audio/taste-2-fried.mp3"
     },
     {
       "id": "taste-2-baked",
@@ -79,27 +89,32 @@
       "example": {
         "he": "תפוח אפוי",
         "translit": "тапуах афуй",
-        "ru": "Печёное яблоко"
+        "ru": "Печёное яблоко",
+        "audio": "/audio/taste-2-baked-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "אפויה",
           "niqqud": "אֲפוּיָה",
-          "translit": "афуя́"
+          "translit": "афуя́",
+          "audio": "/audio/taste-2-baked-form-f.mp3"
         },
         "mp": {
           "he": "אפויים",
           "niqqud": "אֲפוּיִים",
-          "translit": "афуи́м"
+          "translit": "афуи́м",
+          "audio": "/audio/taste-2-baked-form-mp.mp3"
         },
         "fp": {
           "he": "אפויות",
           "niqqud": "אֲפוּיוֹת",
-          "translit": "афуйо́т"
+          "translit": "афуйо́т",
+          "audio": "/audio/taste-2-baked-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-baked.webp"
+      "image": "/words/taste-2-baked.webp",
+      "audio": "/audio/taste-2-baked.mp3"
     },
     {
       "id": "taste-2-smoked",
@@ -110,27 +125,32 @@
       "example": {
         "he": "סלמון מעושן",
         "translit": "сальмон меушан",
-        "ru": "Копчёный лосось"
+        "ru": "Копчёный лосось",
+        "audio": "/audio/taste-2-smoked-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מעושנת",
           "niqqud": "מְעוּשֶּׁנֶת",
-          "translit": "меуше́нет"
+          "translit": "меуше́нет",
+          "audio": "/audio/taste-2-smoked-form-f.mp3"
         },
         "mp": {
           "he": "מעושנים",
           "niqqud": "מְעוּשָּׁנִים",
-          "translit": "меушани́м"
+          "translit": "меушани́м",
+          "audio": "/audio/taste-2-smoked-form-mp.mp3"
         },
         "fp": {
           "he": "מעושנות",
           "niqqud": "מְעוּשָּׁנוֹת",
-          "translit": "меушано́т"
+          "translit": "меушано́т",
+          "audio": "/audio/taste-2-smoked-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-smoked.webp"
+      "image": "/words/taste-2-smoked.webp",
+      "audio": "/audio/taste-2-smoked.mp3"
     },
     {
       "id": "taste-2-pickled",
@@ -141,27 +161,32 @@
       "example": {
         "he": "מלפפון כבוש",
         "translit": "мелафефон кавуш",
-        "ru": "Маринованный огурец"
+        "ru": "Маринованный огурец",
+        "audio": "/audio/taste-2-pickled-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "כבושה",
           "niqqud": "כְּבוּשָׁה",
-          "translit": "квуша́"
+          "translit": "квуша́",
+          "audio": "/audio/taste-2-pickled-form-f.mp3"
         },
         "mp": {
           "he": "כבושים",
           "niqqud": "כְּבוּשִׁים",
-          "translit": "квуши́м"
+          "translit": "квуши́м",
+          "audio": "/audio/taste-2-pickled-form-mp.mp3"
         },
         "fp": {
           "he": "כבושות",
           "niqqud": "כְּבוּשׁוֹת",
-          "translit": "квушо́т"
+          "translit": "квушо́т",
+          "audio": "/audio/taste-2-pickled-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-pickled.webp"
+      "image": "/words/taste-2-pickled.webp",
+      "audio": "/audio/taste-2-pickled.mp3"
     },
     {
       "id": "taste-2-spiced",
@@ -172,27 +197,32 @@
       "example": {
         "he": "אורז מתובל",
         "translit": "орез метубаль",
-        "ru": "Рис со специями"
+        "ru": "Рис со специями",
+        "audio": "/audio/taste-2-spiced-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "מתובלת",
           "niqqud": "מְתוּבֶּלֶת",
-          "translit": "метубе́лет"
+          "translit": "метубе́лет",
+          "audio": "/audio/taste-2-spiced-form-f.mp3"
         },
         "mp": {
           "he": "מתובלים",
           "niqqud": "מְתוּבָּלִים",
-          "translit": "метубали́м"
+          "translit": "метубали́м",
+          "audio": "/audio/taste-2-spiced-form-mp.mp3"
         },
         "fp": {
           "he": "מתובלות",
           "niqqud": "מְתוּבָּלוֹת",
-          "translit": "метубало́т"
+          "translit": "метубало́т",
+          "audio": "/audio/taste-2-spiced-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-spiced.webp"
+      "image": "/words/taste-2-spiced.webp",
+      "audio": "/audio/taste-2-spiced.mp3"
     },
     {
       "id": "taste-2-crispy",
@@ -203,27 +233,32 @@
       "example": {
         "he": "לחם פריך",
         "translit": "лехем парих",
-        "ru": "Хрустящий хлеб"
+        "ru": "Хрустящий хлеб",
+        "audio": "/audio/taste-2-crispy-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "פריכה",
           "niqqud": "פְּרִיכָה",
-          "translit": "приха́"
+          "translit": "приха́",
+          "audio": "/audio/taste-2-crispy-form-f.mp3"
         },
         "mp": {
           "he": "פריכים",
           "niqqud": "פְּרִיכִים",
-          "translit": "прихи́м"
+          "translit": "прихи́м",
+          "audio": "/audio/taste-2-crispy-form-mp.mp3"
         },
         "fp": {
           "he": "פריכות",
           "niqqud": "פְּרִיכוֹת",
-          "translit": "прихо́т"
+          "translit": "прихо́т",
+          "audio": "/audio/taste-2-crispy-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-crispy.webp"
+      "image": "/words/taste-2-crispy.webp",
+      "audio": "/audio/taste-2-crispy.mp3"
     },
     {
       "id": "taste-2-juicy",
@@ -234,27 +269,32 @@
       "example": {
         "he": "אפרסק עסיסי",
         "translit": "афарсек асиси",
-        "ru": "Сочный персик"
+        "ru": "Сочный персик",
+        "audio": "/audio/taste-2-juicy-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "עסיסית",
           "niqqud": "עֲסִיסִית",
-          "translit": "асиси́т"
+          "translit": "асиси́т",
+          "audio": "/audio/taste-2-juicy-form-f.mp3"
         },
         "mp": {
           "he": "עסיסיים",
           "niqqud": "עֲסִיסִיִּים",
-          "translit": "асисии́м"
+          "translit": "асисии́м",
+          "audio": "/audio/taste-2-juicy-form-mp.mp3"
         },
         "fp": {
           "he": "עסיסיות",
           "niqqud": "עֲסִיסִיּוֹת",
-          "translit": "асисийо́т"
+          "translit": "асисийо́т",
+          "audio": "/audio/taste-2-juicy-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-juicy.webp"
+      "image": "/words/taste-2-juicy.webp",
+      "audio": "/audio/taste-2-juicy.mp3"
     },
     {
       "id": "taste-2-greasy",
@@ -265,27 +305,32 @@
       "example": {
         "he": "אוכל שמנוני",
         "translit": "охель шамнуни",
-        "ru": "Жирная еда"
+        "ru": "Жирная еда",
+        "audio": "/audio/taste-2-greasy-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "שמנונית",
           "niqqud": "שַׁמְנוּנִית",
-          "translit": "шамнуни́т"
+          "translit": "шамнуни́т",
+          "audio": "/audio/taste-2-greasy-form-f.mp3"
         },
         "mp": {
           "he": "שמנוניים",
           "niqqud": "שַׁמְנוּנִיִּים",
-          "translit": "шамнунии́м"
+          "translit": "шамнунии́м",
+          "audio": "/audio/taste-2-greasy-form-mp.mp3"
         },
         "fp": {
           "he": "שמנוניות",
           "niqqud": "שַׁמְנוּנִיּוֹת",
-          "translit": "шамнунийо́т"
+          "translit": "шамнунийо́т",
+          "audio": "/audio/taste-2-greasy-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-greasy.webp"
+      "image": "/words/taste-2-greasy.webp",
+      "audio": "/audio/taste-2-greasy.mp3"
     },
     {
       "id": "taste-2-lukewarm",
@@ -296,27 +341,32 @@
       "example": {
         "he": "מים פושרים",
         "translit": "маим пошрим",
-        "ru": "Тёплая вода"
+        "ru": "Тёплая вода",
+        "audio": "/audio/taste-2-lukewarm-phrase.mp3"
       },
       "forms": {
         "f": {
           "he": "פושרת",
           "niqqud": "פּוֹשֶׁרֶת",
-          "translit": "поше́рет"
+          "translit": "поше́рет",
+          "audio": "/audio/taste-2-lukewarm-form-f.mp3"
         },
         "mp": {
           "he": "פושרים",
           "niqqud": "פּוֹשְׁרִים",
-          "translit": "пошри́м"
+          "translit": "пошри́м",
+          "audio": "/audio/taste-2-lukewarm-form-mp.mp3"
         },
         "fp": {
           "he": "פושרות",
           "niqqud": "פּוֹשְׁרוֹת",
-          "translit": "пошро́т"
+          "translit": "пошро́т",
+          "audio": "/audio/taste-2-lukewarm-form-fp.mp3"
         }
       },
       "reviewed": false,
-      "image": "/words/taste-2-lukewarm.webp"
+      "image": "/words/taste-2-lukewarm.webp",
+      "audio": "/audio/taste-2-lukewarm.mp3"
     }
   ]
 }
