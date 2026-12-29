@@ -22,8 +22,10 @@
         "female": {
           "he": "אני מתקבלת לעבודה",
           "translit": "ани миткабелет лаавода",
-          "ru": "Меня принимают на работу"
-        }
+          "ru": "Меня принимают на работу",
+          "audio": "/audio/jobs-1-accepted-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-accepted-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -32,148 +34,176 @@
           "ms": {
             "he": "מתקבל",
             "niqqud": "מִתְקַבֵּל",
-            "translit": "миткабе́л"
+            "translit": "миткабе́л",
+            "audio": "/audio/jobs-1-accepted-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתקבלת",
             "niqqud": "מִתְקַבֶּלֶת",
-            "translit": "миткабе́лет"
+            "translit": "миткабе́лет",
+            "audio": "/audio/jobs-1-accepted-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתקבלים",
             "niqqud": "מִתְקַבְּלִים",
-            "translit": "миткабли́м"
+            "translit": "миткабли́м",
+            "audio": "/audio/jobs-1-accepted-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתקבלות",
             "niqqud": "מִתְקַבְּלוֹת",
-            "translit": "миткабло́т"
+            "translit": "миткабло́т",
+            "audio": "/audio/jobs-1-accepted-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התקבלתי",
             "niqqud": "הִתְקַבַּלְתִּי",
-            "translit": "хиткаба́лти"
+            "translit": "хиткаба́лти",
+            "audio": "/audio/jobs-1-accepted-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התקבלת",
             "niqqud": "הִתְקַבַּלְתָּ",
-            "translit": "хиткаба́лта"
+            "translit": "хиткаба́лта",
+            "audio": "/audio/jobs-1-accepted-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התקבלת",
             "niqqud": "הִתְקַבַּלְתְּ",
-            "translit": "хиткаба́лт"
+            "translit": "хиткаба́лт",
+            "audio": "/audio/jobs-1-accepted-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התקבל",
             "niqqud": "הִתְקַבֵּל",
-            "translit": "хиткабе́л"
+            "translit": "хиткабе́л",
+            "audio": "/audio/jobs-1-accepted-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התקבלה",
             "niqqud": "הִתְקַבְּלָה",
-            "translit": "хиткабла́"
+            "translit": "хиткабла́",
+            "audio": "/audio/jobs-1-accepted-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התקבלנו",
             "niqqud": "הִתְקַבַּלְנוּ",
-            "translit": "хиткаба́лну"
+            "translit": "хиткаба́лну",
+            "audio": "/audio/jobs-1-accepted-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התקבלתם",
             "niqqud": "הִתְקַבַּלְתֶּם",
-            "translit": "хиткабалте́м"
+            "translit": "хиткабалте́м",
+            "audio": "/audio/jobs-1-accepted-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התקבלתן",
             "niqqud": "הִתְקַבַּלְתֶּן",
-            "translit": "хиткабалте́н"
+            "translit": "хиткабалте́н",
+            "audio": "/audio/jobs-1-accepted-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התקבלו",
             "niqqud": "הִתְקַבְּלוּ",
-            "translit": "хиткаблу́"
+            "translit": "хиткаблу́",
+            "audio": "/audio/jobs-1-accepted-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתקבל",
             "niqqud": "אֶתְקַבֵּל",
-            "translit": "эткабе́л"
+            "translit": "эткабе́л",
+            "audio": "/audio/jobs-1-accepted-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתקבל",
             "niqqud": "תִּתְקַבֵּל",
-            "translit": "титкабе́л"
+            "translit": "титкабе́л",
+            "audio": "/audio/jobs-1-accepted-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתקבלי",
             "niqqud": "תִּתְקַבְּלִי",
-            "translit": "титкабли́"
+            "translit": "титкабли́",
+            "audio": "/audio/jobs-1-accepted-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתקבל",
             "niqqud": "יִתְקַבֵּל",
-            "translit": "иткабе́л"
+            "translit": "иткабе́л",
+            "audio": "/audio/jobs-1-accepted-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתקבל",
             "niqqud": "תִּתְקַבֵּל",
-            "translit": "титкабе́л"
+            "translit": "титкабе́л",
+            "audio": "/audio/jobs-1-accepted-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתקבל",
             "niqqud": "נִתְקַבֵּל",
-            "translit": "ниткабе́л"
+            "translit": "ниткабе́л",
+            "audio": "/audio/jobs-1-accepted-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתקבלו",
             "niqqud": "תִּתְקַבְּלוּ",
-            "translit": "титкаблу́"
+            "translit": "титкаблу́",
+            "audio": "/audio/jobs-1-accepted-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתקבלנה",
             "niqqud": "תִּתְקַבֵּלְנָה",
-            "translit": "титкабе́лна"
+            "translit": "титкабе́лна",
+            "audio": "/audio/jobs-1-accepted-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתקבלו",
             "niqqud": "יִתְקַבְּלוּ",
-            "translit": "иткаблу́"
+            "translit": "иткаблу́",
+            "audio": "/audio/jobs-1-accepted-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתקבלנה",
             "niqqud": "יִתְקַבֵּלְנָה",
-            "translit": "иткабе́лна"
+            "translit": "иткабе́лна",
+            "audio": "/audio/jobs-1-accepted-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התקבל",
             "niqqud": "הִתְקַבֵּל",
-            "translit": "хиткабе́л"
+            "translit": "хиткабе́л",
+            "audio": "/audio/jobs-1-accepted-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התקבלי",
             "niqqud": "הִתְקַבְּלִי",
-            "translit": "хиткабли́"
+            "translit": "хиткабли́",
+            "audio": "/audio/jobs-1-accepted-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התקבלו",
             "niqqud": "הִתְקַבְּלוּ",
-            "translit": "хиткаблу́"
+            "translit": "хиткаблу́",
+            "audio": "/audio/jobs-1-accepted-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התקבלנה",
             "niqqud": "הִתְקַבֵּלְנָה",
-            "translit": "хиткабе́лна"
+            "translit": "хиткабе́лна",
+            "audio": "/audio/jobs-1-accepted-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-accepted.webp"
+      "image": "/words/jobs-1-accepted.webp",
+      "audio": "/audio/jobs-1-accepted.mp3"
     },
     {
       "id": "jobs-1-recruit",
@@ -189,8 +219,10 @@
         "female": {
           "he": "אני מגייסת עובדים",
           "translit": "ани мегайесет овдим",
-          "ru": "Я набираю сотрудников"
-        }
+          "ru": "Я набираю сотрудников",
+          "audio": "/audio/jobs-1-recruit-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-recruit-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -199,148 +231,176 @@
           "ms": {
             "he": "מגייס",
             "niqqud": "מְגַיֵּיס",
-            "translit": "мегайе́с"
+            "translit": "мегайе́с",
+            "audio": "/audio/jobs-1-recruit-form-present-ms.mp3"
           },
           "fs": {
             "he": "מגייסת",
             "niqqud": "מְגַיֶּיסֶת",
-            "translit": "мегайе́сет"
+            "translit": "мегайе́сет",
+            "audio": "/audio/jobs-1-recruit-form-present-fs.mp3"
           },
           "mp": {
             "he": "מגייסים",
             "niqqud": "מְגַיְּיסִים",
-            "translit": "мегайси́м"
+            "translit": "мегайси́м",
+            "audio": "/audio/jobs-1-recruit-form-present-mp.mp3"
           },
           "fp": {
             "he": "מגייסות",
             "niqqud": "מְגַיְּיסוֹת",
-            "translit": "мегайсо́т"
+            "translit": "мегайсо́т",
+            "audio": "/audio/jobs-1-recruit-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "גייסתי",
             "niqqud": "גִּיַּיסְתִּי",
-            "translit": "гийа́сти"
+            "translit": "гийа́сти",
+            "audio": "/audio/jobs-1-recruit-form-past-1s.mp3"
           },
           "2ms": {
             "he": "גייסת",
             "niqqud": "גִּיַּיסְתָּ",
-            "translit": "гийа́ста"
+            "translit": "гийа́ста",
+            "audio": "/audio/jobs-1-recruit-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "גייסת",
             "niqqud": "גִּיַּיסְתְּ",
-            "translit": "гийа́ст"
+            "translit": "гийа́ст",
+            "audio": "/audio/jobs-1-recruit-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "גייס",
             "niqqud": "גִּיֵּיס",
-            "translit": "гийе́с"
+            "translit": "гийе́с",
+            "audio": "/audio/jobs-1-recruit-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "גייסה",
             "niqqud": "גִּיְּיסָה",
-            "translit": "гийса́"
+            "translit": "гийса́",
+            "audio": "/audio/jobs-1-recruit-form-past-3fs.mp3"
           },
           "1p": {
             "he": "גייסנו",
             "niqqud": "גִּיַּיסְנוּ",
-            "translit": "гийа́сну"
+            "translit": "гийа́сну",
+            "audio": "/audio/jobs-1-recruit-form-past-1p.mp3"
           },
           "2mp": {
             "he": "גייסתם",
             "niqqud": "גִּיַּיסְתֶּם",
-            "translit": "гийасте́м"
+            "translit": "гийасте́м",
+            "audio": "/audio/jobs-1-recruit-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "גייסתן",
             "niqqud": "גִּיַּיסְתֶּן",
-            "translit": "гийасте́н"
+            "translit": "гийасте́н",
+            "audio": "/audio/jobs-1-recruit-form-past-2fp.mp3"
           },
           "3p": {
             "he": "גייסו",
             "niqqud": "גִּיְּיסוּ",
-            "translit": "гийсу́"
+            "translit": "гийсу́",
+            "audio": "/audio/jobs-1-recruit-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אגייס",
             "niqqud": "אֲגַיֵּיס",
-            "translit": "агайе́с"
+            "translit": "агайе́с",
+            "audio": "/audio/jobs-1-recruit-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תגייס",
             "niqqud": "תְּגַיֵּיס",
-            "translit": "тегайе́с"
+            "translit": "тегайе́с",
+            "audio": "/audio/jobs-1-recruit-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תגייסי",
             "niqqud": "תְּגַיְּיסִי",
-            "translit": "тегайси́"
+            "translit": "тегайси́",
+            "audio": "/audio/jobs-1-recruit-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יגייס",
             "niqqud": "יְגַיֵּיס",
-            "translit": "егайе́с"
+            "translit": "егайе́с",
+            "audio": "/audio/jobs-1-recruit-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תגייס",
             "niqqud": "תְּגַיֵּיס",
-            "translit": "тегайе́с"
+            "translit": "тегайе́с",
+            "audio": "/audio/jobs-1-recruit-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נגייס",
             "niqqud": "נְגַיֵּיס",
-            "translit": "негайе́с"
+            "translit": "негайе́с",
+            "audio": "/audio/jobs-1-recruit-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תגייסו",
             "niqqud": "תְּגַיְּיסוּ",
-            "translit": "тегайсу́"
+            "translit": "тегайсу́",
+            "audio": "/audio/jobs-1-recruit-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תגייסנה",
             "niqqud": "תְּגַיֵּיסְנָה",
-            "translit": "тегайе́сна"
+            "translit": "тегайе́сна",
+            "audio": "/audio/jobs-1-recruit-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יגייסו",
             "niqqud": "יְגַיְּיסוּ",
-            "translit": "егайсу́"
+            "translit": "егайсу́",
+            "audio": "/audio/jobs-1-recruit-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יגייסנה",
             "niqqud": "יְגַיֵּיסְנָה",
-            "translit": "егайе́сна"
+            "translit": "егайе́сна",
+            "audio": "/audio/jobs-1-recruit-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "גייס",
             "niqqud": "גַּיֵּיס",
-            "translit": "гайе́с"
+            "translit": "гайе́с",
+            "audio": "/audio/jobs-1-recruit-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "גייסי",
             "niqqud": "גַּיְּיסִי",
-            "translit": "гайси́"
+            "translit": "гайси́",
+            "audio": "/audio/jobs-1-recruit-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "גייסו",
             "niqqud": "גַּיְּיסוּ",
-            "translit": "гайсу́"
+            "translit": "гайсу́",
+            "audio": "/audio/jobs-1-recruit-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "גייסנה",
             "niqqud": "גַּיֵּיסְנָה",
-            "translit": "гайе́сна"
+            "translit": "гайе́сна",
+            "audio": "/audio/jobs-1-recruit-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-recruit.webp"
+      "image": "/words/jobs-1-recruit.webp",
+      "audio": "/audio/jobs-1-recruit.mp3"
     },
     {
       "id": "jobs-1-employ",
@@ -356,8 +416,10 @@
         "female": {
           "he": "אני מעסיקה שני עובדים",
           "translit": "ани маасика шней овдим",
-          "ru": "Я нанимаю двух сотрудников"
-        }
+          "ru": "Я нанимаю двух сотрудников",
+          "audio": "/audio/jobs-1-employ-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-employ-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hifil",
@@ -366,148 +428,176 @@
           "ms": {
             "he": "מעסיק",
             "niqqud": "מַעֲסִיק",
-            "translit": "мааси́к"
+            "translit": "мааси́к",
+            "audio": "/audio/jobs-1-employ-form-present-ms.mp3"
           },
           "fs": {
             "he": "מעסיקה",
             "niqqud": "מַעֲסִיקָה",
-            "translit": "маасика́"
+            "translit": "маасика́",
+            "audio": "/audio/jobs-1-employ-form-present-fs.mp3"
           },
           "mp": {
             "he": "מעסיקים",
             "niqqud": "מַעֲסִיקִים",
-            "translit": "маасики́м"
+            "translit": "маасики́м",
+            "audio": "/audio/jobs-1-employ-form-present-mp.mp3"
           },
           "fp": {
             "he": "מעסיקות",
             "niqqud": "מַעֲסִיקוֹת",
-            "translit": "маасико́т"
+            "translit": "маасико́т",
+            "audio": "/audio/jobs-1-employ-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "העסקתי",
             "niqqud": "הֶעֱסַקְתִּי",
-            "translit": "хееса́кти"
+            "translit": "хееса́кти",
+            "audio": "/audio/jobs-1-employ-form-past-1s.mp3"
           },
           "2ms": {
             "he": "העסקת",
             "niqqud": "הֶעֱסַקְתָּ",
-            "translit": "хееса́кта"
+            "translit": "хееса́кта",
+            "audio": "/audio/jobs-1-employ-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "העסקת",
             "niqqud": "הֶעֱסַקְתְּ",
-            "translit": "хееса́кт"
+            "translit": "хееса́кт",
+            "audio": "/audio/jobs-1-employ-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "העסיק",
             "niqqud": "הֶעֱסִיק",
-            "translit": "хееси́к"
+            "translit": "хееси́к",
+            "audio": "/audio/jobs-1-employ-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "העסיקה",
             "niqqud": "הֶעֱסִיקָה",
-            "translit": "хееси́ка"
+            "translit": "хееси́ка",
+            "audio": "/audio/jobs-1-employ-form-past-3fs.mp3"
           },
           "1p": {
             "he": "העסקנו",
             "niqqud": "הֶעֱסַקְנוּ",
-            "translit": "хееса́кну"
+            "translit": "хееса́кну",
+            "audio": "/audio/jobs-1-employ-form-past-1p.mp3"
           },
           "2mp": {
             "he": "העסקתם",
             "niqqud": "הֶעֱסַקְתֶּם",
-            "translit": "хеесакте́м"
+            "translit": "хеесакте́м",
+            "audio": "/audio/jobs-1-employ-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "העסקתן",
             "niqqud": "הֶעֱסַקְתֶּן",
-            "translit": "хеесакте́н"
+            "translit": "хеесакте́н",
+            "audio": "/audio/jobs-1-employ-form-past-2fp.mp3"
           },
           "3p": {
             "he": "העסיקו",
             "niqqud": "הֶעֱסִיקוּ",
-            "translit": "хееси́ку"
+            "translit": "хееси́ку",
+            "audio": "/audio/jobs-1-employ-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אעסיק",
             "niqqud": "אַעֲסִיק",
-            "translit": "ааси́к"
+            "translit": "ааси́к",
+            "audio": "/audio/jobs-1-employ-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תעסיק",
             "niqqud": "תַּעֲסִיק",
-            "translit": "тааси́к"
+            "translit": "тааси́к",
+            "audio": "/audio/jobs-1-employ-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תעסיקי",
             "niqqud": "תַּעֲסִיקִי",
-            "translit": "тааси́ки"
+            "translit": "тааси́ки",
+            "audio": "/audio/jobs-1-employ-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יעסיק",
             "niqqud": "יַעֲסִיק",
-            "translit": "яаси́к"
+            "translit": "яаси́к",
+            "audio": "/audio/jobs-1-employ-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תעסיק",
             "niqqud": "תַּעֲסִיק",
-            "translit": "тааси́к"
+            "translit": "тааси́к",
+            "audio": "/audio/jobs-1-employ-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נעסיק",
             "niqqud": "נַעֲסִיק",
-            "translit": "нааси́к"
+            "translit": "нааси́к",
+            "audio": "/audio/jobs-1-employ-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תעסיקו",
             "niqqud": "תַּעֲסִיקוּ",
-            "translit": "тааси́ку"
+            "translit": "тааси́ку",
+            "audio": "/audio/jobs-1-employ-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תעסקנה",
             "niqqud": "תַּעֲסֵקְנָה",
-            "translit": "таасе́кна"
+            "translit": "таасе́кна",
+            "audio": "/audio/jobs-1-employ-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יעסיקו",
             "niqqud": "יַעֲסִיקוּ",
-            "translit": "яаси́ку"
+            "translit": "яаси́ку",
+            "audio": "/audio/jobs-1-employ-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יעסקנה",
             "niqqud": "יַעֲסֵקְנָה",
-            "translit": "яасе́кна"
+            "translit": "яасе́кна",
+            "audio": "/audio/jobs-1-employ-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "העסק",
             "niqqud": "הַעֲסֵק",
-            "translit": "хаасе́к"
+            "translit": "хаасе́к",
+            "audio": "/audio/jobs-1-employ-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "העסיקי",
             "niqqud": "הַעֲסִיקִי",
-            "translit": "хааси́ки"
+            "translit": "хааси́ки",
+            "audio": "/audio/jobs-1-employ-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "העסיקו",
             "niqqud": "הַעֲסִיקוּ",
-            "translit": "хааси́ку"
+            "translit": "хааси́ку",
+            "audio": "/audio/jobs-1-employ-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "העסקנה",
             "niqqud": "הַעֲסֵקְנָה",
-            "translit": "хаасе́кна"
+            "translit": "хаасе́кна",
+            "audio": "/audio/jobs-1-employ-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-employ.webp"
+      "image": "/words/jobs-1-employ.webp",
+      "audio": "/audio/jobs-1-employ.mp3"
     },
     {
       "id": "jobs-1-resign",
@@ -523,8 +613,10 @@
         "female": {
           "he": "אני מתפטרת מהעבודה",
           "translit": "ани митпатерет мехаавода",
-          "ru": "Я увольняюсь с работы"
-        }
+          "ru": "Я увольняюсь с работы",
+          "audio": "/audio/jobs-1-resign-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-resign-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hitpael",
@@ -533,148 +625,176 @@
           "ms": {
             "he": "מתפטר",
             "niqqud": "מִתְפַּטֵּר",
-            "translit": "митпате́р"
+            "translit": "митпате́р",
+            "audio": "/audio/jobs-1-resign-form-present-ms.mp3"
           },
           "fs": {
             "he": "מתפטרת",
             "niqqud": "מִתְפַּטֶּרֶת",
-            "translit": "митпате́рет"
+            "translit": "митпате́рет",
+            "audio": "/audio/jobs-1-resign-form-present-fs.mp3"
           },
           "mp": {
             "he": "מתפטרים",
             "niqqud": "מִתְפַּטְּרִים",
-            "translit": "митпатри́м"
+            "translit": "митпатри́м",
+            "audio": "/audio/jobs-1-resign-form-present-mp.mp3"
           },
           "fp": {
             "he": "מתפטרות",
             "niqqud": "מִתְפַּטְּרוֹת",
-            "translit": "митпатро́т"
+            "translit": "митпатро́т",
+            "audio": "/audio/jobs-1-resign-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "התפטרתי",
             "niqqud": "הִתְפַּטַּרְתִּי",
-            "translit": "хитпата́рти"
+            "translit": "хитпата́рти",
+            "audio": "/audio/jobs-1-resign-form-past-1s.mp3"
           },
           "2ms": {
             "he": "התפטרת",
             "niqqud": "הִתְפַּטַּרְתָּ",
-            "translit": "хитпата́рта"
+            "translit": "хитпата́рта",
+            "audio": "/audio/jobs-1-resign-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "התפטרת",
             "niqqud": "הִתְפַּטַּרְתְּ",
-            "translit": "хитпата́рт"
+            "translit": "хитпата́рт",
+            "audio": "/audio/jobs-1-resign-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "התפטר",
             "niqqud": "הִתְפַּטֵּר",
-            "translit": "хитпате́р"
+            "translit": "хитпате́р",
+            "audio": "/audio/jobs-1-resign-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "התפטרה",
             "niqqud": "הִתְפַּטְּרָה",
-            "translit": "хитпатра́"
+            "translit": "хитпатра́",
+            "audio": "/audio/jobs-1-resign-form-past-3fs.mp3"
           },
           "1p": {
             "he": "התפטרנו",
             "niqqud": "הִתְפַּטַּרְנוּ",
-            "translit": "хитпата́рну"
+            "translit": "хитпата́рну",
+            "audio": "/audio/jobs-1-resign-form-past-1p.mp3"
           },
           "2mp": {
             "he": "התפטרתם",
             "niqqud": "הִתְפַּטַּרְתֶּם",
-            "translit": "хитпатарте́м"
+            "translit": "хитпатарте́м",
+            "audio": "/audio/jobs-1-resign-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "התפטרתן",
             "niqqud": "הִתְפַּטַּרְתֶּן",
-            "translit": "хитпатарте́н"
+            "translit": "хитпатарте́н",
+            "audio": "/audio/jobs-1-resign-form-past-2fp.mp3"
           },
           "3p": {
             "he": "התפטרו",
             "niqqud": "הִתְפַּטְּרוּ",
-            "translit": "хитпатру́"
+            "translit": "хитпатру́",
+            "audio": "/audio/jobs-1-resign-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אתפטר",
             "niqqud": "אֶתְפַּטֵּר",
-            "translit": "этпате́р"
+            "translit": "этпате́р",
+            "audio": "/audio/jobs-1-resign-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תתפטר",
             "niqqud": "תִּתְפַּטֵּר",
-            "translit": "титпате́р"
+            "translit": "титпате́р",
+            "audio": "/audio/jobs-1-resign-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תתפטרי",
             "niqqud": "תִּתְפַּטְּרִי",
-            "translit": "титпатри́"
+            "translit": "титпатри́",
+            "audio": "/audio/jobs-1-resign-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יתפטר",
             "niqqud": "יִתְפַּטֵּר",
-            "translit": "итпате́р"
+            "translit": "итпате́р",
+            "audio": "/audio/jobs-1-resign-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תתפטר",
             "niqqud": "תִּתְפַּטֵּר",
-            "translit": "титпате́р"
+            "translit": "титпате́р",
+            "audio": "/audio/jobs-1-resign-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נתפטר",
             "niqqud": "נִתְפַּטֵּר",
-            "translit": "нитпате́р"
+            "translit": "нитпате́р",
+            "audio": "/audio/jobs-1-resign-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תתפטרו",
             "niqqud": "תִּתְפַּטְּרוּ",
-            "translit": "титпатру́"
+            "translit": "титпатру́",
+            "audio": "/audio/jobs-1-resign-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תתפטרנה",
             "niqqud": "תִּתְפַּטֵּרְנָה",
-            "translit": "титпате́рна"
+            "translit": "титпате́рна",
+            "audio": "/audio/jobs-1-resign-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יתפטרו",
             "niqqud": "יִתְפַּטְּרוּ",
-            "translit": "итпатру́"
+            "translit": "итпатру́",
+            "audio": "/audio/jobs-1-resign-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יתפטרנה",
             "niqqud": "יִתְפַּטֵּרְנָה",
-            "translit": "итпате́рна"
+            "translit": "итпате́рна",
+            "audio": "/audio/jobs-1-resign-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "התפטר",
             "niqqud": "הִתְפַּטֵּר",
-            "translit": "хитпате́р"
+            "translit": "хитпате́р",
+            "audio": "/audio/jobs-1-resign-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "התפטרי",
             "niqqud": "הִתְפַּטְּרִי",
-            "translit": "хитпатри́"
+            "translit": "хитпатри́",
+            "audio": "/audio/jobs-1-resign-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "התפטרו",
             "niqqud": "הִתְפַּטְּרוּ",
-            "translit": "хитпатру́"
+            "translit": "хитпатру́",
+            "audio": "/audio/jobs-1-resign-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "התפטרנה",
             "niqqud": "הִתְפַּטֵּרְנָה",
-            "translit": "хитпате́рна"
+            "translit": "хитпате́рна",
+            "audio": "/audio/jobs-1-resign-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-resign.webp"
+      "image": "/words/jobs-1-resign.webp",
+      "audio": "/audio/jobs-1-resign.mp3"
     },
     {
       "id": "jobs-1-earn",
@@ -690,8 +810,10 @@
         "female": {
           "he": "אני מרוויחה טוב",
           "translit": "ани марвиха тов",
-          "ru": "Я хорошо зарабатываю"
-        }
+          "ru": "Я хорошо зарабатываю",
+          "audio": "/audio/jobs-1-earn-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-earn-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hifil",
@@ -700,148 +822,176 @@
           "ms": {
             "he": "מרוויח",
             "niqqud": "מַרְוִויחַ",
-            "translit": "марви́ах"
+            "translit": "марви́ах",
+            "audio": "/audio/jobs-1-earn-form-present-ms.mp3"
           },
           "fs": {
             "he": "מרוויחה",
             "niqqud": "מַרְוִויחָה",
-            "translit": "марвиха́"
+            "translit": "марвиха́",
+            "audio": "/audio/jobs-1-earn-form-present-fs.mp3"
           },
           "mp": {
             "he": "מרוויחים",
             "niqqud": "מַרְוִויחִים",
-            "translit": "марвихи́м"
+            "translit": "марвихи́м",
+            "audio": "/audio/jobs-1-earn-form-present-mp.mp3"
           },
           "fp": {
             "he": "מרוויחות",
             "niqqud": "מַרְוִויחוֹת",
-            "translit": "марвихо́т"
+            "translit": "марвихо́т",
+            "audio": "/audio/jobs-1-earn-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "הרווחתי",
             "niqqud": "הִרְוַוחְתִּי",
-            "translit": "хирва́хти"
+            "translit": "хирва́хти",
+            "audio": "/audio/jobs-1-earn-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הרווחת",
             "niqqud": "הִרְוַוחְתָּ",
-            "translit": "хирва́хта"
+            "translit": "хирва́хта",
+            "audio": "/audio/jobs-1-earn-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הרווחת",
             "niqqud": "הִרְוַוחַתְּ",
-            "translit": "хирва́хат"
+            "translit": "хирва́хат",
+            "audio": "/audio/jobs-1-earn-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הרוויח",
             "niqqud": "הִרְוִויחַ",
-            "translit": "хирви́ах"
+            "translit": "хирви́ах",
+            "audio": "/audio/jobs-1-earn-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הרוויחה",
             "niqqud": "הִרְוִויחָה",
-            "translit": "хирви́ха"
+            "translit": "хирви́ха",
+            "audio": "/audio/jobs-1-earn-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הרווחנו",
             "niqqud": "הִרְוַוחְנוּ",
-            "translit": "хирва́хну"
+            "translit": "хирва́хну",
+            "audio": "/audio/jobs-1-earn-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הרווחתם",
             "niqqud": "הִרְוַוחְתֶּם",
-            "translit": "хирвахте́м"
+            "translit": "хирвахте́м",
+            "audio": "/audio/jobs-1-earn-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הרווחתן",
             "niqqud": "הִרְוַוחְתֶּן",
-            "translit": "хирвахте́н"
+            "translit": "хирвахте́н",
+            "audio": "/audio/jobs-1-earn-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הרוויחו",
             "niqqud": "הִרְוִויחוּ",
-            "translit": "хирви́ху"
+            "translit": "хирви́ху",
+            "audio": "/audio/jobs-1-earn-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "ארוויח",
             "niqqud": "אַרְוִויחַ",
-            "translit": "арви́ах"
+            "translit": "арви́ах",
+            "audio": "/audio/jobs-1-earn-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תרוויח",
             "niqqud": "תַּרְוִויחַ",
-            "translit": "тарви́ах"
+            "translit": "тарви́ах",
+            "audio": "/audio/jobs-1-earn-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תרוויחי",
             "niqqud": "תַּרְוִויחִי",
-            "translit": "тарви́хи"
+            "translit": "тарви́хи",
+            "audio": "/audio/jobs-1-earn-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ירוויח",
             "niqqud": "יַרְוִויחַ",
-            "translit": "ярви́ах"
+            "translit": "ярви́ах",
+            "audio": "/audio/jobs-1-earn-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תרוויח",
             "niqqud": "תַּרְוִויחַ",
-            "translit": "тарви́ах"
+            "translit": "тарви́ах",
+            "audio": "/audio/jobs-1-earn-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נרוויח",
             "niqqud": "נַרְוִויחַ",
-            "translit": "нарви́ах"
+            "translit": "нарви́ах",
+            "audio": "/audio/jobs-1-earn-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תרוויחו",
             "niqqud": "תַּרְוִויחוּ",
-            "translit": "тарви́ху"
+            "translit": "тарви́ху",
+            "audio": "/audio/jobs-1-earn-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תרווחנה",
             "niqqud": "תַּרְוַוחְנָה",
-            "translit": "тарва́хна"
+            "translit": "тарва́хна",
+            "audio": "/audio/jobs-1-earn-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ירוויחו",
             "niqqud": "יַרְוִויחוּ",
-            "translit": "ярви́ху"
+            "translit": "ярви́ху",
+            "audio": "/audio/jobs-1-earn-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ירווחנה",
             "niqqud": "יַרְוַוחְנָה",
-            "translit": "ярва́хна"
+            "translit": "ярва́хна",
+            "audio": "/audio/jobs-1-earn-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הרווח",
             "niqqud": "הַרְוַוח",
-            "translit": "харва́х"
+            "translit": "харва́х",
+            "audio": "/audio/jobs-1-earn-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הרוויחי",
             "niqqud": "הַרְוִויחִי",
-            "translit": "харви́хи"
+            "translit": "харви́хи",
+            "audio": "/audio/jobs-1-earn-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הרוויחו",
             "niqqud": "הַרְוִויחוּ",
-            "translit": "харви́ху"
+            "translit": "харви́ху",
+            "audio": "/audio/jobs-1-earn-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הרווחנה",
             "niqqud": "הַרְוַוחְנָה",
-            "translit": "харва́хна"
+            "translit": "харва́хна",
+            "audio": "/audio/jobs-1-earn-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-earn.webp"
+      "image": "/words/jobs-1-earn.webp",
+      "audio": "/audio/jobs-1-earn.mp3"
     },
     {
       "id": "jobs-1-submit",
@@ -857,8 +1007,10 @@
         "female": {
           "he": "אני מגישה בקשה",
           "translit": "ани магиша бакаша",
-          "ru": "Я подаю заявление"
-        }
+          "ru": "Я подаю заявление",
+          "audio": "/audio/jobs-1-submit-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-submit-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hifil",
@@ -870,148 +1022,176 @@
           "ms": {
             "he": "מגיש",
             "niqqud": "מַגִּישׁ",
-            "translit": "маги́ш"
+            "translit": "маги́ш",
+            "audio": "/audio/jobs-1-submit-form-present-ms.mp3"
           },
           "fs": {
             "he": "מגישה",
             "niqqud": "מַגִּישָׁה",
-            "translit": "магиша́"
+            "translit": "магиша́",
+            "audio": "/audio/jobs-1-submit-form-present-fs.mp3"
           },
           "mp": {
             "he": "מגישים",
             "niqqud": "מַגִּישִׁים",
-            "translit": "магиши́м"
+            "translit": "магиши́м",
+            "audio": "/audio/jobs-1-submit-form-present-mp.mp3"
           },
           "fp": {
             "he": "מגישות",
             "niqqud": "מַגִּישׁוֹת",
-            "translit": "магишо́т"
+            "translit": "магишо́т",
+            "audio": "/audio/jobs-1-submit-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "הגשתי",
             "niqqud": "הִגַּשְׁתִּי",
-            "translit": "хига́шти"
+            "translit": "хига́шти",
+            "audio": "/audio/jobs-1-submit-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הגשת",
             "niqqud": "הִגַּשְׁתָּ",
-            "translit": "хига́шта"
+            "translit": "хига́шта",
+            "audio": "/audio/jobs-1-submit-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הגשת",
             "niqqud": "הִגַּשְׁתְּ",
-            "translit": "хига́шт"
+            "translit": "хига́шт",
+            "audio": "/audio/jobs-1-submit-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הגיש",
             "niqqud": "הִגִּישׁ",
-            "translit": "хиги́ш"
+            "translit": "хиги́ш",
+            "audio": "/audio/jobs-1-submit-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הגישה",
             "niqqud": "הִגִּישָׁה",
-            "translit": "хиги́ша"
+            "translit": "хиги́ша",
+            "audio": "/audio/jobs-1-submit-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הגשנו",
             "niqqud": "הִגַּשְׁנוּ",
-            "translit": "хига́шну"
+            "translit": "хига́шну",
+            "audio": "/audio/jobs-1-submit-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הגשתם",
             "niqqud": "הִגַּשְׁתֶּם",
-            "translit": "хигаште́м"
+            "translit": "хигаште́м",
+            "audio": "/audio/jobs-1-submit-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הגשתן",
             "niqqud": "הִגַּשְׁתֶּן",
-            "translit": "хигаште́н"
+            "translit": "хигаште́н",
+            "audio": "/audio/jobs-1-submit-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הגישו",
             "niqqud": "הִגִּישׁוּ",
-            "translit": "хиги́шу"
+            "translit": "хиги́шу",
+            "audio": "/audio/jobs-1-submit-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אגיש",
             "niqqud": "אַגִּישׁ",
-            "translit": "аги́ш"
+            "translit": "аги́ш",
+            "audio": "/audio/jobs-1-submit-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תגיש",
             "niqqud": "תַּגִּישׁ",
-            "translit": "таги́ш"
+            "translit": "таги́ш",
+            "audio": "/audio/jobs-1-submit-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תגישי",
             "niqqud": "תַּגִּישִׁי",
-            "translit": "таги́ши"
+            "translit": "таги́ши",
+            "audio": "/audio/jobs-1-submit-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יגיש",
             "niqqud": "יַגִּישׁ",
-            "translit": "яги́ш"
+            "translit": "яги́ш",
+            "audio": "/audio/jobs-1-submit-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תגיש",
             "niqqud": "תַּגִּישׁ",
-            "translit": "таги́ш"
+            "translit": "таги́ш",
+            "audio": "/audio/jobs-1-submit-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נגיש",
             "niqqud": "נַגִּישׁ",
-            "translit": "наги́ш"
+            "translit": "наги́ш",
+            "audio": "/audio/jobs-1-submit-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תגישו",
             "niqqud": "תַּגִּישׁוּ",
-            "translit": "таги́шу"
+            "translit": "таги́шу",
+            "audio": "/audio/jobs-1-submit-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תגשנה",
             "niqqud": "תַּגֵּשְׁנָה",
-            "translit": "таге́шна"
+            "translit": "таге́шна",
+            "audio": "/audio/jobs-1-submit-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יגישו",
             "niqqud": "יַגִּישׁוּ",
-            "translit": "яги́шу"
+            "translit": "яги́шу",
+            "audio": "/audio/jobs-1-submit-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יגשנה",
             "niqqud": "יַגֵּשְׁנָה",
-            "translit": "яге́шна"
+            "translit": "яге́шна",
+            "audio": "/audio/jobs-1-submit-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הגש",
             "niqqud": "הַגֵּשׁ",
-            "translit": "хаге́ш"
+            "translit": "хаге́ш",
+            "audio": "/audio/jobs-1-submit-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הגישי",
             "niqqud": "הַגִּישִׁי",
-            "translit": "хаги́ши"
+            "translit": "хаги́ши",
+            "audio": "/audio/jobs-1-submit-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הגישו",
             "niqqud": "הַגִּישׁוּ",
-            "translit": "хаги́шу"
+            "translit": "хаги́шу",
+            "audio": "/audio/jobs-1-submit-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הגשנה",
             "niqqud": "הַגֵּשְׁנָה",
-            "translit": "хаге́шна"
+            "translit": "хаге́шна",
+            "audio": "/audio/jobs-1-submit-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-submit.webp"
+      "image": "/words/jobs-1-submit.webp",
+      "audio": "/audio/jobs-1-submit.mp3"
     },
     {
       "id": "jobs-1-postpone",
@@ -1028,8 +1208,10 @@
           "he": "אני דוחה את הפגישה",
           "niqqud": "אני דּוֹחָה את הפגישה",
           "translit": "ани доха эт хапгиша",
-          "ru": "Я откладываю встречу"
-        }
+          "ru": "Я откладываю встречу",
+          "audio": "/audio/jobs-1-postpone-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-postpone-phrase-m.mp3"
       },
       "verb": {
         "binyan": "paal",
@@ -1041,148 +1223,176 @@
           "ms": {
             "he": "דוחה",
             "niqqud": "דּוֹחֶה",
-            "translit": "дохэ́"
+            "translit": "дохэ́",
+            "audio": "/audio/jobs-1-postpone-form-present-ms.mp3"
           },
           "fs": {
             "he": "דוחה",
             "niqqud": "דּוֹחָה",
-            "translit": "доха́"
+            "translit": "доха́",
+            "audio": "/audio/jobs-1-postpone-form-present-fs.mp3"
           },
           "mp": {
             "he": "דוחים",
             "niqqud": "דּוֹחִים",
-            "translit": "дохи́м"
+            "translit": "дохи́м",
+            "audio": "/audio/jobs-1-postpone-form-present-mp.mp3"
           },
           "fp": {
             "he": "דוחות",
             "niqqud": "דּוֹחוֹת",
-            "translit": "дохо́т"
+            "translit": "дохо́т",
+            "audio": "/audio/jobs-1-postpone-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "דחיתי",
             "niqqud": "דָּחִיתִי",
-            "translit": "дахи́ти"
+            "translit": "дахи́ти",
+            "audio": "/audio/jobs-1-postpone-form-past-1s.mp3"
           },
           "2ms": {
             "he": "דחית",
             "niqqud": "דָּחִיתָ",
-            "translit": "дахи́та"
+            "translit": "дахи́та",
+            "audio": "/audio/jobs-1-postpone-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "דחית",
             "niqqud": "דָּחִית",
-            "translit": "дахи́т"
+            "translit": "дахи́т",
+            "audio": "/audio/jobs-1-postpone-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "דחה",
             "niqqud": "דָּחָה",
-            "translit": "даха́"
+            "translit": "даха́",
+            "audio": "/audio/jobs-1-postpone-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "דחתה",
             "niqqud": "דָּחֲתָה",
-            "translit": "дахата́"
+            "translit": "дахата́",
+            "audio": "/audio/jobs-1-postpone-form-past-3fs.mp3"
           },
           "1p": {
             "he": "דחינו",
             "niqqud": "דָּחִינוּ",
-            "translit": "дахи́ну"
+            "translit": "дахи́ну",
+            "audio": "/audio/jobs-1-postpone-form-past-1p.mp3"
           },
           "2mp": {
             "he": "דחיתם",
             "niqqud": "דְּחִיתֶם",
-            "translit": "дхите́м"
+            "translit": "дхите́м",
+            "audio": "/audio/jobs-1-postpone-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "דחיתן",
             "niqqud": "דְּחִיתֶן",
-            "translit": "дхите́н"
+            "translit": "дхите́н",
+            "audio": "/audio/jobs-1-postpone-form-past-2fp.mp3"
           },
           "3p": {
             "he": "דחו",
             "niqqud": "דָּחוּ",
-            "translit": "даху́"
+            "translit": "даху́",
+            "audio": "/audio/jobs-1-postpone-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אדחה",
             "niqqud": "אֶדְחֶה",
-            "translit": "эдхэ́"
+            "translit": "эдхэ́",
+            "audio": "/audio/jobs-1-postpone-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תדחה",
             "niqqud": "תִּדְחֶה",
-            "translit": "тидхэ́"
+            "translit": "тидхэ́",
+            "audio": "/audio/jobs-1-postpone-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תדחי",
             "niqqud": "תִּדְחִי",
-            "translit": "тидхи́"
+            "translit": "тидхи́",
+            "audio": "/audio/jobs-1-postpone-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ידחה",
             "niqqud": "יִדְחֶה",
-            "translit": "идхэ́"
+            "translit": "идхэ́",
+            "audio": "/audio/jobs-1-postpone-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תדחה",
             "niqqud": "תִּדְחֶה",
-            "translit": "тидхэ́"
+            "translit": "тидхэ́",
+            "audio": "/audio/jobs-1-postpone-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נדחה",
             "niqqud": "נִדְחֶה",
-            "translit": "нидхэ́"
+            "translit": "нидхэ́",
+            "audio": "/audio/jobs-1-postpone-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תדחו",
             "niqqud": "תִּדְחוּ",
-            "translit": "тидху́"
+            "translit": "тидху́",
+            "audio": "/audio/jobs-1-postpone-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תדחינה",
             "niqqud": "תִּדְחֶינָה",
-            "translit": "тидхэ́на"
+            "translit": "тидхэ́на",
+            "audio": "/audio/jobs-1-postpone-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ידחו",
             "niqqud": "יִדְחוּ",
-            "translit": "идху́"
+            "translit": "идху́",
+            "audio": "/audio/jobs-1-postpone-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ידחינה",
             "niqqud": "יִדְחֶינָה",
-            "translit": "идхэ́на"
+            "translit": "идхэ́на",
+            "audio": "/audio/jobs-1-postpone-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "דחה",
             "niqqud": "דְּחֵה",
-            "translit": "дхэ"
+            "translit": "дхэ",
+            "audio": "/audio/jobs-1-postpone-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "דחי",
             "niqqud": "דְּחִי",
-            "translit": "дхи"
+            "translit": "дхи",
+            "audio": "/audio/jobs-1-postpone-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "דחו",
             "niqqud": "דְּחוּ",
-            "translit": "дху"
+            "translit": "дху",
+            "audio": "/audio/jobs-1-postpone-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "דחינה",
             "niqqud": "דְּחֶינָה",
-            "translit": "дхэ́на"
+            "translit": "дхэ́на",
+            "audio": "/audio/jobs-1-postpone-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-postpone.webp"
+      "image": "/words/jobs-1-postpone.webp",
+      "audio": "/audio/jobs-1-postpone.mp3"
     },
     {
       "id": "jobs-1-report",
@@ -1198,8 +1408,10 @@
         "female": {
           "he": "אני מדווחת למנהל",
           "translit": "ани медавахат ламенахэль",
-          "ru": "Я докладываю начальнику"
-        }
+          "ru": "Я докладываю начальнику",
+          "audio": "/audio/jobs-1-report-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-report-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1211,148 +1423,176 @@
           "ms": {
             "he": "מדווח",
             "niqqud": "מְדַוֵּוחַ",
-            "translit": "медавэ́ах"
+            "translit": "медавэ́ах",
+            "audio": "/audio/jobs-1-report-form-present-ms.mp3"
           },
           "fs": {
             "he": "מדווחת",
             "niqqud": "מְדַוַּוחַת",
-            "translit": "медава́хат"
+            "translit": "медава́хат",
+            "audio": "/audio/jobs-1-report-form-present-fs.mp3"
           },
           "mp": {
             "he": "מדווחים",
             "niqqud": "מְדַוְּוחִים",
-            "translit": "медавхи́м"
+            "translit": "медавхи́м",
+            "audio": "/audio/jobs-1-report-form-present-mp.mp3"
           },
           "fp": {
             "he": "מדווחות",
             "niqqud": "מְדַוְּוחוֹת",
-            "translit": "медавхо́т"
+            "translit": "медавхо́т",
+            "audio": "/audio/jobs-1-report-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "דיווחתי",
             "niqqud": "דִּיוַּוחְתִּי",
-            "translit": "дива́хти"
+            "translit": "дива́хти",
+            "audio": "/audio/jobs-1-report-form-past-1s.mp3"
           },
           "2ms": {
             "he": "דיווחת",
             "niqqud": "דִּיוַּוחְתָּ",
-            "translit": "дива́хта"
+            "translit": "дива́хта",
+            "audio": "/audio/jobs-1-report-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "דיווחת",
             "niqqud": "דִּיוַּוחַתְּ",
-            "translit": "дива́хат"
+            "translit": "дива́хат",
+            "audio": "/audio/jobs-1-report-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "דיווח",
             "niqqud": "דִּיוֵּוחַ",
-            "translit": "дивэ́ах"
+            "translit": "дивэ́ах",
+            "audio": "/audio/jobs-1-report-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "דיווחה",
             "niqqud": "דִּיוְּוחָה",
-            "translit": "дивха́"
+            "translit": "дивха́",
+            "audio": "/audio/jobs-1-report-form-past-3fs.mp3"
           },
           "1p": {
             "he": "דיווחנו",
             "niqqud": "דִּיוַּוחְנוּ",
-            "translit": "дива́хну"
+            "translit": "дива́хну",
+            "audio": "/audio/jobs-1-report-form-past-1p.mp3"
           },
           "2mp": {
             "he": "דיווחתם",
             "niqqud": "דִּיוַּוחְתֶּם",
-            "translit": "дивахте́м"
+            "translit": "дивахте́м",
+            "audio": "/audio/jobs-1-report-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "דיווחתן",
             "niqqud": "דִּיוַּוחְתֶּן",
-            "translit": "дивахте́н"
+            "translit": "дивахте́н",
+            "audio": "/audio/jobs-1-report-form-past-2fp.mp3"
           },
           "3p": {
             "he": "דיווחו",
             "niqqud": "דִּיוְּוחוּ",
-            "translit": "дивху́"
+            "translit": "дивху́",
+            "audio": "/audio/jobs-1-report-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אדווח",
             "niqqud": "אֲדַוֵּוחַ",
-            "translit": "адавэ́ах"
+            "translit": "адавэ́ах",
+            "audio": "/audio/jobs-1-report-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תדווח",
             "niqqud": "תְּדַוֵּוחַ",
-            "translit": "тедавэ́ах"
+            "translit": "тедавэ́ах",
+            "audio": "/audio/jobs-1-report-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תדווחי",
             "niqqud": "תְּדַוְּוחִי",
-            "translit": "тедавхи́"
+            "translit": "тедавхи́",
+            "audio": "/audio/jobs-1-report-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "ידווח",
             "niqqud": "יְדַוֵּוחַ",
-            "translit": "едавэ́ах"
+            "translit": "едавэ́ах",
+            "audio": "/audio/jobs-1-report-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תדווח",
             "niqqud": "תְּדַוֵּוחַ",
-            "translit": "тедавэ́ах"
+            "translit": "тедавэ́ах",
+            "audio": "/audio/jobs-1-report-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נדווח",
             "niqqud": "נְדַוֵּוחַ",
-            "translit": "недавэ́ах"
+            "translit": "недавэ́ах",
+            "audio": "/audio/jobs-1-report-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תדווחו",
             "niqqud": "תְּדַוְּוחוּ",
-            "translit": "тедавху́"
+            "translit": "тедавху́",
+            "audio": "/audio/jobs-1-report-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תדווחנה",
             "niqqud": "תְּדַוַּוחְנָה",
-            "translit": "тедава́хна"
+            "translit": "тедава́хна",
+            "audio": "/audio/jobs-1-report-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "ידווחו",
             "niqqud": "יְדַוְּוחוּ",
-            "translit": "едавху́"
+            "translit": "едавху́",
+            "audio": "/audio/jobs-1-report-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "ידווחנה",
             "niqqud": "יְדַוַּוחְנָה",
-            "translit": "едава́хна"
+            "translit": "едава́хна",
+            "audio": "/audio/jobs-1-report-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "דווח",
             "niqqud": "דַּוֵּוחַ",
-            "translit": "давэ́ах"
+            "translit": "давэ́ах",
+            "audio": "/audio/jobs-1-report-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "דווחי",
             "niqqud": "דַּוְּוחִי",
-            "translit": "давхи́"
+            "translit": "давхи́",
+            "audio": "/audio/jobs-1-report-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "דווחו",
             "niqqud": "דַּוְּוחוּ",
-            "translit": "давху́"
+            "translit": "давху́",
+            "audio": "/audio/jobs-1-report-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "דווחנה",
             "niqqud": "דַּוַּוחְנָה",
-            "translit": "дава́хна"
+            "translit": "дава́хна",
+            "audio": "/audio/jobs-1-report-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-report.webp"
+      "image": "/words/jobs-1-report.webp",
+      "audio": "/audio/jobs-1-report.mp3"
     },
     {
       "id": "jobs-1-publish",
@@ -1368,8 +1608,10 @@
         "female": {
           "he": "אני מפרסמת מודעה",
           "translit": "ани мефарсемет модаа",
-          "ru": "Я публикую объявление"
-        }
+          "ru": "Я публикую объявление",
+          "audio": "/audio/jobs-1-publish-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-publish-phrase-m.mp3"
       },
       "verb": {
         "binyan": "piel",
@@ -1378,148 +1620,176 @@
           "ms": {
             "he": "מפרסם",
             "niqqud": "מְפַרְסֵם",
-            "translit": "мефарсе́м"
+            "translit": "мефарсе́м",
+            "audio": "/audio/jobs-1-publish-form-present-ms.mp3"
           },
           "fs": {
             "he": "מפרסמת",
             "niqqud": "מְפַרְסֶמֶת",
-            "translit": "мефарсе́мет"
+            "translit": "мефарсе́мет",
+            "audio": "/audio/jobs-1-publish-form-present-fs.mp3"
           },
           "mp": {
             "he": "מפרסמים",
             "niqqud": "מְפַרְסְמִים",
-            "translit": "мефарсеми́м"
+            "translit": "мефарсеми́м",
+            "audio": "/audio/jobs-1-publish-form-present-mp.mp3"
           },
           "fp": {
             "he": "מפרסמות",
             "niqqud": "מְפַרְסְמוֹת",
-            "translit": "мефарсемо́т"
+            "translit": "мефарсемо́т",
+            "audio": "/audio/jobs-1-publish-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "פרסמתי",
             "niqqud": "פִּרְסַמְתִּי",
-            "translit": "пирса́мти"
+            "translit": "пирса́мти",
+            "audio": "/audio/jobs-1-publish-form-past-1s.mp3"
           },
           "2ms": {
             "he": "פרסמת",
             "niqqud": "פִּרְסַמְתָּ",
-            "translit": "пирса́мта"
+            "translit": "пирса́мта",
+            "audio": "/audio/jobs-1-publish-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "פרסמת",
             "niqqud": "פִּרְסַמְתְּ",
-            "translit": "пирса́мт"
+            "translit": "пирса́мт",
+            "audio": "/audio/jobs-1-publish-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "פרסם",
             "niqqud": "פִּרְסֵם",
-            "translit": "пирсе́м"
+            "translit": "пирсе́м",
+            "audio": "/audio/jobs-1-publish-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "פרסמה",
             "niqqud": "פִּרְסְמָה",
-            "translit": "пирсема́"
+            "translit": "пирсема́",
+            "audio": "/audio/jobs-1-publish-form-past-3fs.mp3"
           },
           "1p": {
             "he": "פרסמנו",
             "niqqud": "פִּרְסַמְנוּ",
-            "translit": "пирса́мну"
+            "translit": "пирса́мну",
+            "audio": "/audio/jobs-1-publish-form-past-1p.mp3"
           },
           "2mp": {
             "he": "פרסמתם",
             "niqqud": "פִּרְסַמְתֶּם",
-            "translit": "пирсамте́м"
+            "translit": "пирсамте́м",
+            "audio": "/audio/jobs-1-publish-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "פרסמתן",
             "niqqud": "פִּרְסַמְתֶּן",
-            "translit": "пирсамте́н"
+            "translit": "пирсамте́н",
+            "audio": "/audio/jobs-1-publish-form-past-2fp.mp3"
           },
           "3p": {
             "he": "פרסמו",
             "niqqud": "פִּרְסְמוּ",
-            "translit": "пирсему́"
+            "translit": "пирсему́",
+            "audio": "/audio/jobs-1-publish-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אפרסם",
             "niqqud": "אֲפַרְסֵם",
-            "translit": "афарсе́м"
+            "translit": "афарсе́м",
+            "audio": "/audio/jobs-1-publish-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תפרסם",
             "niqqud": "תְּפַרְסֵם",
-            "translit": "тефарсе́м"
+            "translit": "тефарсе́м",
+            "audio": "/audio/jobs-1-publish-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תפרסמי",
             "niqqud": "תְּפַרְסְמִי",
-            "translit": "тефарсеми́"
+            "translit": "тефарсеми́",
+            "audio": "/audio/jobs-1-publish-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יפרסם",
             "niqqud": "יְפַרְסֵם",
-            "translit": "ефарсе́м"
+            "translit": "ефарсе́м",
+            "audio": "/audio/jobs-1-publish-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תפרסם",
             "niqqud": "תְּפַרְסֵם",
-            "translit": "тефарсе́м"
+            "translit": "тефарсе́м",
+            "audio": "/audio/jobs-1-publish-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נפרסם",
             "niqqud": "נְפַרְסֵם",
-            "translit": "нефарсе́м"
+            "translit": "нефарсе́м",
+            "audio": "/audio/jobs-1-publish-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תפרסמו",
             "niqqud": "תְּפַרְסְמוּ",
-            "translit": "тефарсему́"
+            "translit": "тефарсему́",
+            "audio": "/audio/jobs-1-publish-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תפרסמנה",
             "niqqud": "תְּפַרְסֵמְנָה",
-            "translit": "тефарсе́мна"
+            "translit": "тефарсе́мна",
+            "audio": "/audio/jobs-1-publish-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יפרסמו",
             "niqqud": "יְפַרְסְמוּ",
-            "translit": "ефарсему́"
+            "translit": "ефарсему́",
+            "audio": "/audio/jobs-1-publish-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יפרסמנה",
             "niqqud": "יְפַרְסֵמְנָה",
-            "translit": "ефарсе́мна"
+            "translit": "ефарсе́мна",
+            "audio": "/audio/jobs-1-publish-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "פרסם",
             "niqqud": "פַּרְסֵם",
-            "translit": "парсе́м"
+            "translit": "парсе́м",
+            "audio": "/audio/jobs-1-publish-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "פרסמי",
             "niqqud": "פַּרְסְמִי",
-            "translit": "парсеми́"
+            "translit": "парсеми́",
+            "audio": "/audio/jobs-1-publish-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "פרסמו",
             "niqqud": "פַּרְסְמוּ",
-            "translit": "парсему́"
+            "translit": "парсему́",
+            "audio": "/audio/jobs-1-publish-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "פרסמנה",
             "niqqud": "פַּרְסֵמְנָה",
-            "translit": "парсе́мна"
+            "translit": "парсе́мна",
+            "audio": "/audio/jobs-1-publish-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-publish.webp"
+      "image": "/words/jobs-1-publish.webp",
+      "audio": "/audio/jobs-1-publish.mp3"
     },
     {
       "id": "jobs-1-succeed",
@@ -1535,8 +1805,10 @@
         "female": {
           "he": "אני מצליחה בעבודה",
           "translit": "ани мацлиха баавода",
-          "ru": "Я преуспеваю на работе"
-        }
+          "ru": "Я преуспеваю на работе",
+          "audio": "/audio/jobs-1-succeed-phrase-f.mp3"
+        },
+        "audio": "/audio/jobs-1-succeed-phrase-m.mp3"
       },
       "verb": {
         "binyan": "hifil",
@@ -1545,148 +1817,176 @@
           "ms": {
             "he": "מצליח",
             "niqqud": "מַצְלִיחַ",
-            "translit": "мацли́ах"
+            "translit": "мацли́ах",
+            "audio": "/audio/jobs-1-succeed-form-present-ms.mp3"
           },
           "fs": {
             "he": "מצליחה",
             "niqqud": "מַצְלִיחָה",
-            "translit": "мацлиха́"
+            "translit": "мацлиха́",
+            "audio": "/audio/jobs-1-succeed-form-present-fs.mp3"
           },
           "mp": {
             "he": "מצליחים",
             "niqqud": "מַצְלִיחִים",
-            "translit": "мацлихи́м"
+            "translit": "мацлихи́м",
+            "audio": "/audio/jobs-1-succeed-form-present-mp.mp3"
           },
           "fp": {
             "he": "מצליחות",
             "niqqud": "מַצְלִיחוֹת",
-            "translit": "мацлихо́т"
+            "translit": "мацлихо́т",
+            "audio": "/audio/jobs-1-succeed-form-present-fp.mp3"
           }
         },
         "past": {
           "1s": {
             "he": "הצלחתי",
             "niqqud": "הִצְלַחְתִּי",
-            "translit": "хицла́хти"
+            "translit": "хицла́хти",
+            "audio": "/audio/jobs-1-succeed-form-past-1s.mp3"
           },
           "2ms": {
             "he": "הצלחת",
             "niqqud": "הִצְלַחְתָּ",
-            "translit": "хицла́хта"
+            "translit": "хицла́хта",
+            "audio": "/audio/jobs-1-succeed-form-past-2ms.mp3"
           },
           "2fs": {
             "he": "הצלחת",
             "niqqud": "הִצְלַחַתְּ",
-            "translit": "хицла́хат"
+            "translit": "хицла́хат",
+            "audio": "/audio/jobs-1-succeed-form-past-2fs.mp3"
           },
           "3ms": {
             "he": "הצליח",
             "niqqud": "הִצְלִיחַ",
-            "translit": "хицли́ах"
+            "translit": "хицли́ах",
+            "audio": "/audio/jobs-1-succeed-form-past-3ms.mp3"
           },
           "3fs": {
             "he": "הצליחה",
             "niqqud": "הִצְלִיחָה",
-            "translit": "хицли́ха"
+            "translit": "хицли́ха",
+            "audio": "/audio/jobs-1-succeed-form-past-3fs.mp3"
           },
           "1p": {
             "he": "הצלחנו",
             "niqqud": "הִצְלַחְנוּ",
-            "translit": "хицла́хну"
+            "translit": "хицла́хну",
+            "audio": "/audio/jobs-1-succeed-form-past-1p.mp3"
           },
           "2mp": {
             "he": "הצלחתם",
             "niqqud": "הִצְלַחְתֶּם",
-            "translit": "хицлахте́м"
+            "translit": "хицлахте́м",
+            "audio": "/audio/jobs-1-succeed-form-past-2mp.mp3"
           },
           "2fp": {
             "he": "הצלחתן",
             "niqqud": "הִצְלַחְתֶּן",
-            "translit": "хицлахте́н"
+            "translit": "хицлахте́н",
+            "audio": "/audio/jobs-1-succeed-form-past-2fp.mp3"
           },
           "3p": {
             "he": "הצליחו",
             "niqqud": "הִצְלִיחוּ",
-            "translit": "хицли́ху"
+            "translit": "хицли́ху",
+            "audio": "/audio/jobs-1-succeed-form-past-3p.mp3"
           }
         },
         "future": {
           "1s": {
             "he": "אצליח",
             "niqqud": "אַצְלִיחַ",
-            "translit": "ацли́ах"
+            "translit": "ацли́ах",
+            "audio": "/audio/jobs-1-succeed-form-future-1s.mp3"
           },
           "2ms": {
             "he": "תצליח",
             "niqqud": "תַּצְלִיחַ",
-            "translit": "тацли́ах"
+            "translit": "тацли́ах",
+            "audio": "/audio/jobs-1-succeed-form-future-2ms.mp3"
           },
           "2fs": {
             "he": "תצליחי",
             "niqqud": "תַּצְלִיחִי",
-            "translit": "тацли́хи"
+            "translit": "тацли́хи",
+            "audio": "/audio/jobs-1-succeed-form-future-2fs.mp3"
           },
           "3ms": {
             "he": "יצליח",
             "niqqud": "יַצְלִיחַ",
-            "translit": "яцли́ах"
+            "translit": "яцли́ах",
+            "audio": "/audio/jobs-1-succeed-form-future-3ms.mp3"
           },
           "3fs": {
             "he": "תצליח",
             "niqqud": "תַּצְלִיחַ",
-            "translit": "тацли́ах"
+            "translit": "тацли́ах",
+            "audio": "/audio/jobs-1-succeed-form-future-3fs.mp3"
           },
           "1p": {
             "he": "נצליח",
             "niqqud": "נַצְלִיחַ",
-            "translit": "нацли́ах"
+            "translit": "нацли́ах",
+            "audio": "/audio/jobs-1-succeed-form-future-1p.mp3"
           },
           "2mp": {
             "he": "תצליחו",
             "niqqud": "תַּצְלִיחוּ",
-            "translit": "тацли́ху"
+            "translit": "тацли́ху",
+            "audio": "/audio/jobs-1-succeed-form-future-2mp.mp3"
           },
           "2fp": {
             "he": "תצלחנה",
             "niqqud": "תַּצְלַחְנָה",
-            "translit": "тацла́хна"
+            "translit": "тацла́хна",
+            "audio": "/audio/jobs-1-succeed-form-future-2fp.mp3"
           },
           "3mp": {
             "he": "יצליחו",
             "niqqud": "יַצְלִיחוּ",
-            "translit": "яцли́ху"
+            "translit": "яцли́ху",
+            "audio": "/audio/jobs-1-succeed-form-future-3mp.mp3"
           },
           "3fp": {
             "he": "יצלחנה",
             "niqqud": "יַצְלַחְנָה",
-            "translit": "яцла́хна"
+            "translit": "яцла́хна",
+            "audio": "/audio/jobs-1-succeed-form-future-3fp.mp3"
           }
         },
         "imperative": {
           "ms": {
             "he": "הצלח",
             "niqqud": "הַצְלַח",
-            "translit": "хацла́х"
+            "translit": "хацла́х",
+            "audio": "/audio/jobs-1-succeed-form-imperative-ms.mp3"
           },
           "fs": {
             "he": "הצליחי",
             "niqqud": "הַצְלִיחִי",
-            "translit": "хацли́хи"
+            "translit": "хацли́хи",
+            "audio": "/audio/jobs-1-succeed-form-imperative-fs.mp3"
           },
           "mp": {
             "he": "הצליחו",
             "niqqud": "הַצְלִיחוּ",
-            "translit": "хацли́ху"
+            "translit": "хацли́ху",
+            "audio": "/audio/jobs-1-succeed-form-imperative-mp.mp3"
           },
           "fp": {
             "he": "הצלחנה",
             "niqqud": "הַצְלַחְנָה",
-            "translit": "хацла́хна"
+            "translit": "хацла́хна",
+            "audio": "/audio/jobs-1-succeed-form-imperative-fp.mp3"
           }
         }
       },
       "reviewed": false,
-      "image": "/words/jobs-1-succeed.webp"
+      "image": "/words/jobs-1-succeed.webp",
+      "audio": "/audio/jobs-1-succeed.mp3"
     }
   ]
 }

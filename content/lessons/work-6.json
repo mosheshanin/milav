@@ -18,10 +18,12 @@
       "example": {
         "he": "יש משרה פנויה",
         "translit": "йеш мисра пнуя",
-        "ru": "Есть свободная вакансия"
+        "ru": "Есть свободная вакансия",
+        "audio": "/audio/work-6-position-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-position.webp"
+      "image": "/words/work-6-position.webp",
+      "audio": "/audio/work-6-position.mp3"
     },
     {
       "id": "work-6-candidate",
@@ -33,10 +35,12 @@
       "example": {
         "he": "הוא מועמד טוב",
         "translit": "ху моамад тов",
-        "ru": "Он хороший кандидат"
+        "ru": "Он хороший кандидат",
+        "audio": "/audio/work-6-candidate-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-candidate.webp"
+      "image": "/words/work-6-candidate.webp",
+      "audio": "/audio/work-6-candidate.mp3"
     },
     {
       "id": "work-6-cv",
@@ -48,10 +52,12 @@
       "example": {
         "he": "צריך לשלוח קורות חיים",
         "translit": "царих лишлоах корот хайим",
-        "ru": "Нужно отправить резюме"
+        "ru": "Нужно отправить резюме",
+        "audio": "/audio/work-6-cv-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-cv.webp"
+      "image": "/words/work-6-cv.webp",
+      "audio": "/audio/work-6-cv.mp3"
     },
     {
       "id": "work-6-role",
@@ -63,10 +69,12 @@
       "example": {
         "he": "זה תפקיד חדש",
         "translit": "зэ тафкид хадаш",
-        "ru": "Это новая должность"
+        "ru": "Это новая должность",
+        "audio": "/audio/work-6-role-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-role.webp"
+      "image": "/words/work-6-role.webp",
+      "audio": "/audio/work-6-role.mp3"
     },
     {
       "id": "work-6-agreement",
@@ -78,10 +86,12 @@
       "example": {
         "he": "חתמנו על הסכם",
         "translit": "хатамну аль хэскем",
-        "ru": "Мы подписали соглашение"
+        "ru": "Мы подписали соглашение",
+        "audio": "/audio/work-6-agreement-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-agreement.webp"
+      "image": "/words/work-6-agreement.webp",
+      "audio": "/audio/work-6-agreement.mp3"
     },
     {
       "id": "work-6-internship",
@@ -93,10 +103,12 @@
       "example": {
         "he": "יש לה התמחות",
         "translit": "йеш ла хитмахут",
-        "ru": "У неё стажировка"
+        "ru": "У неё стажировка",
+        "audio": "/audio/work-6-internship-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-internship.webp"
+      "image": "/words/work-6-internship.webp",
+      "audio": "/audio/work-6-internship.mp3"
     },
     {
       "id": "work-6-sick-days",
@@ -108,10 +120,12 @@
       "example": {
         "he": "יש לי ימי מחלה",
         "translit": "йеш ли йме махала",
-        "ru": "У меня есть больничные дни"
+        "ru": "У меня есть больничные дни",
+        "audio": "/audio/work-6-sick-days-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-sick-days.webp"
+      "image": "/words/work-6-sick-days.webp",
+      "audio": "/audio/work-6-sick-days.mp3"
     },
     {
       "id": "work-6-reserve",
@@ -123,10 +137,12 @@
       "example": {
         "he": "הוא במילואים",
         "translit": "ху бемилуим",
-        "ru": "Он на военных сборах"
+        "ru": "Он на военных сборах",
+        "audio": "/audio/work-6-reserve-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-reserve.webp"
+      "image": "/words/work-6-reserve.webp",
+      "audio": "/audio/work-6-reserve.mp3"
     },
     {
       "id": "work-6-employee",
@@ -138,10 +154,12 @@
       "example": {
         "he": "הוא שכיר",
         "translit": "ху сахир",
-        "ru": "Он работает по найму"
+        "ru": "Он работает по найму",
+        "audio": "/audio/work-6-employee-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-employee.webp"
+      "image": "/words/work-6-employee.webp",
+      "audio": "/audio/work-6-employee.mp3"
     },
     {
       "id": "work-6-self-employed",
@@ -153,10 +171,12 @@
       "example": {
         "he": "אח שלי עצמאי",
         "translit": "ах шели ацмаи",
-        "ru": "Мой брат самозанятый"
+        "ru": "Мой брат самозанятый",
+        "audio": "/audio/work-6-self-employed-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/work-6-self-employed.webp"
+      "image": "/words/work-6-self-employed.webp",
+      "audio": "/audio/work-6-self-employed.mp3"
     }
   ]
 }

@@ -18,10 +18,12 @@
       "example": {
         "he": "המס גבוה",
         "translit": "хамас гавоа",
-        "ru": "Налог высокий"
+        "ru": "Налог высокий",
+        "audio": "/audio/gov-4-tax-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-tax.webp"
+      "image": "/words/gov-4-tax.webp",
+      "audio": "/audio/gov-4-tax.mp3"
     },
     {
       "id": "gov-4-arnona",
@@ -33,10 +35,12 @@
       "example": {
         "he": "אנחנו משלמים ארנונה",
         "translit": "анахну мешальмим арнона",
-        "ru": "Мы платим арнону"
+        "ru": "Мы платим арнону",
+        "audio": "/audio/gov-4-arnona-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-arnona.webp"
+      "image": "/words/gov-4-arnona.webp",
+      "audio": "/audio/gov-4-arnona.mp3"
     },
     {
       "id": "gov-4-fine",
@@ -48,10 +52,12 @@
       "example": {
         "he": "קיבלתי קנס",
         "translit": "кибальти кнас",
-        "ru": "Мне пришёл штраф"
+        "ru": "Мне пришёл штраф",
+        "audio": "/audio/gov-4-fine-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-fine.webp"
+      "image": "/words/gov-4-fine.webp",
+      "audio": "/audio/gov-4-fine.mp3"
     },
     {
       "id": "gov-4-appeal",
@@ -63,10 +69,12 @@
       "example": {
         "he": "אפשר להגיש ערעור",
         "translit": "эфшар лехагиш ирур",
-        "ru": "Можно подать апелляцию"
+        "ru": "Можно подать апелляцию",
+        "audio": "/audio/gov-4-appeal-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-appeal.webp"
+      "image": "/words/gov-4-appeal.webp",
+      "audio": "/audio/gov-4-appeal.mp3"
     },
     {
       "id": "gov-4-allowance",
@@ -78,10 +86,12 @@
       "example": {
         "he": "היא מקבלת קצבה",
         "translit": "хи мекабелет кицба",
-        "ru": "Она получает пособие"
+        "ru": "Она получает пособие",
+        "audio": "/audio/gov-4-allowance-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-allowance.webp"
+      "image": "/words/gov-4-allowance.webp",
+      "audio": "/audio/gov-4-allowance.mp3"
     },
     {
       "id": "gov-4-grant",
@@ -93,10 +103,12 @@
       "example": {
         "he": "קיבלנו מענק",
         "translit": "кибальну маанак",
-        "ru": "Мы получили грант"
+        "ru": "Мы получили грант",
+        "audio": "/audio/gov-4-grant-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-grant.webp"
+      "image": "/words/gov-4-grant.webp",
+      "audio": "/audio/gov-4-grant.mp3"
     },
     {
       "id": "gov-4-eligibility",
@@ -108,10 +120,12 @@
       "example": {
         "he": "יש לך זכאות",
         "translit": "йеш леха закаут",
-        "ru": "У тебя есть право на льготу"
+        "ru": "У тебя есть право на льготу",
+        "audio": "/audio/gov-4-eligibility-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-eligibility.webp"
+      "image": "/words/gov-4-eligibility.webp",
+      "audio": "/audio/gov-4-eligibility.mp3"
     },
     {
       "id": "gov-4-rights",
@@ -123,10 +137,12 @@
       "example": {
         "he": "אלה זכויות שלך",
         "translit": "эле зхуйот шельха",
-        "ru": "Это твои права"
+        "ru": "Это твои права",
+        "audio": "/audio/gov-4-rights-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-rights.webp"
+      "image": "/words/gov-4-rights.webp",
+      "audio": "/audio/gov-4-rights.mp3"
     },
     {
       "id": "gov-4-law",
@@ -138,10 +154,12 @@
       "example": {
         "he": "זה לפי החוק",
         "translit": "зэ лефи хахок",
-        "ru": "Это по закону"
+        "ru": "Это по закону",
+        "audio": "/audio/gov-4-law-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-law.webp"
+      "image": "/words/gov-4-law.webp",
+      "audio": "/audio/gov-4-law.mp3"
     },
     {
       "id": "gov-4-interior",
@@ -153,10 +171,12 @@
       "example": {
         "he": "התור במשרד הפנים",
         "translit": "хатор бемисрад хапним",
-        "ru": "Очередь в министерстве внутренних дел"
+        "ru": "Очередь в министерстве внутренних дел",
+        "audio": "/audio/gov-4-interior-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/gov-4-interior.webp"
+      "image": "/words/gov-4-interior.webp",
+      "audio": "/audio/gov-4-interior.mp3"
     }
   ]
 }

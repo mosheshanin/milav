@@ -18,10 +18,12 @@
       "example": {
         "he": "הלימודים קשים",
         "translit": "халимудим кашим",
-        "ru": "Учёба трудная"
+        "ru": "Учёба трудная",
+        "audio": "/audio/study-4-studies-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-studies.webp"
+      "image": "/words/study-4-studies.webp",
+      "audio": "/audio/study-4-studies.mp3"
     },
     {
       "id": "study-4-registration",
@@ -33,10 +35,12 @@
       "example": {
         "he": "ההרשמה פתוחה",
         "translit": "хахаршама птуха",
-        "ru": "Запись открыта"
+        "ru": "Запись открыта",
+        "audio": "/audio/study-4-registration-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-registration.webp"
+      "image": "/words/study-4-registration.webp",
+      "audio": "/audio/study-4-registration.mp3"
     },
     {
       "id": "study-4-tuition",
@@ -48,10 +52,12 @@
       "example": {
         "he": "כמה עולה שכר לימוד",
         "translit": "кама олэ схар лимуд",
-        "ru": "Сколько стоит обучение"
+        "ru": "Сколько стоит обучение",
+        "audio": "/audio/study-4-tuition-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-tuition.webp"
+      "image": "/words/study-4-tuition.webp",
+      "audio": "/audio/study-4-tuition.mp3"
     },
     {
       "id": "study-4-dorms",
@@ -63,10 +69,12 @@
       "example": {
         "he": "הוא גר במעונות",
         "translit": "ху гар бамеонот",
-        "ru": "Он живёт в общежитии"
+        "ru": "Он живёт в общежитии",
+        "audio": "/audio/study-4-dorms-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-dorms.webp"
+      "image": "/words/study-4-dorms.webp",
+      "audio": "/audio/study-4-dorms.mp3"
     },
     {
       "id": "study-4-research",
@@ -78,10 +86,12 @@
       "example": {
         "he": "זה מחקר חדש",
         "translit": "зэ мехкар хадаш",
-        "ru": "Это новое исследование"
+        "ru": "Это новое исследование",
+        "audio": "/audio/study-4-research-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-research.webp"
+      "image": "/words/study-4-research.webp",
+      "audio": "/audio/study-4-research.mp3"
     },
     {
       "id": "study-4-math",
@@ -93,10 +103,12 @@
       "example": {
         "he": "מתמטיקה זה קל",
         "translit": "матэматика зэ каль",
-        "ru": "Математика это легко"
+        "ru": "Математика это легко",
+        "audio": "/audio/study-4-math-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-math.webp"
+      "image": "/words/study-4-math.webp",
+      "audio": "/audio/study-4-math.mp3"
     },
     {
       "id": "study-4-history",
@@ -108,10 +120,12 @@
       "example": {
         "he": "שיעור היסטוריה",
         "translit": "шиур хистория",
-        "ru": "Урок истории"
+        "ru": "Урок истории",
+        "audio": "/audio/study-4-history-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-history.webp"
+      "image": "/words/study-4-history.webp",
+      "audio": "/audio/study-4-history.mp3"
     },
     {
       "id": "study-4-science",
@@ -123,10 +137,12 @@
       "example": {
         "he": "מדע זה מעניין",
         "translit": "мада зэ меанйен",
-        "ru": "Наука это интересно"
+        "ru": "Наука это интересно",
+        "audio": "/audio/study-4-science-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-science.webp"
+      "image": "/words/study-4-science.webp",
+      "audio": "/audio/study-4-science.mp3"
     },
     {
       "id": "study-4-grammar",
@@ -138,10 +154,12 @@
       "example": {
         "he": "הדקדוק לא קשה",
         "translit": "хадикдук ло кашэ",
-        "ru": "Грамматика нетрудная"
+        "ru": "Грамматика нетрудная",
+        "audio": "/audio/study-4-grammar-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-grammar.webp"
+      "image": "/words/study-4-grammar.webp",
+      "audio": "/audio/study-4-grammar.mp3"
     },
     {
       "id": "study-4-translation",
@@ -153,10 +171,12 @@
       "example": {
         "he": "צריך תרגום",
         "translit": "царих тиргум",
-        "ru": "Нужен перевод"
+        "ru": "Нужен перевод",
+        "audio": "/audio/study-4-translation-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/study-4-translation.webp"
+      "image": "/words/study-4-translation.webp",
+      "audio": "/audio/study-4-translation.mp3"
     }
   ]
 }

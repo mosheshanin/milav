@@ -18,10 +18,12 @@
       "example": {
         "he": "הטלוויזיה בסלון",
         "translit": "хателевизия басалон",
-        "ru": "Телевизор в гостиной"
+        "ru": "Телевизор в гостиной",
+        "audio": "/audio/tech-3-tv-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-tv.webp"
+      "image": "/words/tech-3-tv.webp",
+      "audio": "/audio/tech-3-tv.mp3"
     },
     {
       "id": "tech-3-aircon",
@@ -33,10 +35,12 @@
       "example": {
         "he": "המזגן עובד",
         "translit": "хамазган овэд",
-        "ru": "Кондиционер работает"
+        "ru": "Кондиционер работает",
+        "audio": "/audio/tech-3-aircon-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-aircon.webp"
+      "image": "/words/tech-3-aircon.webp",
+      "audio": "/audio/tech-3-aircon.mp3"
     },
     {
       "id": "tech-3-remote",
@@ -48,10 +52,12 @@
       "example": {
         "he": "איפה השלט",
         "translit": "эйфо хашелет",
-        "ru": "Где пульт"
+        "ru": "Где пульт",
+        "audio": "/audio/tech-3-remote-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-remote.webp"
+      "image": "/words/tech-3-remote.webp",
+      "audio": "/audio/tech-3-remote.mp3"
     },
     {
       "id": "tech-3-washer",
@@ -63,10 +69,12 @@
       "example": {
         "he": "יש מכונת כביסה",
         "translit": "йеш мехонат квиса",
-        "ru": "Есть стиральная машина"
+        "ru": "Есть стиральная машина",
+        "audio": "/audio/tech-3-washer-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-washer.webp"
+      "image": "/words/tech-3-washer.webp",
+      "audio": "/audio/tech-3-washer.mp3"
     },
     {
       "id": "tech-3-dishwasher",
@@ -78,10 +86,12 @@
       "example": {
         "he": "המדיח מלא",
         "translit": "хамедиах мале",
-        "ru": "Посудомойка полная"
+        "ru": "Посудомойка полная",
+        "audio": "/audio/tech-3-dishwasher-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-dishwasher.webp"
+      "image": "/words/tech-3-dishwasher.webp",
+      "audio": "/audio/tech-3-dishwasher.mp3"
     },
     {
       "id": "tech-3-vacuum",
@@ -93,10 +103,12 @@
       "example": {
         "he": "יש לנו שואב אבק",
         "translit": "йеш лану шоэв авак",
-        "ru": "У нас есть пылесос"
+        "ru": "У нас есть пылесос",
+        "audio": "/audio/tech-3-vacuum-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-vacuum.webp"
+      "image": "/words/tech-3-vacuum.webp",
+      "audio": "/audio/tech-3-vacuum.mp3"
     },
     {
       "id": "tech-3-microwave",
@@ -108,10 +120,12 @@
       "example": {
         "he": "לחמם במיקרוגל",
         "translit": "лехамем бамикрогаль",
-        "ru": "Разогреть в микроволновке"
+        "ru": "Разогреть в микроволновке",
+        "audio": "/audio/tech-3-microwave-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-microwave.webp"
+      "image": "/words/tech-3-microwave.webp",
+      "audio": "/audio/tech-3-microwave.mp3"
     },
     {
       "id": "tech-3-fan",
@@ -123,10 +137,12 @@
       "example": {
         "he": "תדליק את המאוורר",
         "translit": "тадлик эт хамеаврер",
-        "ru": "Включи вентилятор"
+        "ru": "Включи вентилятор",
+        "audio": "/audio/tech-3-fan-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-fan.webp"
+      "image": "/words/tech-3-fan.webp",
+      "audio": "/audio/tech-3-fan.mp3"
     },
     {
       "id": "tech-3-iron",
@@ -138,10 +154,12 @@
       "example": {
         "he": "המגהץ חם",
         "translit": "хамагхец хам",
-        "ru": "Утюг горячий"
+        "ru": "Утюг горячий",
+        "audio": "/audio/tech-3-iron-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-iron.webp"
+      "image": "/words/tech-3-iron.webp",
+      "audio": "/audio/tech-3-iron.mp3"
     },
     {
       "id": "tech-3-boiler",
@@ -153,10 +171,12 @@
       "example": {
         "he": "יש לנו דוד שמש",
         "translit": "йеш лану дуд шемеш",
-        "ru": "У нас солнечный бойлер"
+        "ru": "У нас солнечный бойлер",
+        "audio": "/audio/tech-3-boiler-phrase.mp3"
       },
       "reviewed": false,
-      "image": "/words/tech-3-boiler.webp"
+      "image": "/words/tech-3-boiler.webp",
+      "audio": "/audio/tech-3-boiler.mp3"
     }
   ]
 }
