@@ -531,5 +531,21 @@
       "height": 1688,
       "bytes": 156148
     }
+  ],
+  "2026-12-29-people-lessons": [
+    {
+      "file": "news/2026-12-29-people-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 171412
+    },
+    {
+      "file": "news/2026-12-29-people-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 118691
+    }
   ]
 }
