@@ -595,5 +595,21 @@
       "height": 1688,
       "bytes": 138576
     }
+  ],
+  "2026-12-29-adjectives-lessons": [
+    {
+      "file": "news/2026-12-29-adjectives-lessons/01-topics.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 177918
+    },
+    {
+      "file": "news/2026-12-29-adjectives-lessons/02-card.png",
+      "kind": "photo",
+      "width": 780,
+      "height": 1688,
+      "bytes": 129901
+    }
   ]
 }
