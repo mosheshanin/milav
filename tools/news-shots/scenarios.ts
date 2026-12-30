@@ -583,122 +583,11 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.shot("legendary");
   },
 
-  "2026-12-28-five-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("study-1");
-    await kit.revealLesson("work-1");
-    await kit.scrollTo('[data-testid="lesson-study-1"]', 0.25);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("study-1");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
 
-  "2026-12-28-morning-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("taste-1");
-    await kit.revealLesson("hitpael-5");
-    await kit.scrollTo('[data-testid="lesson-hitpael-5"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("hitpael-5");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
 
-  "2026-12-28-city-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("holidays-1");
-    await kit.revealLesson("around-1");
-    await kit.scrollTo('[data-testid="lesson-around-1"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("around-1");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
 
-  "2026-12-28-kitchen-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("clinic-1");
-    await kit.scrollTo('[data-testid="lesson-clinic-1"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("clinic-1");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
 
-  "2026-12-28-move-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("around-2");
-    await kit.scrollTo('[data-testid="lesson-around-2"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("around-2");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
 
-  "2026-12-29-places-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("around-3");
-    await kit.scrollTo('[data-testid="lesson-around-3"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("around-3");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-work-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("tech-1");
-    await kit.scrollTo('[data-testid="lesson-tech-1"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("tech-1");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-bank-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("phone-1");
-    await kit.scrollTo('[data-testid="lesson-phone-1"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("phone-1");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-slang-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("slang-1");
-    await kit.scrollTo('[data-testid="lesson-slang-1"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("slang-1");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
   "2026-12-29-week-medals": async (kit) => {
     someProgress();
     badge("week-gold");
@@ -717,91 +606,7 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.wait(500);
     await kit.shot("gold");
   },
-  "2026-12-29-jobs-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("tech-3");
-    await kit.scrollTo('[data-testid="lesson-tech-3"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("tech-3");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-team-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("slang-2");
-    await kit.scrollTo('[data-testid="lesson-slang-2"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("slang-2");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-people-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("looks-1");
-    await kit.scrollTo('[data-testid="lesson-looks-1"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("looks-1");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-world-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("animals-2");
-    await kit.scrollTo('[data-testid="lesson-animals-2"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("animals-2");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-nature-family-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("nature-4");
-    await kit.scrollTo('[data-testid="lesson-nature-4"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("nature-4");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-plants-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("nature-5");
-    await kit.scrollTo('[data-testid="lesson-nature-5"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("nature-5");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-29-adjectives-lessons": async (kit) => {
-    someProgress();
-    await kit.open();
-    await kit.home();
-    await kit.revealLesson("colors-3");
-    await kit.scrollTo('[data-testid="lesson-colors-3"]', 0.4);
-    await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("colors-3");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-30-leisure-lessons": async (kit) => {
+  "2026-12-30-new-lessons": async (kit) => {
     someProgress();
     await kit.open();
     await kit.home();
@@ -809,19 +614,13 @@ export const SCENARIOS: Record<string, Scenario> = {
     await kit.scrollTo('[data-testid="lesson-leisure-3"]', 0.4);
     await kit.wait(700);
     await kit.shot("topics");
-    await kit.openLesson("leisure-3");
-    await kit.wait(700);
-    await kit.shot("card");
-  },
-  "2026-12-30-verbs-by-binyan": async (kit) => {
-    someProgress();
     await kit.open();
     await kit.home();
     await kit.revealLesson("hitpael-5");
     await kit.scrollTo('[data-testid="lesson-hitpael-5"]', 0.7);
     await kit.wait(700);
-    await kit.shot("topics");
-    await kit.openLesson("hitpael-5");
+    await kit.shot("verbs");
+    await kit.openLesson("leisure-3");
     await kit.wait(700);
     await kit.shot("card");
   },

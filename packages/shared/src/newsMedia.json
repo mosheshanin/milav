@@ -340,118 +340,6 @@
       "bytes": 154930
     }
   ],
-  "2026-12-28-five-lessons": [
-    {
-      "file": "news/2026-12-28-five-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 164965
-    },
-    {
-      "file": "news/2026-12-28-five-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 118699
-    }
-  ],
-  "2026-12-28-morning-lessons": [
-    {
-      "file": "news/2026-12-28-morning-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 170047
-    },
-    {
-      "file": "news/2026-12-28-morning-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 175616
-    }
-  ],
-  "2026-12-28-city-lessons": [
-    {
-      "file": "news/2026-12-28-city-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 181370
-    },
-    {
-      "file": "news/2026-12-28-city-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 152629
-    }
-  ],
-  "2026-12-28-kitchen-lessons": [
-    {
-      "file": "news/2026-12-28-kitchen-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 175267
-    },
-    {
-      "file": "news/2026-12-28-kitchen-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 152903
-    }
-  ],
-  "2026-12-28-move-lessons": [
-    {
-      "file": "news/2026-12-28-move-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 176475
-    },
-    {
-      "file": "news/2026-12-28-move-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 145615
-    }
-  ],
-  "2026-12-29-places-lessons": [
-    {
-      "file": "news/2026-12-29-places-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 164034
-    },
-    {
-      "file": "news/2026-12-29-places-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 128049
-    }
-  ],
-  "2026-12-29-work-lessons": [
-    {
-      "file": "news/2026-12-29-work-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 169680
-    },
-    {
-      "file": "news/2026-12-29-work-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 126006
-    }
-  ],
   "2026-12-29-week-medals": [
     {
       "file": "news/2026-12-29-week-medals/01-medals.png",
@@ -468,180 +356,27 @@
       "bytes": 156912
     }
   ],
-  "2026-12-29-bank-lessons": [
+  "2026-12-30-new-lessons": [
     {
-      "file": "news/2026-12-29-bank-lessons/01-topics.png",
+      "file": "news/2026-12-30-new-lessons/01-topics.png",
       "kind": "photo",
       "width": 780,
       "height": 1688,
-      "bytes": 169216
+      "bytes": 160833
     },
     {
-      "file": "news/2026-12-29-bank-lessons/02-card.png",
+      "file": "news/2026-12-30-new-lessons/02-verbs.png",
       "kind": "photo",
       "width": 780,
       "height": 1688,
-      "bytes": 139432
-    }
-  ],
-  "2026-12-29-slang-lessons": [
-    {
-      "file": "news/2026-12-29-slang-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 172299
+      "bytes": 155125
     },
     {
-      "file": "news/2026-12-29-slang-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 130946
-    }
-  ],
-  "2026-12-29-jobs-lessons": [
-    {
-      "file": "news/2026-12-29-jobs-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 153635
-    },
-    {
-      "file": "news/2026-12-29-jobs-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 133601
-    }
-  ],
-  "2026-12-29-team-lessons": [
-    {
-      "file": "news/2026-12-29-team-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 169401
-    },
-    {
-      "file": "news/2026-12-29-team-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 156148
-    }
-  ],
-  "2026-12-29-people-lessons": [
-    {
-      "file": "news/2026-12-29-people-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 171412
-    },
-    {
-      "file": "news/2026-12-29-people-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 118691
-    }
-  ],
-  "2026-12-29-world-lessons": [
-    {
-      "file": "news/2026-12-29-world-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 178052
-    },
-    {
-      "file": "news/2026-12-29-world-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 136262
-    }
-  ],
-  "2026-12-29-nature-family-lessons": [
-    {
-      "file": "news/2026-12-29-nature-family-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 156751
-    },
-    {
-      "file": "news/2026-12-29-nature-family-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 126700
-    }
-  ],
-  "2026-12-29-plants-lessons": [
-    {
-      "file": "news/2026-12-29-plants-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 157983
-    },
-    {
-      "file": "news/2026-12-29-plants-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 138576
-    }
-  ],
-  "2026-12-29-adjectives-lessons": [
-    {
-      "file": "news/2026-12-29-adjectives-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 177918
-    },
-    {
-      "file": "news/2026-12-29-adjectives-lessons/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 129901
-    }
-  ],
-  "2026-12-30-leisure-lessons": [
-    {
-      "file": "news/2026-12-30-leisure-lessons/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 160829
-    },
-    {
-      "file": "news/2026-12-30-leisure-lessons/02-card.png",
+      "file": "news/2026-12-30-new-lessons/03-card.png",
       "kind": "photo",
       "width": 780,
       "height": 1688,
       "bytes": 129796
-    }
-  ],
-  "2026-12-30-verbs-by-binyan": [
-    {
-      "file": "news/2026-12-30-verbs-by-binyan/01-topics.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 155194
-    },
-    {
-      "file": "news/2026-12-30-verbs-by-binyan/02-card.png",
-      "kind": "photo",
-      "width": 780,
-      "height": 1688,
-      "bytes": 176082
     }
   ]
 }
